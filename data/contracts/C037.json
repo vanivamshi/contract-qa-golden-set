@@ -1,0 +1,137 @@
+{
+ "contract_id": "C037",
+ "meta": {
+  "contract_id": "C037",
+  "contract_type": "consulting",
+  "company": "COGENTIX MEDICAL INC /DE/",
+  "cik": "894237",
+  "accession": "0001140361-17-013997",
+  "filename": "ex10_42.htm",
+  "exhibit": "EX-10.42",
+  "form": "10-K",
+  "filed": "2017-03-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/894237/000114036117013997/ex10_42.htm",
+  "chars": "8374"
+ },
+ "clauses": [
+  {
+   "clause_id": "C037:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.42\nEXHIBIT 10.42\n\nExhibit 10.42\n\nCONSULTING AGREEMENT\n\nThis Consulting Agreement (\u201cConsulting Agreement\u201d) is entered into by and between Howard Zauberman (\u201cyou\u201d) and Cogentix Medical, Inc., (\u201cCogentix\u201d), a Delaware corporation with its principal place of business in Minnetonka, Minnesota.\n\nWHEREAS, you have significant experience and knowledge with respect to identifying strategic opportunities for Cogentix\u2019s Industrial and Airway Management business;\n\nWHEREAS, Cogentix believes it would be to its advantage to retain your services on the terms and subject to the conditions set forth herein; and\n\nWHEREAS, based on the foregoing, you and Cogentix desire to enter into this Consulting Agreement to set forth the terms and conditions under which you will serve as an independent contractor providing consulting services to Cogentix in exchange for compensation as outlined below.\n\nNOW, THEREFORE, in consideration of the mutual promises contained in this Consulting Agreement, you and Cogentix agree as follows:",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C037:s1",
+   "label": "s1",
+   "heading": "1 TERM",
+   "text": "1. TERM. This Consulting Agreement will commence on March 2, 2017 and will continue until terminated pursuant to Section 7 herein (the \u201cTerm\u201d). The Term is referred to as the \u201cConsulting Period.\u201d",
+   "start_char": 1023
+  },
+  {
+   "clause_id": "C037:s2",
+   "label": "s2",
+   "heading": "2 INDEPENDENT CONTRACTOR STATUS",
+   "text": "2. INDEPENDENT CONTRACTOR STATUS. You will be an independent contractor during the Consulting Period. As an independent contractor, you will be solely responsible for satisfying your obligations to Cogentix and will control the manner in which your services are delivered. You will use your own tools and equipment in providing such services.",
+   "start_char": 1220
+  },
+  {
+   "clause_id": "C037:s3",
+   "label": "s3",
+   "heading": "3 SERVICES",
+   "text": "3. SERVICES. You will provide the following services and deliverables during the Consulting Period:\n\na. Provide services for business development, using criteria that Cogentix provides;\n\nb. After 20 hours of service pursuant to this Consulting Agreement, prepare and submit an initial written report to Cogentix; and\n\nc. After 40 hours of service pursuant to this Consulting Agreement, or after you have completed your services pursuant to this Consulting Agreement, whichever is earlier, prepare and submit a final report to Cogentix.",
+   "start_char": 1564
+  },
+  {
+   "clause_id": "C037:s4",
+   "label": "s4",
+   "heading": "4 COMPENSATION",
+   "text": "4. COMPENSATION.\n\na. During the Consulting Period, you will be paid $250 per hour for your services.\n\nInitials:\n\nb. You will prepare bi-weekly invoices of your consulting services to present to Cogentix.",
+   "start_char": 2101
+  },
+  {
+   "clause_id": "C037:s5",
+   "label": "s5",
+   "heading": "5 TAXES AND WITHHOLDING",
+   "text": "5. TAXES AND WITHHOLDING. As an independent contractor, you agree and acknowledge that you will be responsible for paying all applicable federal, state, and local taxes and withholdings. You will be responsible for providing Cogentix with an accurate tax-payer ID number or for completing a Form W-9 upon request.",
+   "start_char": 2306
+  },
+  {
+   "clause_id": "C037:s6",
+   "label": "s6",
+   "heading": "6 NO BENEFITS",
+   "text": "6. NO BENEFITS. As an independent contractor, you agree and acknowledge that you are not entitled to participate in any medical, dental, vision, or other benefits under any of Cogentix\u2019s employee benefits plans.",
+   "start_char": 2621
+  },
+  {
+   "clause_id": "C037:s7",
+   "label": "s7",
+   "heading": "7 TERMINATION",
+   "text": "7. TERMINATION. You or Cogentix may terminate this Consulting Agreement at any time, for any reason, upon 5 business days\u2019 written notice.",
+   "start_char": 2834
+  },
+  {
+   "clause_id": "C037:s8",
+   "label": "s8",
+   "heading": "8 OTHER BUSINESS OPPORTUNITIES",
+   "text": "8. OTHER BUSINESS OPPORTUNITIES. During the Consulting Period, you may enter into agreements with other entities to provide consulting services and to pursue and engage in other business opportunities, provided that such activities do not create a conflict of interest with Cogentix.",
+   "start_char": 2974
+  },
+  {
+   "clause_id": "C037:s9",
+   "label": "s9",
+   "heading": "9 WORK MADE FOR HIRE",
+   "text": "9. WORK MADE FOR HIRE. All notes, reports, promotional materials, and other work product that you create in performing services pursuant to this Consulting Agreement that are protected by copyright are \u201cworks made for hire\u201d for which Cogentix is the \u201cauthor\u201d (as such terms are defined by the United States Copyright Act of 1976, as amended). Cogentix will exclusively own the copyright in all such works upon their creation. To the extent that any aspect of such work product is found as a matter of law to not be a \u201cwork made for hire\u201d as contemplated above, you hereby irrevocably and unconditionally assign to Cogentix all right, title, and interest worldwide in and to such work product and all intellectual property rights thereto. You further agree that Cogentix is and will remain the exclusive owner of all Proprietary Documents (as defined below), whether created by you, Cogentix, or either or both in conjunction with any third party. \u201cProprietary Documents\u201d include all documents, acquired at the expense of Cogentix, or through the labor of Cogentix\u2019s employees, including forms, informational summaries, memoranda, notes, buyer information, documents, or other writings that you make, compile, acquire, or receive during the Term.",
+   "start_char": 3259
+  },
+  {
+   "clause_id": "C037:s10",
+   "label": "s10",
+   "heading": "10 CONFIDENTIALITY",
+   "text": "10. CONFIDENTIALITY. You agree to respect all confidences of Cogentix and to not, directly or indirectly, divulge any Confidential Information (as defined below) or trade secrets to any unauthorized person within Cogentix, or to any individual outside of Cogentix, without the express permission of an officer of Cogentix. You further agree to cooperate in all efforts to see that the confidentiality of the information with which you deal, and to which you have access, will be maintained. \u201cConfidential Information\u201d is any information that you acquire in the course and scope of providing services for Cogentix that (a) should reasonably be understood as confidential from the nature of the information and/or circumstances under which it is disclosed or (b) that Cogentix identifies as \u201cconfidential,\u201d either verbally or in writing. \u201cConfidential Information\u201d also means any notes, analyses, compilations, studies, interpretations, memoranda, or other documents that you or Cogentix prepare that contain, reflect, or are based upon, in whole or in part, Confidential Information.\n\nInitials:",
+   "start_char": 4506
+  },
+  {
+   "clause_id": "C037:s11",
+   "label": "s11",
+   "heading": "11 CONTROLLING LAW",
+   "text": "11. CONTROLLING LAW. This Consulting Agreement will be governed by and interpreted in accordance with the laws of the State of Minnesota, without regard to choice of law provisions. To the extent that any clause or provision of this Consulting Agreement is determined to be invalid or unenforceable, such clause or provision will be deleted, and the validity and enforceability of the remainder of this Consulting Agreement will be unaffected.",
+   "start_char": 5601
+  },
+  {
+   "clause_id": "C037:s12",
+   "label": "s12",
+   "heading": "12 VENUE",
+   "text": "12. VENUE. The venue for any action arising out of or relating to this Consulting Agreement will be exclusively in the State of Minnesota. You and Cogentix consent to the exclusive jurisdiction of the courts of the State of Minnesota, County of Hennepin, and the United States District Court for the District of Minnesota.",
+   "start_char": 6046
+  },
+  {
+   "clause_id": "C037:s13",
+   "label": "s13",
+   "heading": "13 NON-ASSIGNABILITY",
+   "text": "13. NON-ASSIGNABILITY. You understand and agree that this Consulting Agreement is personal to you. You may not assign or delegate the duties, rights, or obligations set forth herein to any other person without Cogentix\u2019s prior written consent.",
+   "start_char": 6370
+  },
+  {
+   "clause_id": "C037:s14",
+   "label": "s14",
+   "heading": "14 SURVIVAL",
+   "text": "14. SURVIVAL. The provisions of Sections 5, 6, 9, 10, 11 and 12 shall survive the Term.",
+   "start_char": 6615
+  },
+  {
+   "clause_id": "C037:s15",
+   "label": "s15",
+   "heading": "15 ENTIRE AGREEMENT",
+   "text": "15. ENTIRE AGREEMENT. This Consulting Agreement contains all understandings and agreements between you and Cogentix regarding the subject of this Consulting Agreement. This Consulting Agreement supersedes and replaces any prior correspondence or documents evidencing negotiations between you and Cogentix, whether written or oral, and any and all understandings, agreements or representations by or among you and Cogentix, whether written or oral, that may have related in any way to the subject matter of this Consulting Agreement. Any change or addition to this Consulting Agreement must be in writing and signed by both you and Cogentix.",
+   "start_char": 6704
+  },
+  {
+   "clause_id": "C037:s16",
+   "label": "s16",
+   "heading": "16 REPRESENTATION",
+   "text": "16. REPRESENTATION. You agree and acknowledge that you have received and read this Consulting Agreement, that the provisions of this Consulting Agreement are understandable to you, and that you fully appreciate and understand the meaning of the terms of this Consulting Agreement and their effect. You agree that no promise or inducement has been offered to you, except as set forth in this Consulting Agreement, and that you are signing this Consulting Agreement without reliance upon any statement or representation by Cogentix or any representative or agent of Cogentix, except as set forth in this Consulting Agreement. You agree and acknowledge that you have entered into this Consulting Agreement freely and voluntarily.\n\n[signature page follows]\n\nInitials:\n\nIN WITNESS WHEREOF, the parties have executed this Consulting Agreement by their signatures below.\n\nDated: March 2, 2017\n\n/s/ Howard Zauberman\n\nHoward Zauberman\n\nDated: March 2, 2017\n\nCogentix Medical, Inc.\n\nBy \n\n/s/ Brett Reynolds\n\nIts\n\nSVP and CFO",
+   "start_char": 7346
+  }
+ ]
+}

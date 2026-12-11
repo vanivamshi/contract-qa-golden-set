@@ -1,0 +1,949 @@
+{
+ "contract_id": "C027",
+ "meta": {
+  "contract_id": "C027",
+  "contract_type": "supply",
+  "company": "NewAmsterdam Pharma Co N.V.  (NAMS, NAMSW)",
+  "cik": "1936258",
+  "accession": "0001193125-25-265796",
+  "filename": "nams-ex10_1.htm",
+  "exhibit": "EX-10.1",
+  "form": "10-Q",
+  "filed": "2025-11-05",
+  "url": "https://www.sec.gov/Archives/edgar/data/1936258/000119312525265796/nams-ex10_1.htm",
+  "chars": "95785"
+ },
+ "clauses": [
+  {
+   "clause_id": "C027:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.1\nEX-10.1\n\nEX-10.1\n\nDated 12th August 2025\n\nSUPPLY AGREEMENT\n\nby and between\n\nNEWAMSTERDAM PHARMA B.V.\n\nand\n\nA. MENARINI INTERNATIONAL LICENSING S.A.\n\nTABLE OF CONTENTS\n3. SUPPLY CHAIN GOVERNANCE 9\n4. FORECASTS & ORDERING 9\n5. DELIVERY 11",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C027:s6",
+   "label": "s6",
+   "heading": "6 PRODUCT ACCEPTANCE, NON-CONFORMING PRODUCT AND SHORTFALLS 13",
+   "text": "6. PRODUCT ACCEPTANCE, NON-CONFORMING PRODUCT AND SHORTFALLS 13\n7. PRICE 15\n8. INVOICING AND PAYMENT 15\n9. REPRESENTATIONS AND WARRANTIES 17\n10. MANUFACTURING TRANSFER 17\n11. REGULATORY MATTERS 18\n12. COMPLIANCE 19\n13. CONFIDENTIALITY 19\n14. INDEMNITIES 20\n15. LIABILITY 20\n16. INSURANCE 20\n17. FORCE MAJEURE 21\n18. TERM AND TERMINATION 21\n19. EFFECTS OF TERMINATION 22\n20. INDEPENDENT CONTRACTORS 23\n21. NOTICES 23",
+   "start_char": 304
+  },
+  {
+   "clause_id": "C027:s22",
+   "label": "s22",
+   "heading": "22 MISCELLANEOUS 25",
+   "text": "22. MISCELLANEOUS 25\n\nSCHEDULES\nSchedule 1 Facilities\nSchedule 2 Drug Product Specifications\nSchedule 2.2 CDMOs\nSchedule 4.1.1 Long Term Forecast\nSchedule 4.1.2 Initial Product Forecast\nSchedule 4.2 Initial Purchase Order Template\nSchedule 7.1 COGS and Price\n\n\nTHIS SUPPLY AGREEMENT (this \u201cSupply Agreement\u201d) is dated 12th August 2025 (the \u201cEffective Date\u201d)\nBETWEEN:",
+   "start_char": 720
+  },
+  {
+   "clause_id": "C027:s1",
+   "label": "s1",
+   "heading": "1 NEWAMSTERDAM PHARMA B",
+   "text": "1.NEWAMSTERDAM PHARMA B.V., a company with limited liability incorporated under the laws of the Netherlands, having its registered office at Gooimeer 2-35, 1411 DC Naarden, the Netherlands and registered with the Dutch trade register under number 55971946 (\u201cSupplier\u201d); and",
+   "start_char": 1087
+  },
+  {
+   "clause_id": "C027:s2",
+   "label": "s2",
+   "heading": "2 A",
+   "text": "2.A. MENARINI INTERNATIONAL LICENSING S.A., a company incorporated under the laws of Luxembourg, having its registered offices in 12-C Impasse Drosbach, L-1882 Luxembourg and registered at Luxembourgish Chamber of Commerce under the number RCS B243845 (\u201cPurchaser\u201d) \n\n(each a \u201cParty\u201d, collectively the \u201cParties\u201d).\nBACKGROUND:\nA.Supplier and Purchaser entered into that certain License Agreement, dated June 23, 2022 (the \u201cLicense Agreement\u201d), pursuant to which Supplier licensed to Purchaser certain intellectual property rights to (i) obtain and maintain Regulatory Approvals (ii) Commercialize and (iii) undertake Local Development, in each case, with respect to Licensed Products in certain specified European countries.\n\nB.Pursuant to Section 2.4 of the License Agreement, Supplier and Purchaser have agreed to enter into an agreement pursuant to which Supplier will supply to Purchaser, and Purchaser will purchase from Supplier, Drug Products in accordance with the terms and conditions of the License Agreement.\n\nC.For the avoidance of doubt, this Supply Agreement is the Supply Agreement defined and referred to in the License Agreement.\n\nD.In accordance with the terms of the License Agreement, Supplier and Purchaser have also agreed to enter into the Quality Agreement, dated at or around the date hereof, with respect to the Drug Products under this Supply Agreement.\n\nTHE PARTIES AGREE THAT:",
+   "start_char": 1362
+  },
+  {
+   "clause_id": "C027:s1.1",
+   "label": "s1.1",
+   "heading": "1.1 Unless otherwise defined in this Supply Agreement, capitalized terms used in thi",
+   "text": "1.1Unless otherwise defined in this Supply Agreement, capitalized terms used in this Supply Agreement have the meanings ascribed to them in the License Agreement, as applicable.",
+   "start_char": 2801
+  },
+  {
+   "clause_id": "C027:s1.2",
+   "label": "s1.2",
+   "heading": "1.2 In this Supply Agreement, the following words and expressions shall have the fol",
+   "text": "1.2In this Supply Agreement, the following words and expressions shall have the following meanings:\n\n[***]; \n[***];\n[***];\n[***]; \n[***];\n[***];\n\n\n\u201cAPI\u201d means, on a Drug Product-by-Drug Product basis, the active pharmaceutical ingredient or drug substance used in the manufacture of such Drug Product;\n\u201cAPI Registration Date\u201d means the date on which Supplier\u2019s registration as a wholesale distributor of active substances is granted, or deemed to have been granted, by Farmatec in accordance with Sections 38 and 38a of the Dutch Medicines Act;\n\u201cAvailability Date\u201d has the meaning given in Clause 5.2.2; \n\u201cBatch Certificate\u201d means the signed statement by a representative of Supplier with appropriate authority to formalize the batch certification to accompany each batch of Drug Product Delivered to Purchaser, as further defined in the Quality Agreement, which certifies that such Drug Product has been Manufactured and tested in compliance with cGMP and the applicable Specification;\n\u201cBinding Period\u201d has the meaning given in Clause 4.1.3;\n\u201cBreaching Party\u201d has the meaning given in Clause 18.2; \n\u201cCapEx\u201d means any capital expenditures incurred or committed to by Supplier or its Affiliates in respect of the purchase, financing or other acquisition of any fixed or capital asset (excluding normal replacements and maintenance in the ordinary course of business) related to the Manufacture of Product by or on behalf of Supplier (including by any CDMO) and the supply of Product under this Supply Agreement;\n\u201cCDMO\u201d means a Third Party contract development and manufacturing organization that has contracted with Supplier to Manufacture, or engage in Manufacturing activities with respect to, the Product. Schedule 2.2 sets forth the list of CDMOs as of the Effective Date;\n\u201cCertificate of Analysis\u201d means the certificate of analysis to accompany each Product Delivered to Purchaser, which certifies that such Product has been tested in compliance with its Specification;\n\u201ccGMP\u201d means all then-current applicable requirements and standards for the Manufacture of pharmaceutical products for human use and their components, including, as applicable: \n(i) the current Good Manufacturing Practices relevant for the United States, including section 501(a)(2)(B) of the FFDCA (21 U.S.C. \u00a7 351(a)(2)(B)), and U.S. Code of Federal Regulations Title 21 parts 210-211, 600 and 610; \n(ii) the current Good Manufacturing Practices relevant for the European Union, as defined by the European Commission Directive 2017/1572 as regards the principles and guidelines of good manufacturing practice for medicinal products for human use supplementing Directive 2001/83/CE, as amended and the EudraLex - Volume 4 Good manufacturing practice (GMP) Guidelines, and any other guideline, law, or regulation applicable to the manufacture of medicinal products for human use. For clarity, this clause (ii) shall be applicable to any manufacturer in countries outside of the European Union with respect to the manufacturing of medicinal products intended to be placed on the market in the European Union; \n(iii) all Regulatory Approvals and applicable local laws at the site(s) of manufacture or testing, including GUI-001 Good Manufacturing Practices Guide for Drug Products (Canada) and Schedule M of The Drug Rules, Good Manufacturing Practices and Requirements of Premises, Plant, and Equipment for Pharmaceuticals Products (India); and\n(iv) with respect to active pharmaceutical ingredients, in addition (as applicable) the International Conference on Harmonization (ICH) current good manufacturing practices, as specified in ICH Q7, and all successor regulations and guidance documents thereto;\n\u201cChange Notice\u201d has the meaning given in Clause 2.3.2;\n\n\n\u201cChange Response\u201d has the meaning given in Clause 2.3.2;\n\u201cCommercial API\u201d means obicetrapib from Supplier\u2019s existing inventory of API intended to be used in the Manufacture of Drug Product for commercial purposes;\n\u201cCommercially Reasonable Efforts\u201d means, with respect to the Manufacture or supply of Products provided hereunder, the [***];\n\u201cCost of Goods Sold\u201d or \u201cCOGS\u201d means, with respect to a Product or Technical API, [***];\n\u201cDefault Notice\u201d has the meaning given in Clause 18.2; \n\u201cDefect\u201d means with respect to a Product, that such Product has not been Manufactured or Delivered in accordance with (a) the applicable Specifications for such Product, (b) cGMP or the requirements under the Quality Agreement or (c) Applicable Law in the countries in which they are Manufactured;\n\u201cDelivery\u201d has the meaning given in Clause 5.2.3, and when used as a verb, \u201cDeliver\u201d and \u201cDelivered\u201d shall have a corresponding meaning; \n\u201cDelivery Location\u201d means the location for Delivery of a Product as notified to Purchaser by Supplier, which, unless otherwise agreed by the Parties, shall, in each case, be an appropriate location for the collection of the Product at the applicable Facility of the CDMO at which the applicable Product to be Delivered was Manufactured;\n\u201cDispute\u201d has the meaning given in Clause 22.7;\n\u201cDrug Product\u201d means the Obicetrapib Product or the Ezetimibe Fixed Dose Combination Product, in each case in bulk tablet form;\n\u201cDrug Product Forecast\u201d has the meaning given in Clause 4.1.2;\n\u201cEffective Date\u201d has the meaning given in the introductory paragraph hereto;\n[***];\n\u201cFacility\u201d means the manufacturing facility or facilities of a CDMO at which the Manufacturing of the Product is performed. The list of Facilities as of the Effective Date is as set out in Schedule 1 and may be updated as agreed by the Parties following any changes with respect thereto in the Quality Agreement;\n\u201cFDA\u201d means the United States Food and Drug Administration and any successor agency or authority having substantially the same function;\n[***];\n\u201cForce Majeure\u201d means [***];\n\u201cFull Batch\u201d means, with respect to a Drug Product, the registered batch size at each Facility as described in Schedule 1;\n\u201cGovernmental Entity\u201d means any supranational, international, national, federal, state, provincial, local or foreign court of competent jurisdiction, governmental agency, authority, instrumentality or regulatory body;\n[***];\n\u201cIndirect Tax\u201d means any sales, use, goods and services, turnover, value-added, or similar tax (together with any penalties in respect thereof and interest thereon);\n\u201cInitial Forecast\u201d has the meaning given in Clause 4.1.2;\n\u201cInitial Inspection\u201d has the meaning given in Clause 6.3;\n\n\n\u201cLabelling\u201d means all labels, package inserts, carton imprints and all other markings on packaging for the Products that are defined as labels or labelling under any relevant Regulatory Approval (excluding, for the avoidance of doubt, any transportation packaging);\n\u201cLicense Agreement\u201d has the meaning given in the recitals hereto;\n\u201cMajor Manufacturing Change\u201d has the meaning given in Clause 2.3.2(b);\n\u201cManufacture\u201d means all activities related to the production, manufacture, processing and filling of any Product, or any intermediate thereof, including process development, process qualification and validation, scale-up, commercial manufacture, analytic development, product characterization, stability testing, quality assurance, and quality control, provided that for the purposes of this Supply Agreement, \u201cManufacture\u201d shall not include activities directed to finishing, packaging, labelling, quality assurance testing and release (including, as applicable, QP release) of the Product for Commercialization or exploitation in the Territory;\n\u201cManufacturing Change\u201d means changes to the Facilities, Specifications or changes in the Manufacturing process (including test methods), or materials (or sources of materials) used by Supplier, its Affiliates or its CDMOs to Manufacture any Drug Product;\n\u201cManufacturing Transfer\u201d has the meaning given in Clause 10.1;\n[***];\n\u201cMarketing Authorization\u201d means, with respect to a given Drug Product, the marketing authorization granted by the applicable Regulatory Authority in the Territory that allows the Drug Product to be placed on the market in the Territory, including any variations thereto. For the avoidance of doubt the Marketing Authorization shall include any Drug Product related information approved by the applicable Regulatory Authority in the Territory, for the use of the Drug Product in the Territory, including approved manufacturing sites, manufacturing process, and specifications;\n[***]; \n\u201cNon-Binding Period\u201d has the meaning given in Clause 4.1.4;\n\u201cNon-Breaching Party\u201d has the meaning given in Clause 18.2; \n\u201cNon-Conforming Product\u201d means any Product, which, at the time of Delivery, contains a Defect or, with respect to any Drug Product, fails to meet the Residual Shelf Life Requirement set out in Clause 6.2;\n\u201cParty\u201d has the meaning given in the introductory paragraph hereto;\n\u201cPayee\u201d has the meaning given in Clause 8.5;\n\u201cPayment Breach Notice\u201d has the meaning given in Clause 8.3.2;\n\u201cPersonnel\u201d means the employees, officers, agents and contractors of a Party or (where the context requires) of a Party\u2019s Affiliates, excluding, in each case, any CDMOs;\n\u201cPQR\u201d means product quality review under cGMP; \n\u201cPrice\u201d means the price as applicable under Clause 7.1;\n\u201cPrice Change\u201d means any Annual Price Change or Additional Price Change;\n\u201cProduct\u201d means Drug Product or the Commercial API, as applicable;\n\u201cPurchase Order\u201d has the meaning given in Clause 4.2;\n\u201cPurchaser\u201d has the meaning given in the introductory paragraph hereto;\n\n\n[***];\n\u201cQuality Agreement\u201d has the meaning given in Clause 11.1;\n\u201cRequired Manufacturing Change\u201d has the meaning given in Clause 2.3.3;\n\u201cResidual Shelf Life Requirement\u201d has the meaning given in Clause 6.2;\n\u201cShortfall\u201d means the quantity of a Product actually Delivered to Purchaser that is less than [***] of the quantity set out for such Product in the applicable Purchase Order;\n\u201cSKU\u201d means, with respect to a Drug Product, a stock keeping unit for that Drug Product (it being acknowledged that there may be more than one (1) SKU for a Drug Product from time to time);\n\u201cSpecification\u201d means, (a) with respect to a Drug Product, the written specifications for such Drug Product, the references to which are as set forth on Schedule 2 and (b) with respect to Commercial API, the applicable portion of the Drug Product Specifications, in each case ((a) and (b)), as may be amended or replaced from time to time in accordance with this Supply Agreement and the Quality Agreement; \n\u201cSupplier\u201d has the meaning given in the introductory paragraph hereto;\n\u201cSupplier Territory Manufacturing Change\u201d has the meaning given in Clause 2.3.2(a);\n\u201cSupply Agreement\u201d has the meaning given in the introductory paragraph hereto;\n\u201cSupply Term\u201d has the meaning given in Clause 18.1;\n\u201cTax\u201d means and includes all forms of taxation, levy, impost or duty and any similar charge, contribution, deduction or withholding and all penalties, charges, surcharges, fines, costs and interest included in, or relating to, any of the foregoing or to any obligation in respect of any of the foregoing; \n\u201cTechnical API\u201d means obicetrapib from Supplier\u2019s existing inventory of API intended to be used solely for non-commercial (a) research or (b) equipment testing purposes (and for no other use or purpose) in accordance with this Supply Agreement;\n\u201cTerritory\u201d means the Territory as it is defined in the License Agreement, except for any country that becomes a Terminated Territory pursuant to the License Agreement;\n\u201cThird Party\u201d means any Person other than Supplier, Purchaser and their respective Affiliates;\n\u201cThird Party Claim\u201d has the meaning given in Clause 14.1; \n\u201cUnit\u201d means a single tablet of Drug Product; and \n\u201cWithholding Agent\u201d has the meaning given in Clause 8.5.",
+   "start_char": 2980
+  },
+  {
+   "clause_id": "C027:s1.3",
+   "label": "s1.3",
+   "heading": "1.3 In this Supply Agreement, except to the extent expressly provided otherwise here",
+   "text": "1.3In this Supply Agreement, except to the extent expressly provided otherwise herein:\n\n1.3.1when a reference is made in this Supply Agreement to a Clause or Schedule, such reference is to a Clause of or a Schedule to this Supply Agreement respectively, and all Schedules to this Supply Agreement form a part hereof for all purposes;\n\n1.3.2the contents page and headings are included for convenience only and shall not affect the interpretation or construction of this Supply Agreement;\n\n1.3.3where any Party gives in this Supply Agreement any indemnity in favor of the other Party the obligation of the indemnifying Party shall be to make the relevant payment forthwith in full \n\n\non demand and without any set-off, counterclaim or other deduction (save to the extent required by Applicable Law);\n\n1.3.4any reference to a Person is also to such Person\u2019s successors and permitted assigns;\n\n1.3.5any use of the masculine, feminine or neuter gender respectively includes the other genders and any reference to the singular includes the plural (and vice versa);\n\n1.3.6the words including, includes or include, whenever used in this Supply Agreement, are deemed to be followed by the words \u201cwithout limitation\u201d; in particular means \u201cin particular but without limitation\u201d, \u201csuch as\u201d means \u201csuch as without limitation\u201d and other general words shall not be given a restrictive interpretation by reason of their being preceded or followed by words indicating a particular class of acts, matters or things;\n\n1.3.7any reference to a statute or statutory provision includes any successor legislation thereto, regulations promulgated thereunder, any consolidation or re-enactment, modification or replacement thereof, any statute or statutory provision of which it is a consolidation, re-enactment, modification or replacement and any subordinate legislation in force under any of the same from time to time except in each case to the extent that any consolidation, re-enactment, modification or replacement enacted after the date of this Supply Agreement would extend or increase the obligations, in any manner (and whether financial obligations or otherwise), of either Party hereunder;\n\n1.3.8the word \u201cor\u201d is used in the inclusive sense, as in \u201cand/or\u201d;\n\n1.3.9any reference to writing shall include any modes of reproducing words in a legible and non-transitory form (excluding short-message-service (SMS), e-mail and other electronic communications, save that e-mail may be used as a means of delivering written notice for the purposes of Clause 21 (for example, where a PDF copy of a written notice is sent as an attachment to an e-mail)) and as provided in Clause 21.2;\n\n1.3.10subject to Clause 2.2, any reference to an obligation of Supplier shall be deemed to be an obligation owed to Purchaser, and any reference to an obligation of Purchaser shall be deemed to be an obligation owed to Supplier;\n\n1.3.11any obligation on a Party not to do something includes an obligation not to allow that thing to be done; \n\n1.3.12reference to any date or time is a reference to such date or time in Amsterdam, Netherlands; and\n\n1.3.13whenever this Supply Agreement refers to a number of days, unless otherwise specified, such number refers to calendar days.",
+   "start_char": 14664
+  },
+  {
+   "clause_id": "C027:s1.4",
+   "label": "s1.4",
+   "heading": "1.4 Unless otherwise expressly stated or the context otherwise requires, in case of",
+   "text": "1.4Unless otherwise expressly stated or the context otherwise requires, in case of a conflict between:\n\n1.4.1the provisions of any Schedule and the provisions of the main body of this Supply Agreement, the provisions of the main body of this Supply Agreement shall prevail; \n\n1.4.2the provisions of the License Agreement and the provisions of this Supply Agreement, the provisions of the License Agreement shall prevail; and\n\n1.4.3the provisions of the Quality Agreement and the provisions of this Supply Agreement, the provisions of this Supply Agreement shall prevail, except that with respect to matters solely related to quality, the Quality Agreement shall prevail.",
+   "start_char": 17907
+  },
+  {
+   "clause_id": "C027:s2.1",
+   "label": "s2.1",
+   "heading": "2.1 Drug Product Requirements",
+   "text": "2.1Drug Product Requirements . Subject to the provisions of this Supply Agreement, during the Supply Term, Purchaser shall, until the Manufacturing Transfer is completed pursuant to \n\n\nand in accordance with Clause 10, exclusively purchase, and Supplier shall supply (or have supplied) to Purchaser, all of Purchaser\u2019s requirements of the Drug Products for Commercialization and Local Development in the Field in the Territory. Purchaser\u2019s rights with respect to its use and exploitation of the Drug Products, including the limitations and restrictions in respect thereof, shall be as set forth in the License Agreement.",
+   "start_char": 18601
+  },
+  {
+   "clause_id": "C027:s2.2",
+   "label": "s2.2",
+   "heading": "2.2 CDMOs",
+   "text": "2.2CDMOs . Purchaser acknowledges and agrees that, as of the Effective Date, Supplier has contracted with those CDMOs set forth on Schedule 2.2. Supplier shall not contract with other Third Parties for the Manufacture of the Products without Purchaser\u2019s prior approval. Subject to Clause 6.9.2, Supplier shall be responsible to Purchaser for any actions, omissions and performance of any CDMO contracted by Supplier for the Manufacture of the Products.\n2.3Change Control .",
+   "start_char": 19224
+  },
+  {
+   "clause_id": "C027:s2.3.1",
+   "label": "s2.3.1",
+   "heading": "2.3.1 Supplier may not, and shall procure that its CDMOs shall not, implement any Manu",
+   "text": "2.3.1Supplier may not, and shall procure that its CDMOs shall not, implement any Manufacturing Change that requires notification to or the approval of a Regulatory Authority in the Territory, or requires approval of Purchaser under the terms of the Quality Agreement, until such Manufacturing Change has been notified as required under Applicable Law, has the relevant approval from the applicable Regulatory Authority in the Territory or has been approved by Purchaser under the terms of the Quality Agreement (as applicable).",
+   "start_char": 19700
+  },
+  {
+   "clause_id": "C027:s2.3.2",
+   "label": "s2.3.2",
+   "heading": "2.3.2 Subject to Clause 2",
+   "text": "2.3.2Subject to Clause 2.3.1 and Clause 2.3.4, Supplier has the right to propose Manufacturing Changes with respect to any Drug Product (including, for clarity, changes to, or the addition of, Facilities) as further set forth in this Clause 2.3 and in accordance with any applicable requirements set forth in the Quality Agreement. Unless otherwise agreed by the Parties, any Manufacturing Changes proposed by Supplier shall have a minimum target term for implementation of [***] from the date of the relevant Change Notice; unless a shorter time period (a) is required by a Regulatory Authority or (b) is necessary, in Supplier\u2019s reasonable opinion, due to safety or other regulatory concerns or as a result of recalls. If Supplier wishes to make a Manufacturing Change with respect to any Drug Product, it shall provide Purchaser with prompt written notice of such determination and description of such proposed Manufacturing Change, including expected timelines for implementation (a \u201cChange Notice\u201d). Upon receipt of a Change Notice, Purchaser shall promptly assess such proposed Manufacturing Change and, upon assessment of such change, and in no event no later than next meeting of the Parties or the JCC in accordance with Clause 3.1 (provided that such meeting takes place not earlier than [***] Business Days of receipt of such Change Notice), Purchaser shall provide written notice to Supplier confirming the regulatory impact, including the impact on Purchaser\u2019s ability to obtain or maintain the applicable Marketing Authorization, if any, for the Territory with any estimated filing, notice and approval dates, as applicable and as available (\u201cChange Response\u201d). If Supplier reasonably believes that implementation of a proposed Manufacturing Change may be required by a Regulatory Authority on a shorter time period than the time periods set out in this Clause 2.3.2, then Supplier shall include such timelines in the applicable Change Notice. If Purchaser believes such proposed Manufacturing Change (x) impacts Purchaser\u2019s ability to obtain or maintain the applicable Marketing Authorization, (y) requires notice to or approval of a Regulatory Authority in the Territory or (z) requires approval of Purchaser under the terms of the Quality Agreement, then Purchaser shall include in the Change Response a request to meet with Supplier to determine if such proposed Manufacturing Change meets subclauses (x) through (z) above. Within [***] Business Days of Supplier\u2019s receipt of Purchaser\u2019s request to meet, or such shorter time period as may be required by such Regulatory Authority, the Parties shall meet and determine if such Manufacturing Change would (i) impact Purchaser\u2019s ability to obtain or maintain the applicable Marketing Authorization, (ii) require notice to or approval of a Regulatory Authority in the Territory or (iii) require approval of Purchaser under the terms of the Quality Agreement. Any determination with respect to notice to or approval of a Regulatory Authority in the Territory shall be subject to Section 2.2.2 of the License \n\n\nAgreement. Purchaser shall provide a Change Response to Supplier within [***] Business Days of receipt of such Change Notice.\n\n(a)If a proposed Manufacturing Change other than a Required Manufacturing Change for which Supplier has provided a Change Notice (i) does not impact Purchaser\u2019s ability to obtain or maintain the Drug Product\u2019s Marketing Authorization and (ii) does not require notice to or approval of any Regulatory Authority in the Territory and (iii) does not require approval of Purchaser under the terms of the Quality Agreement, as determined in accordance with Clause 2.3.2 (each, a \u201cSupplier Territory Manufacturing Change\u201d), then Supplier may implement or procure the implementation of such Supplier Territory Manufacturing Change without further approval from Purchaser; provided that Supplier keeps Purchaser reasonably informed regarding the implementation of such Supplier Territory Manufacturing Change. Supplier shall have the final say with respect to any Supplier Manufacturing Change. The costs of any Supplier Manufacturing Change will be borne by [***]. \n\n(b)If a proposed Manufacturing Change other than a Required Manufacturing Change for which Supplier has provided a Change Notice (i) impacts Purchaser\u2019s ability to obtain or maintain the Drug Product\u2019s Marketing Authorization, (ii) requires notification to or the approval of a Regulatory Authority in the Territory, (iii) or requires approval of Purchaser under the terms of the Quality Agreement, as determined in accordance with Clause 2.3.2 (each, a \u201cMajor Manufacturing Change\u201d), then Purchaser shall, as applicable (x) file any required notifications with the applicable Regulatory Authorities or (y) upon approval of such Major Manufacturing Change in accordance with this Clause 2.3.2(b), [***] obtain any required approvals from the applicable Regulatory Authorities, in each case ((x) and (y)), as soon as possible. Purchaser shall, in accordance with and subject to Section 2.2.3 of the License Agreement, be responsible for communications with the Regulatory Authorities in the Territory with respect to any such notifications or approvals and for filing any necessary documents or consents required to obtain any such approval or with respect to any required notification (as applicable). Supplier shall, upon the request of Purchaser, provide reasonable cooperation with any such filing to the extent reasonably required. Purchaser shall promptly, and in no event later than [***] Business Days thereafter, notify Supplier upon receipt of any required approval from the applicable Regulatory Authority or the filing of any required notification in order to enable Supplier to implement or procure the implementation of the Major Manufacturing Change. If Purchaser does not obtain approval of the Major Manufacturing Change from the applicable Regulatory Authority in a country in the Territory, or if Purchaser becomes aware of a potential failure to timely receive such approval, Purchaser shall promptly, and in no event later than [***] Business Days thereafter, notify Supplier thereof. In such event, the Parties shall discuss in good faith potential options with respect to such Major Manufacturing Change and agree on any such Major Manufacturing Change before it is implemented. Any Major Manufacturing Change that impacts Purchaser\u2019s ability to obtain or maintain the Drug Product\u2019s Marketing Authorization or requires the approval of a Regulatory Authority in the Territory or approval of Purchaser under the terms of the Quality Agreement shall require the mutual agreement of the Parties and the approval of the Regulatory Authority (as applicable) prior to implementation. In the event the Parties are unable to agree, then such decision regarding the Major Manufacturing Change would be deadlocked; provided that Purchaser shall have final say with respect to any such Major Manufacturing Change to the extent relating solely to the Territory. The costs of any Major Manufacturing Change will be allocated in accordance with Clause 2.3.4.",
+   "start_char": 20229
+  },
+  {
+   "clause_id": "C027:s2.3.3",
+   "label": "s2.3.3",
+   "heading": "2.3.3 If a Regulatory Authority requests or requires any Manufacturing Change, or Supp",
+   "text": "2.3.3If a Regulatory Authority requests or requires any Manufacturing Change, or Supplier determines in good faith a Manufacturing Change is required to comply with Applicable Law, with respect to the Manufacture of a Drug Product or its Specifications (each, a \u201cRequired Manufacturing Change\u201d), then the Parties shall each, acting reasonably and in good faith, use reasonable endeavors to agree an action plan in relation to the implementation of such Required Manufacturing Change within [***] Business Days, or such shorter time period as may be required by such Regulatory Authority, of receipt of notice from the Regulatory Authority of the Required Manufacturing Change. If either Party receives notice, or is otherwise informed of, any Required Manufacturing Change, such Party will deliver notice thereof to the other Party as promptly as practicable, and in no event later than [***] Business Days thereafter. Supplier shall have the final say with respect to any Required Manufacturing Changes. The costs of any Required Manufacturing Change will be allocated in accordance with Clause 2.3.4. \n\n2.3.4[***] shall bear any implementation costs associated with a Major Manufacturing Change or a Required Manufacturing Change, unless [***].",
+   "start_char": 27360
+  },
+  {
+   "clause_id": "C027:s3.1",
+   "label": "s3.1",
+   "heading": "3.1 Supply Chain Governance",
+   "text": "3.1Supply Chain Governance . The Parties shall meet to discuss supply issues relating to the Drug Product, including Manufacturing capacity, forecasting, Delivery dates, Manufacturing Changes, quality issues and deviation management and business continuity planning on a quarterly basis or more frequently as reasonably requested by either Party during the Supply Term. Until the disbandment of the JCC in accordance with the License Agreement, the Parties shall report any material supply issues to the JCC. For clarity, such meetings shall be with respect to supply of Drug Product only, and not supply of API or the Manufacturing Transfer.",
+   "start_char": 28635
+  },
+  {
+   "clause_id": "C027:s4.1",
+   "label": "s4.1",
+   "heading": "4.1 Forecasts",
+   "text": "4.1Forecasts. Supply of Drug Product under this Supply Agreement shall be pursuant to forecasts and orders submitted by Purchaser, as further described in this Clause 4.",
+   "start_char": 29303
+  },
+  {
+   "clause_id": "C027:s4.1.1",
+   "label": "s4.1.1",
+   "heading": "4.1.1 Long Term Forecast",
+   "text": "4.1.1Long Term Forecast. Set forth on Schedule 4.1.1 is an initial long-term forecast of Purchaser\u2019s anticipated volume requirements for the Drug Product for [***]. During the Supply Term, Purchaser shall provide to Supplier [***], an updated non-binding written forecast of Purchaser\u2019s good-faith estimate of its anticipated volume requirements on an SKU basis in Units, which forecast quantities shall be equivalent to whole number multiples of Full Batches, for each Drug Product [***], or such shorter period remaining under the Supply Term.",
+   "start_char": 29474
+  },
+  {
+   "clause_id": "C027:s4.1.2",
+   "label": "s4.1.2",
+   "heading": "4.1.2 Rolling Monthly Forecast",
+   "text": "4.1.2Rolling Monthly Forecast. Set forth on Schedule 4.1.2 is an initial Drug Product Forecast (\u201cInitial Forecast\u201d). After the Effective Date, [***], Purchaser shall submit to Supplier a rolling forecast (in a format agreed by the Parties) that sets forth Purchaser\u2019s good faith estimate of its anticipated monthly volume requirements for each Drug Product on an SKU basis in Units, which forecast quantities shall be equivalent to whole number multiples of Full Batches, for at least the [***] (\u201cDrug Product Forecast\u201d), or such shorter period remaining under the Supply Term. The Drug Product Forecast shall identify Drug Products on an SKU basis.",
+   "start_char": 30022
+  },
+  {
+   "clause_id": "C027:s4.1.3",
+   "label": "s4.1.3",
+   "heading": "4.1.3 Binding Period",
+   "text": "4.1.3Binding Period. The forecast quantities for the [***] set out in the then-current Drug Product Forecast (the \u201cBinding Period\u201d) shall be binding on Supplier and Purchaser, and the forecast quantities included for each Drug Product in any month in the Binding Period may not be varied in any subsequent Drug Product Forecast unless Supplier otherwise agrees in writing.",
+   "start_char": 30673
+  },
+  {
+   "clause_id": "C027:s4.1.4",
+   "label": "s4.1.4",
+   "heading": "4.1.4 Non-Binding Period",
+   "text": "4.1.4Non-Binding Period. Subject to Clause 4.1.5, the forecast quantities for the [***] period following the Binding Period in a Drug Product Forecast (the \u201cNon-Binding Period\u201d) shall \n\n\nbe non-binding, and Purchaser may amend the forecast quantities set forth in any month in the Non-Binding Period until such month becomes a month in the Binding Period.",
+   "start_char": 31047
+  },
+  {
+   "clause_id": "C027:s4.1.5",
+   "label": "s4.1.5",
+   "heading": "4.1.5 Missing Forecasts",
+   "text": "4.1.5Missing Forecasts. Without prejudice to Purchaser rights and Supplier obligations under this Supply Agreement, if Purchaser fails to provide a Drug Product Forecast to Supplier, then the next [***] of the last-submitted Drug Product Forecast shall then become the [***] of the current Drug Product Forecast. If Purchaser fails to provide [***] Drug Product Forecasts, then such failure shall constitute a material breach of this Supply Agreement, subject to a reasonable opportunity to cure as set forth in Clause 18.2.\n4.2Purchase Orders.",
+   "start_char": 31404
+  },
+  {
+   "clause_id": "C027:s4.2.1",
+   "label": "s4.2.1",
+   "heading": "4.2.1 On or before the [***] Business Day of each month of the Supply Term, Purchaser",
+   "text": "4.2.1On or before the [***] Business Day of each month of the Supply Term, Purchaser shall deliver to Supplier a written purchase order (\u201cPurchase Order\u201d) for such month corresponding to the forecast quantities entering the Binding Period for such Drug Products set forth for such month of the then-applicable Drug Product Forecast.",
+   "start_char": 31952
+  },
+  {
+   "clause_id": "C027:s4.2.2",
+   "label": "s4.2.2",
+   "heading": "4.2.2 Supplier will notify Purchaser [***] days after the API Registration Date, and w",
+   "text": "4.2.2Supplier will notify Purchaser [***] days after the API Registration Date, and within [***] days after receipt of such notice from Supplier, Purchaser shall deliver to Supplier a Purchase Order for [***] of Commercial API. For the avoidance of doubt, Supplier shall have no obligation to supply Commercial API until after the API Registration Date and after submission of a Purchase Order with respect thereto.",
+   "start_char": 32287
+  },
+  {
+   "clause_id": "C027:s4.2.3",
+   "label": "s4.2.3",
+   "heading": "4.2.3 The initial template for Purchase Orders is set forth on Schedule 4",
+   "text": "4.2.3The initial template for Purchase Orders is set forth on Schedule 4.2. Each Purchase Order shall specify:\n\n(a)the Products ordered, \n\n(b)the quantities of each Product ordered, \n\n(c)the Price for the Products ordered, and\n\n(d)the requested delivery date.",
+   "start_char": 32704
+  },
+  {
+   "clause_id": "C027:s4.3",
+   "label": "s4.3",
+   "heading": "4.3 Minimum Order Quantities",
+   "text": "4.3Minimum Order Quantities . Unless otherwise agreed by the Parties with respect to a particular Purchase Order, all quantities of Drug Product, on an SKU basis, ordered by Purchaser in a particular Purchase Order shall be for the Unit equivalent of one (1) Full Batch or a whole number multiple of the registered batch size at each manufacturing site as described in Schedule 1. If the volume specified in a Purchase Order is not equivalent to a whole number multiple of a Full Batch, such volume shall be rounded up by the minimum amount necessary for such volume to equal a whole number multiple of a Full Batch, and Purchaser shall be deemed to agree to this change. For each Calendar Year in the Supply Term, no later than the preceding [***] of such Calendar Year, Supplier shall provide to Purchaser an annual plan setting out its reasonable estimate of the monthly production split of Drug Product it anticipates to be Manufactured at each Facility for such Calendar Year.",
+   "start_char": 32965
+  },
+  {
+   "clause_id": "C027:s4.4",
+   "label": "s4.4",
+   "heading": "4.4 CapEx",
+   "text": "4.4CapEx. [***] shall be responsible for the cost of [***] of the CapEx, provided that the total balance of the CapEx shall be [***].",
+   "start_char": 33948
+  },
+  {
+   "clause_id": "C027:s4.5",
+   "label": "s4.5",
+   "heading": "4.5 Order Confirmation",
+   "text": "4.5Order Confirmation. Supplier shall promptly respond to each Purchase Order received from Purchaser. Unless otherwise agreed by the Parties, Supplier shall be obliged to acknowledge and accept Purchase Orders that are delivered in accordance with Clause 4.2 and comply with the requirements of Clause 4.3. Supplier\u2019s response shall include confirmation of the delivery date and the Delivery Location for such Purchase Order. In the event that Supplier fails to respond to any Purchase Order that is delivered in accordance with Clause 4.2 and complies with the requirements of Clause 4.3 within [***] Business Days of receipt of such Purchase Order, Supplier shall be deemed to have acknowledged and accepted that Purchase Order. For clarity, Supplier shall not be obliged to accept any Purchase Order that is in excess of the forecast quantities for such Drug Products set forth for such month in the Binding Period of \n\n\nthe then-applicable Drug Product Forecast. Supplier will try to accommodate any increases in the demand that occur within the Binding Period.",
+   "start_char": 34083
+  },
+  {
+   "clause_id": "C027:s4.6",
+   "label": "s4.6",
+   "heading": "4.6 Amendments to Purchase Order",
+   "text": "4.6Amendments to Purchase Order. To the extent that Supplier proposes an amendment to a Purchase Order, including to account for differences in the applicable Full Batch size at the applicable Facility that will manufacture such Drug Product, Purchaser shall respond to any proposed amendments as soon as reasonably possible, and in any event within [***] Business Days, confirming whether it accepts or rejects such proposed amendments. If Purchaser:\n\n4.6.1accepts such amendments or fails to respond within [***] Business Days of Supplier\u2019s proposed amendments, then the Purchase Order will be amended accordingly and such Purchase Order with the relevant amendment(s) shall be binding on both Parties; or \n\n4.6.2rejects such proposed amendments, then the Parties will discuss the proposed amendments in good faith as promptly as practicable, but not more than [***] Business Days following such rejection.\n\nIf the Parties cannot agree on an amendment to a Purchase Order pursuant to this Clause 4.6, the Purchase Order initially submitted without the proposed amendments shall be binding on the Parties to the extent it is delivered in accordance with Clause 4.2 and complies with the requirements of Clause 4.3, provided that (a) notwithstanding the foregoing, Supplier may amend the quantities of Drug Product ordered to account for differences in the applicable Full Batch size at the applicable Facility that will manufacture such Drug Product (for clarity, unless otherwise agreed by the Parties with respect to a Purchase Order, Supplier shall not amend the number of Full Batches ordered but only make such amendments to account for differences in the Full Batch size at the applicable Facility); and (b) Supplier may refer the matter for resolution in accordance with Clause 22.7.",
+   "start_char": 35151
+  },
+  {
+   "clause_id": "C027:s4.7",
+   "label": "s4.7",
+   "heading": "4.7 Cancellation",
+   "text": "4.7Cancellation. Purchase Orders shall be placed on a [***].",
+   "start_char": 36944
+  },
+  {
+   "clause_id": "C027:s4.8",
+   "label": "s4.8",
+   "heading": "4.8 Supplier\u2019s Fulfillment of Purchase Orders",
+   "text": "4.8Supplier\u2019s Fulfillment of Purchase Orders. Subject to Clause 5.2.1, Clause 5.2.6 and Clause 5.4, Supplier shall [***].",
+   "start_char": 37006
+  },
+  {
+   "clause_id": "C027:s5.1",
+   "label": "s5.1",
+   "heading": "5.1 Delivery",
+   "text": "5.1Delivery. Subject to Clause 4.8, Supplier shall deliver to Purchaser the Products ordered pursuant to a given Purchase Order EXW (as defined in INCOTERMS 2020 edition, published by the International Chamber of Commerce, ICC Publication 560) at the Delivery Location as specified in Supplier\u2019s Purchase Order confirmation provided pursuant to Clause 4.5, unless such location is otherwise amended in accordance with Clause 4.6. Risk of loss or damage to Products and title to the Product shall pass to Purchaser upon Delivery of the Products at the Delivery Location.\n5.2Delivery Date .",
+   "start_char": 37141
+  },
+  {
+   "clause_id": "C027:s5.2.1",
+   "label": "s5.2.1",
+   "heading": "5.2.1 Supplier shall, by placing timely orders with Supplier\u2019s CDMOs (in respect of Dr",
+   "text": "5.2.1Supplier shall, by placing timely orders with Supplier\u2019s CDMOs (in respect of Drug Product only), make Products available for collection within [***] days of the delivery date for such Products as specified in Supplier\u2019s Purchase Order confirmation provided pursuant to Clause 4.5, unless such date is otherwise amended in accordance with Clause 4.6. Supplier shall provide notice to Purchaser if Supplier\u2019s date of delivery is early or delayed.",
+   "start_char": 37733
+  },
+  {
+   "clause_id": "C027:s5.2.2",
+   "label": "s5.2.2",
+   "heading": "5.2.2 Supplier shall notify Purchaser when Product will be available for collection by",
+   "text": "5.2.2Supplier shall notify Purchaser when Product will be available for collection by Purchaser (or its carrier or designee) at the Delivery Location [***] days prior to such Product being available for collection (such date of the Product being available for collection, the \u201cAvailability Date\u201d). Purchaser shall respond to Supplier within [***] days after receipt of Supplier\u2019s notification of the Availability Date confirming when Purchaser (or its carrier or designee) will collect the Product from the Delivery Location, and Purchaser shall collect the Product from the Delivery Location within [***] days after the Availability Date.",
+   "start_char": 38186
+  },
+  {
+   "clause_id": "C027:s5.2.3",
+   "label": "s5.2.3",
+   "heading": "5.2.3 Delivery of Product shall occur on the earlier of (a) collection of the Product",
+   "text": "5.2.3Delivery of Product shall occur on the earlier of (a) collection of the Product by Purchaser (or its carrier or designee), and (b) [***] day after the Availability Date (\u201cDelivery\u201d).",
+   "start_char": 38829
+  },
+  {
+   "clause_id": "C027:s5.2.4",
+   "label": "s5.2.4",
+   "heading": "5.2.4 If for any reason Purchaser fails to arrange for its carrier to arrive at the De",
+   "text": "5.2.4If for any reason Purchaser fails to arrange for its carrier to arrive at the Delivery Location for collection on the Availability Date, Supplier will request that the applicable CDMO continue to store or procure the storage of the Product at the Delivery Location for up to [***] days after the Availability Date until Purchaser collects such Product. Supplier shall notify Purchaser of any costs incurred with respect to storage of the Product at the Delivery Location, which shall be borne by Purchaser. Supplier shall issue an invoice to Purchaser for such reasonably and actually incurred and documented additional costs within [***] Business Days after such incurrence, and Purchaser shall pay such amount to Supplier within [***] days after Purchaser\u2019s receipt of such invoice.",
+   "start_char": 39019
+  },
+  {
+   "clause_id": "C027:s5.2.5",
+   "label": "s5.2.5",
+   "heading": "5.2.5 If for any reason Suppliers fails to deliver the Product at the Delivery Locatio",
+   "text": "5.2.5If for any reason Suppliers fails to deliver the Product at the Delivery Location on the Availability Date and does not notify Purchaser if Supplier\u2019s date of delivery is early or delayed with more than [***] notice before the Availability Date, and, as a direct result thereof, Purchaser incurs additional logistic costs to arrange for its carrier to reschedule or cancel its collection, Purchaser shall issue an invoice to Supplier for such reasonably and actually incurred and documented additional logistic costs within [***] Business Days after such incurrence, and Supplier shall pay such amount to Purchaser within [***] days after Supplier\u2019s receipt of such invoice. Purchaser shall use commercially reasonable efforts to mitigate any such additional logistic costs in arranging for its carrier to reschedule or cancel its collection.",
+   "start_char": 39810
+  },
+  {
+   "clause_id": "C027:s5.2.6",
+   "label": "s5.2.6",
+   "heading": "5.2.6 Supplier shall not be liable for any delay in Delivery of the Product that is ca",
+   "text": "5.2.6Supplier shall not be liable for any delay in Delivery of the Product that is caused by Force Majeure, by Purchaser\u2019s negligence or breach of this Supply Agreement or by Purchaser\u2019s failure to provide Supplier with any relevant instruction related to the supply of the Product.",
+   "start_char": 40659
+  },
+  {
+   "clause_id": "C027:s5.3",
+   "label": "s5.3",
+   "heading": "5.3 Documentation",
+   "text": "5.3Documentation. On Delivery, Supplier shall provide to Purchaser a Batch Certificate and a Certificate of Analysis for the Drug Product Delivered or a Certificate of Analysis for the Commercial API Delivered, as applicable, and any other documentation required to be provided on Delivery as expressly set forth in the Quality Agreement or as mutually agreed by the Parties from time to time. All such documents shall be supplied in the English language where available and as per the Quality Agreement.",
+   "start_char": 40944
+  },
+  {
+   "clause_id": "C027:s5.4",
+   "label": "s5.4",
+   "heading": "5.4 Quantity",
+   "text": "5.4Quantity. In respect of all Purchase Orders, Supplier shall be entitled to Deliver quantities of Products that are plus or minus [***] of the quantity set out in the Purchase Order, and Purchaser shall not be entitled to reject any Delivery on this basis.",
+   "start_char": 41450
+  },
+  {
+   "clause_id": "C027:s5.5",
+   "label": "s5.5",
+   "heading": "5.5 Testing, Packaging and Labelling",
+   "text": "5.5Testing, Packaging and Labelling. Supplier shall, or shall cause its CDMOs to, package the Products ready for collection in accordance with its customary practices and any requirements set forth in the applicable Specifications with respect to the packaging required for Delivery. Prior to Delivery, Supplier shall, subject to Clause 5.7, perform, or procure the performance of, required stability and manufacturing release testing for the Product pursuant to the applicable Specifications, cGMP and the Quality Agreement, as applicable. Supplier shall label the Products in compliance with cGMP and as necessary to identify the content of the respective Product. Purchaser is otherwise responsible for all Labelling and packaging the Drug Products for Commercialization and use in the Territory as further set forth in and in accordance with Section 2.2.6 of the License Agreement. The Delivery of Drug Product will be performed by Supplier using Europallet (EPAL).",
+   "start_char": 41710
+  },
+  {
+   "clause_id": "C027:s5.6",
+   "label": "s5.6",
+   "heading": "5.6 Shipping/Insurance",
+   "text": "5.6Shipping/Insurance . Supplier shall be responsible for procuring that its CDMOs obtain all licenses or other authorizations required for the Manufacture of the Product for supply to Purchaser in accordance with the terms of this Supply Agreement. Supplier shall be duly authorized for activities under its responsibility under this Supply Agreement. Purchaser shall be responsible for obtaining all licenses or other authorizations for the exportation of Products from the country of the Delivery Location and importation of the Products into destination \n\n\ncountry, and shall contract for shipping and insurance of the Products from the Delivery Location, [***]. All freight, insurance and other shipping expenses, as well as any special packing expense, shall be paid by [***]. [***] bear all applicable Taxes, duties and similar charges that may be assessed against any Products after Delivery.\n5.7Product Release for the Territory.",
+   "start_char": 42682
+  },
+  {
+   "clause_id": "C027:s5.7.1",
+   "label": "s5.7.1",
+   "heading": "5.7.1 Supplier shall be responsible for the Drug Product manufacturing release for exp",
+   "text": "5.7.1Supplier shall be responsible for the Drug Product manufacturing release for export to the Territory, as applicable, in line with cGMP, including providing the Batch Certificate upon Delivery. Supplier shall be responsible for providing Purchaser with the documents required by cGMP, as set out in the Quality Agreement. Supplier shall procure that the Product is Manufactured, and shall supply the Product, in each case, in compliance with cGMP.",
+   "start_char": 43624
+  },
+  {
+   "clause_id": "C027:s5.7.2",
+   "label": "s5.7.2",
+   "heading": "5.7.2 Purchaser shall be responsible for all post-production release, including QP rel",
+   "text": "5.7.2Purchaser shall be responsible for all post-production release, including QP release and certification of the Drug Product for Commercialization and use in the Territory. Purchaser shall be responsible for and shall perform all QP and commercial release requirements for use and commercialization of the Product in the Territory as specified under Applicable Law and as set forth in the Quality Agreement.",
+   "start_char": 44077
+  },
+  {
+   "clause_id": "C027:s6.1",
+   "label": "s6.1",
+   "heading": "6.1 Acceptance; Rejection . Purchaser shall not be entitled to reject any Delivery o",
+   "text": "6.1Acceptance; Rejection . Purchaser shall not be entitled to reject any Delivery of Product except in accordance with this Clause 6. For the avoidance of doubt, if Purchaser fails to inspect the Product or notify Supplier within the agreed timeframes, Purchaser shall be deemed to have accepted the relevant Delivery of Product.",
+   "start_char": 44551
+  },
+  {
+   "clause_id": "C027:s6.2",
+   "label": "s6.2",
+   "heading": "6.2 Residual Shelf Life Requirement",
+   "text": "6.2Residual Shelf Life Requirement. With the exception of any Delivery of Drug Product made with respect to Purchaser\u2019s first Purchase Order during the Supply Term, for each Delivery of Drug Product made during the Supply Term, at the time of Delivery, no more than [***] of the Drug Product\u2019s total registered shelf life approved in the Specifications for the applicable Drug Product will have expired, unless an alternative residual shelf life requirement is agreed by the Parties with respect to a particular Purchase Order (\u201cResidual Shelf Life Requirement\u201d). In the event that Drug Products cannot be Delivered meeting such Residual Shelf Life Requirement, Supplier shall promptly inform Purchaser in writing before confirming any Delivery pursuant to Clause 5.2.2, and Purchaser may cancel such Purchase Order. For the avoidance of doubt, the Residual Shelf Life Requirement shall not apply to any Delivery of Drug Product made with respect to Purchaser\u2019s first Purchase Order. For any Delivery of Drug Product made with respect to Purchaser\u2019s first Purchase Order during the Supply Term, at the time of Delivery, unless there is a major Manufacturing deviation impacting the shelf life of such Drug Product, no more than [***] of the Drug Product\u2019s total registered shelf life approved in the Specification for the applicable Drug Product will have expired.",
+   "start_char": 44882
+  },
+  {
+   "clause_id": "C027:s6.3",
+   "label": "s6.3",
+   "heading": "6.3 Inspection",
+   "text": "6.3Inspection. Purchaser shall exercise reasonable diligence to identify any Shortfall or Defects with any Delivery of Product after receipt by Purchaser. Without limiting the foregoing, all Product Delivered to Purchaser or its designee shall be subject to Initial Inspection by Purchaser. For the purposes of this Supply Agreement, \u201cInitial Inspection\u201d shall mean:\n\n6.3.1comparing the applicable Purchase Order against the documentation accompanying the Delivery to verify that the identity, quantity and exterior Product Labelling comply with the Product ordered; \n\n6.3.2visually inspecting the exterior of the Product to verify that the Delivery appears to be in good condition; and\n\n6.3.3to the extent not already reviewed by Purchaser, reviewing the Batch Certificate, Certificate of Analysis and any other delivery documentation provided to confirm compliance with the applicable Specifications.",
+   "start_char": 46249
+  },
+  {
+   "clause_id": "C027:s6.3.4",
+   "label": "s6.3.4",
+   "heading": "6.3.4 For clarity, Purchaser shall not be required to perform any analytical control o",
+   "text": "6.3.4For clarity, Purchaser shall not be required to perform any analytical control on the Product nor direct inspection as part of the Initial Inspection.",
+   "start_char": 47154
+  },
+  {
+   "clause_id": "C027:s6.4",
+   "label": "s6.4",
+   "heading": "6.4 Conforming Products",
+   "text": "6.4Conforming Products . Supplier warrants that Products supplied by Supplier pursuant to this Supply Agreement shall conform to the applicable Specifications at the time of Delivery by Supplier. Supplier shall [***] procure that the Products are Manufactured in all material respects in compliance with:\n\n6.4.1the applicable Specifications;\n\n6.4.2cGMP;\n\n6.4.3the Quality Agreement; and\n\n6.4.4all Applicable Law in the countries in which they are Manufactured.",
+   "start_char": 47312
+  },
+  {
+   "clause_id": "C027:s6.5",
+   "label": "s6.5",
+   "heading": "6.5 Shortfall or Non-Conforming Product",
+   "text": "6.5Shortfall or Non-Conforming Product .",
+   "start_char": 47774
+  },
+  {
+   "clause_id": "C027:s6.5.1",
+   "label": "s6.5.1",
+   "heading": "6.5.1 Purchaser shall, within [***] of Purchaser first becoming aware, notify Supplier",
+   "text": "6.5.1Purchaser shall, within [***] of Purchaser first becoming aware, notify Supplier of any Shortfall or Non-Conforming Product in any Delivery of Products, and shall provide Supplier with a reasonably detailed written report of the alleged Shortfall or Non-Conforming Product, in each case, promptly thereafter and not later than [***] after Delivery, for any Shortfall or any Non-Conforming Product that is reasonably discoverable within such time period; or, for any Defect that is not reasonably discoverable within such time period, [***] after such Defect has become apparent to Purchaser, but in any event no later than the actual date of expiry of the shelf life of the applicable Product.",
+   "start_char": 47817
+  },
+  {
+   "clause_id": "C027:s6.5.2",
+   "label": "s6.5.2",
+   "heading": "6.5.2 With respect to any alleged Non-Conforming Product, until such time it is determ",
+   "text": "6.5.2With respect to any alleged Non-Conforming Product, until such time it is determined whether such Product is Non-Conforming Product in accordance with this Clause 6, Purchaser shall (a) maintain a \u201chold\u201d or \u201cunpassed\u201d status on such Product, (b) not release such Product into passed inventory of Purchaser and (c) hold and maintain such Product in appropriate storage and temperature control conditions, including any such storage conditions set forth in the applicable Specifications.",
+   "start_char": 48517
+  },
+  {
+   "clause_id": "C027:s6.6",
+   "label": "s6.6",
+   "heading": "6.6 Supplier Review and Inspection",
+   "text": "6.6Supplier Review and Inspection. Supplier shall review any written notice of (a) a Shortfall within [***] after or (b) Non-Conforming Product within [***] after, as applicable, the receipt of Purchaser\u2019s notice in accordance with Clause 6.5. All claims made by Purchaser regarding a Shortfall or Non-Conforming Product shall be handled on a case-by-case basis, and during the above review time (no more than [***] for Shortfalls and no more than [***] for Non-Conforming Product) Supplier shall have the right to inspect any quantity of Products involved. Purchaser shall comply with Supplier\u2019s reasonable requests with respect to Supplier\u2019s review and inspection, including by providing applicable documents, samples and quantities of the alleged Non-Conforming Product to Purchaser. Supplier shall finalize its review of any written notice of a Shortfall and shall [***] finalize its review of any written notice of Non-Conforming Product within the time periods set forth in this Clause 6.6.",
+   "start_char": 49009
+  },
+  {
+   "clause_id": "C027:s6.7",
+   "label": "s6.7",
+   "heading": "6.7 Disagreement",
+   "text": "6.7Disagreement . If the Parties disagree as to whether there is a Shortfall or a Product is a Non-Conforming Product, which disagreement cannot be resolved by the Parties within [***].\n\n6.8[***]",
+   "start_char": 50007
+  },
+  {
+   "clause_id": "C027:s6.9",
+   "label": "s6.9",
+   "heading": "6.9 Remedies for Shortfall or Defect",
+   "text": "6.9Remedies for Shortfall or Defect. Provided Purchaser has duly notified Supplier of a Shortfall or a Non-Conforming Product in accordance with Clause 6.5 and Supplier agrees following its review of such written notice, and inspection (if any) of alleged Shortfall or Non-Conforming Product, pursuant to Clause 6.6 with such Shortfall or Non-Conforming Product identified by Purchaser, or such Shortfall or Non-Conforming Product is finally determined pursuant to Clause 6.7 or Clause 6.8:",
+   "start_char": 50205
+  },
+  {
+   "clause_id": "C027:s6.9.1",
+   "label": "s6.9.1",
+   "heading": "6.9.1 Subject to Clause 6",
+   "text": "6.9.1Subject to Clause 6.9.2, if such Shortfall or Non-Conforming Product is determined to be the result of Supplier\u2019s gross negligence, willful misconduct, or breach of Clause 5.1, Clause 5.2.1, Clause 5.2.2, Clause 5.3, Clause 5.5 or breach of Applicable Law, then:\n\n(a)in the case of any Shortfall, [***]:\n\n(i)[***]; or\n\n(ii)[***]\n\n(b)in the case of any Non-Conforming Product, \n\n(i)[***]; and\n\n(ii)[***].\n\n6.9.2[***].",
+   "start_char": 50699
+  },
+  {
+   "clause_id": "C027:s6.10",
+   "label": "s6.10",
+   "heading": "6.10 Sole Remedy for Shortfall or Non-Conforming Product",
+   "text": "6.10Sole Remedy for Shortfall or Non-Conforming Product . Subject to Clause 15, the rights and remedies set out in this Clause 6 shall be Purchaser\u2019s sole right and remedy in relation to the Delivery of any Shortfall or Non-Conforming Product.",
+   "start_char": 51123
+  },
+  {
+   "clause_id": "C027:s7.1",
+   "label": "s7.1",
+   "heading": "7.1 Product Price",
+   "text": "7.1Product Price. The Price payable by Purchaser for Product Delivered hereunder shall be equal to [***] of the COGS of such Product. The calculation of COGS and Price payable as of the Effective Date by Purchaser under this Supply Agreement for the Products are specifically identified in Schedule 7.1.",
+   "start_char": 51378
+  },
+  {
+   "clause_id": "C027:s7.2",
+   "label": "s7.2",
+   "heading": "7.2 Supplier Price Changes",
+   "text": "7.2Supplier Price Changes. [***]. \n\n7.3[***].\n\n7.4[***].\n7.5CapEx Reporting. [***].",
+   "start_char": 51683
+  },
+  {
+   "clause_id": "C027:s7.6",
+   "label": "s7.6",
+   "heading": "7.6 Currency",
+   "text": "7.6Currency. Unless otherwise agreed between the Parties, all amounts to be paid by Purchaser under this Supply Agreement shall be payable in United States dollars ($).",
+   "start_char": 51770
+  },
+  {
+   "clause_id": "C027:s7.7",
+   "label": "s7.7",
+   "heading": "7.7 Audit",
+   "text": "7.7Audit. At the request of Purchaser, Supplier shall permit an independent auditor designated by Purchaser at reasonable times and upon reasonable notice which, in no event, shall be less than [***] Business Days in advance, to audit the books and records to ensure the accuracy of all reports and payments made hereunder. Except as provided below, the cost of this audit shall be borne by [***].",
+   "start_char": 51940
+  },
+  {
+   "clause_id": "C027:s8.1",
+   "label": "s8.1",
+   "heading": "8.1 Invoicing",
+   "text": "8.1Invoicing. All Purchase Orders under this Supply Agreement shall be invoiced at the time Supplier accepts such Purchase Order in accordance with Clause 4.4 at the applicable Price. Any other costs, expenses or other sums which may be chargeable by Supplier under this Supply Agreement shall be invoiced by Supplier in arrears, on a monthly or a less frequent basis as Supplier may (in its sole discretion) decide, however, not less frequent than quarterly.",
+   "start_char": 52364
+  },
+  {
+   "clause_id": "C027:s8.2",
+   "label": "s8.2",
+   "heading": "8.2 Payment",
+   "text": "8.2Payment. Subject to Clause 8.1, Purchaser shall pay to Supplier the amount set forth in each invoice submitted under this Supply Agreement [***] days after Purchaser\u2019s receipt of such invoice. All payments due to Supplier under this Supply Agreement are exclusive of any customs or excise duties that may be chargeable, which Purchaser shall pay in addition at the rate and in the manner for the time being prescribed by Applicable Law. Without limiting the foregoing, in the event that Purchaser has not paid in full any amount due under the invoice issued with respect to a Purchase Order in accordance with this Clause 8.2, then, without limiting Clause 8.3, Supplier may delay or otherwise withhold Delivery of any Product under \n\n\nsuch Purchase Order until such time that Purchaser has paid such invoice in full in accordance with this Clause 8.2. Any delay or withholding of a Delivery arising from any such non-payment shall not be deemed to be a breach of Supplier\u2019s obligations with respect to Delivery under Clause 5.2.",
+   "start_char": 52826
+  },
+  {
+   "clause_id": "C027:s8.3",
+   "label": "s8.3",
+   "heading": "8.3 Failure to Timely Pay",
+   "text": "8.3Failure to Timely Pay . If a Party fails to pay any amount payable under this Supply Agreement by the due date for payment, including for any Purchase Order that Purchaser cancels (in accordance with Clause 4.7), then:\n\n8.3.1interest shall accrue on that amount for the period beginning on the due date for payment and ending on the date of actual payment (both before and after judgment) at a monthly rate of [***]. Interest shall be calculated for the actual number of days elapsed, shall accrue from day to day, and shall be compounded monthly; and \n\n8.3.2if amounts are payable by Purchaser after the timeframe set forth in Clause 8.2, without prejudice to Clause 8.3.1 and subject to giving [***] prior written notice of its intention to do so (such notice, a \u201cPayment Breach Notice\u201d), and provided that such amounts are undisputed, Supplier shall be entitled, at its election, to (i) suspend any of its obligations under this Supply Agreement (including any Delivery obligations) until such time as any unpaid amounts have been paid in full or (ii) terminate this Supply Agreement in full in accordance with Clause 18.2 (with such failure to pay being deemed a material breach of Purchaser\u2019s material obligations).",
+   "start_char": 53860
+  },
+  {
+   "clause_id": "C027:s8.4",
+   "label": "s8.4",
+   "heading": "8.4 Tax Generally",
+   "text": "8.4Tax Generally . Except as provided in Clause 8.5 and Clause 8.6, each Party shall be solely responsible for paying any and all Taxes (other than withholding Taxes required by Applicable Law to be deducted from payments and remitted by the other Party) levied on account of, or measured in whole or in part by reference to, any income it receives or is deemed to be receiving for Tax purposes in connection with this Supply Agreement.",
+   "start_char": 55085
+  },
+  {
+   "clause_id": "C027:s8.5",
+   "label": "s8.5",
+   "heading": "8.5 Withholding Taxes",
+   "text": "8.5Withholding Taxes. Any payments made pursuant to this Supply Agreement to a Party or its applicable Affiliate (each, a \u201cPayee\u201d) shall be made free and clear, and without any deduction or withholding on account of Taxes unless such deduction or withholding is required under Applicable Law. If one Party (or its Affiliate) (the \u201cWithholding Agent\u201d) is required to deduct or withhold any Tax from any payment hereunder to the Payee, then the Withholding Agent shall (a) be authorized to deduct and withhold such Tax in accordance with the Applicable Law, (b) timely remit the amount of Tax deducted and withheld to the applicable Governmental Entity and (c) provide the Payee within a reasonable period of time evidence that such Tax has been so remitted for the benefit of the Payee. The Parties shall, and shall cause their respective Affiliates to, cooperate reasonably with each other to minimize the amount required to be deducted or withheld from any payment to a Payee, to the extent permitted by Applicable Law. If a Payee is entitled under an applicable income tax treaty to a reduction of the rate of, or an exemption from, applicable withholding Tax, such Payee shall deliver to the Withholding Agent or the appropriate Governmental Entity (with the assistance of the Withholding Agent, if reasonably required and is requested in writing) the prescribed forms necessary to obtain such reduction of or exemption from withholding Tax. Such forms shall be delivered at [***] prior to payment of any such applicable Tax. The Withholding Agent shall transfer to the applicable Payee within [***] of receipt any amount of Tax previously deducted or withheld in respect of any payment made pursuant to this Supply Agreement to the extent any amount of such Tax is refunded in whole or in part to the Withholding Agent by the applicable Governmental Entity or other fiscal authority, plus any interest in respect of such refunded amount of Tax received by the Withholding Agent from such Governmental Entity or fiscal authority.",
+   "start_char": 55524
+  },
+  {
+   "clause_id": "C027:s8.6",
+   "label": "s8.6",
+   "heading": "8.6 Indirect Tax",
+   "text": "8.6Indirect Tax. All amounts mentioned in and all payments made under this Supply Agreement are stated exclusive of Indirect Tax. If any Indirect Tax is required by Applicable Law and chargeable by Supplier in respect of any such payments, Purchaser shall pay such Indirect Tax at the applicable rate in respect of any such payments following the receipt, where applicable \n\n\nand charged by Supplier, of an Indirect Tax invoice in the appropriate form issued by Supplier in respect of those payments, such Indirect Tax to be payable on the later of (a) the due date of the payment of the payments to which such Indirect Tax relates, and (b) the receipt of the respective Indirect Tax invoice in the appropriate form issued by Supplier. If and to the extent any invoice is not initially issued in an appropriate form, the Parties shall cooperate to provide such information or assistance as may be necessary to enable the issuance of such invoice consistent with Indirect Tax requirements. If the Indirect Taxes actually chargeable in respect of any payments or consideration turn out to be higher or lower than the amount shown on the relevant invoice (including if no Indirect Taxes have been invoiced at all), the Parties shall fully cooperate with each other to reflect a proper Indirect Tax treatment without undue delay.",
+   "start_char": 57558
+  },
+  {
+   "clause_id": "C027:s9.1",
+   "label": "s9.1",
+   "heading": "9.1 Representations and Warranties",
+   "text": "9.1Representations and Warranties. Supplier and Purchaser each represents and warrants to the other that:",
+   "start_char": 58919
+  },
+  {
+   "clause_id": "C027:s9.1.1",
+   "label": "s9.1.1",
+   "heading": "9.1.1 Organization",
+   "text": "9.1.1Organization. It is a corporation duly organized, validly existing, and in good standing under the laws of the jurisdiction of its organization, and has all requisite power and authority, corporate or otherwise, to execute, deliver, and perform this Supply Agreement.",
+   "start_char": 59026
+  },
+  {
+   "clause_id": "C027:s9.1.2",
+   "label": "s9.1.2",
+   "heading": "9.1.2 Authorization",
+   "text": "9.1.2Authorization. The execution and delivery of this Supply Agreement and the performance by it of the transactions contemplated hereby have been duly authorized by all necessary corporate action, and do not violate (a) such Party\u2019s charter documents, bylaws, or other organizational documents, (b) in any material respect, any agreement, instrument, or contractual obligation to which such Party is bound, (c) any requirement of any Applicable Law or (d) any order, writ, judgment, injunction, decree, determination, or award of any court or Governmental Entity presently in effect applicable to such Party.",
+   "start_char": 59300
+  },
+  {
+   "clause_id": "C027:s9.1.3",
+   "label": "s9.1.3",
+   "heading": "9.1.3 Binding Agreement",
+   "text": "9.1.3Binding Agreement. This Supply Agreement is a legal, valid, and binding obligation of such Party enforceable against it in accordance with its terms and conditions, subject to the effects of bankruptcy, insolvency, or other laws of general application affecting the enforcement of creditor rights, judicial principles affecting the availability of specific performance, and general principles of equity (whether enforceability is considered a proceeding at law or equity).",
+   "start_char": 59912
+  },
+  {
+   "clause_id": "C027:s9.1.4",
+   "label": "s9.1.4",
+   "heading": "9.1.4 No Inconsistent Obligation",
+   "text": "9.1.4No Inconsistent Obligation. It is not under any obligation, contractual or otherwise, to any Person that conflicts with or is inconsistent in any material respect with the terms of this Supply Agreement, or that would impede the diligent and complete fulfillment of its obligations hereunder.",
+   "start_char": 60391
+  },
+  {
+   "clause_id": "C027:s9.2",
+   "label": "s9.2",
+   "heading": "9.2 Exclusions",
+   "text": "9.2Exclusions. THE EXPRESS REPRESENTATIONS AND WARRANTIES STATED IN THE FIRST SENTENCE OF CLAUSE 6.4 AND CLAUSE 9.1, ARE IN LIEU OF ALL OTHER REPRESENTATIONS AND WARRANTIES, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION, THE WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.",
+   "start_char": 60690
+  },
+  {
+   "clause_id": "C027:s10.1",
+   "label": "s10.1",
+   "heading": "10.1 Manufacturing Transfer",
+   "text": "10.1Manufacturing Transfer. Subject to the remainder of this Clause 10, unless otherwise agreed by the Parties, after the Effective Date, the Parties will initiate the process to have the Drug Products (but not any API, nor any of the API in such Drug Products) Manufactured by Purchaser or by a Third Party contract manufacturer appointed by Purchaser (the \u201cManufacturing Transfer\u201d), and Purchaser may request that Supplier provide reasonable assistance to Purchaser in respect thereof, as and to the extent set forth in Clause 10.2.",
+   "start_char": 61015
+  },
+  {
+   "clause_id": "C027:s10.1.1",
+   "label": "s10.1.1",
+   "heading": "10.1.1 Any activities under, or the process of, the Manufacturing Transfer shall not ad",
+   "text": "10.1.1Any activities under, or the process of, the Manufacturing Transfer shall not adversely affect Supplier\u2019s manufacturing capacity, operational resources or commitments to other customers.",
+   "start_char": 61551
+  },
+  {
+   "clause_id": "C027:s10.1.2",
+   "label": "s10.1.2",
+   "heading": "10.1.2 For the avoidance of doubt, both Parties shall continue to comply with the terms",
+   "text": "10.1.2For the avoidance of doubt, both Parties shall continue to comply with the terms and conditions of this Supply Agreement, including with respect to Drug Product Forecasts, Purchase Orders, Price Changes and minimum order quantities, during any period following initiation of the Manufacturing Transfer pursuant to this Clause 10.1 and until the effective date of termination of this Supply Agreement. If, due to timing of completion of the Manufacturing Transfer, Purchaser delivers an expedited Purchase Order with a requested delivery date before the [***] month after the month in which such Purchase Order was placed, or a Purchase Order otherwise not complying with the requirements of Clause 4.2 or Clause 4.3, Supplier shall promptly respond to Purchaser in writing if it accepts or rejects such Purchase Order, and, if accepted, Supplier\u2019s proposed Price and the Agreed Delivery Date for such Purchase Order. Purchaser shall respond to Supplier\u2019s proposals within [***] Business Days confirming whether it accepts or rejects such proposals in accordance with Clause 4.6.",
+   "start_char": 61747
+  },
+  {
+   "clause_id": "C027:s10.1.3",
+   "label": "s10.1.3",
+   "heading": "10.1.3 Notwithstanding Section 3",
+   "text": "10.1.3Notwithstanding Section 3.3.1(i) of the License Agreement, Supplier hereby grants to Purchaser a non-exclusive, non-transferable (except in accordance with Clause 22.4), non-sublicensable (except to permitted subcontractors under Section 2.5 of the License Agreement) license under the Licensor Patents and the Licensor Know-How (a) to Manufacture or have Manufactured finished Drug Product (in tablet form, and only in the applicable dosage and formulation as set forth in (or anticipated by) the License Agreement) from or using only (i) the Drug Product or (ii) with respect to any obicetrapib in such finished Drug Product, the Commercial API, in each case ((i) and (ii)), supplied to Purchaser by Supplier under this Supply Agreement; and (b) to use the Technical API supplied under this Supply Agreement solely for non-commercial (i) research or (ii) equipment testing purposes, in each case ((i) and (ii)), only as part of the Manufacturing Transfer and for no other use or purpose. For the avoidance of doubt, Purchaser shall not use the Technical API for the Manufacture of any Drug Product that may be released for Commercialization or use in the Territory.",
+   "start_char": 62833
+  },
+  {
+   "clause_id": "C027:s10.2",
+   "label": "s10.2",
+   "heading": "10.2 Manufacturing Transfer Activities",
+   "text": "10.2Manufacturing Transfer Activities. The Manufacturing Transfer shall be in respect of the transfer of the Manufacture and supply of Drug Products in tablet form only, and in the applicable dosage and formulation as set forth in (or anticipated by) the License Agreement, and in no event shall the Manufacturing Transfer be in respect of API other than through the supply of Technical API solely for non-commercial (i) research or (ii) equipment testing purposes (and for no other use or purpose) under Clause 10.2.4. Supplier\u2019s assistance with respect to the Manufacturing Transfer shall, unless otherwise agreed by the Parties, be limited to: \n\n10.2.1[***] \n\n10.2.2[***];\n\n10.2.3[***]; and\n\n10.2.4[***]: \n\n(a)[***]; and\n\n(b)[***]; and \n\n10.2.5[***].\n10.3Covenant. [***].",
+   "start_char": 64009
+  },
+  {
+   "clause_id": "C027:s10.4",
+   "label": "s10.4",
+   "heading": "10.4 Costs of Manufacturing Transfer",
+   "text": "10.4Costs of Manufacturing Transfer . [***].",
+   "start_char": 64787
+  },
+  {
+   "clause_id": "C027:s11.1",
+   "label": "s11.1",
+   "heading": "11.1 Quality Agreement",
+   "text": "11.1Quality Agreement. The Parties shall enter into a commercial quality agreement (the \u201cQuality Agreement\u201d) on or around the date hereof. Such Quality Agreement is intended to identify \n\n\nthe Parties\u2019 respective quality compliance responsibilities and shall be based on Purchaser\u2019s template. Supplier and Purchaser shall perform their respective obligations and comply with all provisions of the Quality Agreement.",
+   "start_char": 64857
+  },
+  {
+   "clause_id": "C027:s11.2",
+   "label": "s11.2",
+   "heading": "11.2 Recalls",
+   "text": "11.2Recalls. Recalls, including costs in respect thereof, shall be governed by Section 2.2.5 and Section 2.3.3 of the License Agreement and the Quality Agreement.",
+   "start_char": 65274
+  },
+  {
+   "clause_id": "C027:s11.3",
+   "label": "s11.3",
+   "heading": "11.3 Recordkeeping",
+   "text": "11.3Recordkeeping. The respective responsibilities and rights of each Party in relation to records and documentation with respect to supply of Product are further set out in the Quality Agreement.\n\n11.4cGMP Audits. Unless otherwise set out in the Quality Agreement, Purchaser shall have the right to audit, on at least [***] prior written notice, (a) the sites of registered starting materials manufacturers, API manufacturers, CDMOs and Supplier, (b) warehouses where the Product may be stored, and (c) all Facilities listed in the Marketing Authorization or involved in the Product Manufacture and supply, [***]. Any such audit shall take place during normal business hours, and last for no more than [***], include no more than [***] from Purchaser or its representatives, unless for a particular audit additional numbers of days or persons are agreed by the Parties (subject to such additional numbers being permitted by Supplier\u2019s manufacturers\u2019 or its CDMOs\u2019), and not interfere with Supplier\u2019s (or its manufacturers\u2019 or its CDMOs\u2019) normal operations. Where significant compliance issues are detected, Supplier shall [***] to carry out specific, for cause audits upon short notice, designed to lead to the resolution of such compliance issues. [***].",
+   "start_char": 65438
+  },
+  {
+   "clause_id": "C027:s11.5",
+   "label": "s11.5",
+   "heading": "11.5 Product Quality Review",
+   "text": "11.5Product Quality Review. Supplier shall prepare and share with Purchaser any PQR reports related to the Product within [***] from the end of the assessment period. [***]. \n\n11.6[***].",
+   "start_char": 66697
+  },
+  {
+   "clause_id": "C027:s11.7",
+   "label": "s11.7",
+   "heading": "11.7 Pharmacovigilance",
+   "text": "11.7Pharmacovigilance. The reporting of adverse events, or any other pharmacovigilance matters, in relation to any Product supplied to Purchaser under this Supply Agreement will be governed by a separate pharmacovigilance agreement to be entered into by the Parties pursuant to Section 7.1 of the License Agreement.",
+   "start_char": 66885
+  },
+  {
+   "clause_id": "C027:s12.1",
+   "label": "s12.1",
+   "heading": "12.1 Compliance with Applicable Law",
+   "text": "12.1Compliance with Applicable Law. In performing their respective obligations under this Supply Agreement, each Party shall comply with Applicable Law during the Supply Term.",
+   "start_char": 67218
+  },
+  {
+   "clause_id": "C027:s12.2",
+   "label": "s12.2",
+   "heading": "12.2 Anti-Bribery and Anti-Corruption Compliance",
+   "text": "12.2Anti-Bribery and Anti-Corruption Compliance. Without prejudice to Clause 12.1, the provisions of Section 9.3 (Anti-Bribery and Anti-Corruption Compliance) of the License Agreement, together with the defined terms provided in the License Agreement to the extent necessary to interpret the Parties\u2019 rights and obligations under such provisions, apply to this Supply Agreement mutatis mutandis and are hereby incorporated into this Supply Agreement by reference.",
+   "start_char": 67395
+  },
+  {
+   "clause_id": "C027:s13.1",
+   "label": "s13.1",
+   "heading": "13.1 Confidentiality",
+   "text": "13.1Confidentiality. The provisions of Section 8.1 (Confidentiality Obligations), Section 8.2 (Permitted Disclosures) and Section 8.3 (Use of Name) of the License Agreement, together with the defined terms provided in the License Agreement to the extent necessary to interpret the Parties\u2019 rights and obligations under such provisions, apply to this Supply Agreement mutatis mutandis with respect to any Confidential Information disclosed by one Party to the other under or in connection with this Supply Agreement and are hereby incorporated into this Supply Agreement by reference. For clarity, each Party may disclose all or any part of the Confidential Information disclosed pursuant to this Supply Agreement to its Affiliates, and to its and its Affiliates\u2019 respective Personnel and Third Party contractors, including CDMOs, in accordance with and subject to Section 8.2.4 of the License Agreement.",
+   "start_char": 67881
+  },
+  {
+   "clause_id": "C027:s13.2",
+   "label": "s13.2",
+   "heading": "13.2 Press Releases; Public Announcements . Purchaser and Supplier agree not to issue",
+   "text": "13.2Press Releases; Public Announcements . Purchaser and Supplier agree not to issue any press releases or public announcements concerning this Supply Agreement (and to ensure that their respective Affiliates do not do so) without the prior written consent of the other Party to the form, timing and content of any such release or announcement, except as required by Applicable Law, including disclosure required by any securities exchange.",
+   "start_char": 68788
+  },
+  {
+   "clause_id": "C027:s14.1",
+   "label": "s14.1",
+   "heading": "14.1 Indemnification of Supplier",
+   "text": "14.1Indemnification of Supplier. Purchaser shall indemnify and hold Supplier and its Affiliates harmless from and against any and all Losses arising from any claims from Third Parties (each a \u201cThird Party Claim\u201d) based on or deriving from [***].",
+   "start_char": 69246
+  },
+  {
+   "clause_id": "C027:s14.2",
+   "label": "s14.2",
+   "heading": "14.2 Indemnification of Purchaser",
+   "text": "14.2Indemnification of Purchaser. Supplier shall indemnify and hold Purchaser and its Affiliates harmless from and against all Losses arising from Third Party Claims based on or deriving from [***].",
+   "start_char": 69493
+  },
+  {
+   "clause_id": "C027:s14.3",
+   "label": "s14.3",
+   "heading": "14.3 Indemnification Procedures",
+   "text": "14.3Indemnification Procedures. The provisions of Section 10.3 (Notice of Claim) and Section 10.4 (Control of Defense) of the License Agreement, together with the defined terms provided in the License Agreement to the extent necessary to interpret the Parties\u2019 rights and obligations under such provisions, apply to this Supply Agreement mutatis mutandis with respect to any claim for indemnification pursuant to Clause 14.1 or Clause 14.2 and are hereby incorporated into this Supply Agreement by reference.",
+   "start_char": 69693
+  },
+  {
+   "clause_id": "C027:s15.1",
+   "label": "s15.1",
+   "heading": "15.1 Disclaimer",
+   "text": "15.1Disclaimer. Except to the extent set out expressly in this Supply Agreement, all conditions, warranties or other terms which might have effect between the Parties or be implied or incorporated into this Supply Agreement (whether by statute, common law or otherwise) are hereby excluded to the fullest extent permitted by Applicable Law. Without prejudice to the general nature of the previous sentence, unless this Supply Agreement specifically states otherwise, Supplier does not make any representations or warranties with respect to any Product or Technical API, including any representations or warranties as to non-infringement or fitness for a particular purpose.",
+   "start_char": 70217
+  },
+  {
+   "clause_id": "C027:s15.2",
+   "label": "s15.2",
+   "heading": "15.2 Limitation of Liability",
+   "text": "15.2Limitation of Liability . TO THE EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANY OTHER PROVISION CONTAINED HEREIN, UNLESS RESULTING FROM [***].",
+   "start_char": 70892
+  },
+  {
+   "clause_id": "C027:s15.3",
+   "label": "s15.3",
+   "heading": "15.3 Maximum Liability",
+   "text": "15.3Maximum Liability . TO THE EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANY OTHER PROVISION CONTAINED HEREIN, UNLESS RESULTING FROM [***], NOTWITHSTANDING ANY OTHER PROVISION CONTAINED HEREIN, NO LIMITATION OF LIABILITY SHALL APPLY WITH RESPECT TO ANY LIABILITY WHICH MAY NOT BE LIMITED OR EXCLUDED BY LAW.",
+   "start_char": 71038
+  },
+  {
+   "clause_id": "C027:s15.4",
+   "label": "s15.4",
+   "heading": "15.4 Recovery of Damages",
+   "text": "15.4Recovery of Damages. Neither Party shall be entitled under any provision of this Supply Agreement or the License Agreement to recover damages, or obtain payment, reimbursement, restitution or indemnity more than once in respect of the same loss, shortfall, damage, deficiency, breach or other event or circumstance.\n15.5Determination of Losses. [***].",
+   "start_char": 71346
+  },
+  {
+   "clause_id": "C027:s16.1",
+   "label": "s16.1",
+   "heading": "16.1 Insurance",
+   "text": "16.1Insurance. Without limiting its obligations and liability under this Supply Agreement, each Party shall effect and maintain, at its own expense, with reputable insurance companies, a third party general and a product liability insurance policy with a limit of liability not lower than [***] or the equivalent amount in local currency for any one occurrence or series of occurrences arising out of any one event or series of events. The policies shall also cover \n\n\nexpenses incurred by third parties for the recall of products due to the other Party\u2019s fault with a sublimit not lower [***] or the equivalent amount in local currency. The policies shall be effective and maintained with reputable insurance companies with \u201cS&P, Fitch and AM Best financial rating\u201d not lower than \u201cBBB\u201d or \u201cMoody\u2019s financial rating\u201d not lower than \u201cBaa2\u201d.",
+   "start_char": 71719
+  },
+  {
+   "clause_id": "C027:s16.1.1",
+   "label": "s16.1.1",
+   "heading": "16.1.1 Any deductibles, policy exclusions or uncovered risks will remain the sole costs",
+   "text": "16.1.1Any deductibles, policy exclusions or uncovered risks will remain the sole costs and expenses of the Party that subscribed to such policy.",
+   "start_char": 72561
+  },
+  {
+   "clause_id": "C027:s16.1.2",
+   "label": "s16.1.2",
+   "heading": "16.1.2 Notwithstanding the foregoing, either Party shall maintain such insurance covera",
+   "text": "16.1.2Notwithstanding the foregoing, either Party shall maintain such insurance coverage during the Supply Term and, thereafter, for a minimum of [***] after the expiration or termination of this Supply Agreement.",
+   "start_char": 72707
+  },
+  {
+   "clause_id": "C027:s16.1.3",
+   "label": "s16.1.3",
+   "heading": "16.1.3 Upon request of a Party, the other Party shall provide the requesting Party with",
+   "text": "16.1.3Upon request of a Party, the other Party shall provide the requesting Party with a certificate of insurance issued by the insurer or by the broker, which shall include the details of its insurance policy, including, at least, the name of the insurer, the insured business activity, the policy number, the effective date, the expiration date and the limits of liability applied.",
+   "start_char": 72922
+  },
+  {
+   "clause_id": "C027:s16.1.4",
+   "label": "s16.1.4",
+   "heading": "16.1.4 If either Party fails to maintain in force any of its own insurance policies in",
+   "text": "16.1.4If either Party fails to maintain in force any of its own insurance policies in accordance with this Clause 16.1, the other Party shall have the right (but not the obligation) to maintain any relevant insurance coverage by paying the relevant premiums in place of the defaulting Party, with the right to be fully reimbursed by the Party which has failed to maintain the policies required under this Supply Agreement.",
+   "start_char": 73307
+  },
+  {
+   "clause_id": "C027:s17.1",
+   "label": "s17.1",
+   "heading": "17.1 Force Majeure",
+   "text": "17.1Force Majeure . If a Party is prevented from or delayed in performing any of its obligations under this Supply Agreement by a Force Majeure then:\n\n17.1.1the relevant obligations under this Supply Agreement shall be suspended for as long as the Force Majeure continues and the Party shall not be in breach of this Supply Agreement or otherwise liable for any such failure or delay in the performance of such obligations;",
+   "start_char": 73749
+  },
+  {
+   "clause_id": "C027:s17.1.2",
+   "label": "s17.1.2",
+   "heading": "17.1.2 Supplier may, at its sole discretion, procure its CDMOs continue to store or pro",
+   "text": "17.1.2Supplier may, at its sole discretion, procure its CDMOs continue to store or procure the storage of any Product that would otherwise be supplied hereunder if not for the applicable Force Majeure event (including any components thereof) for so long as the Force Majeure continues, and Purchaser shall be liable for all related costs and expenses (including storage, shipping and insurance) with respect thereto; \n\n17.1.3as soon as reasonably practicable after the start of the Force Majeure, the Party shall notify the other of the nature of the Force Majeure, its anticipated duration, the actions being taken to avoid or minimize its effects, and the likely effects of the Force Majeure on its ability to perform its obligations under this Supply Agreement; and\n\n17.1.4subject to Clause 18.5, as soon as reasonably practicable after the end of the Force Majeure, it shall notify the other Party that the Force Majeure has ended and shall resume performance of its obligations under this Supply Agreement.",
+   "start_char": 74174
+  },
+  {
+   "clause_id": "C027:s18.1",
+   "label": "s18.1",
+   "heading": "18.1 Term",
+   "text": "18.1Term . This Supply Agreement commences and takes effect on the Effective Date and shall, unless terminated earlier in accordance with this Clause 18, continue in effect until the termination or expiration of the License Agreement pursuant to the terms thereof (such period, the \u201cSupply Term\u201d).",
+   "start_char": 75212
+  },
+  {
+   "clause_id": "C027:s18.2",
+   "label": "s18.2",
+   "heading": "18.2 Termination for Material Breach",
+   "text": "18.2Termination for Material Breach. If either Party (the \u201cNon-Breaching Party\u201d) believes that the other Party (the \u201cBreaching Party\u201d) has materially breached one or more of its material obligations under this Supply Agreement, including a payment breach in accordance with Clause 8.3.2 or a breach of Purchaser\u2019s covenants set forth in Clause 10.3, then the Non-Breaching Party may deliver notice of such material breach to the Breaching Party (a \u201cDefault \n\n\nNotice\u201d). If the Breaching Party does not dispute that it has committed a material breach of one or more of its material obligations under this Supply Agreement, and the Breaching Party fails to cure such breach, or fails to take steps as would be considered reasonable to effectively cure such breach, within [***] after receipt of the Default Notice, or within [***] after receipt of a Payment Breach Notice, then the Non-Breaching Party may terminate this Supply Agreement upon written notice to the Breaching Party.",
+   "start_char": 75511
+  },
+  {
+   "clause_id": "C027:s18.3",
+   "label": "s18.3",
+   "heading": "18.3 Termination for Insolvency",
+   "text": "18.3Termination for Insolvency. In the event that either Party (a) files for protection under bankruptcy or insolvency laws, (b) makes an assignment for the benefit of creditors, (c) appoints or suffers appointment of a receiver or trustee over substantially all of its property that is not discharged within [***] after such filing, (d) proposes a written agreement of composition or extension of its debts, (e) proposes or is a party to any dissolution or liquidation, (f) files a petition under any bankruptcy or insolvency act or has any such petition filed against that is not discharged within [***] days of the filing thereof or (g) admits in writing its inability generally to meet its obligations as they fall due in the general course, then the other Party may, to the extent permissible by any Applicable Law, terminate this Supply Agreement in its entirety effective immediately upon written notice to such Party.",
+   "start_char": 76493
+  },
+  {
+   "clause_id": "C027:s18.4",
+   "label": "s18.4",
+   "heading": "18.4 Termination for Convenience",
+   "text": "18.4Termination for Convenience. Supplier shall have the right to terminate this Supply Agreement at its sole discretion upon one hundred twenty (120) days\u2019 written notice to Purchaser; provided that the effective date of termination following such one hundred twenty (120) days\u2019 written notice to Purchaser is after the earlier of (a) completion of the Manufacturing Transfer and (b) two (2) years after initiation of the Manufacturing Transfer pursuant to Clause 10.1.",
+   "start_char": 77421
+  },
+  {
+   "clause_id": "C027:s18.5",
+   "label": "s18.5",
+   "heading": "18.5 Termination for Force Majeure",
+   "text": "18.5Termination for Force Majeure . Any Party shall have the right to terminate this Supply Agreement upon written notice to the other Party if a Force Majeure is ongoing for six (6) months or longer.\n19.1Effects of Termination.",
+   "start_char": 77893
+  },
+  {
+   "clause_id": "C027:s19.1.1",
+   "label": "s19.1.1",
+   "heading": "19.1.1 Expiry or termination of this Supply Agreement for any reason shall be without p",
+   "text": "19.1.1Expiry or termination of this Supply Agreement for any reason shall be without prejudice to either Party\u2019s other rights and remedies or to any accrued rights and liabilities as the date of such expiry or termination.",
+   "start_char": 78153
+  },
+  {
+   "clause_id": "C027:s19.1.2",
+   "label": "s19.1.2",
+   "heading": "19.1.2 Within [***] following the expiration or termination of this Supply Agreement, e",
+   "text": "19.1.2Within [***] following the expiration or termination of this Supply Agreement, each Party shall either, at the other Party\u2019s option (a) return to the other Party all Confidential Information received from the other Party under this Supply Agreement to which such Party does not otherwise retain rights under this Supply Agreement or the License Agreement or (b) destroy such Confidential Information, except in either case ((a) or (b)), one (1) copy of such Confidential Information, which may be retained for archival purposes.",
+   "start_char": 78377
+  },
+  {
+   "clause_id": "C027:s19.1.3",
+   "label": "s19.1.3",
+   "heading": "19.1.3 If this Supply Agreement is terminated in its entirety other than due to",
+   "text": "19.1.3If this Supply Agreement is terminated in its entirety other than due to: (a) Purchaser\u2019s material breach pursuant to Clause 18.2, (b) for either Party\u2019s insolvency pursuant to Clause 18.3 or (c) for either Party\u2019s Force Majeure pursuant to Clause 18.5, then Supplier shall complete any Purchase Orders for any Product accepted prior to the date of receipt of notice of such termination and Purchaser shall be required to accept delivery and make payment for such Product in accordance with the terms and conditions of this Supply Agreement; [***].",
+   "start_char": 78913
+  },
+  {
+   "clause_id": "C027:s19.1.4",
+   "label": "s19.1.4",
+   "heading": "19.1.4 If this Supply Agreement is terminated due to (a) Purchaser\u2019s material breach pu",
+   "text": "19.1.4If this Supply Agreement is terminated due to (a) Purchaser\u2019s material breach pursuant to Clause 18.2, (b) for either Party\u2019s insolvency pursuant to Clause 18.3 or (c) for either Party\u2019s Force Majeure pursuant to Clause 18.5, then, [***].",
+   "start_char": 79470
+  },
+  {
+   "clause_id": "C027:s19.1.5",
+   "label": "s19.1.5",
+   "heading": "19.1.5 If this Supply Agreement is terminated by Purchaser due to Supplier\u2019s material b",
+   "text": "19.1.5If this Supply Agreement is terminated by Purchaser due to Supplier\u2019s material breach pursuant to Clause 18.2 and Purchaser continues to comply with its requirements under this Supply Agreement, then [***].",
+   "start_char": 79716
+  },
+  {
+   "clause_id": "C027:s19.1.6",
+   "label": "s19.1.6",
+   "heading": "19.1.6 If Supplier provides notice of termination for convenience pursuant to Clause 18",
+   "text": "19.1.6If Supplier provides notice of termination for convenience pursuant to Clause 18.4, Purchaser may upon receipt of such notice of termination, [***].",
+   "start_char": 79932
+  },
+  {
+   "clause_id": "C027:s19.2",
+   "label": "s19.2",
+   "heading": "19.2 Survival",
+   "text": "19.2Survival. Any provision of this Supply Agreement which expressly or by implication is intended to come into or continue in force on termination or expiry of this Supply Agreement, including Clauses [1 (Definitions and Interpretation), 4.4 (CapEx) 4.6 (Amendments to Purchase Order, to the extent any Purchase Orders are outstanding), 4.7 (Cancellation, to the extent any Purchase Orders are outstanding), 5 (Delivery, to the extent any Purchase Orders are outstanding), 6 (Product Acceptance, Non-Conforming Product and Shortfalls, to the extent any Purchase Orders are outstanding), 7 (Price, to the extent any invoices are outstanding), 8 (Invoicing and Payment), 9 (Representations and Warranties), 10.2 (Manufacturing Transfer Activities) (only upon termination by Purchaser pursuant to Clause 18.2 or Clause 18.3 or by Supplier pursuant to Clause 18.4, to the extent necessary to give effect to Clause 10.1 and until the completion of the Manufacturing Transfer initiated pursuant thereto), 11.2 (Recalls), 13 (Confidentiality, for the relevant time period for such provisions as set out in the License Agreement), 14 (Indemnities), 15 (Liability), 16 (Insurance, for the time period set out therein), 19 (Effects of Termination), 21 (Notices), 22 (Miscellaneous)]1 shall remain in full force and effect.",
+   "start_char": 80088
+  },
+  {
+   "clause_id": "C027:s20.1",
+   "label": "s20.1",
+   "heading": "20.1 Independent Contractors",
+   "text": "20.1Independent Contractors. Supplier is acting as an independent contractor under this Supply Agreement. Nothing in this Supply Agreement or any circumstances associated with it or its performance give rise to any relationship of agency, partnership or employer and employee between Purchaser and (a) Supplier, (b) Supplier\u2019s Affiliates and (c) Supplier\u2019s and its Affiliates\u2019 respective Personnel directly and effectively involved, if any, in the performance of this Supply Agreement, nor authorize either Party to make or enter into any commitments for or on behalf of the other Party.",
+   "start_char": 81431
+  },
+  {
+   "clause_id": "C027:s21.1",
+   "label": "s21.1",
+   "heading": "21.1 Notice Requirements",
+   "text": "21.1Notice Requirements . Subject to Clause 21.2, all notices and communications relating to this Supply Agreement shall be in writing and delivered by hand or sent by post or e-mail to the Party concerned at the relevant address set out in this Clause 21 below (or such other address as may be notified from time to time in accordance with this Clause 21 by the relevant Party to the other Party). Any communication shall take effect:\n\n(a)if hand delivered, upon being handed personally to the addressee (or, where the addressee is a corporation, any one of its directors or its secretary) or being left in a letter box or other appropriate place for the receipt of letters at the relevant Party\u2019s address as set out below;\n\n(b)if sent by first class registered post, at 10 a.m. on the second Business Day after posting or if overseas by international recorded post, at 10 a.m. on the fifth Business Day after posting;\n\n(c)if sent by internationally recognized courier service which provides for overnight delivery, at 10 a.m. on the second Business Day after such communication was provided to the courier for delivery; and\n\n(d)if sent by e-mail, when the e-mail is sent, provided that (i) a copy of the notice is sent by another method referred to in this Clause 21 within one (1) Business Day of sending the e-mail; or (ii) the recipient of the e-mail has sent a reply.\n\nFor notices to Supplier:\nChief Executive Officer\n\n\n\nNewAmsterdam Pharma B.V.\n20803 Biscayne Boulevard\nSuite 105\nAventura, FL 33180\nAttention: [***]\nE-mail: [***]\nwith a copy (which shall not constitute notice) to each of the following:\nChief Manufacturing Officer, NewAmsterdam Pharma B.V.\nNewAmsterdam Pharma Holding B.V. \nGooimeer 2-35 \n1411 DC Naarden \nThe Netherlands \nAttention: [***]\nE-mail: [***] \n\nand:\nCovington & Burling LLP\nOne CityCenter\n850 Tenth Street, NW\nWashington, D.C. 20001\n\nAttention: [***]\nE-mail: [***]\nFor notices to Purchaser:\nA. Menarini International Licensing SA \n12-C, Rue Impasse Drosbach - L-1882 - Luxembourg\n\nAttention: [***]\nE-mail: [***] \n\nwith a copy (which shall not constitute notice) to:\nAddress: [***]\n\nAttention: [***]\nE-mail: [***]\nThis Clause 21, however, shall not apply to the service of any proceedings or documents in any legal action, arbitration or any other form of dispute resolution procedure.",
+   "start_char": 82032
+  },
+  {
+   "clause_id": "C027:s21.2",
+   "label": "s21.2",
+   "heading": "21.2 Day-to-day Communications",
+   "text": "21.2Day-to-day Communications. Day-to-day communications relating to the operation of this Supply Agreement, including Drug Product Forecasts and Purchase Orders shall be in writing (which for this purpose may include e-mail) and shall be delivered by e-mail to the alliance managers appointed by the Parties or to such other persons as those alliance managers may agree and shall be deemed to be delivered when the e-mail is sent or if outside normal business hours in the country where the recipient is generally located, the following working day in such country.",
+   "start_char": 84353
+  },
+  {
+   "clause_id": "C027:s22.1",
+   "label": "s22.1",
+   "heading": "22.1 No Set Off",
+   "text": "22.1No Set Off. Purchaser shall not have any right of set-off (howsoever arising) in respect of any sums payable in connection with this Supply Agreement and all sums payable by Purchaser to Supplier under this Supply Agreement shall be paid in full without set-off, counterclaim or other deduction.",
+   "start_char": 84940
+  },
+  {
+   "clause_id": "C027:s22.2",
+   "label": "s22.2",
+   "heading": "22.2 No License",
+   "text": "22.2No License. Nothing in this Supply Agreement shall be deemed to constitute the grant of any license or other right in either Party to or in respect of any product, patent, trademark, Confidential Information, trade secret or other data or any other intellectual property of the other Party except as expressly set forth herein.",
+   "start_char": 85242
+  },
+  {
+   "clause_id": "C027:s22.3",
+   "label": "s22.3",
+   "heading": "22.3 Export Control",
+   "text": "22.3Export Control. This Supply Agreement is made subject to any restrictions concerning the export of products or technical information from the United States or other countries that may be imposed on the Parties from time to time. Each Party agrees that it will not export, directly or indirectly, any technical information acquired from the other Party under this Supply Agreement or any products using such technical information to a location or in a manner that at the time of export requires an export license or other governmental approval, without first obtaining the written consent to do so from the appropriate agency or other Governmental Entity in accordance with Applicable Law.",
+   "start_char": 85575
+  },
+  {
+   "clause_id": "C027:s22.4",
+   "label": "s22.4",
+   "heading": "22.4 Assignment",
+   "text": "22.4Assignment . Without the prior written consent of the other Party, such consent not to be unreasonably withheld, conditioned, or delayed, neither Party shall sell, transfer, assign, delegate, pledge, or otherwise dispose of, whether voluntarily, involuntarily, by operation of law or otherwise, this Supply Agreement or any of its rights or duties hereunder; provided, however, that Supplier may make such an assignment without Purchaser\u2019s consent to its Affiliate or to a successor, whether in a merger, sale of stock, sale of assets or any other transaction, of the business to which this Supply Agreement relates. With respect to an assignment to an Affiliate, the assigning Party shall remain responsible for the performance by such Affiliate of the rights and obligations hereunder. Any attempted assignment or delegation in violation of this Clause 22.4 shall be void and of no effect. All validly assigned and delegated rights and obligations of the Parties hereunder shall be binding upon and inure to the benefit of and be enforceable by and against the successors and permitted assigns of Supplier or Purchaser, as the case may be. In the event either Party seeks and obtains the other Party\u2019s consent to assign or delegate its rights or obligations to another Party, the assignee or transferee shall assume all obligations of its assignor or transferor under this Supply Agreement.",
+   "start_char": 86269
+  },
+  {
+   "clause_id": "C027:s22.5",
+   "label": "s22.5",
+   "heading": "22.5 Severability",
+   "text": "22.5Severability . If any provision of this Supply Agreement is held to be illegal, invalid, or unenforceable under any present or future law, and if the rights or obligations of either Party under this Supply Agreement will not be materially and adversely affected thereby, (a) such provision shall be fully severable, (b) this Supply Agreement shall be construed and enforced as if such illegal, invalid, or unenforceable provision had never comprised a part hereof, (c) the remaining provisions of this Supply Agreement shall remain in full force and effect and shall not be affected by the illegal, invalid, or unenforceable provision or by its severance herefrom, and (d) in lieu of such illegal, invalid, or unenforceable provision, there shall be added automatically as a part of this Supply Agreement a legal, valid, and enforceable provision as similar in terms to such illegal, invalid, or unenforceable provision as may be possible and reasonably acceptable to the Parties. To the fullest extent permitted by Applicable Law, each Party hereby waives any provision of law that would render any provision hereof illegal, invalid, or unenforceable in any respect.",
+   "start_char": 87667
+  },
+  {
+   "clause_id": "C027:s22.6",
+   "label": "s22.6",
+   "heading": "22.6 Governing Law, Jurisdiction and Service",
+   "text": "22.6Governing Law, Jurisdiction and Service .",
+   "start_char": 88840
+  },
+  {
+   "clause_id": "C027:s22.6.1",
+   "label": "s22.6.1",
+   "heading": "22.6.1 Governing Law and Jurisdiction",
+   "text": "22.6.1Governing Law and Jurisdiction. This Supply Agreement shall be governed by and construed in accordance with the laws of [***], excluding any conflicts or choice of law rule or principle that might otherwise refer construction or interpretation of this Supply Agreement to the \n\n\nsubstantive law of another jurisdiction. The Parties agree to exclude the application to this Supply Agreement of the United Nations Convention on Contracts for the International Sale of Goods. The Parties hereby irrevocably consent to the jurisdiction of [***], suit or proceeding (other than appeals therefrom) arising out of or relating to this Supply Agreement and agree not to commence any action, suit or proceeding (other than appeals therefrom) related thereto except in such courts. [***].\n22.6.2Service. [***].",
+   "start_char": 88887
+  },
+  {
+   "clause_id": "C027:s22.7",
+   "label": "s22.7",
+   "heading": "22.7 Dispute Resolution",
+   "text": "22.7Dispute Resolution. Except as provided in the first sentence of Clause 6.7 and Clause 6.8, if a dispute arises between the Parties in connection with or relating to this Supply Agreement or any document or instrument delivered in connection herewith (a \u201cDispute\u201d), it shall be resolved pursuant to this Clause 22.7.",
+   "start_char": 89695
+  },
+  {
+   "clause_id": "C027:s22.7.1",
+   "label": "s22.7.1",
+   "heading": "22.7.1 General",
+   "text": "22.7.1General. Any Dispute shall be referred to [***].",
+   "start_char": 90017
+  },
+  {
+   "clause_id": "C027:s22.8",
+   "label": "s22.8",
+   "heading": "22.8 Entire Agreement; Amendments. This Supply Agreement, together with the Schedules",
+   "text": "22.8Entire Agreement; Amendments. This Supply Agreement, together with the Schedules attached hereto, sets forth and constitutes the entire agreement and understanding between the Parties with respect to the subject matter hereof and all prior agreements, understandings, promises, and representations, whether written or oral, with respect thereto are superseded hereby. Each Party confirms that it is not relying on any representations or warranties of the other Party except as specifically set forth in this Supply Agreement. No amendment, modification, release, or discharge shall be binding upon the Parties unless in writing and duly executed by authorized representatives of both Parties.",
+   "start_char": 90073
+  },
+  {
+   "clause_id": "C027:s22.9",
+   "label": "s22.9",
+   "heading": "22.9 English Language",
+   "text": "22.9English Language. This Supply Agreement shall be written and executed in, and all other communications under or in connection with this Supply Agreement shall be in English language. Any translation into any other language shall not be an official version thereof, and in the event of any conflict in interpretation between the English version and such translation, the English version shall control.\n22.10Equitable Relief. [***].",
+   "start_char": 90771
+  },
+  {
+   "clause_id": "C027:s22.11",
+   "label": "s22.11",
+   "heading": "22.11 Waiver and Non-Exclusion of Remedies",
+   "text": "22.11Waiver and Non-Exclusion of Remedies. Any term or condition of this Supply Agreement may be waived at any time by the Party that is entitled to the benefit thereof, but no such waiver shall be effective unless set forth in a written instrument duly executed by or on behalf of the Party waiving such term or condition. The waiver by either Party hereto of any right hereunder or of the failure to perform or of a breach by the other Party shall not be deemed a waiver of any other right hereunder or of any other breach or failure by such other Party whether of a similar nature or otherwise. The rights and remedies provided herein are cumulative and do not exclude any other right or remedy provided by Applicable Law or otherwise available except as expressly set forth herein.",
+   "start_char": 91208
+  },
+  {
+   "clause_id": "C027:s22.12",
+   "label": "s22.12",
+   "heading": "22.12 No Benefit to Third Parties",
+   "text": "22.12No Benefit to Third Parties. Covenants and agreements set forth in this Supply Agreement are for the sole benefit of the Parties hereto and their successors and permitted assigns, and they shall not be construed as conferring any rights on any other Persons.",
+   "start_char": 91995
+  },
+  {
+   "clause_id": "C027:s22.13",
+   "label": "s22.13",
+   "heading": "22.13 Further Assurance",
+   "text": "22.13Further Assurance. Each Party shall duly execute and deliver, or cause to be duly executed and delivered, such further instruments and do and cause to be done such further acts and things, including the filing of such assignments, agreements, documents, and instruments, as may be necessary or as the other Party may reasonably request in connection with this Supply Agreement or to carry out more effectively the provisions and purposes hereof, or to better assure and confirm unto such other Party its rights and remedies under this Supply Agreement.",
+   "start_char": 92261
+  },
+  {
+   "clause_id": "C027:s22.14",
+   "label": "s22.14",
+   "heading": "22.14 Counterparts; Execution. This Supply Agreement may be executed in two (2) or mor",
+   "text": "22.14Counterparts; Execution. This Supply Agreement may be executed in two (2) or more counterparts, each of which shall be deemed an original, but all of which together shall constitute one and the same instrument. This Supply Agreement may be executed by \n\n\nelectronic verified signature (such as DocuSign), or electronically transmitted signatures and such signatures shall be deemed to bind each Party hereto as if they were original signatures.\n\nIN WITNESS WHEREOF, the Parties have caused this Supply Agreement to be executed in two counterparts by their respective duly authorized representatives as of the date set forth at the beginning of this Supply Agreement.\n[Signature pages follow]\n\n\nEXECUTION:\n\nSIGNED for and on behalf of \nNewAmsterdam Pharma B.V.\nSignature: /s/ Michael Davidson \nName: Michael Davidson\nTitle: Chief Executive Officer\nAuthorized Signatory\n\n[Signature Page to Supply Agreement]\n\nSIGNED for and on behalf of \nA. Menarini INTERNATIONAL LICENSING S.A.\n\nSignature: [***]\nName: [***]\nTitle: [***]\nSignature: [***] \nName: [***]\nTitle: [***]\n\n[Signature Page to Supply Agreement]",
+   "start_char": 92820
+  },
+  {
+   "clause_id": "C027:ex1",
+   "label": "ex1",
+   "heading": "Schedule 1",
+   "text": "Schedule 1\nFacilities and Registered Batch Size \n\nProduct\n\nFacility\n\nRegistered Batch Size\n\nObicetrapib Product\n\n[***]\n\n[***]\n\nEzetimibe Fixed Dose Combination Product\n\n[***]\n\n[***]",
+   "start_char": 93927
+  },
+  {
+   "clause_id": "C027:ex2",
+   "label": "ex2",
+   "heading": "Schedule 2",
+   "text": "Schedule 2\nDrug Product Specifications\nThe Drug Product Specifications shall detail the requirements that the Drug Product, or materials used or obtained during the manufacture, shall comply with. It is understood that the Drug Product Specifications are intended, subject to the change control process set forth in Clause 2.3 of this Supply Agreement, to be compliant with the technical and pharmaceutical specifications of the Purchaser Marketing Authorisation, as submitted or approved from time to time by the competent Regulatory Authority (detailing the manufacturing process, analytical controls and bulk specifications). Purchaser shall promptly provide to Supplier the technical and pharmaceutical specifications of the Drug Product set forth in the Purchaser Marketing Authorisation submitted or approved from time to time by the competent Regulatory Authority, and, to the extent such technical and pharmaceutical specifications require any changes to the Drug Product Specifications, such changes shall be implemented via, and subject to, the change control process set out in Clause 2.3.\nThe Drug Product Specifications shall also cover any additional approved specifications that may be agreed between the Parties under the Supply Agreement or the Quality Agreement.\nThe Drug Product Specifications are attached to the Quality Agreement.\n\nSchedule 2.2\nCDMOs\n[***]\n\nSchedule 4.1.1\nLong Term Forecast \n\n[***]\n\nSchedule 4.1.2\nInitial Forecast\n\n[***]\n\nSchedule 4.2\nInitial Purchase Order Template \n\nSchedule 7.1\nProvisional COGS and Price\n[***]",
+   "start_char": 94110
+  }
+ ]
+}

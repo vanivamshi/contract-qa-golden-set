@@ -1,0 +1,480 @@
+{
+ "contract_id": "C029",
+ "meta": {
+  "contract_id": "C029",
+  "contract_type": "supply",
+  "company": "RIGEL PHARMACEUTICALS INC  (RIGL)",
+  "cik": "1034842",
+  "accession": "0001558370-24-014862",
+  "filename": "rigl-20240930xex10d2.htm",
+  "exhibit": "EX-10.2",
+  "form": "10-Q",
+  "filed": "2024-11-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/1034842/000155837024014862/rigl-20240930xex10d2.htm",
+  "chars": "54440"
+ },
+ "clauses": [
+  {
+   "clause_id": "C029:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.2\nEX-10.2\n\n\u200b\n\nExhibit 10.2\nCERTAIN CONFIDENTIAL INFORMATION CONTAINED IN THIS DOCUMENT, MARKED BY [**], HAS BEEN OMITTED BECAUSE IT IS BOTH (I) NOT MATERIAL AND (II) IS THE TYPE THAT THE REGISTRANT TREATS AS PRIVATE OR CONFIDENTIAL.\n\u200b\n\u200b\nSUPPLY AGREEMENT\n\u200b\nThis Supply Agreement (the \u201cSupply Agreement\u201d) is entered into as of September 3, 2024 (the \u201cEffective Date\u201d) by and between Rigel Pharmaceuticals, Inc., a Delaware company having an address at 611 Gateway Blvd., Suite 900, South San Francisco, CA 94080, USA (\u201cRigel\u201d) and Kissei Pharmaceutical Co. Ltd., a Japanese company having an address at 19-48 Yoshino, Matsumoto, Nagano 399-8710, Japan (\u201cKissei\u201d). Rigel and Kissei may be referred to herein individually as a \u201cParty\u201d or collectively as the \u201cParties\u201d.\n\u200b\nRECITALS\nWhereas, Rigel, a biopharmaceutical company, has developed its proprietary compound olutasidenib, also known as REZLIDHIA\u00ae in the United States, which has been approved by the FDA for the treatment of adults with acute myeloid leukemia (AML) with an isocitrate dehydrogenase-1 (IDH1) mutation when the disease has come back (relapsed) or has not improved after one or more treatments (refractory) **; \nWhereas, Rigel and Kissei are parties to a certain Collaboration and License Agreement of even date hereof (the \u201cCollaboration and License Agreement\u201d), under which Rigel has granted Kissei the right to develop and commercialize olutasidenib in the Kissei Territory; and\nWhereas, the Collaboration and License Agreement contemplates that Rigel will manufacture, or have manufactured, and supply olutasidenib to Kissei for development and commercial use, and Rigel is willing to manufacture and supply olutasidenib to Kissei, on the terms and conditions set forth below. \nNow, Therefore, in consideration of the foregoing premises and the mutual covenants contained herein, and for other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as follows:\nArticle 1\u200b\nDEFINITIONS\nCapitalized terms used in this Supply Agreement but not defined herein shall have the meanings set forth in the Collaboration and License Agreement.",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C029:s1.1",
+   "label": "s1.1",
+   "heading": "Article 1 \u200b > 1.1 \u201cBatch\u201d means the quantity of a Product produced in a single production run of s",
+   "text": "1.1\u201cBatch\u201d means the quantity of a Product produced in a single production run of such Product.",
+   "start_char": 2168
+  },
+  {
+   "clause_id": "C029:s1.2",
+   "label": "s1.2",
+   "heading": "Article 1 \u200b > 1.2 \u201cBusiness Day\u201d means a day that is not a Saturday, Sunday, or a day on which ban",
+   "text": "1.2\u201cBusiness Day\u201d means a day that is not a Saturday, Sunday, or a day on which banking institutions in ** are authorized by Applicable Law to remain closed.",
+   "start_char": 2265
+  },
+  {
+   "clause_id": "C029:s1.3",
+   "label": "s1.3",
+   "heading": "Article 1 \u200b > 1.3 \u201cClaim\u201d had the meaning set forth in Section 9",
+   "text": "1.3\u201cClaim\u201d had the meaning set forth in Section 9.3.",
+   "start_char": 2423
+  },
+  {
+   "clause_id": "C029:s1.4",
+   "label": "s1.4",
+   "heading": "Article 1 \u200b > 1.4 \u201cCollaboration and License Agreement\u201d has the meaning set forth in the Recitals",
+   "text": "1.4\u201cCollaboration and License Agreement\u201d has the meaning set forth in the Recitals.",
+   "start_char": 2476
+  },
+  {
+   "clause_id": "C029:s1.5",
+   "label": "s1.5",
+   "heading": "Article 1 \u200b > 1.5 \u201cCompound\u201d means olutasidenib, having the chemical structure set forth in Exhibi",
+   "text": "1.5\u201cCompound\u201d means olutasidenib, having the chemical structure set forth in Exhibit A.",
+   "start_char": 2560
+  },
+  {
+   "clause_id": "C029:s1.6",
+   "label": "s1.6",
+   "heading": "Article 1 \u200b > 1.6 \u201cDrum\u201d means the quantity of Product, which is a portion of a Batch, supplied by",
+   "text": "1.6 \u201cDrum\u201d means the quantity of Product, which is a portion of a Batch, supplied by Rigel to Kissei as mutually agreed upon in the Specification.\n\n\n\u200b",
+   "start_char": 2649
+  },
+  {
+   "clause_id": "C029:s1.7",
+   "label": "s1.7",
+   "heading": "Article 1 \u200b > 1.7 \u201cFinish Manufacture\u201d means the manufacture of Finished Product from Product supp",
+   "text": "1.7\u201cFinish Manufacture\u201d means the manufacture of Finished Product from Product supplied by Rigel to Kissei (in either Batch or Drum quantity) and in the form (such as brite stock in naked bottles or bulk capsules) mutually agreed upon in the Specification.",
+   "start_char": 2801
+  },
+  {
+   "clause_id": "C029:s1.8",
+   "label": "s1.8",
+   "heading": "Article 1 \u200b > 1.8 \u201cFinished Product\u201d means the Product in appropriate final form, packaged and lab",
+   "text": "1.8\u201cFinished Product\u201d means the Product in appropriate final form, packaged and labeled and ready for its intended use (i.e., sale to the end-user, use in any Clinical Trial or other Development work, or use as a sample).",
+   "start_char": 3059
+  },
+  {
+   "clause_id": "C029:s1.9",
+   "label": "s1.9",
+   "heading": "Article 1 \u200b > 1.9 \u201cGMP\u201d means the current minimum standards for methods to be used in, and the fac",
+   "text": "1.9\u201cGMP\u201d means the current minimum standards for methods to be used in, and the facilities or controls to be used for, the manufacture, processing, packing, or holding of a drug as specified by applicable laws of the relevant countries at the time of manufacturing conducted in accordance with this Supply Agreement, defined under (a) 21 C.F.R. Part 210 and 211, and (b) equivalent law or regulations in any other applicable jurisdiction such as in the Kissei Territory.",
+   "start_char": 3281
+  },
+  {
+   "clause_id": "C029:s1.10",
+   "label": "s1.10",
+   "heading": "Article 1 \u200b > 1.10 \u201cIndemnitee\u201d has the meaning set forth in Section 9",
+   "text": "1.10\u201cIndemnitee\u201d has the meaning set forth in Section 9.3.",
+   "start_char": 3752
+  },
+  {
+   "clause_id": "C029:s1.11",
+   "label": "s1.11",
+   "heading": "Article 1 \u200b > 1.11 \u201cIndemnitor\u201d has the meaning set forth in Section 9",
+   "text": "1.11\u201cIndemnitor\u201d has the meaning set forth in Section 9.3.",
+   "start_char": 3811
+  },
+  {
+   "clause_id": "C029:s1.12",
+   "label": "s1.12",
+   "heading": "Article 1 \u200b > 1.12 \u201cInformation\u201d means any data, results, technology, business, or financial inform",
+   "text": "1.12\u201cInformation\u201d means any data, results, technology, business, or financial information, or information of any type whatsoever, in any tangible or intangible form, including know-how, trade secrets, practices, techniques, methods, processes, inventions, developments, specifications, formulae, software, algorithms, marketing reports, expertise, technology, test data (including pharmacological, biological, chemical, biochemical, clinical test data, and data resulting from non-clinical studies), CMC information, stability data, and other study data and procedures.",
+   "start_char": 3870
+  },
+  {
+   "clause_id": "C029:s1.13",
+   "label": "s1.13",
+   "heading": "Article 1 \u200b > 1.13 \u201cKissei Indemnitee\u201d has the meaning set forth in Section 9",
+   "text": "1.13\u201cKissei Indemnitee\u201d has the meaning set forth in Section 9.1.",
+   "start_char": 4440
+  },
+  {
+   "clause_id": "C029:s1.14",
+   "label": "s1.14",
+   "heading": "Article 1 \u200b > 1.14 \u201cLosses\u201d has the meaning set forth in Section 9",
+   "text": "1.14\u201cLosses\u201d has the meaning set forth in Section 9.1.",
+   "start_char": 4507
+  },
+  {
+   "clause_id": "C029:s1.15",
+   "label": "s1.15",
+   "heading": "Article 1 \u200b > 1.15 \u201cManufacture\u201d means all activities related to the manufacturing of the Product a",
+   "text": "1.15\u201cManufacture\u201d means all activities related to the manufacturing of the Product and its placebo (if applicable) in fill and finished form but without final packaging or labeling, including quality assurance activities related to manufacturing and release of product, ongoing stability tests, and regulatory activities related to any of the foregoing. \u201cManufacturing\u201d has a correlative meaning.",
+   "start_char": 4562
+  },
+  {
+   "clause_id": "C029:s1.16",
+   "label": "s1.16",
+   "heading": "Article 1 \u200b > 1.16 \u201cOrder Forecast\u201d has the meaning set forth in Section 2",
+   "text": "1.16\u201cOrder Forecast\u201d has the meaning set forth in Section 2.2(a).",
+   "start_char": 4959
+  },
+  {
+   "clause_id": "C029:s1.17",
+   "label": "s1.17",
+   "heading": "Article 1 \u200b > 1.17 \u201cProduct\u201d has the meaning set forth in Section 1",
+   "text": "1.17\u201cProduct\u201d has the meaning set forth in Section 1.110 of the Collaboration and License Agreement.",
+   "start_char": 5026
+  },
+  {
+   "clause_id": "C029:s1.18",
+   "label": "s1.18",
+   "heading": "Article 1 \u200b > 1.18 \u201cQuality Agreement\u201d has the meaning set forth in Section 2",
+   "text": "1.18\u201cQuality Agreement\u201d has the meaning set forth in Section 2.6.",
+   "start_char": 5128
+  },
+  {
+   "clause_id": "C029:s1.19",
+   "label": "s1.19",
+   "heading": "Article 1 \u200b > 1.19 \u201cRigel Indemnitee\u201d has the meaning set forth in Section 9",
+   "text": "1.19\u201cRigel Indemnitee\u201d has the meaning set forth in Section 9.2.",
+   "start_char": 5194
+  },
+  {
+   "clause_id": "C029:s1.20",
+   "label": "s1.20",
+   "heading": "Article 1 \u200b > 1.20 \u201cSpecification\u201d means the written specifications for the Product",
+   "text": "1.20\u201cSpecification\u201d means the written specifications for the Product. Specifications may be required to be different for a Product for use in different countries due to individual Regulatory Authority requirements in such countries.",
+   "start_char": 5259
+  },
+  {
+   "clause_id": "C029:s1.21",
+   "label": "s1.21",
+   "heading": "Article 1 \u200b > 1.21 \u201cTerm\u201d has the meaning set forth in Section 10",
+   "text": "1.21\u201cTerm\u201d has the meaning set forth in Section 10.1.",
+   "start_char": 5493
+  },
+  {
+   "clause_id": "C029:s1.22",
+   "label": "s1.22",
+   "heading": "Article 1 \u200b > 1.22 \u201cTransfer Price\u201d has the meaning set forth in Section 3",
+   "text": "1.22\u201cTransfer Price\u201d has the meaning set forth in Section 3.1\u200e3.1.\nArticle 2\u200b\nPRODUCT SUPPLY",
+   "start_char": 5547
+  },
+  {
+   "clause_id": "C029:s2.1",
+   "label": "s2.1",
+   "heading": "Article 2 \u200b > 2.1 Purchase and Sale",
+   "text": "2.1Purchase and Sale. Pursuant to the terms and conditions of this Supply Agreement, Rigel (either itself or through its Affiliates or Third Party subcontractors) shall manufacture and supply the Product and its placebo (if applicable) to Kissei in such quantities as Kissei shall order pursuant to and in accordance with this Article 2, and Kissei shall purchase from Rigel all of Kissei\u2019s and its Affiliates\u2019 and Sublicensees\u2019 requirements for Products for development and commercialization in the Field in the Kissei Territory pursuant to and in accordance with the Collaboration and License Agreement. Kissei shall have the right to purchase the Product on a Batch or Drum basis subject to the Specifications to be agreed upon by the Parties. For clarity, Rigel may perform its obligations under \n\n\n\u200b\n\nthis Supply Agreement through one or more Third Party subcontractors, provided that Rigel remains responsible for the work allocated to, and payment to, such subcontractors as it selects, to the same extent it would if it had done such work itself. Notwithstanding the following Sections 2.2 and 2.3, the Parties agree that Kissei may amend Order Forecasts (as defined below) and Purchase Orders (as defined below) from time to time during the ** from the Effective Date with the prior mutual consent of the Parties via the JSC and Rigel shall supply the Product to Kissei in such agreed quantities.",
+   "start_char": 5640
+  },
+  {
+   "clause_id": "C029:s2.2",
+   "label": "s2.2",
+   "heading": "Article 2 \u200b > 2.2 Order Forecasts",
+   "text": "2.2Order Forecasts.\n(a)Rolling Forecast. At least ** before the ** of each Calendar Quarter during the Term of this Supply Agreement, Kissei shall provide Rigel a rolling forecast of its monthly requirements for the quantity of Products to be used for (i) Development purposes for the following ** period commencing from such Calendar Quarter and (ii) Commercial use for the following ** period commencing from such Calendar Quarter (\u201cOrder Forecast\u201d). For clarity, each Order Forecast shall itemize the applicable quantity (i.e., the unit of Drum or naked bottle, but not limited to such unit) of the Product and its placebo (if applicable) for each of Development and Commercial use. Each Order Forecast shall be made in good faith for budget and capacity planning purposes only and shall be non-binding on Kissei and Rigel, except as provided in Section 2.2(b). The Parties shall discuss and review the Order Forecast at each regularly scheduled meeting of the JSC established by the Parties under the Collaboration and License Agreement (or by a subcommittee established by the JSC to oversee the manufacture and supply of the Product). The Order Forecast will be in substantially the form attached hereto as Exhibit B.\n(b)Binding Commitment. The ** of each Order Forecast shall constitute a binding commitment for Kissei to purchase, pursuant to Section 2.3(a), ** of the quantities of the Product ** specified therein and Kissei shall be required to order such quantities pursuant to Section 2.3(a). For clarity, the numbers set out in the following ** for the Development purpose and **for the Commercial use of the Order Forecast constitute the non-binding forecast of Kissei\u2019s expected requirements.",
+   "start_char": 7046
+  },
+  {
+   "clause_id": "C029:s2.3",
+   "label": "s2.3",
+   "heading": "Article 2 \u200b > 2.3 Purchase Orders; Delivery Terms.",
+   "text": "2.3Purchase Orders; Delivery Terms. \n(a)Purchase Orders. On or before the ** of each Calendar Quarter during the Term of this Supply Agreement, Kissei shall submit to Rigel a binding purchase order (a \u201cPurchase Order\u201d) for the Product and its placebo (if applicable) to be delivered during the next Calendar Quarter of the most recent Order Forecast for Commercial use and/or Development use in quantities ** those set forth for such Calendar Quarter in the most recent Order Forecast. The Purchase Order will be in substantially the form attached hereto as Exhibit C. Rigel shall accept or reject each Purchase Order in writing within ** after its receipt of such Purchase Order; provided, however, that Rigel shall accept such Purchase Order if the quantities of the Product and its placebo (if applicable) ordered for each of Development and Commercial use in such Purchase Order are ** the quantities for such use set forth in the most recent Order Forecast, as applicable. The quantities of the Product and its placebo (if applicable) in the Purchase Order can only be changed if both Parties have agreed on such change in writing, provided that any changes are discussed and agreed upon at the JSC.\n(b)Additional Quantities. In the event Kissei desires to obtain quantities of the Product and its placebo (if applicable) in a particular Calendar Quarter in excess of the quantities specified in the Order Forecast after such forecast became binding, Kissei shall notify Rigel in writing and the Parties will discuss in good faith whether Rigel may be able to supply Kissei with such additional quantities, provided that Rigel shall use Commercially Reasonable Efforts to accept such order for such additional quantities, and provided further that Kissei shall be solely responsible for any additional cost incurred in supplying such additional quantities. For clarity, Rigel shall not be obligated to accept any such order for additional quantities if accepting such order would result in or is reasonably likely to result in a Product and its placebo (if applicable) shortfall in the Rigel Territory. \n(c)Delivery and Shipping Terms. Purchase Orders submitted for quantities of Product that are in accordance with Section 2.3(a) and/or Section 2.3(b) will be binding on both Parties after acceptance in writing by Rigel. The Purchase Order will specify delivery dates for such order to be delivered in such Calendar Quarter, but will in no event be a date sooner than ** the Purchase Order date. By way of example, a Purchase Order submitted on ** would specify the quantity of Product ordered for delivery in **, with a delivery date no sooner than **. Notwithstanding the foregoing, Rigel\u2019s delivery schedule under this Supply Agreement shall be subject to any change in the delivery schedule under the supply agreements between Rigel and its contract manufacturers. The Parties agree to discuss in good faith any adjustment of the minimum delivery time of ** from Purchase Order submission if a Party deems such an adjustment necessary, provided, however, that both Parties shall discuss in good faith Kissei\u2019s request \n\n\n\u200b\n\nto deliver the Product and its placebo (if applicable) for Development purpose even on a date sooner than **. Rigel shall inform Kissei in advance of any such change. Rigel shall deliver all Product ** title and risk of loss shall pass from Rigel to Kissei upon the Product\u2019s being placed at the disposal of Kissei **. Rigel shall be responsible for obtaining all licenses or other authorizations for the exportation of such shipments and shall supply Kissei with the documentation required for filing or claiming credit or deduction for any applicable taxes and/or duties. Kissei shall be responsible for **, and shall be the importer of record and responsible for **, and shall be responsible for obtaining all distribution licenses for the Product. Notwithstanding the foregoing, Rigel shall **, and cooperates with Kissei on such shipment. \n(d)Separate Contracts. Each Purchase Order will constitute a separate contract for the supply of the Product and its placebo (if applicable) on the terms of this Supply Agreement (and excluding all other terms and conditions including any set out or referred to in any Purchase Order). In the event of a conflict between a Purchase Order and the terms of this Supply Agreement, the terms of this Supply Agreement will govern.",
+   "start_char": 8756
+  },
+  {
+   "clause_id": "C029:s2.4",
+   "label": "s2.4",
+   "heading": "Article 2 \u200b > 2.4 Supply",
+   "text": "2.4Supply. \n(a)Documentation. Rigel shall establish and maintain any necessary drug master files, standard operating procedures, protocols, and master batch records for the Manufacture of the Product and its placebo (if applicable). Rigel shall, in connection with each shipment of the Product to Kissei, provide to Kissei the certificate of compliance, certificate of analysis, completed batch records, and any other documentation as may be required in the Quality Agreement with respect to such shipment.\n(b)Traceability. Rigel shall mark the Product and its placebo (if applicable) shipment supplied to Kissei with a lot number for the purposes of traceability. Kissei shall record the lot number of each Product and its placebo (if applicable) used for each Clinical Trial, promotion and marketing event, distributed to each patient in an expanded access program, or sold to each customer, and shall retain all such records for at least three **after the date of termination or expiration of this Supply Agreement to facilitate in the event of a Recall under Section 5.7 of the Collaboration and License Agreement. \n(c)Form of Supply. Rigel shall supply Kissei with the Product and its placebo (if applicable) as outlined in the Specifications. . Kissei shall perform the Finish Manufacture of the Product and its placebo (if applicable), including final packaging and labeling, for Development uses. Kissei may perform the capsule appearance test with the appearance testing machine at its sole discretion and the Finish Manufacture of the Product, including final packaging and labeling, for Commercial uses. Kissei shall be responsible for ensuring that the Finished Product conforms with all Applicable Laws and Regulatory Approvals for each applicable jurisdiction within the Kissei Territory.\n(d)Finished Product Release. Kissei (by itself or through its contract manufacturer) shall conduct release tests of the Finished Product, and the Parties will agree to a mechanism in the Quality Agreement for the shipment of test samples, such as samples for release testing of each Batch of the Product to Kissei for local release testing purposes. \n(f)Product Shelf Life. The Product supplied by Rigel to Kissei hereunder shall have a remaining shelf life at the time of delivery to Kissei pursuant to this Agreement of **. In the event that the Product shelf life is extended to **, then the Product supplied by Rigel to Kissei hereunder shall have a remaining shelf life of **.\n(g)Inventory Management; Safety Stock. Each Party shall manage its inventory in a manner that maximizes the remaining shelf life of its inventory. Kissei shall carry a reasonable quantity of inventory of the Finished Product, and Rigel shall carry a reasonable quantity of raw materials, including the Compound, which may be used in the event of an interruption to the supply chain. The quantity of such safety stock shall at least be sufficient to cover the quantity set forth in the Order Forecast for **. The Parties shall replace and replenish the safety stock continuously on a first to expire, first out basis. Each Party shall be responsible for the cost of maintaining its own safety stock. \n\n\n\u200b",
+   "start_char": 13163
+  },
+  {
+   "clause_id": "C029:s2.5",
+   "label": "s2.5",
+   "heading": "Article 2 \u200b > 2.5 Inspection and Acceptance",
+   "text": "2.5Inspection and Acceptance. \n(a)Non-Conforming Product. \n(i)Kissei shall inspect all shipments of the Product promptly upon receipt, and shall notify Rigel in writing in reasonable detail within ** of receipt if Kissei is rejecting any Product that fails to conform to Rigel\u2019s warranties set forth in Sections 8.2(a) or 8.2(b). All Product not rejected within such ** period will be deemed accepted.\n(ii)If Kissei notifies Rigel of any nonconformity of any Product in accordance with Section 2.5(a)(i), Rigel shall have the right to inspect the Product in question and Kissei shall cooperate with Rigel\u2019s inspection, including providing Rigel with samples of the Product in question for testing upon request. If Rigel agrees with such notice of nonconformity and that such nonconformity was not caused by occurrences after the delivery of the Product to Kissei, Rigel shall, at its discretion and expense, either: (A) replace such Product, ** as soon as reasonably practicable after receipt of notification of such nonconformity or (B) refund any portion of the applicable amount that has already been paid for such Product; provided, however, that if Rigel is required to make a payment to any contract manufacturer (or is not entitled to a refund from such contract manufacturer) in connection with any such non-conforming Product caused by Kissei or while under Kissei\u2019s control, Kissei shall be required to pay Rigel under this Supply Agreement with respect to such non-conforming Product unless and until Rigel is relieved of its payment obligation (or is refunded its payment) for such non-conforming Product under its agreements with such contract manufacturers.\n(iii)In the event that Rigel disagrees with Kissei that the Product does not conform to Rigel\u2019s warranties set forth in Section 8.2(a) or 8.2(b), as applicable, or considers that the defect was caused by occurrences after the delivery of the Product to Kissei, it may require a sample of the allegedly nonconforming Product to be delivered to a mutually acceptable independent testing laboratory for testing or, in the case of a dispute concerning compliance with GMP, an independent consultant for evaluation. Except in the case of manifest error, the determination of the laboratory or consultant as to whether the Product is nonconforming will be final and binding on the Parties. The fees and expenses of such laboratory testing or consultant, as the case may be, shall be borne entirely by the Party against whom such laboratory\u2019s or consultant\u2019s determination is made. If, as the case may be, such determination is against Kissei, then such Product shall be deemed accepted by Kissei. If, as the case may be, such determination is against Rigel, then Rigel shall, subject to the instruction of Kissei, either refund any portion of the applicable amount that has already been paid by Kissei for such Product or replace such Product, at no additional cost to Kissei, as soon as reasonably possible, but in no event later than ** if replacement the Product stock is available, or if replacement the Product stock is unavailable at such time, as soon as reasonably practical after it becomes available; provided, however, that if Rigel is required to make a payment to any contract manufacturer (or is not entitled to a refund from such contract manufacturer) in connection with any such non-conforming Product caused by Kissei or while under Kissei\u2019s control, Kissei shall be required to pay Rigel under this Supply Agreement with respect to such non-conforming Product unless and until Rigel is relieved of its payment obligation (or is refunded its payment) for such non-conforming Product under its agreements with such contract manufacturers. \n(iv) In the case of 2.5 (a) (ii) or (iii), Kissei shall have a right to request Rigel to supply the additional Product or its placebo (if applicable), so as not to cause any delays of the Development and Commercial activities, provided that any additional supply is discussed and agreed upon at the JSC.\n(b)Sole Remedy. Notwithstanding anything to the contrary in this Supply Agreement, the remedy set forth in this Section 2.5 will be Kissei\u2019s sole and exclusive remedy and recourse with respect to the shortages that are not also nonconforming Product delivered to Kissei by Rigel hereunder. \n(c)Damage after Delivery. Kissei shall bear the risk of damage to the Product after delivery to Kissei pursuant to Section 2.3(c). If the Product is damaged after delivery to Kissei pursuant to Section 2.3(c) and Kissei intends to order replacement Product, Kissei shall promptly notify Rigel of the damage and any orders for replacement Product, and Rigel may, at its sole discretion but in good faith, accept or reject all or a portion of the order for the replacement Product.",
+   "start_char": 16353
+  },
+  {
+   "clause_id": "C029:s2.6",
+   "label": "s2.6",
+   "heading": "Article 2 \u200b > 2.6 Quality Agreement",
+   "text": "2.6Quality Agreement. As soon as reasonably practicable after the Effective Date, the Parties shall agree to the terms and conditions of a quality agreement (the \u201cQuality Agreement\u201d) setting forth in detail the quality assurance arrangements and procedures for the Manufacture of the Product, which Quality Agreement shall be incorporated herein by reference. For clarity, the Parties shall agree to the terms and conditions of (a) the Quality \n\n\n\u200b\n\nAgreement for the Product for Development use as soon as reasonably practicable after the Effective Date, and (b) the Quality Agreement for the Product for Commercial uses, if different than the Quality Agreement specified in subsection (a), as soon as reasonably practicable after the first MAA for the Product is submitted in the Kissei Territory; provided that the Quality Agreement may be amended if mutually agreed by the Parties. To the extent that the terms of this Supply Agreement and those of the Quality Agreement are in conflict, the terms of this Supply Agreement shall control except with respect to quality issues, which shall be governed by the Quality Agreement. For clarity, if there are any financial terms in the Quality Agreement that are in conflict with this Supply Agreement, this Supply Agreement shall control with respect to such financial terms.",
+   "start_char": 21152
+  },
+  {
+   "clause_id": "C029:s2.7",
+   "label": "s2.7",
+   "heading": "Article 2 \u200b > 2.7 Backup Supplier",
+   "text": "2.7Backup Supplier. In the event that for a period of **, Rigel has failed to supply ** of the quantity of the Product **, Kissei shall have the right to manufacture the Compound and the Product by itself or a Third Party manufacturer in the Kissei Territory (a \u201cBackup Manufacturer\u201d). In preparation for manufacturing at the Backup Manufacturer, upon Kissei\u2019s reasonable request, Rigel shall ** transfer to Kissei the technology concerning the manufacture of the Compound and the Product after the Effective Date hereof. The costs and expenses associated with the engagement of the Backup Manufacturer, including the costs for transferring the Manufacturing process to such Backup Manufacturer, shall be borne **.",
+   "start_char": 22476
+  },
+  {
+   "clause_id": "C029:s2.8",
+   "label": "s2.8",
+   "heading": "Article 2 \u200b > 2.8 Allocation in the Event of Product Shortages",
+   "text": "2.8Allocation in the Event of Product Shortages. \n(a)This Section 2.8 shall apply in the event that Rigel is unable to supply, with respect to a Calendar Quarter, ** (i) Product ordered by Kissei pursuant to Sections 2.2 and 2.3 for delivery in such Calendar Quarter, plus (ii) Product required by Rigel or its Affiliates or other licensees for their own use with respect to such Calendar Quarter (such event, a \u201cShortfall\u201d). The purpose of these allocation rules is to permit Kissei (with respect to the Kissei Territory) and Rigel (with respect to the Rigel Territory) to independently make their respective long-term purchase decisions for the Product, with the benefits and risks of such purchase decisions to be allocated to Kissei or Rigel, as the case may be. \n(b)If Rigel is unable to supply ** (i) Product ordered by Kissei pursuant to a Purchase Order plus (ii) Product required by Rigel or its Affiliates or other licensees for their own use, then the available Product in each Calendar Quarter in which a Shortfall occurs shall be **. \n(c)The allocation rules set forth in this Section 2.8 shall restart for each Calendar Quarter, without any carryover of a Shortfall realized by either Kissei or Rigel in the prior Calendar Quarter.\n(d)If Rigel determines that it will not be able to deliver the quantities of the Product specified in the Purchase Order on the requested delivery date, or Rigel is made aware of any future anticipated shortages, then Rigel shall promptly notify Kissei of such determination, and in any event, no later than ** following such determination. Such notification shall include the reasons for and the expected duration of Rigel\u2019s anticipated inability to deliver such quantities of the Product. Promptly thereafter, but in no event more than ** after such notification, the Parties shall discuss in good faith the matters set forth in such notification and begin good faith negotiations with respect to an alternative delivery schedule or alternative sourcing for such Product; provided that any such negotiations shall not relieve Rigel of its obligations hereunder.",
+   "start_char": 23191
+  },
+  {
+   "clause_id": "C029:s2.9",
+   "label": "s2.9",
+   "heading": "Article 2 \u200b > 2.9 Supply Contacts",
+   "text": "2.9Supply Contacts. Each Party shall designate one (1) qualified and experienced supply chain professional to serve as that Party\u2019s primary supply contact regarding the supply of the Product within this Supply Agreement (\u201cSupply Contacts\u201d) and under the direction of the JSC. Each Party may replace its Supply Contact with an alternative representative at any time with prior written notice to the other Party. Supply Contacts shall be responsible for facilitating information exchange and discussion between the Parties regarding the supply of the Product under this Supply Agreement. Supply Contact shall have decision-making authority within the guidance and subject to the review and approval of the JSC. Each Party shall bear its own costs of its Supply Contact**. \nArticle 3\u200b\nFINANCIALS",
+   "start_char": 25302
+  },
+  {
+   "clause_id": "C029:s3.1",
+   "label": "s3.1",
+   "heading": "Article 3 \u200b > 3.1 Price",
+   "text": "3.1Price. \n(a)Development Use. All the Product supplied by Rigel to Kissei for use for Development purposes shall be at the applicable price set forth in Section 7.1 of the Collaboration and License Agreement. \n\n\n\u200b\n\n(b)Commercial Use. All the Product supplied by Rigel to Kissei for use for Commercial purposes shall be equal to the Transfer Price calculated in accordance with Section 8.4 of the Collaboration and License Agreement.",
+   "start_char": 26095
+  },
+  {
+   "clause_id": "C029:s3.2",
+   "label": "s3.2",
+   "heading": "Article 3 \u200b > 3.2 Invoice and Payment",
+   "text": "3.2Invoice and Payment. Concurrently with delivery of Product to Kissei, Rigel shall submit to Kissei an invoice for payment, in U.S. Dollars, of the payment for such delivery, which invoice shall be prepared accordingly:\n(a)for the Product and its placebo supplied for Development purposes, in accordance with Section 7.1 of the Collaboration and License Agreement, \n(b)for the Product supplied for Commercial purposes during the Commercialization Term, in accordance with Section 8.4.2 of the Collaboration and License Agreement, and\n(c)for the Product supplied for Commercial purposes during the Extended Commercialization Term, Kissei shall pay to Rigel a Transfer Price equal to **. \nKissei shall pay each invoice, in U.S. Dollars, within ** Kissei receives such invoice by wire transfer of immediately available funds into an account designated by Rigel. Financial audits shall be conducted in accordance with Section 9.4 of the Collaboration and License Agreement, and late payments shall bear interest as set forth in Section 9.5 of the Collaboration and License Agreement.",
+   "start_char": 26530
+  },
+  {
+   "clause_id": "C029:s3.3",
+   "label": "s3.3",
+   "heading": "Article 3 \u200b > 3.3 Other Manufacture and Test Related Costs",
+   "text": "3.3Other Manufacture and Test Related Costs. Kissei shall be responsible for the costs and expenses of Manufacture-related work including but not limited to any quality and stability test, that is performed by or on behalf of Rigel at Kissei\u2019s reasonable request, which costs and expenses are not included in the calculation of Cost of Goods, including internal costs, but excluding, for clarity, any costs and expenses specifically for capital investment that should generally be required by a pharmaceutical manufacturing facility. Within ** after the end of each Calendar Quarter during which such work has been performed by or on behalf of Rigel at Kissei\u2019s request, Rigel shall submit to Kissei a reasonably detailed invoice, in U.S. Dollars, setting forth the costs and expenses incurred by Rigel in connection with such work. Kissei shall pay to Rigel the amount invoiced, in U.S. Dollars, within ** after the end of the calendar month in which Kissei receives such invoice by wire transfer of immediately available funds into an account designated by Rigel. Late payments shall bear interest as set forth in Section 9.5 of the Collaboration and License Agreement.",
+   "start_char": 27613
+  },
+  {
+   "clause_id": "C029:s3.4",
+   "label": "s3.4",
+   "heading": "Article 3 \u200b > 3.4 Tax",
+   "text": "3.4Tax. Kissei shall pay any and all taxes (other than taxes based on Rigel\u2019s income), duties, assessments, and other charges and expenses imposed by any Governmental Authority in connection with the supply and transfer of Product to Kissei. If a withholding or deduction obligation occurs, then the sum payable by Kissei (in respect of which such deduction or withholding is required to be made) shall be increased to the extent necessary to ensure that Rigel receives a sum equal to the sum which it would have received had no such withholding or deduction occurred.\nArticle 4\u200b\nRegulatory",
+   "start_char": 28785
+  },
+  {
+   "clause_id": "C029:s4.1",
+   "label": "s4.1",
+   "heading": "Article 4 \u200b > 4.1 Regulatory Inspections",
+   "text": "4.1Regulatory Inspections. Rigel shall cooperate with any inspection of its facilities by any Regulatory Authority overseeing the Manufacture of the Product for use in the Kissei Territory. Each Party shall notify the other Party of any such inspection and shall permit the other Party\u2019s representative to observe such inspection to the extent such inspection is scheduled at least ** in advance and such observation is permitted by Applicable Laws and any applicable agreement between Rigel and a Third Party (such as a contract manufacturing organization) in the event such facility is owned and/or operated by such Third Party.",
+   "start_char": 29376
+  },
+  {
+   "clause_id": "C029:s4.2",
+   "label": "s4.2",
+   "heading": "Article 4 \u200b > 4.2 GMP, Quality Assurance, and Other Audits",
+   "text": "4.2GMP, Quality Assurance, and Other Audits. Kissei shall have the right to conduct GMP, quality assurance, and other audits (e.g., Environment, Health & Safety) pursuant to the terms and conditions of the Quality Agreement, but subject to any applicable agreement between Rigel and a Third Party (such as a contract manufacturing organization) in the event such facility is owned and/or operated by such Third Party. The Parties agree that the Statement of Facts document will be issued among the Parties and such Third Party to comply with the regulatory requirements in the Kissei Territory\n\n\n\u200b",
+   "start_char": 30008
+  },
+  {
+   "clause_id": "C029:s4.3",
+   "label": "s4.3",
+   "heading": "Article 4 \u200b > 4.3 Inquiries and Customer Complaints",
+   "text": "4.3Inquiries and Customer Complaints. Kissei shall comply with the Pharmacovigilance Agreement and Section 5.6 of the Collaboration and License Agreement with respect to all inquiries, complaints, and adverse events regarding the Products in the Kissei Territory.",
+   "start_char": 30607
+  },
+  {
+   "clause_id": "C029:s4.4",
+   "label": "s4.4",
+   "heading": "Article 4 \u200b > 4.4 Notification of Potential Recall; Recalls. Each Party will act in accordance wit",
+   "text": "4.4Notification of Potential Recall; Recalls. Each Party will act in accordance with the notice requirements set forth in Section 5.9 of the Collaboration and License Agreement. In the event that any Recall with respect to a Product is the direct result of a breach of any warranty of Rigel set forth in Section 8.2 and is not the result of Kissei\u2019s, its Affiliates\u2019, or its sublicensees\u2019 Finish Manufacture, transportation, storage, marketing, use, sale, or distribution of the Product, then Rigel shall bear (and reimburse Kissei for) all of the costs and expenses of such recalled Product and the destruction of such recalled Product. To the extent that the reason for any Recall with respect to the Product hereunder is in part the direct result of the breach of any warranty of Rigel set forth in Section 8.2 and in part the result of Kissei\u2019s, its Affiliates\u2019, or its sublicensees\u2019 Finish Manufacture, transportation, storage, marketing, use, sale, or distribution of the Product, then the expenses of such Recall shall be allocated in an equitable manner between the Parties. \nArticle 5\u200b\nCONFIDENTIALITY",
+   "start_char": 30872
+  },
+  {
+   "clause_id": "C029:s5.1",
+   "label": "s5.1",
+   "heading": "Article 5 \u200b > 5.1 Confidentiality",
+   "text": "5.1Confidentiality. Any and all Information disclosed by a Party to the other Party under this Supply Agreement shall be deemed Confidential Information of such Party under the Collaboration and License Agreement and subject to the confidentiality provisions set forth in Article 12 of the Collaboration and License Agreement. \nArticle 6\u200b\nIntellectual Property",
+   "start_char": 31983
+  },
+  {
+   "clause_id": "C029:s6.1",
+   "label": "s6.1",
+   "heading": "Article 6 \u200b > 6.1 Intellectual Property",
+   "text": "6.1Intellectual Property. Any and all inventions, whether patentable or not and including all intellectual property rights therein, generated by either Party in the course of conducting their activities under this Supply Agreement shall be deemed to be generated under the Collaboration and License Agreement and subject to the rights and obligations of the Parties as set forth therein. \nArticle 7\u200b\nFORCE MAJEURE",
+   "start_char": 32344
+  },
+  {
+   "clause_id": "C029:s7.1",
+   "label": "s7.1",
+   "heading": "Article 7 \u200b > 7.1 Force Majeure",
+   "text": "7.1Force Majeure. Notwithstanding anything to the contrary in this Supply Agreement, both Parties shall be excused from the performance of their obligations under this Supply Agreement to the extent that (a) force majeure prevents such performance or, with respect to Rigel\u2019s supply obligations pursuant to Article 2, prevents the combined supply of (i) Product specified in accepted orders placed by Kissei in accordance with Section 2.3(a) and (ii) Product required by Rigel and its Affiliates, and (b) the nonperforming Party promptly provides notice of the force majeure to the other Party. Such excuse shall continue so long as the condition constituting force majeure continues and the nonperforming Party takes reasonable efforts to remove the condition. For purposes of this Supply Agreement, force majeure shall include conditions beyond the reasonable control of the applicable Party, including an act of God, war, civil commotion, terrorist act, labor strike or lock-out, epidemic, failure or default of public utilities or common carriers, destruction of production facilities or materials by fire, earthquake, storm, or like catastrophe. Notwithstanding the foregoing, a Party will not be excused from making payments owed hereunder because of a force majeure affecting such Party. If a force majeure persists for more than **, then the Parties will discuss in good faith the modification of the Parties\u2019 obligations under this Supply Agreement in order to mitigate the delays caused by such force majeure.\nArticle 8\u200b\nREPRESENTATIONS AND WARRANTIES",
+   "start_char": 32758
+  },
+  {
+   "clause_id": "C029:s8.1",
+   "label": "s8.1",
+   "heading": "Article 8 \u200b > 8.1 Mutual Representations and Warranties",
+   "text": "8.1Mutual Representations and Warranties. Each Party represents and warrants to the other that, as of the Effective Date: (i) it is duly organized and validly existing under the laws of its jurisdiction of incorporation or formation, and has full corporate or other power and authority to enter into this Supply Agreement and to carry out the provisions hereof, (ii) it is duly authorized to execute and deliver this Supply Agreement and to perform its obligations hereunder, and the person or persons executing this Supply Agreement on its behalf has been duly authorized to do so by all requisite corporate or partnership action, and (iii) this Supply Agreement is legally binding upon it, enforceable in accordance with its terms, and does not conflict with any agreement, instrument, or understanding, oral or written, to which it is a Party or by which it may be bound, nor violate any material law or regulation of any court, governmental body, or administrative or other agency having jurisdiction over it.\n\n\n\u200b",
+   "start_char": 34320
+  },
+  {
+   "clause_id": "C029:s8.2",
+   "label": "s8.2",
+   "heading": "Article 8 \u200b > 8.2 Product Warranties",
+   "text": "8.2Product Warranties. Rigel represents and warrants to Kissei that: \n(a)all Product supplied to Kissei pursuant to this Supply Agreement shall be Manufactured in conformity with GMPs; \n(b)each Product supplied to Kissei pursuant to this Supply Agreement, at the time of shipment of such Product to Kissei pursuant to Section 2.3(c), shall conform to the applicable Specifications for such Product; and\n(c)all Product supplied to Kissei pursuant to this Supply Agreement shall, at the time of shipment of such Product to Kissei pursuant to Section 2.3(c), be free and clear of all liens, security interests, and other encumbrances; provided, however, that Rigel shall retain a security interest in such Product until Kissei pays for it in full pursuant to Section 3.2 of this Supply Agreement and Section 8.5 of the Collaboration and License Agreement.",
+   "start_char": 35339
+  },
+  {
+   "clause_id": "C029:s8.3",
+   "label": "s8.3",
+   "heading": "Article 8 \u200b > 8.3 Disclaimers",
+   "text": "8.3Disclaimers. Except as expressly stated in this Supply Agreement, no representations or warranties whatsoever, whether express or implied, including warranties of merchantability, AND fitness for a particular purpose, are made or given by or on behalf a Party, and all representations and warranties, whether arising by operation of law or otherwise, are hereby expressly excluded. \nArticle 9\u3000\u200b\nINDEMNIFICATION",
+   "start_char": 36193
+  },
+  {
+   "clause_id": "C029:s9.1",
+   "label": "s9.1",
+   "heading": "Article 9 \u200b > 9.1 Indemnification by Rigel",
+   "text": "9.1Indemnification by Rigel. Rigel hereby agrees to defend, indemnify, and hold harmless Kissei and its Affiliates and their respective directors, officers, employees, and agents (each, a \u201cKissei Indemnitee\u201d) from and against any and all liabilities, expenses, and losses including any product liability, personal injury, property damage, including reasonable legal expenses and attorneys\u2019 fees (collectively, \u201cLosses\u201d), to which any Kissei Indemnitee may become subject as a result of any claim, demand, action, or other proceeding by any Third Party to the extent such Losses arise out of or result from: (a) the negligence or willful misconduct of any Rigel Indemnitee, or (b) the breach by Rigel of any warranty, representation, covenant, or agreement made by Rigel in this Supply Agreement; except, in each case (a)-(b), to the extent such Losses arise out of any activities set forth in Section 9.2(a), (b), (c), or (d) for which Kissei is obligated to indemnify any Rigel Indemnitee(s) under Section 9.2.",
+   "start_char": 36607
+  },
+  {
+   "clause_id": "C029:s9.2",
+   "label": "s9.2",
+   "heading": "Article 9 \u200b > 9.2 Indemnification by Kissei",
+   "text": "9.2Indemnification by Kissei. Kissei hereby agrees to defend, indemnify, and hold harmless Rigel, its Affiliates, and licensees and their respective directors, officers, employees, and agents (each, a \u201cRigel Indemnitee\u201d) from and against any and all Losses to which any Rigel Indemnitee may become subject as a result of any claim, demand, action, or other proceeding by any Third Party to the extent such Losses arise out of: (a) the negligence or willful misconduct of any Kissei Indemnitee, (b) the breach by Kissei of any warranty, representation, covenant, or agreement made by Kissei in this Supply Agreement, (c) the Finish Manufacture, export, import, storage, packaging, or labeling, by or on behalf of Kissei or its Affiliates or sublicensees, of any Product supplied by Rigel hereunder, or (d) the commercialization of any Product supplied by Rigel hereunder; except, in each case (a)-(d), to the extent such Losses arise out of any activities set forth in Section 9.1(a) or (b) for which Rigel is obligated to indemnify any Kissei Indemnitee(s) under Section 9.1.",
+   "start_char": 37619
+  },
+  {
+   "clause_id": "C029:s9.3",
+   "label": "s9.3",
+   "heading": "Article 9 \u200b > 9.3 Indemnification Procedures",
+   "text": "9.3Indemnification Procedures. A party that intends to claim indemnification under this Article 9 (the \u201cIndemnitee\u201d) shall promptly notify the indemnifying Party (the \u201cIndemnitor\u201d) in writing of any Third Party claim, demand, action, or other proceeding (each, a \u201cClaim\u201d) in respect of which the Indemnitee intends to claim such indemnification, and the Indemnitor shall have sole control of the defense or settlement thereof. The Indemnitee may participate at its expense in the Indemnitor\u2019s defense of and settlement negotiations for any Claim with counsel of the Indemnitee\u2019s own choice. The indemnity arrangement in this Article 9 shall not apply to amounts paid in settlement of any action with respect to a Claim if such settlement is effected without the consent of the Indemnitor, which consent shall not be unreasonably withheld or delayed. The failure to deliver written notice to the Indemnitor within a reasonable time after the commencement of any action with respect to a Third Party Claim shall only relieve the Indemnitor of its indemnification obligations under this Article 9 if and to the extent the Indemnitor is actually prejudiced thereby. The Indemnitee shall cooperate fully with the Indemnitor and its legal representatives in the investigation of any action with respect to a Claim covered by this indemnification.",
+   "start_char": 38695
+  },
+  {
+   "clause_id": "C029:s9.4",
+   "label": "s9.4",
+   "heading": "Article 9 \u200b > 9.4 Insurance",
+   "text": "9.4Insurance. Each Party, at its own expense, shall maintain insurance as set forth in Section 12.4 of \n\n\n\u200b\n\nthe Collaboration and License Agreement.",
+   "start_char": 40036
+  },
+  {
+   "clause_id": "C029:s9.5",
+   "label": "s9.5",
+   "heading": "Article 9 \u200b > 9.5 Limitation of Liability",
+   "text": "9.5Limitation of Liability. NEITHER PARTY SHALL BE LIABLE TO THE OTHER FOR ANY SPECIAL, CONSEQUENTIAL, INCIDENTAL, LOST PROFITS, PUNITIVE, OR INDIRECT DAMAGES ARISING FROM OR RELATING TO ANY BREACH OF THIS SUPPLY AGREEMENT, REGARDLESS OF ANY NOTICE OF THE POSSIBILITY OF SUCH DAMAGES. NOTWITHSTANDING THE FOREGOING, NOTHING IN THIS SECTION 9.5 IS INTENDED TO OR SHALL LIMIT OR RESTRICT THE INDEMNIFICATION RIGHTS OR OBLIGATIONS OF ANY PARTY UNDER SECTIONS 9.1 OR 9.2, OR DAMAGES AVAILABLE FOR A PARTY\u2019S BREACH OF CONFIDENTIALITY OBLIGATIONS IN Article 5. Without limiting the generality of the foregoing, Rigel\u2019s obligationS and liability in connection with its supply obligations under this Supply Agreement (including in connection with any supply shortage, delays, and quality and other matters and Rigel\u2019s indemnification obligations to Kissei under this Supply Agreement) shall be limited to the extent of the remedies actually obtained and recovered by Rigel from its contract manufacturers under the supply agreements between Rigel and the applicable contract manufacturer.\nArticle 10\u200b\nTERM AND TERMINATION",
+   "start_char": 40186
+  },
+  {
+   "clause_id": "C029:s10.1",
+   "label": "s10.1",
+   "heading": "Article 10 \u200b > 10.1 Term",
+   "text": "10.1Term. This Supply Agreement shall commence on the Effective Date and shall continue until terminated as provided in this Section 10.2 (the \u201cTerm\u201d).",
+   "start_char": 41300
+  },
+  {
+   "clause_id": "C029:s10.2",
+   "label": "s10.2",
+   "heading": "Article 10 \u200b > 10.2 Termination",
+   "text": "10.2Termination. \n(a)Material Breach. A Party\u2019s material breach of this Supply Agreement will constitute such Party\u2019s material breach of the Collaboration and License Agreement, and each Party shall have the right to terminate this Supply Agreement and the Collaboration and License Agreement for the other Party\u2019s uncured material breach of this Supply Agreement as set forth in Section 13.2.1 of the Collaboration and License Agreement. \n(b)Due to Early Termination of the Collaboration and License Agreement. This Supply Agreement shall automatically terminate upon termination of the Collaboration and License Agreement pursuant to Section 13.2 or 13.3 of the Collaboration and License Agreement.\u3000 \n(c)After the Commercialization Term. Either Party shall have the right to terminate this Supply Agreement, on a Product-by-Product and country-by-country basis, without cause upon ** prior written notice to the other Party so long as such termination becomes effective on or after the end of the Commercialization Term for such Product in such country.",
+   "start_char": 41453
+  },
+  {
+   "clause_id": "C029:s10.3",
+   "label": "s10.3",
+   "heading": "Article 10 \u200b > 10.3 Effects of Termination; Survival. Termination or expiration of this Supply Agree",
+   "text": "10.3Effects of Termination; Survival. Termination or expiration of this Supply Agreement shall not affect the rights or obligations of the Parties under this Supply Agreement that have accrued prior to the date of termination or expiration. Upon termination of this Supply Agreement for any reason: (a) Products Manufactured pursuant to Purchase Orders will be delivered on the scheduled delivery dates and Kissei shall pay Rigel not later than ** after the delivery date (provided, however, that Kissei makes advance payment prior to shipment in the event of termination due to payment default by Kissei); and (b) all costs of unused and unusable by Rigel raw materials, labels, and packaging incurred by Rigel shall be paid by Kissei in the event that Rigel terminates this Supply Agreement pursuant to Section 10.2(a) or that this Supply Agreement is terminated pursuant to Section 10.2(b) as a result of termination of the Collaboration and License Agreement by Kissei pursuant to Sections 13.3.1 or 13.3.2 of the Collaboration and License Agreement. Notwithstanding anything to the contrary, the following provisions shall survive any expiration or termination of this Supply Agreement: Sections 5 (Confidentiality), 6 (Intellectual Property), 9 (Indemnification), 10.3 (Effects of Termination; Survival), and 11 (General Provisions). \nArticle 11\u200b\nGENERAL PROVISIONS",
+   "start_char": 42510
+  },
+  {
+   "clause_id": "C029:s11.1",
+   "label": "s11.1",
+   "heading": "Article 11 \u200b > 11.1 Governing Law; Dispute Resolution. This Supply Agreement, and all questions rega",
+   "text": "11.1Governing Law; Dispute Resolution. This Supply Agreement, and all questions regarding the existence, validity, interpretation, breach, or performance of this Supply Agreement, shall be governed by, and construed and enforced in accordance with, the laws of the State of New York, United States, without reference to its conflicts of law principles. The application of the U.N. Convention on Contracts for the International Sale of Goods \n\n\n\u200b\n\n(1980) is excluded. Any controversy or claim arising out of, relating to, or in connection with any provision of this Supply Agreement shall be resolved in accordance with Article 14 of the Collaboration and License Agreement.",
+   "start_char": 43882
+  },
+  {
+   "clause_id": "C029:s11.2",
+   "label": "s11.2",
+   "heading": "Article 11 \u200b > 11.2 Entire Agreement; Amendment. This Supply Agreement, including the Exhibits, toge",
+   "text": "11.2Entire Agreement; Amendment. This Supply Agreement, including the Exhibits, together with the Collaboration and License Agreement, is both a final expression of the Parties\u2019 agreement and a complete and exclusive statement with respect to all of its terms. This Supply Agreement supersedes all prior and contemporaneous agreements and communications, whether oral, written, or otherwise, concerning any and all matters contained herein. This Supply Agreement may only be modified or supplemented in a writing expressly stated for such purpose and signed by the Parties to this Supply Agreement. No modification to this Supply Agreement will be effected by the acknowledgment or acceptance of any Purchase Order or shipping instruction forms or similar documents containing terms or conditions at variance with or in addition to those set forth herein.",
+   "start_char": 44557
+  },
+  {
+   "clause_id": "C029:s11.3",
+   "label": "s11.3",
+   "heading": "Article 11 \u200b > 11.3 Notices",
+   "text": "11.3Notices. Any notice to be given under this Supply Agreement must be in writing and delivered either in person, by (a) air mail (postage prepaid) requiring return receipt, (b) overnight courier, (c) facsimile confirmed thereafter by any of the foregoing, or (d) email to the Party to be notified at its address(es) given below, or at any address such Party may designate by prior written notice to the other in accordance with this Section 11.3. Notice shall be deemed sufficiently given for all purposes upon the earliest of: (i) the date of actual receipt, (ii) if air mailed, ** after the date of postmark, (iii) if delivered by overnight courier, the next day the overnight courier regularly makes deliveries, or (iv) if sent by facsimile or email, the date of confirmation of receipt if during the recipient\u2019s normal business hours, otherwise the next business day.\nIf to Kissei, notices must be addressed to:\n\u200b\nKissei Pharmaceutical Co., Ltd\n1-8-9 Nihonbashi-Muromachi,\nChuo-ku, Tokyo 103-0022 Japan\nAttention: **\nFacsimile: **\nEmail: **\n\u200b\nwith a copy to \nKissei Pharmaceutical Co., Ltd.\n19-48 Yoshino, Matsumoto-City\nNagano-prefecture, 399-8710 Japan\nAttention: **\nFacsimile: **\nEmail: **\n\u200b\nIf to Rigel, notices must be addressed to:\nRigel Pharmaceuticals, Inc.\n611 Gateway Blvd., Suite 900 \nSouth San Francisco, CA 94080 USA\nAttention: **\nEmail: **",
+   "start_char": 45414
+  },
+  {
+   "clause_id": "C029:s11.4",
+   "label": "s11.4",
+   "heading": "Article 11 \u200b > 11.4 Interpretation",
+   "text": "11.4Interpretation. The headings of clauses contained in this Supply Agreement preceding the text of the sections, subsections, and paragraphs hereof are inserted solely for convenience and ease of reference only and shall not constitute any part of this Supply Agreement, or have any effect on its interpretation or construction. All references in this Supply Agreement to the singular shall include the plural where applicable. Unless otherwise specified, references in this Supply Agreement to any Article shall include all Sections, subsections, and paragraphs in such Article, references to any Section shall include all subsections and paragraphs in such Section, and references in this Supply Agreement to any subsection shall include all paragraphs in such subsection. The word \u201cincluding\u201d and similar words means including without limitation. The word \u201cor\u201d means \u201cand/or\u201d unless the context dictates otherwise because the subjects of the conjunction are, or are intended to be, mutually exclusive. The words \u201cherein\u201d, \u201chereof\u201d, and \u201chereunder\u201d and other words of similar import refer to this Supply Agreement as a whole and not to any particular Section or other subdivision. All references to days in this Supply Agreement mean calendar days, unless otherwise specified. Ambiguities and uncertainties in this Supply Agreement, if any, shall not be interpreted against either Party, irrespective of which Party may be deemed to have caused the ambiguity or uncertainty to exist. This \n\n\n\u200b\n\nSupply Agreement has been prepared in the English language and the English language shall control its interpretation. In addition, all notices required or permitted to be given hereunder, and all written, electronic, oral, or other communications between the Parties regarding this Supply Agreement shall be in the English language.",
+   "start_char": 46774
+  },
+  {
+   "clause_id": "C029:s11.5",
+   "label": "s11.5",
+   "heading": "Article 11 \u200b > 11.5 Assignment",
+   "text": "11.5Assignment. Except as expressly provided hereunder, neither this Supply Agreement nor any rights or obligations hereunder may be assigned or otherwise transferred by either Party without the prior written consent of the other Party (which consent shall not be unreasonably withheld); provided, however, that either Party may assign or otherwise transfer this Agreement and its rights and obligations hereunder without the other Party\u2019s consent:\n(a)in connection with the assignment of the Collaboration and License Agreement to a Third Party as set forth in Section 15.5 of the Collaboration and License Agreement; or\u3000 \n(b)to an Affiliate, provided that the assigning Party shall remain liable and responsible to the non-assigning Party hereto for the performance and observance of all such duties and obligations by such Affiliate. \nThe rights and obligations of the Parties under this Supply Agreement shall be binding upon and inure to the benefit of the successors and permitted assigns of the Parties specified above, and the name of a Party appearing herein will be deemed to include the name of such Party\u2019s successors and permitted assigns to the extent necessary to carry out the intent of this Section 11.4. Any assignment not in accordance with this Section 11.4 shall be null and void.",
+   "start_char": 48606
+  },
+  {
+   "clause_id": "C029:s11.6",
+   "label": "s11.6",
+   "heading": "Article 11 \u200b > 11.6 Performance by Affiliates",
+   "text": "11.6Performance by Affiliates. Each Party may discharge any obligations and exercise any right hereunder through any of its Affiliates. Each Party hereby guarantees the performance by its Affiliates of such Party\u2019s obligations under this Supply Agreement, and shall cause its Affiliates to comply with the provisions of this Supply Agreement in connection with such performance. Any breach by a Party\u2019s Affiliate of any of such Party\u2019s obligations under this Supply Agreement shall be deemed a breach by such Party, and the other Party may proceed directly against such Party without any obligation to first proceed against such Party\u2019s Affiliate.",
+   "start_char": 49909
+  },
+  {
+   "clause_id": "C029:s11.7",
+   "label": "s11.7",
+   "heading": "Article 11 \u200b > 11.7 Further Actions",
+   "text": "11.7Further Actions. Each Party agrees to execute, acknowledge, and deliver the Quality Agreement.",
+   "start_char": 50557
+  },
+  {
+   "clause_id": "C029:s11.8",
+   "label": "s11.8",
+   "heading": "Article 11 \u200b > 11.8 Compliance with Applicable Laws",
+   "text": "11.8Compliance with Applicable Laws. Each Party shall comply in all material respects with all Applicable Laws, including, but not limited to, those concerning drugs, drug manufacture regulatory requirements, or exportation or importation of Products, including but not limited to proper declaration of dutiable values. Except as provided in Section 2.3(c), Kissei shall be responsible for obtaining all exportation and importation licenses or other authorizations.",
+   "start_char": 50656
+  },
+  {
+   "clause_id": "C029:s11.9",
+   "label": "s11.9",
+   "heading": "Article 11 \u200b > 11.9 Severability",
+   "text": "11.9Severability. If, for any reason, any part of this Supply Agreement is adjudicated invalid, unenforceable, or illegal by a court of competent jurisdiction, such adjudication shall not, to the extent feasible, affect or impair, in whole or in part, the validity, enforceability, or legality of any remaining portions of this Supply Agreement. All remaining portions shall remain in full force and effect as if the original Supply Agreement had been executed without the invalidated, unenforceable, or illegal part.",
+   "start_char": 51123
+  },
+  {
+   "clause_id": "C029:s11.10",
+   "label": "s11.10",
+   "heading": "Article 11 \u200b > 11.10 No Waiver",
+   "text": "11.10No Waiver. The failure of a Party to insist upon strict performance of any provision of this Supply Agreement or to exercise any right arising out of this Supply Agreement shall neither impair that provision or right nor constitute a waiver of that provision or right, in whole or in part, in that instance or in any other instance. Any waiver by a Party of a particular provision or right shall be in writing, shall be as to a particular matter and, if applicable, for a particular period of time and shall be signed by such Party.",
+   "start_char": 51641
+  },
+  {
+   "clause_id": "C029:s11.11",
+   "label": "s11.11",
+   "heading": "Article 11 \u200b > 11.11 Relationship Between the Parties",
+   "text": "11.11Relationship Between the Parties. The Parties\u2019 relationship, as established by this Supply Agreement together with the Collaboration and License Agreement, is solely that of independent contractors. This Supply Agreement does not create any partnership, joint venture, or similar business relationship between the Parties. Neither Party is a legal representative of the other Party and neither Party can assume or create any obligation, representation, warranty, or guarantee, express or implied, on behalf of the other Party for any purpose whatsoever.",
+   "start_char": 52179
+  },
+  {
+   "clause_id": "C029:s11.12",
+   "label": "s11.12",
+   "heading": "Article 11 \u200b > 11.12 Counterparts; Electronic or Facsimile Signatures. This Supply Agreement may be e",
+   "text": "11.12Counterparts; Electronic or Facsimile Signatures. This Supply Agreement may be executed in any number of counterparts, each of which shall be an original, but all of which together shall constitute one instrument. This Supply Agreement may be executed and delivered electronically or by facsimile and upon such delivery such electronic or facsimile signature will be deemed to have the same effect as if the original signature had been delivered to the other Party. \n\n\n\u200b\n\n{Signature Page Follows}\n\n\n\u200b\n\n\u200b\nIn Witness Whereof, the Parties hereto have caused this Supply Agreement to be executed and entered into by their duly authorized representatives as of the Effective Date.\n\u200b\nRigel Pharmaceuticals, Inc.\n\u200b\nBy: /s/ Raul R. Rodriguez\nName: Raul R. Rodriguez\nTitle: President and CEO\n\u200b\nKissei Pharmaceutical Co. Ltd.\n\u200b\nBy: /s/ Mutsuo Kanzawa\nName: Mutsuo Kanzawa\nTitle: Chairman and CEO\n\n\u200b\n\u200b\n\n{Signature Page to Supply Agreement}\n\n\u200b\n\nList of Exhibits\n\u200b\nExhibit A:Compound\n\u200b\nExhibit B: Form of Order Forecast\n\u200b\nExhibit C: Form of Purchase Order\n\u200b\n\n\n\u200b\n\nExhibit A:Compound\nOlutasidenib is an isocitrate dehydrogenase-1 (IDH1) inhibitor. The chemical name is (S)-5-((1-(6-chloro-2-oxo-1, 2-dihydroquinolin-3-yl)ethyl)amino)-1-methyl-6-oxo-1,6-dihydropyridine-2-carbonitrile. The chemical structure is:\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\n\u200b\n\nExhibit B: Form of Order Forecast\n\u200b\n\u200b\n**\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\u200b\n\u200b\n\u200b\n\n\u200b\n\u200b\n\n\n\u200b\n\nExhibit C: Form of Purchase Order \n\u200b\n\u200b\n**",
+   "start_char": 52739
+  }
+ ]
+}

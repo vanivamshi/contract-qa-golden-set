@@ -1,0 +1,158 @@
+{
+ "contract_id": "C039",
+ "meta": {
+  "contract_id": "C039",
+  "contract_type": "consulting",
+  "company": "HOME DEPOT INC  (HD)",
+  "cik": "354950",
+  "accession": "0000950144-03-005180",
+  "filename": "g81844exv10w32.txt",
+  "exhibit": "EX-10.32",
+  "form": "10-K",
+  "filed": "2003-04-21",
+  "url": "https://www.sec.gov/Archives/edgar/data/354950/000095014403005180/g81844exv10w32.txt",
+  "chars": "13347"
+ },
+ "clauses": [
+  {
+   "clause_id": "C039:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "<DOCUMENT>\n<TYPE>EX-10.32\n<SEQUENCE>5\n<FILENAME>g81844exv10w32.txt\n<DESCRIPTION>EX-10.32 CONSULTING AGREEMENT\n<TEXT>\n<PAGE>\n EXHIBIT 10.32\n\n CONSULTING AGREEMENT\n\n This Consulting Agreement is made and entered into as of the last day\nset forth in the signature area below, by and between Home Depot U.S.A., Inc.\n(\"Home Depot\") and Dennis J. Carey (\"Consultant\").\n\n WHEREAS, Home Depot desires to utilize and avail itself of the\ntraining and experience of Consultant as an independent contractor in a\nconsulting capacity, as more fully set forth herein; and\n\n WHEREAS, Consultant desires to provide consulting services to Home\nDepot in the manner, for the purposes, and under the terms and conditions\nhereinafter set forth; and\n\n NOW, THEREFORE, in consideration of the mutual covenants and\nagreements hereinafter set forth, the parties hereby agree as follows:",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C039:s1",
+   "label": "s1",
+   "heading": "1 Engagement and Duties",
+   "text": "1. Engagement and Duties. Commencing on October 1, 2003, Home Depot\nengages Consultant, and Consultant agrees to serve, as an independent\ncontractor, to perform consulting services for the Chief Executive Officer\n(\"CEO\") and/or the Executive Vice President of Strategy, Business Development\nand Corporate Operations (\"EVP\") of Home Depot relating to Six Sigma processes\nand merger and acquisition issues, as may be requested by the CEO or EVP from\ntime to time. Consultant shall be available for consultation for a maximum of\nforty (40) hours per month.",
+   "start_char": 862
+  },
+  {
+   "clause_id": "C039:s2",
+   "label": "s2",
+   "heading": "2 Term",
+   "text": "2. Term. This Consulting Agreement shall have a term commencing on\nOctober 1, 2003 and ending on October 1, 2006. The parties may mutually agree\nto terminate this Consulting Agreement at any time prior to October 1, 2006.\nHome Depot has the sole discretion to terminate this Consulting Agreement at\nany time prior to October 1, 2006. In the event Home Depot exercises this\nright, and the termination of the Consulting Agreement is not pursuant to\nParagraph 9 (below), Home Depot will continue to pay Consultant as set forth in\nParagraph 3 (below).",
+   "start_char": 1417
+  },
+  {
+   "clause_id": "C039:s3",
+   "label": "s3",
+   "heading": "3 Compensation",
+   "text": "3. Compensation. As compensation for the services to be rendered\nhereunder during the term of this Consulting Agreement, Home Depot shall pay\nConsultant a consulting fee at the rate of $600,000 per year, paid on a\nbi-weekly basis, from October 1, 2003 through October 1, 2006. Such consulting\nfee shall be payable to consultant irrespective of the actual amount of time\nConsultant spends in consultation with Home Depot. Home Depot shall issue\nConsultant a Form 1099 reflecting the payments to Consultant for such services.",
+   "start_char": 1966
+  },
+  {
+   "clause_id": "C039:s4",
+   "label": "s4",
+   "heading": "4 Reimbursable Expenses",
+   "text": "4. Reimbursable Expenses. Home Depot shall reimburse Consultant only for\nthose reasonable and necessary expenses incurred by Consultant in performing\nhis duties hereunder as required by the CEO or EVP. Consultant shall include\nreceipts for all individual expenditures for which Consultant seeks\nreimbursement.\n\n<PAGE>",
+   "start_char": 2491
+  },
+  {
+   "clause_id": "C039:s5",
+   "label": "s5",
+   "heading": "5 Ownership of Materials",
+   "text": "5. Ownership of Materials.\n\n (a) Home Depot, or its assignee, will own and have all right and\n title in all ideas, concepts, plans, creations or work\n product produced at the request of Home Depot during the term\n of this Consulting Agreement, including, without limitation,\n any writings, drawings and documentation of any kind\n (collectively, the \"Works\") and, to the extent possible, all\n Works shall be considered a work made for hire for Home Depot\n within the meaning of Title 17 of the United States Code (the\n Copyright Act). Consultant hereby grants, transfers and\n assigns any and all right, title and interest in and to the\n Works and all materials contained therein or prepared\n therefor, including all copyrights and rights under\n copyright, to Home Depot worldwide and in perpetuity. In\n addition, Consultant shall assign and hereby so assigns to\n Home Depot all of its interest in the Works. Consultant\n grants to Home Depot an irrevocable, non-exclusive,\n worldwide, royalty-free license to use, execute and copy for\n its internal purposes any pre-existing materials contained in\n the Works. Consultant shall cooperate fully with Home Depot\n and shall execute such further documentation as Home Depot\n may request in order to establish, secure, maintain or\n protect Home Depot's, or its assignee's, ownership of the\n Works and of all rights therein. Furthermore, Consultant\n agrees that he shall never transfer or assign the Works, or\n any rights therein, to any third party.\n\n (b) Consultant hereby (i) waives any so-called \"moral rights\"\n with respect to the Works; (ii) agrees never to use the Works\n without the prior express written consent of Home Depot;\n (iii) agrees never to contest Home Depot's or its assignee's\n exclusive, complete and unrestricted ownership in and to the\n Works (including all copyright rights therein), or to claim\n adverse rights therein; and (iv) acknowledges that it shall\n not be entitled to any compensation beyond that specifically\n provided herein for any of the Works.",
+   "start_char": 2809
+  },
+  {
+   "clause_id": "C039:s6",
+   "label": "s6",
+   "heading": "6 Relationship Between Parties",
+   "text": "6. Relationship Between Parties. Consultant is retained by Home Depot\nonly for the purposes and to the extent set forth in this Consulting Agreement,\nand Consultant's relationship to Home Depot and its affiliated companies shall,\nduring the term of this Consulting Agreement, be that of an INDEPENDENT\nCONTRACTOR. Consultant shall not be considered under the provisions of this\nConsulting Agreement or otherwise as being an employee or as being entitled to\nparticipate in any plans, arrangements or distributions by Home Depot or its\naffiliated companies pertaining to or in connection with any pension, stock,\nbonus, insurance or similar benefits available to employees. Consultant is\nexclusively responsible for payment of all contributions and taxes due under\nfederal and/or state income, social security, FICA, old age benefit,\nunemployment insurance or worker's compensation laws with respect to payment of\nconsulting fees from Home Depot to Consultant.",
+   "start_char": 4834
+  },
+  {
+   "clause_id": "C039:s7",
+   "label": "s7",
+   "heading": "7 Injuries to Consultant",
+   "text": "7. Injuries to Consultant. Consultant hereby waives, for Consultant and\nConsultant's heirs, personal representatives, successors and assigns, any and\nall rights that Consultant might otherwise have to any recovery from Home\nDepot, whether for costs and expenses incurred, for damages or otherwise, in\nthe event Consultant suffers any personal injury or property damage in\nrendering services hereunder.\n\n<PAGE>",
+   "start_char": 5794
+  },
+  {
+   "clause_id": "C039:s8",
+   "label": "s8",
+   "heading": "8 Confidential Information",
+   "text": "8. Confidential Information. Consultant acknowledges an obligation of\nconfidence to Home Depot and agrees that, during the term of this Consulting\nAgreement and subsequent thereto, Consultant will not disclose to any third\nparty or use (other than as authorized by Home Depot) any of its confidential\nor proprietary business information or trade secrets. \"Confidential\nInformation\" shall include any data or information that is valuable to Home\nDepot and not generally known to competitors of Home Depot or other outsiders,\nregardless of whether the confidential information is in printed, written or\nelectronic form, retained in the Consultant's memory or has been compiled or\ncreated by the Consultant. This includes, but is not limited to: technical,\nfinancial, personnel, staffing, payroll, computer systems, marketing,\nadvertising, merchandising, product, vendor, customer or store planning data,\ntrade secrets, or other information similar to the foregoing. Upon termination\nof this Consulting Agreement, Consultant shall promptly deliver to Home Depot\nall Confidential Information, including any analyses, reports or summaries\nthereof, and all equipment and supplies of Home Depot which are then in\nConsultant's possession.",
+   "start_char": 6204
+  },
+  {
+   "clause_id": "C039:s9",
+   "label": "s9",
+   "heading": "9 Early Termination",
+   "text": "9. Early Termination. This Consulting Agreement shall terminate in\nadvance of the time set forth in Paragraph 2, without any further liability on\nthe part of Home Depot except to pay any undisputed consulting fees or to\nreimburse any undisputed expenses then owed to Consultant pursuant to\nParagraphs 3 or 4, in the event of Consultant's inability or refusal to comply\nwith the terms of this Consulting Agreement, or in the event Consultant\nbreaches this Consulting Agreement.",
+   "start_char": 7436
+  },
+  {
+   "clause_id": "C039:s10",
+   "label": "s10",
+   "heading": "10 Non-Competition and Non-Solicitation",
+   "text": "10. Non-Competition and Non-Solicitation. Consultant agrees to comply with\nthe non-competition and non-solicitation provisions of the Separation Agreement\n& Release executed by him on June 14, 2002. Any breach of these provisions shall\nresult in the automatic termination of this Consulting Agreement and Executive\nwill be required to reimburse Home Depot for any and all compensation paid to\nhim under the terms of this Consulting Agreement. Home Depot would also have no\nfurther obligation to pay Consultant pursuant to Paragraphs 3 or 4 and all\ncommitments to make additional payments to the Consultant will be null and void.",
+   "start_char": 7914
+  },
+  {
+   "clause_id": "C039:s11",
+   "label": "s11",
+   "heading": "11 Consultant's Right to Engage in Other Independent Contractor",
+   "text": "11. Consultant's Right to Engage in Other Independent Contractor\nRelationships or to Obtain Employment. Nothing in this Consulting Agreement\nshall restrict or prohibit Consultant from engaging in other independent\ncontractor relationships, or from obtaining employment with an entity other\nthan Home Depot, except that Consultant agrees not to engage in an independent\ncontractor or employer-employee relationship with a competitor of Home Depot,\nas defined in the Separation Agreement & Release referenced in Paragraph 10\nabove.",
+   "start_char": 8544
+  },
+  {
+   "clause_id": "C039:s12",
+   "label": "s12",
+   "heading": "12 Warranty",
+   "text": "12. Warranty.\n\n (a) Consultant warrants to Home Depot that the services will be\n performed in a competent manner in compliance with all\n applicable laws and regulations. In performing the services,\n Consultant shall use his best efforts in a diligent manner\n and shall dedicate such time as necessary to perform them on\n a timely basis. Consultant shall report to and keep informed\n such persons as Home Depot shall designate and shall maintain\n for Home Depot archival copies of its work on a weekly basis\n or, if requested to do so by Home Depot, on a daily basis.\n\n<PAGE>\n (b) Subject to Paragraph 12(a), Consultant shall be solely\n responsible for determining the means, location and manner by\n which Consultant provides consulting services to Home Depot.\n\n (c) As Home Depot's remedy for Consultant's failure to meet the\n warranty of best efforts set forth in Paragraph 12(a),\n Consultant will correct any failure, provided that Home Depot\n reports the failure to Consultant in writing within thirty\n (30) days after the date that Home Depot becomes aware of the\n failure and makes available adequate information concerning\n the failure. If Consultant is unable to provide a mutually\n agreeable temporary solution to the failure within ten (10)\n days after receipt of notice from Home Depot, or if\n Consultant is unable to provide a permanent solution\n acceptable to Home Depot within an additional twenty (20)\n days, Consultant will refund to Home Depot all amounts paid\n by Home Depot for the failed services.",
+   "start_char": 9075
+  },
+  {
+   "clause_id": "C039:s13",
+   "label": "s13",
+   "heading": "13 Indemnity",
+   "text": "13. Indemnity. Consultant shall indemnify, defend and hold harmless Home\nDepot against any and all loss, damage, claim, lawsuit, judgment, liability,\ntaxes, penalties, cost or expense (including attorney's fees) arising out of\n(a) the services provided by Consultant pursuant to this Consulting Agreement,\nincluding for claims of infringement of any third party right or entitlement,\n(b) any injury to persons or damage to property caused by Consultant during the\nterm of this Consulting Agreement, (c) any of the matters covered by the\nwarranties and representations contained in this Consulting Agreement, or (d)\nany audits by any government entity resulting from the services provided by\nConsultant or Consultant's receipt of the consulting fee paid by the Company.",
+   "start_char": 10593
+  },
+  {
+   "clause_id": "C039:s14",
+   "label": "s14",
+   "heading": "14 Entire Agreement",
+   "text": "14. Entire Agreement. This Consulting Agreement contains the complete and\nexclusive understanding of the parties with respect to the matters contained\nherein. No waiver, alteration or modification of any of the provisions of this\nConsulting Agreement will be binding unless in writing and signed by a duly\nauthorized representative of the party to be bound. Neither the course of\nconduct between the parties nor trade usage will act to modify or alter the\nprovisions of this Consulting Agreement.",
+   "start_char": 11363
+  },
+  {
+   "clause_id": "C039:s15",
+   "label": "s15",
+   "heading": "15 Assignment",
+   "text": "15. Assignment. The rights and obligations of Consultant hereunder may not\nbe assigned or subjected to any security interest.",
+   "start_char": 11861
+  },
+  {
+   "clause_id": "C039:s16",
+   "label": "s16",
+   "heading": "16 Binding Effect",
+   "text": "16. Binding Effect. This Consulting Agreement shall be binding upon and\ninure to the benefit of Consultant and its heirs and personal representatives\nand Home Depot and its successors and assigns.",
+   "start_char": 11988
+  },
+  {
+   "clause_id": "C039:s17",
+   "label": "s17",
+   "heading": "17 Severability",
+   "text": "17. Severability. The invalidity, illegality or unenforceability of any\nprovision of this Consulting Agreement shall not affect the validity, legality\nor enforceability of any other provision of this Consulting Agreement, which\nshall remain in full force and effect.",
+   "start_char": 12186
+  },
+  {
+   "clause_id": "C039:s18",
+   "label": "s18",
+   "heading": "18 No Waiver",
+   "text": "18. No Waiver. The waiver of either party of any breach of this Consulting\nAgreement by the other party shall not waive subsequent breaches of the same or\ndifferent kind. The failure of either party to enforce any rights under this\nConsulting Agreement in a particular instance shall not operate as a waiver of\nsaid party's right to enforce the same or different rights in subsequent\ninstances.\n\n<PAGE>",
+   "start_char": 12454
+  },
+  {
+   "clause_id": "C039:s19",
+   "label": "s19",
+   "heading": "19 Governing Law",
+   "text": "19. Governing Law. This Consulting Agreement shall be controlled,\nconstrued and enforced in accordance with the laws of the State of Delaware\nwithout regards to any conflict of laws provisions incorporated therein.\n\nHome Depot U.S.A., Inc.\n\nBy: /s/ Dennis Donovan 8/14/02\n -------------------------------- -------------------------\n Dennis Donovan Date\n\n /s/ Dennis J. Carey\n -------------------------------- -------------------------\n Dennis J. Carey Date\n\n\n</TEXT>\n</DOCUMENT>",
+   "start_char": 12857
+  }
+ ]
+}

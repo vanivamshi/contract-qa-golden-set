@@ -1,0 +1,18 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: cqa
+      POSTGRES_PASSWORD: cqa
+      POSTGRES_DB: contracts
+    ports: ["5433:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+
+  labelstudio:
+    image: heartexlabs/label-studio:latest
+    ports: ["8080:8080"]
+    volumes: [lsdata:/label-studio/data]
+
+volumes:
+  pgdata:
+  lsdata:

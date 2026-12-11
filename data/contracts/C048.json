@@ -1,0 +1,375 @@
+{
+ "contract_id": "C048",
+ "meta": {
+  "contract_id": "C048",
+  "contract_type": "asset_purchase",
+  "company": "IMMEDIATEK INC",
+  "cik": "1084182",
+  "accession": "0001362310-07-002117",
+  "filename": "c71172exv10w22.htm",
+  "exhibit": "EX-10.22",
+  "form": "8-K",
+  "filed": "2007-09-06",
+  "url": "https://www.sec.gov/Archives/edgar/data/1084182/000136231007002117/c71172exv10w22.htm",
+  "chars": "52089"
+ },
+ "clauses": [
+  {
+   "clause_id": "C048:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.22\nEXHIBIT 10.22\n\nFiled by Bowne Pure Compliance\n\nExhibit 10.22\n\nASSET PURCHASE AGREEMENT\n\nTHIS ASSET PURCHASE AGREEMENT (this \u201cAgreement\u201d), dated August 31, 2007, is by and among\nRadical Holdings LP, a Texas limited partnership (\u201cSeller\u201d), Immediatek, Inc., a Nevada corporation\n(\u201cImmediatek\u201d), and IMKI Ventures, Inc., a Delaware corporation and a wholly-owned subsidiary of\nImmediatek (\u201cBuyer\u201d and, together with Immediatek, the \u201cBuyer Parties\u201d and, together with Seller,\ncollectively, the \u201cParties\u201d).\n\nRECITALS:\n\nWHEREAS, Seller has acquired certain assets; and\n\nWHEREAS, Seller desires to sell to Buyer, and Buyer desires to purchase from Seller, the\nPurchased Assets (as hereinafter defined), all on the terms and subject to the conditions set forth\nherein.\n\nAGREEMENT:\n\nNOW, THEREFORE, in consideration of the premises, the respective representations, warranties,\ncovenants and agreements contained in this Agreement and other good and valuable consideration, the\nreceipt and sufficiency of which are hereby acknowledged, and intending to be legally bound, the\nParties hereby agree as follows:\n\nARTICLE 1\n\nPURCHASE AND SALE OF ASSETS",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C048:s1.1",
+   "label": "s1.1",
+   "heading": "Article 1 > 1.1 Purchase and Sale of Assets",
+   "text": "1.1 Purchase and Sale of Assets.\n\n(a) Purchased Assets. Buyer hereby purchases from Seller, and Seller hereby\ntransfers and delivers to Buyer, all rights, titles and interests in and to all of the\nassets listed on Schedule 1.1(a) attached hereto (all of the assets listed on\nSchedule 1.1(a) are referred to herein, collectively, as the \u201cPurchased Assets\u201d).\n\n(b) Excluded Assets. The Purchased Assets will exclude the following\n(collectively, the \u201cExcluded Assets\u201d), which shall remain Seller\u2019s property immediately\nfollowing the Closing (as defined in Section 1.3): (i) any of Seller\u2019s rights under\nthis Agreement, each Contract (as defined in Section 3.8 hereof) or writing executed\nor delivered in connection with this Agreement and each amendment or supplement to any of\nthe foregoing (including this Agreement, the \u201cTransaction Documents\u201d); and (ii) any asset\nnot specifically identified on Schedule 1.1(a).",
+   "start_char": 1148
+  },
+  {
+   "clause_id": "C048:s1.2",
+   "label": "s1.2",
+   "heading": "Article 1 > 1.2 Assumed Liabilities",
+   "text": "1.2 Assumed Liabilities.\n\n(a) Assumed Liabilities. Buyer hereby assumes, and becomes responsible for,\nthe liabilities and obligations of Seller (collectively, the \u201cAssumed Liabilities\u201d) listed\non Schedule 1.2(a).\n\nAsset Purchase Agreement \u2014 Radical/Immediatek\n\n(b) Excluded Liabilities. The Assumed Liabilities exclude, and Buyer does not\nassume or have any responsibility with respect to, all other liabilities or obligations of\nSeller (collectively, the \u201cExcluded Liabilities\u201d), including liabilities or obligations: (i)\nfor taxes of any kind whatsoever; (ii) for costs and expenses incurred in connection with\nnegotiating the Transaction Documents and performing the transactions contemplated thereby\n(the \u201cTransactions\u201d); (iii) under any Transaction Document; (vi) under any Contract,\nregardless of whether Seller\u2019s rights thereunder are included in the Purchased Assets,\nunless such Contract is listed as an Assumed Liability on Schedule 1.2(a); and (v)\nnot specifically identified on Schedule 1.2(a).",
+   "start_char": 2061
+  },
+  {
+   "clause_id": "C048:s1.3",
+   "label": "s1.3",
+   "heading": "Article 1 > 1.3 Purchase Price",
+   "text": "1.3 Purchase Price. The purchase price for the Purchased Assets (the \u201cPurchase Price\u201d) is\n60,514 shares of Immediatek common stock (the \u201cImmediatek Shares\u201d), which represents the quotient\nof $151,285 and the closing price of the shares of Immediatek common stock as reported by the\nOver-the-Counter Bulletin Board (\u201cOTCBB\u201d) on the trading day immediately preceding the Closing Date\n(as defined in Section 1.4 hereof). Immediatek tendered the Immediatek Shares, or will\nirrevocably instruct the Immediatek Shares to be tendered, upon the execution and delivery of this\nAgreement by all Parties (the \u201cClosing\u201d) to Seller. Buyer and Seller will file IRS Form 8594, if\napplicable, and all federal, state, local and foreign tax returns, in accordance with the purchase\nprice allocation set forth on Schedule 1.3.",
+   "start_char": 3069
+  },
+  {
+   "clause_id": "C048:s1.4",
+   "label": "s1.4",
+   "heading": "Article 1 > 1.4 Deliveries",
+   "text": "1.4 Deliveries. On the date of Closing (the \u201cClosing Date\u201d),\n\n(a) Seller has delivered, or caused to be delivered, to Buyer (i) a bill of sale and,\nif necessary, an assignment and assumption agreement, each duly executed by Seller, (ii)\nsuch other bills of sale, certificates of title or origin, deeds, assignments and other\ninstruments of transfer or conveyance as may be otherwise necessary to evidence and effect\nthe assignment and delivery of the Purchased Assets to Buyer, and (iii) an officer\u2019s\ncertificate and a secretary\u2019s certificate for Seller, duly executed by the appropriate\nperson; and\n\n(b) The applicable Buyer Parties have delivered, or caused to be delivered, to Seller\n(i) the Purchase Price, (ii) if necessary, an assignment and assumption agreement duly\nexecuted by Buyer, and (iii) an officer\u2019s certificate and a secretary\u2019s certificate for each\nBuyer Party, each duly executed by the appropriate person.\n\nARTICLE 2\n\nREPRESENTATIONS AND WARRANTIES CONCERNING THE BUYER PARTIES\n\nEach Buyer Party, jointly and severally, represents and warrants to Seller that the statements\ncontained in this ARTICLE 2 are correct and complete on the Closing Date, except as set\nforth in the schedules that the Buyer Parties delivered to Seller on the Closing Date.",
+   "start_char": 3878
+  },
+  {
+   "clause_id": "C048:s2.1",
+   "label": "s2.1",
+   "heading": "Article 2 > 2.1 Organization of Buyer Parties",
+   "text": "2.1 Organization of Buyer Parties. Each Buyer Party is an entity duly organized, validly\nexisting and in good standing under the Laws (as defined in Section 3.3 hereof) of the\njurisdiction of its organization. Each Buyer Party has the requisite entity power and authority\nnecessary to own or lease its properties and to carry on its businesses as currently conducted.\nThere is no pending, or (to each Buyer Party\u2019s knowledge) threatened, action, suit, arbitration,\nmediation, investigation or similar proceeding (an \u201cAction\u201d) for the dissolution, liquidation,\ninsolvency or rehabilitation of such Buyer Party.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 5148
+  },
+  {
+   "clause_id": "C048:s2.2",
+   "label": "s2.2",
+   "heading": "Article 2 > 2.2 Authority of Buyer Parties; Enforceability. Each Buyer Party has the relevant en",
+   "text": "2.2 Authority of Buyer Parties; Enforceability. Each Buyer Party has the relevant entity\npower and authority necessary to execute and deliver each Transaction Document to which it is a\nparty and to perform and consummate the Transactions. Each Buyer Party has taken all action\nnecessary to authorize its execution and delivery of each Transaction Document to which such Buyer\nParty is a party, the performance of its respective obligations thereunder and its consummation of\nthe Transactions. Each Transaction Document to which the Buyer Party is a party has been duly\nauthorized, executed and delivered by such Buyer Party and is enforceable against such Buyer Party\nin accordance with its terms, except as such enforceability may be subject to the effects of\nbankruptcy, insolvency, reorganization, moratorium or other Laws relating to or affecting the\nrights of creditors and general principles of equity (an \u201cEnforceability Exception\u201d).",
+   "start_char": 5807
+  },
+  {
+   "clause_id": "C048:s2.3",
+   "label": "s2.3",
+   "heading": "Article 2 > 2.3 No Violation",
+   "text": "2.3 No Violation. Except as listed on Schedule 2.3, the execution and delivery by\neach Buyer Party of this Agreement and the other Transaction Documents to which such Buyer Party is\na party, the performance by each Buyer Party of its respective obligations hereunder and thereunder\nand the consummation of the Transactions by each Buyer Party will not (a) with or without notice or\nlapse of time, constitute or create a material breach or violation of, or material default under,\nany Law, Order, Contract or Permit (as defined in Section 3.3 hereof) to which such Buyer\nParty is a party or by which it is bound or any provision of such Buyer Party\u2019s organizational\ndocuments as in effect on the Closing Date, (b) require any consent, approval, notification, waiver\nor other similar action (a \u201cConsent\u201d) under any Contract or organizational document to which the\nBuyer Party is a party or by which it is bound or (c) require any Permit under any Law or Order,\nother than (i) required filings, if any, with the Securities and Exchange Commission or (ii)\nnotifications or other filings with state or federal regulatory agencies after the Closing that are\nnecessary or convenient and do not require approval of the agency as a condition to the validity of\nthe Transactions.",
+   "start_char": 6749
+  },
+  {
+   "clause_id": "C048:s2.4",
+   "label": "s2.4",
+   "heading": "Article 2 > 2.4 Immediatek Common Stock",
+   "text": "2.4 Immediatek Common Stock. The Immediatek Shares have been duly authorized, and when issued\nin accordance with the terms and conditions of this Agreement, the Immediatek Shares will be duly\nand validly issued, fully paid and nonassessable and free and clear of all liens, charges,\nrestrictions, claims and encumbrances, other than restrictions on transfer imposed by the\nSecurities Act (as defined in Section 3.15(a) hereof) and applicable state securities laws.\n\nARTICLE 3\n\nSELLER\u2019S REPRESENTATIONS AND WARRANTIES\n\nSeller hereby represents and warrants to the Buyer Parties that the statements contained in\nthis ARTICLE 3 are correct and complete on the Closing Date, except as set forth in the\nschedules Seller delivered to the Buyer Parties on the Closing Date.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 8020
+  },
+  {
+   "clause_id": "C048:s3.1",
+   "label": "s3.1",
+   "heading": "Article 3 > 3.1 Entity Status",
+   "text": "3.1 Entity Status. (a) Seller is duly organized, validly existing and in good standing under\nthe Laws of the jurisdiction of its organization, (b) Seller is duly authorized to conduct its\nbusiness and is in good standing under the Laws of each jurisdiction where such qualification is\nrequired, (c) Seller has the requisite entity power and authority necessary to own or lease\nits properties and to carry on its businesses as currently conducted, (d) Seller is not in breach\nor violation of, or default under, any provision of its organizational documents and (e) there is\nno pending, or (to Seller\u2019s knowledge) threatened, Action for its dissolution, liquidation,\ninsolvency or rehabilitation.",
+   "start_char": 8836
+  },
+  {
+   "clause_id": "C048:s3.2",
+   "label": "s3.2",
+   "heading": "Article 3 > 3.2 Power and Authority; Enforceability. Seller has the relevant entity power and au",
+   "text": "3.2 Power and Authority; Enforceability. Seller has the relevant entity power and authority\nnecessary to execute and deliver each Transaction Document to which it is a party and to perform\nand consummate the Transactions. Seller has taken all action necessary to authorize the execution\nand delivery by Seller of each Transaction Document to which it is a party, the performance of its\nobligations thereunder, and the consummation by Seller of the Transactions. Each Transaction\nDocument to which Seller is a party has been duly authorized, executed and delivered by Seller and\nis enforceable against Seller in accordance with its terms, subject to an Enforceability Exception.",
+   "start_char": 9532
+  },
+  {
+   "clause_id": "C048:s3.3",
+   "label": "s3.3",
+   "heading": "Article 3 > 3.3 No Violation",
+   "text": "3.3 No Violation. Except as listed on Schedule 3.3, the execution and delivery by\nSeller of this Agreement and the other Transaction Documents to which Seller is a party, the\nperformance by Seller of its obligations hereunder and thereunder, the consummation of the\nTransactions by Seller and Buyer\u2019s ownership of the Purchased Assets immediately following the\nClosing will not (a) with or without notice or lapse of time, constitute or create a material\nbreach or violation of, or material default under, any (i) law (statutory, common or otherwise),\nconstitution, ordinance, rule, regulation, executive order or other similar authority (\u201cLaw\u201d)\nenacted, adopted, promulgated or applied by any legislature, agency, bureau, branch, department,\ndivision, commission, court, tribunal or other similar recognized organization or body of any\nfederal, state, county, municipal, local or foreign government or other similar recognized\norganization or body exercising similar powers or authority (a \u201cGovernmental Body\u201d), (ii) order,\nruling, decision, award, judgment, injunction or other similar determination or finding by, before\nor under the supervision of any Governmental Body or arbitrator (an \u201cOrder\u201d), (iii) Contract or\nPermit to which, in the case of (i), (ii) or (iii), Seller is a party or by which it is bound or to\nwhich any Purchased Asset is subject, or (iv) organizational document of Seller as in effect on the\nClosing Date, (b) result in the imposition of any lien, claim or encumbrance (an \u201cEncumbrance\u201d)\nupon any Purchased Asset, other than Permitted Encumbrances (as defined in Section 3.7),\n(c) require any Permit or Consent under any Law, Order, Contract or organizational document to\nwhich Seller is a party or by which Seller is bound or to which any Purchased Asset is subject or\n(d) in any other way materially and adversely impair any Purchased Asset. For purposes of this\nAgreement, \u201cPermit\u201d means permits, licenses, certificates, waivers, notices and similar\nauthorizations.",
+   "start_char": 10211
+  },
+  {
+   "clause_id": "C048:s3.4",
+   "label": "s3.4",
+   "heading": "Article 3 > 3.4 Subsequent Events; Solvency. Except as set forth in Schedule 3.4, since August",
+   "text": "3.4 Subsequent Events; Solvency. Except as set forth in Schedule 3.4, since August\n15, 2007 to the Closing Date, there have been no events, series of events or the lack of occurrence\nthereof that, singularly or in the aggregate, could reasonably be expected to have a material\nadverse effect on the Purchased Assets. Seller is not now insolvent, nor will Seller be rendered\ninsolvent by any of the Transactions. A person is \u201cinsolvent\u201d for purposes of this Section\n3.4 when the sum of its liabilities and obligations is greater than a fair valuation of all of\nits property.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 12209
+  },
+  {
+   "clause_id": "C048:s3.5",
+   "label": "s3.5",
+   "heading": "Article 3 > 3.5 No Undisclosed Liabilities",
+   "text": "3.5 No Undisclosed Liabilities. The Purchased Assets are not subject to any liability or\nobligation (and, to Seller\u2019s knowledge, there is no basis for any present or future Action or Order\nagainst Seller or the Purchased Assets giving rise to any liability or obligation), except for (a)\nthose reflected on Schedule 1.2(a) and (b) those arising after August 15, 2007, in Seller\u2019s\nordinary course of business, which, individually or in the aggregate, are not material and that do\nnot (i) result from, or relate to, any tort or infringement or any breach, violation of or default\nunder any Law, Order, Permit or Contract or (ii) arise out of any Action or Order. Seller does not\nhave any liability or obligation to pay any compensation to any broker, finder or agent with\nrespect to the Transactions for which the Buyer Parties could become directly or indirectly\nresponsible.",
+   "start_char": 12832
+  },
+  {
+   "clause_id": "C048:s3.6",
+   "label": "s3.6",
+   "heading": "Article 3 > 3.6 Legal Compliance",
+   "text": "3.6 Legal Compliance. Seller has materially complied with all Laws and Orders, and no Action\nis pending or, to Seller\u2019s knowledge, threatened against Seller alleging any failure to so comply.\nNo material expenditures are, or based on any Law, Order or Permit will be, required of Buyer to\nown and operate the Purchased Assets in compliance with all Laws, Orders and Permits at the time\nimmediately following the Closing.",
+   "start_char": 13708
+  },
+  {
+   "clause_id": "C048:s3.7",
+   "label": "s3.7",
+   "heading": "Article 3 > 3.7 Availability, Title to and Condition of Purchased Assets",
+   "text": "3.7 Availability, Title to and Condition of Purchased Assets. Except as set forth on\nSchedule 3.7, (a) Seller has (and subject to Buyer\u2019s own actions after the Closing, Buyer\nwill have) good, marketable and indefeasible title to, or a valid leasehold interest in, all of the\nPurchased Assets, in each case free and clear of any Encumbrances other than (i) statutory,\nmechanics\u2019 or other liens that were incurred in Seller\u2019s ordinary course of business, (ii)\nEncumbrances that are being contested in good faith and for which adequate reserve has been made,\n(iii) liens for Taxes incurred but not yet due and (iv) Encumbrances set forth on Schedule",
+   "start_char": 14130
+  },
+  {
+   "clause_id": "C048:s3.7~2",
+   "label": "s3.7~2",
+   "heading": "Article 3 > 3.7 (collectively, \u201cPermitted Encumbrances\u201d) and (b) all tangible assets (except for",
+   "text": "3.7 (collectively, \u201cPermitted Encumbrances\u201d) and (b) all tangible assets (except for Excluded\nAssets) included as part of the Purchased Assets, whether owned or leased, are free from defects\n(patent and latent), have been maintained in accordance with normal industry practice, are in good\noperating condition (subject to normal wear and tear) and are suitable for the purposes for which\nthey are currently used and currently proposed to be used.",
+   "start_char": 14777
+  },
+  {
+   "clause_id": "C048:s3.8",
+   "label": "s3.8",
+   "heading": "Article 3 > 3.8 Contracts",
+   "text": "3.8 Contracts. Schedule 3.8 lists each contract, agreement, arrangement, commitment,\ninstrument, document or similar understanding (whether written or oral), including leases,\nsubleases and rights thereunder (\u201cContracts\u201d) that relates to any of the Purchased Assets. Seller\nhas delivered to Buyer a correct and complete copy of each written Contract (as amended to date)\nlisted on Schedule 3.8 and a written summary setting forth the terms and conditions of each\noral Contract referred to in Schedule 3.8. Each such Contract is enforceable and will\ncontinue to be enforceable on identical terms following the consummation of the Transactions.\nNeither Seller nor, to Seller\u2019s knowledge, any of the counter-parties to any such Contract is, or\nhas been, in (and no event has occurred that, with or without notice or lapse of time, would create\nor constitute a) breach or violation of, or default under, any of such Contract\u2019s material\nprovisions. No party to such Contract has repudiated any provision of the Contract. Schedule\n3.8 denotes each such Contract to which Seller or any of its Affiliates is a party (excluding\nSeller). Each of the Contracts listed on Schedule 3.8 is assignable by Seller or its\nAffiliates without any other person\u2019s Consent. \u201cAffiliate\u201d with respect to a specified person\nmeans any other person who, directly or indirectly, through one or more intermediaries, controls or\nis controlled by, or is under common control with, the specified person.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 15225
+  },
+  {
+   "clause_id": "C048:s3.9",
+   "label": "s3.9",
+   "heading": "Article 3 > 3.9 Litigation",
+   "text": "3.9 Litigation. Schedule 3.9 sets forth each instance in which Seller (a) is subject\nto any outstanding Order or (b) is a party or the subject of, or, to Seller\u2019s knowledge, is\nthreatened to be made a party to or the subject of, any Action. No Order or Action required to be\nset forth in Schedule 3.9 questions the enforceability of a Transaction Document or the\nTransactions, or could result in any material adverse effect on the Purchased Assets, nor does\nSeller have any basis to believe that any such Action may be brought or threatened against Seller\nor any Buyer Party.",
+   "start_char": 16745
+  },
+  {
+   "clause_id": "C048:s3.10",
+   "label": "s3.10",
+   "heading": "Article 3 > 3.10 Environmental, Health and Safety Matters",
+   "text": "3.10 Environmental, Health and Safety Matters. As used in this Agreement, \u201cEnvironmental,\nHealth and Safety Requirements\u201d means all Laws, Orders, Permits, Contracts and programs (including\nthose promulgated or sponsored by industry associations, insurance companies and risk management\ncompanies) concerning or relating to public health and safety, worker/occupational health and\nsafety and pollution or protection of the environment, including those relating in any way to\nnoises, radiation or chemicals, toxic or hazardous materials, substances or wastes, each as amended\nand as now in effect. Except as set forth in Schedule 3.10, (a) Seller is in compliance\nwith all Environmental, Health and Safety Requirements in connection with owning, using,\nmaintaining or operating its business, operations or assets; (b) each location at which Seller\noperates, or has operated, the Purchased Assets is in compliance with all Environmental, Health and\nSafety Requirements; and (c) there are no pending or threatened allegations by any person that any\nof Seller\u2019s properties or assets are not, or that the Seller\u2019s operations have not been, conducted\nin compliance with all Environmental, Health and Safety Requirements.",
+   "start_char": 17322
+  },
+  {
+   "clause_id": "C048:s3.11",
+   "label": "s3.11",
+   "heading": "Article 3 > 3.11 Employees",
+   "text": "3.11 Employees.\n\n(a) Schedule 3.11 contains a list setting forth, (i) the name and current annual\nsalary and other compensation payable by Seller or its Affiliates to each employee, independent\ncontractor, agent or consultant of Seller or its Affiliates employed or engaged in connection with\nthe Purchased Assets (an \u201cEmployee\u201d); (ii) the profit sharing, bonus or other form of additional\ncompensation paid or payable by Seller or its Affiliates to, or for the benefit of, each such\nEmployee for the current fiscal year; and (iii) any and all loans outstanding from Seller or its\nAffiliates to any Employee. Except as set forth on Schedule 3.11, there are no oral or\nwritten contracts, agreements or arrangements relating to compensation or performance awards or\nobligating Seller or its Affiliates to increase the compensation or benefits presently being paid\nor hereafter payable to any of the Employees. There is not due or owing, and there will not be due\nand owing at the Closing, to any of the Employees, any sick pay, severance pay (whether arising out\nof the termination of an Employee prior to or subsequent to the Closing), compensable time or pay,\nincluding, but not limited to, salary, commission and bonuses, personal time or pay or vacation\ntime or vacation pay attributable to service rendered on or prior to the Closing Date, other than\nset forth on Schedule 3.11. There is not now, and there will not be as of the Closing\nDate, any liability of, or claims against, Seller or its Affiliates (including, without limitation,\nworkers\u2019 compensation claims and claims or suits for contribution to, or indemnification of, third\nparties, occupational health and safety, environmental, consumer protection or equal employment\nmatters) for injury, sickness, disease, discrimination, death or termination of employment of any\nEmployee or other employment matter (including, without limitation, any Employee or former Employee\nor any contractor or subcontractor of Seller or its Affiliates), to the extent attributable to an\nevent occurring, or a state of facts existing, prior to the Closing other than as set forth on\nSchedule 3.11; it being understood and agreed that Seller or its Affiliates shall\nremain liable for, and indemnify and hold harmless the Buyer Parties against, any and all claims,\nliabilities, damages, losses, costs or expenses, of any nature whatsoever, incurred by Seller or\nits Affiliates, or resulting from or relating to any Employees (whether hourly or salaried),\nincluding, but not limited to, those set forth on Schedule 3.11.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek\n\n\n(b) Seller is not a party to any collective bargaining agreements, written or oral, which\ncover any Employees. There have not been, and there are no, strikes, grievances, disputes or\ncontroversies pending or threatened between Seller or its Affiliates and any of their respective\nEmployees or any union or other organization claiming to represent such Employees\u2019 interests.\nThere is no request for union representation pending, and there is no present union organizing or\nelection activities in progress or, to Seller\u2019s knowledge, threatened with respect to any\nEmployees. There is no unfair labor practice complaint pending before the National Labor Relations\nBoard or, to Seller\u2019s knowledge, threatened against or relating to Seller.\n\n(c) The purchase of the Purchased Assets by Buyer hereunder will not subject the Buyer Parties\nto any absolute or contingent, direct or indirect liability to or claim by past, present or future\nEmployees (except for obligations expressly assumed by Buyer hereunder).",
+   "start_char": 18537
+  },
+  {
+   "clause_id": "C048:s3.12",
+   "label": "s3.12",
+   "heading": "Article 3 > 3.12 Employee Benefits",
+   "text": "3.12 Employee Benefits. Schedule 3.12 lists each non-qualified deferred compensation\nplan, qualified defined contribution retirement plan, qualified defined benefit retirement plan or\nother material fringe benefit plan or program that Seller or its Affiliates maintain or to which\nthey contribute with respect to the Employees. With respect to any employee benefit plan, within\nthe meaning of Section 3(3) of the Employee Retirement Income Security Act of 1974 (\u201cERISA\u201d), which\nis subject to ERISA and which is sponsored, maintained or contributed to, or has been sponsored,\nmaintained or contributed to, within six years prior to the Closing Date, by Seller or any person\ndeemed to be affiliated or aggregated with Seller under Sections 414(b), (c), (m) or (o) of the\nInternal Revenue Code of 1986 (the \u201cCode\u201d) or Section 4001(a)(14) of ERISA, (a) no unsatisfied\nwithdrawal liability or obligation, within the meaning of Section 4201 of ERISA, has been incurred,\n(b) no unsatisfied liability or obligation to the Pension Benefit Guaranty Corporation has been\nincurred by Seller or any ERISA Affiliate, (c) no accumulated funding deficiency, whether or not\nwaived, within the meaning of Section 302 of ERISA or Section 412 of the Code has been incurred and\n(d) all contributions (including installments) to such plan required by Section 302 of ERISA and\nSection 412 of the Code have been timely made. With respect to any kind of employee benefit plan,\nsuch plan has been funded and maintained in compliance with all Laws applicable thereto and the\nrequirements of such plan\u2019s governing documents.",
+   "start_char": 22152
+  },
+  {
+   "clause_id": "C048:s3.13",
+   "label": "s3.13",
+   "heading": "Article 3 > 3.13 Intellectual Property",
+   "text": "3.13 Intellectual Property. As used in this Agreement, \u201cIntellectual Property\u201d means any\nrights, licenses, charges, Encumbrances, equities and other claims that any person may have to\nclaim ownership, authorship or invention of, to use, to object to or prevent the modification of or\nto withdraw from circulation or control the publication or distribution of, any: (a) copyrights in\nboth published works and unpublished works, (b) fictitious business names, trading names, corporate\nnames, registered and unregistered trademarks, service marks and applications, (c) any (i) patents\nand patent applications and (ii) business methods, inventions and discoveries that may be\npatentable, (d) computer software or middleware and (e) know-how, trade secrets, confidential\ninformation, customer lists, software (source code and object code), technical\ninformation, data, process technology, plans, drawings and blue prints. Except as set forth\nin Schedule 3.13, Seller owns, or possesses adequate rights to use, all Intellectual\nProperty that constitutes a part of the Purchased Assets. No Permit is required for the assignment\nof all interests in the Intellectual Property constituting any Purchased Asset to Buyer as part of\nthe Transactions. To Seller\u2019s knowledge, Seller\u2019s use of the Intellectual Property does not, and\nBuyer\u2019s use of such Intellectual Property after Closing will not, infringe upon any rights any\nother person owns or holds.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 23750
+  },
+  {
+   "clause_id": "C048:s3.14",
+   "label": "s3.14",
+   "heading": "Article 3 > 3.14 Taxes",
+   "text": "3.14 Taxes. Seller is not subject to any liability or obligation for any federal, state,\nlocal or foreign income, gross receipts, license, payroll, employment, excise, occupation, customs,\nad valorem, duties, franchise, withholding, social security, unemployment, real property, personal\nproperty, sales, use, transfer, registration, estimated or other tax of any kind whatsoever,\nincluding any interest, penalty or addition thereto, whether disputed or not (\u201cTaxes\u201d), including\nTaxes relating to prior periods, other than those reflected or reserved against in Seller\u2019s\nfinancial statements or those incurred in Seller\u2019s ordinary course of business. Seller has duly\nfiled, when due, all Tax reports and returns in connection with and in respect of its business,\nassets and employees, and has timely paid and discharged all amounts shown as due thereon. Seller\nhas made available to Buyer accurate and complete copies of all of its Tax reports and returns for\nall periods, except those periods for which returns are not yet due. Except for Permitted\nEncumbrances, there are no Encumbrances for Taxes upon, or pending or threatened against, any\nPurchased Asset. Seller is not subject to any Tax allocation or sharing Contract.",
+   "start_char": 25239
+  },
+  {
+   "clause_id": "C048:s3.15",
+   "label": "s3.15",
+   "heading": "Article 3 > 3.15 Immediatek Common Stock",
+   "text": "3.15 Immediatek Common Stock.\n\n(a) Seller is an \u201caccredited investor\u201d within the meaning of Rule 501 of Regulation D\npromulgated under the Securities Act of 1933 (the \u201cSecurities Act\u201d);\n\n(b) Seller has sufficient knowledge and experience in investing in companies similar to\nImmediatek in terms of Immediatek\u2019s stage of development so as to be able to evaluate the risks and\nmerits of its investment in Immediatek, and Seller is able financially to bear the risks thereof,\nincluding a total loss of Seller\u2019s investment;\n\n(c) Seller (i) has received all the information that it has deemed necessary to make an\ninformed investment decision with respect to the acquisition of the Immediatek Shares; (ii)\nunderstands that Immediatek is subject to the reporting requirements of the Securities Exchange Act\nof 1934 (the \u201cExchange Act\u201d), and has had an opportunity to review all publicly available filings\nmade by Immediatek with the Securities and Exchange Commission (the \u201cSEC\u201d) pursuant to either the\nSecurities Act or the Exchange Act; (iii) has had the unrestricted opportunity to make such\ninvestigation as it has desired pertaining to Immediatek and the acquisition of an interest therein\nand to verify the information that is, and has been, available to it; and (iv) has had the\nopportunity to ask questions of Immediatek and representatives of Immediatek concerning Immediatek.\nThe foregoing, however, does not in any way limit or modify the representations and warranties\nmade by the Buyer Parties in ARTICLE 2;\n\nAsset Purchase Agreement \u2014 Radical/Immediatek\n\n\n(d) the Immediatek Shares being acquired by Seller are being acquired for its own account for\nthe purpose of investment and not with a view to, or for resale in connection with, any\ndistribution thereof within the meaning of the Securities Act;\n\n(e) Seller has not received any public solicitation or advertisement with respect to the\nImmediatek Shares;\n\n(f) Seller understands that (i) the Immediatek Shares have not been registered under the\nSecurities Act or any state securities laws by reason of their issuance in a transaction exempt\nfrom the registration requirements of the Securities Act and such laws, (ii) the Immediatek Shares\nmust be held indefinitely, unless a subsequent disposition thereof is registered under the\nSecurities Act or is exempt from such registration, and (iii) the Immediatek Shares will bear the\nlegend to such effect set forth in Section 3.16 hereof.",
+   "start_char": 26466
+  },
+  {
+   "clause_id": "C048:s3.16",
+   "label": "s3.16",
+   "heading": "Article 3 > 3.16 Legend",
+   "text": "3.16 Legend. Seller hereby acknowledges that the certificates evidencing the Immediatek\nShares will bear the legend set forth below or substantially similar legend:\n\nThe securities represented hereby have not been registered under the Securities\nAct of 1933, as amended (the \u201cAct\u201d), or under the securities laws of certain states.\nThese securities are subject to restrictions on transferability and resale and may\nnot be transferred or resold except as permitted under the Act and the applicable\nstate securities laws, pursuant to registration or exemption therefrom. The issuer\nof these securities may require an opinion of counsel (which may be counsel for the\nissuer) in form and substance satisfactory to the issuer to the effect that any\nproposed transfer or resale is in compliance with the Act and any applicable state\nsecurities laws.\n\nThe legend set forth above shall be removed by Immediatek from any certificate evidencing the\nImmediatek Shares, and Immediatek shall issue, or cause to be issued, a certificate without such\nlegend to the holder thereof, if requested, upon delivery to Immediatek of an opinion by counsel\n(which may be counsel for Immediatek) that such security can be freely transferred in a public sale\nwithout a registration statement being in effect and that such transfer will not jeopardize the\nexemption or exemptions from registration pursuant to which Immediatek issued the Immediatek\nShares; provided, however, that no opinion from counsel shall be required for any\ndispositions pursuant to Rule 144(k) under the Securities Act.",
+   "start_char": 28915
+  },
+  {
+   "clause_id": "C048:s3.17",
+   "label": "s3.17",
+   "heading": "Article 3 > 3.17 Third Party Options",
+   "text": "3.17 Third Party Options. There are no existing Contracts, options, commitments or rights\nwith, to or in any third party to acquire the Purchased Assets or any interest therein.",
+   "start_char": 30482
+  },
+  {
+   "clause_id": "C048:s3.18",
+   "label": "s3.18",
+   "heading": "Article 3 > 3.18 Creditors",
+   "text": "3.18 Creditors. On or after the Closing Date, the Buyer Parties shall not be subject to any\nclaim of a creditor of Seller, or to any obligation to pay, discharge or satisfy in any manner\nSeller\u2019s liabilities or other obligations as a result of the sale and transfer of the Purchased\nAssets to Buyer under this Agreement, other than liabilities assumed by Buyer pursuant to",
+   "start_char": 30661
+  },
+  {
+   "clause_id": "C048:s3.19",
+   "label": "s3.19",
+   "heading": "Article 3 > 3.19 Accuracy of Information Furnished",
+   "text": "3.19 Accuracy of Information Furnished. No representation, statement or information contained\nin this Agreement, any of the Transaction Documents or any Contract or other document made\navailable or furnished to any Buyer Party or their respective\nrepresentatives by Seller contains any untrue statement of a material fact or omits any\nmaterial fact necessary to make the information contained therein not misleading. All projections\nand estimates that have been provided to any Buyer Party were, at the time of creation, reasonably\nmade in good faith based on reasonable assumptions, given the circumstances at the time such\nassumptions were made.\n\nARTICLE 4\n\nCOVENANTS",
+   "start_char": 31095
+  },
+  {
+   "clause_id": "C048:s4.1",
+   "label": "s4.1",
+   "heading": "Article 4 > 4.1 General",
+   "text": "4.1 General. If, at any time after the Closing, any further action is necessary or desirable\nto carry out this Agreement\u2019s purposes, each Party will take such further action (including\nexecuting and delivering any further instruments and documents, obtaining any Permits and Consents\nand providing any reasonably requested information) as any other Party may reasonably request, all\nat the requesting Party\u2019s sole cost and expense (unless the requesting Party is entitled to\nindemnification therefor under ARTICLE 5).",
+   "start_char": 31766
+  },
+  {
+   "clause_id": "C048:s4.2",
+   "label": "s4.2",
+   "heading": "Article 4 > 4.2 Privilege Rights",
+   "text": "4.2 Privilege Rights. The Parties agree that, after the Closing, Buyer will be exclusively\nentitled to assert or waive rights with respect to any privileges to information that any Party may\nassert under Law relating to the Purchased Assets or the Assumed Liabilities, including in any\nAction related to the foregoing or any other Action in which Buyer or its assets are a party.\nPrivileged information includes privileges arising under, or relating to, the attorney-client\nrelationship, the accountant-client privilege and privileges relating to internal evaluative\nprocesses.\n\nARTICLE 5\n\nINDEMNIFICATION",
+   "start_char": 32285
+  },
+  {
+   "clause_id": "C048:s5.1",
+   "label": "s5.1",
+   "heading": "Article 5 > 5.1 Survival of Representations, Warranties and Covenants",
+   "text": "5.1 Survival of Representations, Warranties and Covenants. Each representation and warranty\nof the Parties contained herein and any certificate related to such representations and warranties\nwill survive the Closing and continue in full force and effect for one year thereafter, except (i)\nthe representations and warranties set forth in Sections 3.10, 3.12 and\n3.14, which will survive the Closing and continue in full force and effect until the\napplicable statute of limitations expires (or for five years if there is no applicable statute of\nlimitations) and (ii) the representations and warranties set forth in Sections 2.1,\n2.2, 3.1 and 3.2, which will survive the Closing and will continue in\nfull force and effect forever. Each covenant and obligation in this Agreement and any certificate\nor document delivered pursuant to this Agreement will survive the Closing forever. Unless\nexpressly waived pursuant to this Agreement, no representation, warranty, covenant, right or remedy\navailable to any person in connection with the Transactions will be deemed waived by any action or\ninaction of that person (including consummation of the Transactions, any inspection or\ninvestigation, or the awareness of any fact or matter) at any time, whether before, on or after the\nClosing.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 32892
+  },
+  {
+   "clause_id": "C048:s5.2",
+   "label": "s5.2",
+   "heading": "Article 5 > 5.2 Indemnification Provisions for the Buyer Parties\u2019 Benefit",
+   "text": "5.2 Indemnification Provisions for the Buyer Parties\u2019 Benefit. \"Damages\u201d means all losses\n(including diminution in value), damages and other costs and expenses of any kind or nature\nwhatsoever, whether known or unknown, contingent or vested, matured or unmatured, and whether or\nnot resulting from third-party claims, including costs (including reasonable fees and expenses of\nattorneys, other professional advisors and expert witnesses and the allocable portion\nof the relevant person\u2019s internal costs) of investigation, preparation and litigation in\nconnection with any Action or threatened Action. Seller shall indemnify and hold the Buyer Parties\nand their respective Affiliates, and their respective officers, directors, managers, employees,\nagents, representatives, controlling persons, stockholders and similarly situated persons, harmless\nfrom, and pay any and all Damages, directly or indirectly, resulting from, relating to, arising out\nof or attributable to any of the following: (a) any breach of any representation or warranty Seller\nhas made in this Agreement; (b) any breach, violation or default by Seller of any obligation of\nSeller in this Agreement; (c) the operation and ownership of, or conditions first occurring with\nrespect to, the Purchased Assets prior to 11:59 p.m. on the Closing Date (other than the Assumed\nLiabilities relating thereto); and (d) the Excluded Assets or Excluded Liabilities.",
+   "start_char": 34223
+  },
+  {
+   "clause_id": "C048:s5.3",
+   "label": "s5.3",
+   "heading": "Article 5 > 5.3 Indemnification Provisions for Seller\u2019s Benefit",
+   "text": "5.3 Indemnification Provisions for Seller\u2019s Benefit. Each Buyer Party shall, jointly and\nseverally, indemnify and hold Seller and its Affiliates, and their respective officers, directors,\nmanagers, employees, agents, representatives, controlling persons, stockholders and similarly\nsituated persons, harmless from, and pay any and all Damages, directly or indirectly, resulting\nfrom, relating to, arising out of or attributable to any of the following: (a) any breach of any\nrepresentation or warranty that a Buyer Party has made in this Agreement; (b) any breach, violation\nor default by a Buyer Party of any obligation of a Buyer Party in this Agreement; and (c) except as\ncontemplated by Section 5.2, the Assumed Liabilities or Purchased Assets.",
+   "start_char": 35645
+  },
+  {
+   "clause_id": "C048:s5.4",
+   "label": "s5.4",
+   "heading": "Article 5 > 5.4 Indemnification Claim Procedures",
+   "text": "5.4 Indemnification Claim Procedures. If any Action is commenced or threatened that may give\nrise to a claim for indemnification (an \u201cIndemnification Claim\u201d) by any person entitled to\nindemnification under this Agreement (each, an \u201cIndemnified Party\u201d) against any person obligated to\nindemnify an Indemnified Party (an \u201cIndemnitor\u201d), then such Indemnified Party will promptly give\nnotice to the Indemnitor. Failure to notify the Indemnitor will not relieve the Indemnitor of any\nliability that it may have to the Indemnified Party, except to the extent the defense of such\nAction is materially and irrevocably prejudiced by the Indemnified Party\u2019s failure to give such\nnotice. An Indemnitor may elect at any time to assume, and thereafter conduct, the defense of the\nIndemnification Claim with counsel of the Indemnitor\u2019s choice reasonably satisfactory to the\nIndemnified Party; provided, however, that the Indemnitor will not approve of the\nentry of any judgment or enter into any settlement with respect to the Indemnification Claim\nwithout the Indemnified Party\u2019s prior written approval (which must not be withheld unreasonably).\nUntil an Indemnitor assumes the defense of the Indemnification Claim, the Indemnified Party may\ndefend against the Indemnification Claim in any manner the Indemnified Party reasonably deems\nappropriate. If the Indemnified Party gives an Indemnitor notice of an Indemnification Claim and\nthe Indemnitor does not, within ten (10) days after such notice is given, give notice to the\nIndemnified Party of its election to assume the defense of such Indemnification Claim and\nthereafter promptly assume such defense, then the Indemnitor will be bound by any judicial\ndetermination made with respect to such Indemnification Claim or any compromise or settlement of\nsuch Indemnification Claim effected by the Indemnified Party.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 36395
+  },
+  {
+   "clause_id": "C048:s5.5",
+   "label": "s5.5",
+   "heading": "Article 5 > 5.5 Limitations on Indemnification Liability",
+   "text": "5.5 Limitations on Indemnification Liability. Any claims an Indemnified Party makes under\nthis ARTICLE 5 will be limited as follows:\n\n(a) Ceiling. The aggregate liability for monetary Damages of the Buyer\nParties, on the one hand, and Seller, on the other, under this Agreement related to breaches\nof the representations, warranties and covenants herein will not exceed an\namount equal to the Purchase Price, provided, however, that the\nlimitation contemplated hereby will not be applicable with respect to (i) breaches of\nSections 2.1, 2.2, 3.1 or 3.2 or ARTICLE 4,\n(ii) instances of fraud, (iii) liabilities the Buyer Parties may incur with respect to\nExcluded Assets or Excluded Liabilities or (iv) liabilities Seller may incur with respect to\nthe Assumed Liabilities.\n\n(b) Basket/Threshold. The Buyer Parties, on the one hand, and Seller, on the\nother, will have no liability for monetary Damages related to breaches of the\nrepresentations and warranties in ARTICLE 2 (with respect to the Buyer Parties) or\nARTICLE 3 (with respect to Seller), unless and until the aggregate Damages related\nthereto exceed ten percent (10%) of the Purchase Price (as expressed in a dollar amount);\nprovided, however, that, if the aggregate Damages related thereto of the\nBuyer Parties, on the one hand, or Seller, on the other, exceeds such amount, the\nIndemnitor\u2019s liability will relate back to, and include, the first dollar of such aggregate\nDamages. If Damages arise as Excluded Liabilities or Assumed Liabilities and also as a\nresult of breaches of a Party\u2019s representations and warranties under ARTICLE 2 or\nARTICLE 3, such Damages will be deemed to be Excluded Liabilities or Assumed\nLiabilities, as applicable, and will not be subject to the limits of this Section\n5.5(b).",
+   "start_char": 38297
+  },
+  {
+   "clause_id": "C048:s5.6",
+   "label": "s5.6",
+   "heading": "Article 3 , such Damages will be deemed to be Excluded Liabilities or Assumed > 5.6 Negligence of Another Person",
+   "text": "5.6 Negligence of Another Person. ANY PARTY\u2019S LIABILITY UNDER THIS AGREEMENT WILL NOT BE\nNEGATED BY ANY OTHER PERSON\u2019S ALLEGED OR PROVEN SOLE, JOINT OR CONTRIBUTORY NEGLIGENCE.",
+   "start_char": 40065
+  },
+  {
+   "clause_id": "C048:s5.7",
+   "label": "s5.7",
+   "heading": "Article 3 , such Damages will be deemed to be Excluded Liabilities or Assumed > 5.7 Indemnification for Non\u2014Compliance with Bulk Sales Statute",
+   "text": "5.7 Indemnification for Non\u2014Compliance with Bulk Sales Statute. The Buyer Parties\nacknowledge that Seller will not comply with any bulk transfer Laws of any jurisdiction in\nconnection with the Transactions. Seller will indemnify the Buyer Parties for any Damages\nresulting from, or relating to, such non-compliance and Section 5.5 will not apply to\nDamages incurred as a result thereof.\n\nARTICLE 6\n\nMISCELLANEOUS",
+   "start_char": 40243
+  },
+  {
+   "clause_id": "C048:s6.1",
+   "label": "s6.1",
+   "heading": "Article 6 > 6.1 Entire Agreement",
+   "text": "6.1 Entire Agreement. This Agreement, together with the other Transaction Documents and all\nschedules, exhibits, annexes or other attachments hereto or thereto, and the certificates,\ndocuments, instruments and writings that are delivered pursuant hereto or thereto, constitutes the\nentire agreement and understanding of the Parties in respect of the subject matter hereof and\nsupersede all prior understandings, agreements or representations by or among the Parties, written\nor oral, to the extent they relate in any way to the subject matter hereof. Except as provided in\nARTICLE 5, there are no third party beneficiaries having rights under or with respect to\nthis Agreement.",
+   "start_char": 40657
+  },
+  {
+   "clause_id": "C048:s6.2",
+   "label": "s6.2",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.2 Assignment; Binding Effect. No Party other than Buyer may assign either this Agr",
+   "text": "6.2 Assignment; Binding Effect. No Party other than Buyer may assign either this Agreement or\nany of its rights, interests or obligations hereunder without the prior written approval of the\nother Parties, and any such assignment by a Party without prior written approval of the other\nParties will be deemed invalid and not binding on such other Parties. All of the terms,\nagreements, covenants, representations, warranties and conditions of this Agreement are\nbinding upon, inure to the benefit of and are enforceable by, the Parties and their respective\nsuccessors and permitted assigns.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 41336
+  },
+  {
+   "clause_id": "C048:s6.3",
+   "label": "s6.3",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.3 Joint and Several Obligations",
+   "text": "6.3 Joint and Several Obligations. Notwithstanding anything to the contrary in this\nAgreement, the covenants and obligations of, and the representations and warranties made by or\nattributable to, any Buyer Party pursuant to this Agreement will be deemed to be made by, and\nattributable to, each Buyer Party, jointly and severally, and Seller will have the right to pursue\nremedies against any one or more Buyer Parties without any obligation to give notice to or to\npursue all Buyer Parties, or to give notice to or pursue any individual Buyer Party, before\npursuing any other Buyer Party.",
+   "start_char": 41974
+  },
+  {
+   "clause_id": "C048:s6.4",
+   "label": "s6.4",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.4 Notices",
+   "text": "6.4 Notices. All notices, requests and other communications provided for, or permitted to be\ngiven, under this Agreement must be in writing and must be given by personal delivery, by certified\nor registered United States mail (postage prepaid, return receipt requested), by a nationally\nrecognized overnight delivery service for next day delivery, or by facsimile transmission, to the\nintended recipient at the address set forth for the recipient on the signature page hereto (or to\nsuch other address as any Party may give in a notice given in accordance with the provisions\nhereof). All notices, requests or other communications will be effective and deemed given only as\nfollows: (i) if given by personal delivery, upon such personal delivery, (ii) if sent by certified\nor registered mail, on the fifth (5th) business day after being deposited in the United\nStates mail, (iii) if sent for next day delivery by overnight delivery service, on the date of\ndelivery as confirmed by written confirmation of delivery or (iv) if sent by facsimile, upon the\ntransmitter\u2019s confirmation of receipt of such facsimile transmission, except that if such\nconfirmation is received after 5:00 p.m. (in the recipient\u2019s time zone) on a business day, or is\nreceived on a day that is not a business day, then such notice, request or communication will not\nbe deemed effective or given until the next succeeding business day. Notices, requests and other\ncommunications sent in any other manner, including by electronic mail, will not be effective.",
+   "start_char": 42565
+  },
+  {
+   "clause_id": "C048:s6.5",
+   "label": "s6.5",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.5 Specific Performance; Remedies. Each Party acknowledges and agrees that the othe",
+   "text": "6.5 Specific Performance; Remedies. Each Party acknowledges and agrees that the other Parties\nwould be damaged irreparably if any provision of this Agreement were not performed in accordance\nwith its specific terms or were otherwise breached. Accordingly, the Parties will be entitled to\nan injunction or injunctions to prevent breaches of the provisions of this Agreement and to enforce\nspecifically this Agreement and its provisions in any action or proceeding instituted in any state\nor federal court sitting in Dallas County, Texas having jurisdiction over the Parties and the\nmatter, in addition to any other remedy to which they may be entitled, at law or in equity. Except\nas expressly provided herein, the rights, obligations and remedies created by this Agreement are\ncumulative and in addition to any other rights, obligations or remedies otherwise available at law\nor in equity. Nothing herein will be considered an election of remedies.",
+   "start_char": 44095
+  },
+  {
+   "clause_id": "C048:s6.6",
+   "label": "s6.6",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.6 Headings",
+   "text": "6.6 Headings. The article and section headings contained in this Agreement are inserted for\nconvenience only and will not affect in any way the meaning or interpretation of this Agreement.",
+   "start_char": 45045
+  },
+  {
+   "clause_id": "C048:s6.7",
+   "label": "s6.7",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.7 Governing Law",
+   "text": "6.7 Governing Law. THIS AGREEMENT WILL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE\nLAWS OF THE STATE OF TEXAS, WITHOUT GIVING EFFECT TO ANY CHOICE OF LAW PRINCIPLES.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 45235
+  },
+  {
+   "clause_id": "C048:s6.8",
+   "label": "s6.8",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.8 Amendment; Extensions; Waivers. No amendment, modification, waiver, replacement,",
+   "text": "6.8 Amendment; Extensions; Waivers. No amendment, modification, waiver, replacement,\ntermination or cancellation of any provision of this Agreement will be valid, unless the same is in\nwriting and signed by Buyer, Seller and Immediatek. Each waiver of a right hereunder does not\nextend beyond the specific event or circumstance giving rise to the right. No waiver by any Party\nof any default, misrepresentation or breach of warranty or covenant hereunder, whether intentional\nor not, may be deemed to extend to any prior or subsequent default, misrepresentation or breach of\nwarranty or covenant hereunder or affect in any way any rights arising because of any prior or\nsubsequent such occurrence. Neither the failure nor any delay on the part of any Party to exercise\nany right or remedy under this Agreement will operate as a waiver thereof, nor does any single or\npartial exercise of any right or remedy preclude any other or further exercise of the same or of\nany other right or remedy.",
+   "start_char": 45460
+  },
+  {
+   "clause_id": "C048:s6.9",
+   "label": "s6.9",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.9 Severability",
+   "text": "6.9 Severability. The provisions of this Agreement will be deemed severable and the\ninvalidity or unenforceability of any provision will not affect the validity or enforceability of\nthe other provisions hereof; provided, however, that if any provision of this\nAgreement, as applied to any Party or to any circumstance, is judicially determined not to be\nenforceable in accordance with its terms, the Parties agree that the court judicially making such\ndetermination may modify the provision in a manner consistent with its objectives such that it is\nenforceable, and/or to delete specific words or phrases, and in its modified form, such provision\nwill then be enforceable and will be enforced.",
+   "start_char": 46452
+  },
+  {
+   "clause_id": "C048:s6.10",
+   "label": "s6.10",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.10 Expenses",
+   "text": "6.10 Expenses. Except as otherwise expressly provided in this Agreement, each Party will bear\nits own costs and expenses incurred in connection with the preparation, execution and performance\nof this Agreement and the Transactions, including all fees and expenses of agents, representatives,\nfinancial advisors, legal counsel and accountants.",
+   "start_char": 47148
+  },
+  {
+   "clause_id": "C048:s6.11",
+   "label": "s6.11",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.11 Counterparts; Effectiveness. This Agreement may be executed in any number of",
+   "text": "6.11 Counterparts; Effectiveness. This Agreement may be executed in any number of\ncounterparts, each of which will be deemed an original, but all of which together will constitute\none and the same instrument. This Agreement will become effective when one or more counterparts\nhave been signed by each Party and delivered to the other Parties.",
+   "start_char": 47492
+  },
+  {
+   "clause_id": "C048:s6.12",
+   "label": "s6.12",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.12 Construction",
+   "text": "6.12 Construction. This Agreement has been freely and fairly negotiated among the Parties.\nIf an ambiguity or question of intent or interpretation arises, this Agreement will be construed as\nif drafted jointly by the Parties and no presumption or burden of proof will arise favoring or\ndisfavoring any Party because of the authorship of any provision of this Agreement. Any reference\nto any law also will be deemed to refer to such law as amended and all rules and regulations\npromulgated thereunder, unless the context requires otherwise. The words \u201cinclude,\u201d \u201cincludes,\u201d\nand \u201cincluding\u201d will be deemed to be followed by \u201cwithout limitation.\u201d The word \u201cperson\u201d includes\nindividuals, entities and Governmental Bodies. Pronouns in masculine, feminine and neuter genders\nwill be construed to include any other gender, and words in the singular form will be construed to\ninclude the plural and vice versa, unless the context otherwise requires. The words \u201cthis\nAgreement,\u201d \u201cherein,\u201d \u201chereof,\u201d \u201chereby,\u201d \u201chereunder,\u201d and words of similar import refer to this\nAgreement as a whole and not to any particular subdivision, unless expressly so limited. The\nParties intend that each representation, warranty and covenant contained herein will have\nindependent significance. If any Party has breached any representation, warranty or covenant\ncontained herein in any respect, the fact that there exists another representation, warranty or\ncovenant relating to the same subject matter (regardless of\nthe relative levels of specificity) that the Party has not breached will not detract from or\nmitigate the fact that the Party is in breach of the first representation, warranty or covenant.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek",
+   "start_char": 47836
+  },
+  {
+   "clause_id": "C048:s6.13",
+   "label": "s6.13",
+   "heading": "Article 5 , there are no third party beneficiaries having rights under or with respect to > 6.13 Schedules",
+   "text": "6.13 Schedules. The disclosures in the Schedules, and those in any supplement thereto, relate\nonly to the representations and warranties in the section or paragraph of the Agreement to which\nthey expressly relate and not to any other representation or warranty in this Agreement. If there\nis any inconsistency between the statements in the body of this Agreement and those in the\nSchedules (other than an exception expressly set forth in the Schedules with respect to a\nspecifically identified representation or warranty), the statements in the body of this Agreement\nwill control. Nothing in the Schedules will be deemed adequate to disclose an exception to a\nrepresentation or warranty made herein, unless the Schedules identify the exception with reasonable\nparticularity and describe the relevant facts in reasonable detail. The mere listing (or inclusion\nof a copy) of a document or other item in a Schedule will not be deemed adequate to disclose an\nexception to a representation or warranty made in this Agreement (unless the representation or\nwarranty pertains to the existence of the document or other item itself).\n\nSIGNATURE PAGES FOLLOW\n\nAsset Purchase Agreement \u2014 Radical/Immediatek\n\n\nSIGNATURE PAGE\n\nTO\n\nASSET PURCHASE AGREEMENT\n\nIN WITNESS WHEREOF, the Parties have caused this Agreement to be executed as of the date\nstated in the introductory paragraph of this Agreement.\n\nBUYER:\n\nAddress:\n\n320 South Walton\n\nIMKI Ventures, Inc.,\n\nDallas, Texas 75226\n\na Delaware corporation\n\nAttn: President\n\nFax: (214) 744-8811\n\nBy:\n\n/s/ DARIN DIVINIA\n\nName:\n\nDarin Divinia\n\nTitle:\n\nPresident & Chief Executive Officer\n\nIMMEDIATEK:\n\nAddress:\n\n320 South Walton\n\nImmediatek, Inc.,\n\nDallas, Texas 75226\n\na Nevada corporation\n\nAttn: President\n\nFax: (214) 744-8811\n\nBy:\n\n/s/ DARIN DIVINIA\n\nName:\n\nDarin Divinia\n\nTitle:\n\nPresident & Chief Executive Officer\n\nSELLER:\n\nAddress:\n\nc/o Radical Management, LLC\n\nRadical Holdings LP,\n\n5424 Deloache Avenue\n\na Texas limited partnership\n\nDallas, Texas 75220\n\nAttn: President\n\nBy:\n\nRadical Management, LLC,\n\na Texas limited liability company,\n\nits general partner\n\nWith a copy (which shall not constitute notice):\n\nBy:\n\n/s/ MARTIN WOODALL\n\nName:\n\nMartin Woodall\n\nRobert S. Hart, Esq.\n\nTitle:\n\nVice President\n\n5424 Deloache Avenue\n\nDallas, Texas 75220\n\nFax: (214) 696-3380\n\nAsset Purchase Agreement \u2014 Radical/Immediatek\n\nSCHEDULES\n\nTO\n\nASSET PURCHASE AGREEMENT\n\nIntentionally omitted.\n\nAsset Purchase Agreement \u2014 Radical/Immediatek\n\nS-1",
+   "start_char": 49562
+  }
+ ]
+}

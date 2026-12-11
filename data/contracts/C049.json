@@ -1,0 +1,340 @@
+{
+ "contract_id": "C049",
+ "meta": {
+  "contract_id": "C049",
+  "contract_type": "asset_purchase",
+  "company": "COMMUNICATE COM INC",
+  "cik": "1108630",
+  "accession": "0001176256-07-000676",
+  "filename": "exhibit10-1.htm",
+  "exhibit": "EX-10.1",
+  "form": "8-K",
+  "filed": "2007-11-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1108630/000117625607000676/exhibit10-1.htm",
+  "chars": "39375"
+ },
+ "clauses": [
+  {
+   "clause_id": "C049:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.1\nASSETS PURCHASE AGREEMENT DATED NOVEMBER 12, 2007\n\nExhibit 10.1\n\nASSET PURCHASE AGREEMENT\n\nBETWEEN\n\nCOMMUNICATE.COM, INC.\n\nAND\n\nFREQENTTRAVELLER.COM, INC.\n\nDated as of November 12, 2007\n\nASSET PURCHASE AGREEMENT\n\n THIS ASSET PURCHASE\nAGREEMENT (this \u201cAgreement\u201d) is entered as of November 12, 2007, by\nand between Communicate.com, Inc., a Nevada corporation (\"Buyer\"),\nand FrequentTraveller.com, Inc., a Nevada corporation\n(\"Seller\").\n\nRECITALS\n\n WHEREAS, Seller conducts a\nbusiness that provides travel services and related products to consumers online\nand by telephone to destination encompassed by the geographic domain names owned\nand leased by Seller;\n\n WHEREAS, Seller is the\nowner of all tangible and intangible assets associated or used in connection\nwith the operation of the domain name FrequentTraveller.com and other domain\nnames operated by Seller and which are the subject matter of this Agreement (the\n\u201cDomain Names\u201d); \n\n WHEREAS, Seller is the\nlessee of certain domain names owned by the Buyer and leased to Seller (the\n\u201cDomain Names\u201d) pursuant to a Domain Lease Agreement entered into by the parties\non May 1, 2005 (the \u201cDomain Lease Agreement\u201d);\n\n WHEREAS, the Parties\ndesire to terminate the Domain Lease Agreement upon Closing of this Agreement;\nand\n\n WHEREAS, the Seller\ndesires to sell and transfer to Buyer, and Buyer desires to purchase from Seller\nall of the tangible and intangible assets associated or used in connection with\nthe operation of FrequentTravellere.com, Indonesia.com, Malaysia.com, and\nBrazil.com and the other Domain Names being transferred and sold hereunder (the\n\u201cBusiness\u201d) upon the terms and subject to the conditions hereinafter set\nforth.\n\n NOW, THEREFORE, in\nconsideration of the foregoing and the representations, warranties, covenants\nand agreements herein contained, the parties hereto agree as follows:\n\n ARTICLE I DEFINITIONS",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C049:s1.01",
+   "label": "s1.01",
+   "heading": "Article I DEFINITIONS > 1.01 Definitions",
+   "text": "Section 1.01. Definitions. In addition to the other terms defined\nthroughout this Agreement, the following terms, as used herein, have the\nfollowing meanings:\n\n \"Ancillary Agreements\"\nmeans the Bill of Sale and Assumption and Assignment Agreements.\n\n \"Lien\" means, with respect\nto any asset, any mortgage, lien, pledge, charge, security interest or\nencumbrance of any kind in respect of such asset.\n\n\n \"Person\" means an\nindividual, corporation, partnership, association, trust or other entity or\norganization, including a government or political subdivision or an agency or\ninstrumentality thereof.\n\n \"Proprietary Rights\" means\nall (A) patents, patent applications, patent disclosures and all related\ncontinuation, continuation-in-part, divisional, reissue, re-examination,\nutility, model, certificate of invention and design patents, patent\napplications, registrations and applications for registrations, (B) trademarks,\nservice marks, trade dress, logos, tradenames, service names and corporate names\nand registrations and applications for registration thereof, (C) copyrights and\nregistrations and applications for registration thereof, (D) mask works and\nregistrations and applications for registration thereof, (E) computer software,\ndata and documentation, (F) trade secrets and confidential business information,\nwhether patentable or nonpatentable and whether or not reduced to practice,\nknow-how, manufacturing and product processes and techniques, research and\ndevelopment information, copyrightable works, financial, marketing and business\ndata, pricing and cost information, business and marketing plans and customer\nand supplier lists and information, (G) other proprietary rights relating to any\nof the foregoing including without limitation associated goodwill and remedies\nagainst infringements thereof and rights of protection of an interest therein\nunder the laws of all jurisdictions, (H) copies and tangible embodiments\nthereof, and (I) all ownership rights in the content and text, navigational\ndevices, menu structures or arrangement, icons, operational instructions,\nscripts, commands, syntax, source codes, screen design and other designs and\nvisual expressions related to the operation of the Business, including without\nlimitation all web pages layout, graphics, databases, online forms, search\nengines, banner advertisement (whether at the site or network), whether stored,\nencoded, recorded or written on disk, tape, film, memory device, paper or other\nmedia of any nature.\n\n \u201cSeller\u2019s Proprietary\nRights\u201d means all Proprietary Rights relating to the Business that are owned\nor licensed by Seller, or that are used in the operation of the Business or\nnecessary for the operation of the Business.\n\n \u201cShares\u201d means an\naggregate of 8,000,000 shares of the Seller\u2019s common stock owned by Buyer,\n$0.001 par value per share.\n\n ARTICLE II PURCHASE AND\nSALE",
+   "start_char": 1889
+  },
+  {
+   "clause_id": "C049:s2.01",
+   "label": "s2.01",
+   "heading": "Article II PURCHASE AND > 2.01 Purchase and",
+   "text": "2.01. Purchase and\nSale. Upon the terms and subject to the conditions of this Agreement,\nBuyer agrees to purchase from Seller and Seller agrees to sell, transfer, assign\nand deliver, or cause to be sold, transferred, assigned and delivered, to Buyer\nat Closing, free and clear of all Liens, all of the assets, properties and\nbusiness, other than the Excluded Assets, of every kind and description,\nwherever located, personal, tangible or intangible, owned, held or used in the\nconduct of the Business by Seller all as described and set forth on Schedule\n2.01 hereto (the \"Purchased Assets\") and including, without\nlimitation, all right, title and interest of Seller in, to and under such of the\nforegoing. Although Schedule 2.01 is intended to be \n\n\ncomplete, in the event such Schedule fails to contain the\ndescription of any asset belonging to Seller which is used solely for the\nbusiness and operation of the Business or is otherwise necessary for the\nownership of the Business, such assets shall nonetheless be deemed transferred\nto the Buyer at the Closing.",
+   "start_char": 4768
+  },
+  {
+   "clause_id": "C049:s2.02",
+   "label": "s2.02",
+   "heading": "Article II PURCHASE AND > 2.02 Excluded",
+   "text": "2.02. Excluded\nAssets. Buyer expressly understands and agrees that the following\nassets and properties of Seller (the \"Excluded Assets\") shall be excluded\nfrom the Purchased Assets: \n\n(i) \nall of Seller's cash and cash equivalents on\n hand and in banks; \n\n(ii) \nall real property and leases of Seller, and\n other interests in, real property, in each case together with all\n buildings, fixtures, and improvements erected thereon; and",
+   "start_char": 5833
+  },
+  {
+   "clause_id": "C049:s2.03",
+   "label": "s2.03",
+   "heading": "Article II PURCHASE AND > 2.03 Assumption of",
+   "text": "2.03. Assumption of\nLiabilities. Upon the terms and subject to the conditions of this\nAgreement, Buyer agrees, effective at the time of Closing, to assume only the\nliabilities of Seller under such agreements between Seller and third parties\nrelated to the operation of the Business and as more specifically set forth on\nSchedule 2.03 hereto (the \"Assumed Liabilities\").",
+   "start_char": 6268
+  },
+  {
+   "clause_id": "C049:s2.04",
+   "label": "s2.04",
+   "heading": "Article II PURCHASE AND > 2.04 Excluded",
+   "text": "2.04. Excluded\nLiabilities. Notwithstanding any provision in this Agreement or\nany other writing to the contrary, Buyer is assuming only the Assumed\nLiabilities and is not assuming any other liability or obligation of Seller (or\nany predecessor owner of all or part of its business and assets) of whatever\nnature whether presently in existence or arising or asserted hereafter. All such\nother liabilities and obligations shall be retained by and remain obligations\nand liabilities of Seller (all such liabilities and obligations not being\nassumed are referred to as the \"Excluded Liabilities\"), including\nwithout limitation that Seller expressly agrees that the following liabilities\nand claims against Seller shall remain Seller\u2019s liabilities and Seller further\nagrees to fully indemnify and hold Buyer harmless from any and all claims or\ncauses of action related thereto as further provided in this Agreement:\n\n(i) \nServices provided to Seller by Christopher\n Bohn, including without limitation notice of claim filed with the Labor\n Commissioner, State of California by Christopher Bohn against\n FrequentTraveller.com, Inc. on June 18, 2007 (State Case Number 23-26375\n LMS); and \n\n(ii) \nAlleged copyright infringement and unauthorized\n use related to certain photographs posted on Malaysia.com and all claims\n for royalty payments or otherwise associated therewith whether claimed by\n Getty Images (US), Inc. or any other party.",
+   "start_char": 6640
+  },
+  {
+   "clause_id": "C049:s2.05",
+   "label": "s2.05",
+   "heading": "Article II PURCHASE AND > 2.05 Assignment of",
+   "text": "2.05. Assignment of\nContracts and Rights. Seller and Buyer will use their best\nefforts (but without any payment of money by Buyer) to obtain the consent of the\nother parties to any Purchased Asset or claim or right or any benefit arising\nthereunder for the assignment thereof to Buyer as Buyer may request. If such\nconsent is not obtained, or if an attempted assignment \n\n\nwould be ineffective or would adversely affect the rights of\nSeller thereunder so that Buyer would not in fact receive all such rights, then\nSeller and Buyer will negotiate in good faith an adjustment in the consideration\npaid by Buyer for the Purchased Assets.",
+   "start_char": 8075
+  },
+  {
+   "clause_id": "C049:s2.06",
+   "label": "s2.06",
+   "heading": "Article II PURCHASE AND > 2.06 Purchase",
+   "text": "2.06. Purchase\nPrice. The purchase price and consideration for the Purchased\nAssets (the \"Purchase Price\") is (a) the delivery of the Shares endorsed\nin favor of Seller, and (b) the cancellation of $261,833.19 of debt owing from\nSeller to Buyer under the Domain Lease Agreement, and (c) the assumption of the\nAssumed Liabilities. In addition, the Parties agree that the Domain Lease\nAgreement shall be deemed terminated and of no further force or effect upon the\nClosing of this Agreement and that all rights, duties and obligations thereunder\nshall be terminated.",
+   "start_char": 8712
+  },
+  {
+   "clause_id": "C049:s2.07",
+   "label": "s2.07",
+   "heading": "Article II PURCHASE AND > 2.07 Closing",
+   "text": "2.07. Closing. The closing (the \"Closing\") of the\npurchase and sale of the Purchased Assets and the assumption of the Assumed\nLiabilities hereunder shall take place simultaneously with the execution of the\nthis Agreement and the Ancillary Agreements at the offices of Richardson &\nPatel LLP, 11900 Wilshire Boulevard, Suite 500, Los Angeles, California 90024 on\nor around November 12, 2007 (the \u201cClosing Date\u201d). At the Closing:\n\n (a) Buyer shall deliver to Seller\na stock certificate representing the Shares. The Certificate shall be duly\nendorsed for transfer in favor of the Seller. \n\n (b) Seller and Buyer shall enter\ninto the Ancillary Agreements represented by a Bill of Sale substantially in the\nform attached hereto as Exhibit A and Assignment and Assumption Agreement\nsubstantially in the form attached hereto as Exhibit B, and Seller shall\ndeliver to Buyer such endorsements, consents, assignments and other good and\nsufficient instruments of conveyance and assignment as the parties and their\nrespective counsel shall deem reasonably necessary or appropriate to vest in\nBuyer all right, title and interest in, to and under the Purchased Assets.\n\n (c) Seller shall deliver\ndocumentation satisfactory to Buyer and Buyer\u2019s counsel evidencing the release\nof all Liens on the Purchased Assets.\n\n (d) Seller and Buyer shall also\nexecute and deliver all such instruments, documents and certificates as may be\nreasonably requested by the other party that are necessary, appropriate or\ndesirable for the consummation at the Closing of the transactions contemplated\nby this Agreement, including copies of actions of their respective boards of\ndirectors and/or shareholders and such other writings as each may reasonably\nrequest.\n\nARTICLE III\nREPRESENTATIONS AND WARRANTIES OF\nSELLER\n\n Seller hereby represents and warrants\nto Buyer that:",
+   "start_char": 9280
+  },
+  {
+   "clause_id": "C049:s3.01",
+   "label": "s3.01",
+   "heading": "Article III > 3.01 Corporate",
+   "text": "3.01. Corporate\nExistence and Power. Seller is a corporation duly incorporated,\nvalidly existing and in good standing under the laws of its jurisdiction of\nincorporation, and has all corporate powers and all material governmental\nlicenses, authorizations, consents and approvals required to carry on its\nbusiness as now conducted.",
+   "start_char": 11120
+  },
+  {
+   "clause_id": "C049:s3.02",
+   "label": "s3.02",
+   "heading": "Article III > 3.02 Corporate",
+   "text": "3.02. Corporate\nAuthorization. The execution, delivery and performance by Seller\nof this Agreement and each of the Ancillary Agreements to which it is a party,\nand the consummation by Seller of the transactions contemplated hereby and\nthereby are within Seller's corporate powers and have been duly authorized by\nall necessary corporate action on the part of Seller. This Agreement and each of\nthe Ancillary Agreements to which Seller is a party constitute valid and binding\nagreements of Seller.",
+   "start_char": 11453
+  },
+  {
+   "clause_id": "C049:s3.03",
+   "label": "s3.03",
+   "heading": "Article III > 3.03 Governmental",
+   "text": "3.03. Governmental\nAuthorization. The execution, delivery and performance by Seller\nof this Agreement and each of the Ancillary Agreements do not require any action\nby or in respect of, or filing with, any governmental body, agency, official or\nauthority.",
+   "start_char": 11952
+  },
+  {
+   "clause_id": "C049:s3.04",
+   "label": "s3.04",
+   "heading": "Article III > 3.04 Non-Contravention",
+   "text": "3.04. Non-Contravention. The execution, delivery and\nperformance by Seller of this Agreement and each of the Ancillary Agreements do\nnot and will not (i) contravene or conflict with the corporate charter or bylaws\nof Seller, (ii) contravene or conflict with or constitute a violation of any\nprovision of any law, regulation, judgment, injunction, order or decree binding\nupon or applicable to Seller or the Business, (iii) constitute a default under\nor give rise to any right of termination, cancellation or acceleration of any\nright or obligation of Seller or to a loss of any benefit relating to the\nBusiness to which Seller is entitled under any provision of any agreement,\ncontract or other instrument binding upon Seller or by which any of the\nPurchased Assets is or may be bound, or (iv) result in the creation or\nimposition of any Lien on any Purchased Asset.",
+   "start_char": 12211
+  },
+  {
+   "clause_id": "C049:s3.05",
+   "label": "s3.05",
+   "heading": "Article III > 3.05 Required",
+   "text": "3.05. Required\nConsents. Schedule 3.05 sets forth each agreement,\ncontract or other instrument binding upon Seller or any operating permit\nrequiring a consent as a result of the execution, delivery and performance of\nthis Agreement and the Ancillary Agreements or the consummation of the\ntransactions contemplated hereby and thereby, except such consents as would not,\nindividually or in the aggregate, have a material adverse effect on the\nPurchased Assets if not received by the Buyer (each such consent, a \"Required\nConsent\u201d).",
+   "start_char": 13079
+  },
+  {
+   "clause_id": "C049:s3.06",
+   "label": "s3.06",
+   "heading": "Article III > 3.06 Properties",
+   "text": "3.06. Properties.\n\n (a) Seller has good and\nmarketable, indefeasible, fee simple title to, or valid leasehold interests in,\nall Purchased Assets (whether real, personal, tangible or intangible).\n\n (b) No Purchased Asset is subject to\nany Lien. \n\n (c) There are no developments\naffecting any of the Purchased Assets pending or, to the knowledge of Seller\nthreatened, which might materially detract from the value of such Purchased\nAssets, materially interfere with any present or intended use of any such\nPurchased Assets or materially adversely affect the marketability of such\nPurchased Assets.",
+   "start_char": 13611
+  },
+  {
+   "clause_id": "C049:s3.07",
+   "label": "s3.07",
+   "heading": "Article III > 3.07 Title to",
+   "text": "3.07. Title to\nPurchased Assets. Upon consummation of the transactions\ncontemplated hereby, Buyer will have acquired good and marketable title in and\nto, or a valid leasehold interest in, each of the Purchased Assets, free and\nclear of all Liens.",
+   "start_char": 14210
+  },
+  {
+   "clause_id": "C049:s3.08",
+   "label": "s3.08",
+   "heading": "Article III > 3.08 Litigation",
+   "text": "3.08. Litigation. There is no action, suit, investigation or\nproceeding (or any basis therefor) pending against, or to the knowledge of\nSeller, threatened against or affecting, the Business or any Purchased Asset\nbefore any court or arbitrator or any governmental body, agency or official.",
+   "start_char": 14459
+  },
+  {
+   "clause_id": "C049:s3.09",
+   "label": "s3.09",
+   "heading": "Article III > 3.09 Proprietary",
+   "text": "3.09. Proprietary\nRights.\n\n (a) Seller has and will transfer\nto Buyer at Closing good and marketable title to all of the Purchased Assets,\nwhich are being sold to Buyer under this Agreement, free and clear of all liens,\nclaims, charges, judgments, restrictions, security interests, or other\nencumbrances of any kind, any no rights or license of any kind respecting the\nPurchased Assets have been granted to any third party. Seller is not a party to\nany contract or obligation whereby there has been granted to anyone an absolute\nor contingent right to purchase, obtain or acquire any rights in the Purchased\nAssets.\n\n (b) Seller (i) has no leases of\nany personal property relating to the Purchased Assets, whether as lessor or\nlessee; (ii) has no contractual or other obligations relating to the Purchased\nAssets, whether written or oral; and (iii) has not given any power of attorney\nto any person or organization for any purpose relating to the Purchased\nAssets.\n\n (c) There is no suit, claim,\narbitration, investigation, action or proceeding entered against, now pending\nor, to the Seller\u2019s knowledge, threatened against the Seller, the Purchased\nAssets or Proprietary Rights, nor is there any basis known to Seller for any\nsuch action. No litigation is pending, or, to Seller\u2019s knowledge, threatened,\nagainst Seller, or its assets or properties which seeks to restrain or enjoin\nthe execution and delivery of this Agreement or any of the documents referred to\nherein or the consummation of any transaction contemplated hereby or thereby.\nThe Seller is not subject to any judicial injunction or mandate or any\nquasi-judicial or administrative order or restriction directed to or against it\nwhich would affect the Purchased Assets. There are no outstanding, or the best\nknowledge of Seller, threatened claims of infringement against Seller respecting\nthe use of the Purchased Assets and it has no knowledge of any trademark,\nservice mark, trade name, assumed name, copyright, patent, trade secret,\ncontractual or other rights of any third party which may be violated or\ninfringed by the use or operation of the Business or any Purchased Assets.\n\n (d) None of the processes and\nformulae, research and development results and other know-how relating to the\nBusiness, the value of which to Seller is contingent upon maintenance of the\nconfidentiality thereof, has been disclosed by Seller to any Person other than\nemployees, representatives and agents of Seller under an agreement of\nconfidentiality.\n\n\n 3. 10. Binding\nEffect. This Agreement and each Ancillary Agreement, when executed and\ndelivered will be the legal, valid and binding obligation of the Seller\nenforceable against the Seller in accordance with its terms.\n\nARTICLE IV\nREPRESENTATIONS AND WARRANTIES OF\nBUYER\n\nBuyer hereby represents and warrants to Seller that:",
+   "start_char": 14750
+  },
+  {
+   "clause_id": "C049:s4.01",
+   "label": "s4.01",
+   "heading": "Article IV > 4.01 Organization",
+   "text": "4.01. Organization\nand Existence. Buyer is a corporation duly incorporated, validly\nexisting and in good standing under the laws of Nevada and has all corporate\npowers and all material governmental licenses, authorizations, consents and\napprovals required to carry on its business as now conducted.",
+   "start_char": 17580
+  },
+  {
+   "clause_id": "C049:s4.02",
+   "label": "s4.02",
+   "heading": "Article IV > 4.02 Corporate",
+   "text": "4.02. Corporate\nAuthorization. The execution, delivery and performance by Buyer\nof this Agreement, each of the Ancillary Agreements, are within the corporate\npowers of Buyer and such actions have been duly authorized by all necessary\ncorporate action on the part of Buyer. This Agreement and each of the Ancillary\nAgreements to which Seller is a party constitute valid and binding agreements of\nBuyer.",
+   "start_char": 17881
+  },
+  {
+   "clause_id": "C049:s4.03",
+   "label": "s4.03",
+   "heading": "Article IV > 4.03 Governmental",
+   "text": "4.03. Governmental\nAuthorization. The execution, delivery and performance by Buyer\nof this Agreement and each of the Ancillary Agreements require no action by or\nin respect of, or filing with, any governmental body, agency, official or\nauthority.",
+   "start_char": 18285
+  },
+  {
+   "clause_id": "C049:s4.04",
+   "label": "s4.04",
+   "heading": "Article IV > 4.04 Non-Contravention",
+   "text": "4.04. Non-Contravention. The execution, delivery and\nperformance by Buyer of this Agreement and each of the Ancillary Agreements do\nnot and will not contravene or conflict with the corporate charter or bylaws of\nBuyer.\n\n ARTICLE V \nCOVENANTS OF BOTH\nPARTIES\n\n The parties hereto agree that:",
+   "start_char": 18534
+  },
+  {
+   "clause_id": "C049:s5.01",
+   "label": "s5.01",
+   "heading": "Article V > 5.01 Best Efforts;",
+   "text": "5.01. Best Efforts;\nFurther Assurances.\n\n (a) Subject to the terms and\nconditions of this Agreement, each party will use its best efforts to take, or\ncause to be taken, all actions and to do, or cause to be done, all things\nnecessary or desirable under applicable laws and regulations to consummate the\ntransactions contemplated by this Agreement. Each party hereto agrees to execute\nand deliver such other documents, certificates, agreements and other writings\nand to take such other actions as may be necessary or desirable in order to\nconsummate or implement expeditiously the transactions contemplated by this\nAgreement and to vest in Buyer good and marketable title to the Purchased\nAssets.\n\n\n (b) Seller hereby constitutes and\nappoints, effective as of the Closing Date, Buyer and its successors and assigns\nas the true and lawful attorney of Seller with full power of substitution in the\nname of Buyer or in the name of Seller, but for the benefit of Buyer (i) to\ncollect for the account of Buyer any items of Purchased Assets and (ii) to\ninstitute and prosecute all proceedings which Buyer may in its sole discretion\ndeem proper in order to assert or enforce any right, title or interest in, to or\nunder the Purchased Assets, and to defend or compromise any and all actions,\nsuits or proceedings in respect of the Purchased Assets. Buyer shall be entitled\nto retain for its account any amounts collected pursuant to the foregoing\npowers, including any amounts payable as interest in respect thereof.",
+   "start_char": 18826
+  },
+  {
+   "clause_id": "C049:s5.02",
+   "label": "s5.02",
+   "heading": "Article V > 5.02 Public",
+   "text": "5.02. Public\nAnnouncements. The Seller agrees to consult with Buyer before\nissuing any press release or making any public statement with respect to this\nAgreement or the transactions contemplated hereby and, except as may be required\nby applicable law or any listing agreement with any national securities\nexchange, will not issue any such press release or make any such public\nstatement prior to such consultation.\n\nARTICLE VI\nSURVIVAL, INDEMNIFICATION, AND MUTUAL\nRELEASE",
+   "start_char": 20336
+  },
+  {
+   "clause_id": "C049:s6.01",
+   "label": "s6.01",
+   "heading": "Article VI > 6.01 Survival",
+   "text": "6.01. Survival. The covenants, agreements, representations\nand warranties of the parties hereto contained in this Agreement or in any\ncertificate or other writing delivered pursuant hereto or in connection herewith\nshall survive the Closing until the second anniversary of the Closing Date or\nuntil expiration of the applicable statutory period of limitations (giving\neffect to any waiver, mitigation or extension thereof). Notwithstanding the\npreceding sentence, any covenant, agreement, representation or warranty in\nrespect of which indemnity may be sought under this Article shall survive the\ntime at which it would otherwise terminate pursuant to the preceding sentence,\nif notice of the inaccuracy or breach thereof giving rise to such right to\nindemnity shall have been given to the party against whom such indemnity may be\nsought prior to such time.",
+   "start_char": 20812
+  },
+  {
+   "clause_id": "C049:s6.02",
+   "label": "s6.02",
+   "heading": "Article VI > 6.02 Indemnification",
+   "text": "6.02. Indemnification.\n\n (a) Seller hereby indemnifies\nBuyer against and agree to hold it harmless from any and all damage, loss,\nliability and expense (including, without limitation, reasonable expenses of\ninvestigation and reasonable attorneys' fees and expenses in connection with any\naction, suit or proceeding) incurred or suffered by Buyer arising out of, in\nrespect of, or in connection with:\n\n (i) any misrepresentation or\nbreach of warranty, covenant or agreement made or to be performed by Seller\npursuant to this Agreement; or\n\n (ii) the failure of Seller to\nassume full responsibility for any Excluded Liability or any obligation or\nliability of the Business relating to the Excluded Assets.",
+   "start_char": 21672
+  },
+  {
+   "clause_id": "C049:s6.03",
+   "label": "s6.03",
+   "heading": "Article VI > 6.03 Procedures",
+   "text": "6.03. Procedures.\n\n\n (a) The party seeking\nindemnification under this Article (the \"Indemnified Party\") agrees to\ngive prompt notice to the party against whom indemnity is sought (the\n\"Indemnifying Party\") of the assertion of any claim, or the\ncommencement of any suit, action or proceeding in respect of which indemnity may\nbe sought under such Section. The Indemnifying Party may, and at the request of\nthe Indemnified Party shall, participate in and control the defense of any such\nthird party suit, action or proceeding at its own expense. The Indemnifying\nParty shall not be liable for any settlement effected without its consent of any\nclaim, litigation or proceeding in respect of which indemnity may be sought\nhereunder.\n\n (b) No waiver of a closing\ncondition by either Buyer or Seller shall limit its rights under this\nArticle.",
+   "start_char": 22378
+  },
+  {
+   "clause_id": "C049:s6.04",
+   "label": "s6.04",
+   "heading": "Article VI > 6.04 Mutual",
+   "text": "6.04. Mutual\nRelease. In consideration of the transaction contemplated herein and\ntermination of Domain Lease Agreement upon the Closing, the Seller and Buyer\n(each, as applicable, the \u201cReleasing Party\u201d) shall irrevocably, unconditionally,\nand fully release and forever discharge, and covenants not to sue or otherwise\ninstitute or cause to be instituted or in any way participate in legal or\nadministrative proceedings against, the other and each of the other party\u2019s\nsubsidiaries and affiliates, and their respective directors, managers, officers,\nshareholders, partners, employees, agents, successors and assigns, of and from\nany and all debts, demands, actions, causes of action, suits, claims, judgments,\ndamages, costs, expenses, attorneys\u2019 fees, penalties, obligations and\nliabilities, of every kind, character, nature and description, whether now known\nor unknown, suspected or claimed, whether vested, fixed or contingent, whether\nat law or in equity, that any of the applicable Releasing Party ever had or now\nhas for, upon or by reason of any agreement (written or oral) including without\nlimitation the Domain Lease Agreement, matter, cause, event, occurrence, or\nstate of facts whatsoever made, occurring or taking place at any time on or\nprior to the date hereof that relate to this Agreement and the transactions\ncontemplated thereby. \n\n ARTICLE VII\n\nMISCELLANEOUS",
+   "start_char": 23216
+  },
+  {
+   "clause_id": "C049:s7.01",
+   "label": "s7.01",
+   "heading": "Article VII > 7.01 Notices",
+   "text": "7.01. Notices. All notices, demands and requests of any kind\nto be delivered to any party in connection with this Agreement shall be in\nwriting and shall be deemed to have been duly given if (i) personally delivered,\n(ii) sent by telecopy, electronic mail or facsimile transmission, (iii) sent by\ninternationally-recognized overnight courier, or (iv) sent by registered or\ncertified mail, return receipt requested and postage prepaid, addressed as\nfollows:\n\n if to Buyer, to:\n\nCommunicate.com, Inc. \n375 Water\nStreet, Suite 645 \nVancouver, BC, V6B 5C6, Canada \nFax: (604)\n453-4871\nAttention: C. Geoffrey Hampson, Chairman and Chief Operating\nOfficer\n\n\nwith a copy to:\n\nRichardson & Patel, LLP\n10900\nWilshire Boulevard, Suite 500 \nLos Angeles, California 90024 \nFax: (310)\n208-1154 \nAttention: Jennifer A. Post, Esq.\n\nif to Seller, to:\n\nFrequentTraveller.com, Inc. \n2311\nCherry Street \nBellingham, Washington 98255 \nFax:\n775-254-1339\nAttention: Graham Heal, President and Director\n\nwith a copy to: \n\nRHD Law Corp.\n1100 Melville Street,\nSuite 600 \nVancouver, BC, Canada \nFax: [ ] \nAttention: Rene\nDaignault",
+   "start_char": 24598
+  },
+  {
+   "clause_id": "C049:s7.02",
+   "label": "s7.02",
+   "heading": "Article VII > 7.02 Amendments; No",
+   "text": "7.02. Amendments; No\nWaivers.\n\n (a) The provisions of this\nAgreement may be amended or waived only if such amendment or waiver is in\nwriting and signed by the Buyer and Seller.",
+   "start_char": 25704
+  },
+  {
+   "clause_id": "C049:s7.03",
+   "label": "s7.03",
+   "heading": "Article VII > 7.03 Expenses",
+   "text": "7.03. Expenses. Except as otherwise provided herein, each\nparty shall pay its own fees and expenses incurred in connection with the\nnegotiation, execution and delivery of this Agreement and the Ancillary\nAgreements and the transactions contemplated thereby.",
+   "start_char": 25883
+  },
+  {
+   "clause_id": "C049:s7.04",
+   "label": "s7.04",
+   "heading": "Article VII > 7.04 Successors and",
+   "text": "7.04. Successors and\nAssigns. The provisions of this Agreement shall be binding upon\nand inure to the benefit of the parties hereto and their respective successors\nand assigns.",
+   "start_char": 26142
+  },
+  {
+   "clause_id": "C049:s7.05",
+   "label": "s7.05",
+   "heading": "Article VII > 7.05 Governing Law;",
+   "text": "7.05. Governing Law;\nWaiver of Jury Trial. All questions concerning the construction,\ninterpretation and validity of this Agreement shall be governed by and construed\nand enforced in accordance with the domestic laws of Nevada without giving\neffect to any choice or conflict of law provision or rule (whether in the State\nof Nevada or any other jurisdiction) that would cause the application of the\nlaws of any jurisdiction other than the State of Nevada. In furtherance of the\nforegoing, the internal laws of the State of Nevada will control the\ninterpretation and construction of this Agreement, even if under such\njurisdiction's choice of law or conflict of law analysis, the substantive law of\nsome other jurisdiction would ordinarily or necessarily apply.\n\n BECAUSE DISPUTES ARISING IN CONNECTION\nWITH COMPLEX FINANCIAL TRANSACTIONS ARE MOST QUICKLY AND ECONOMICALLY RESOLVED\nBY AN EXPERIENCED AND EXPERT PERSON AND THE PARTIES WISH APPLICABLE LAWS TO\nAPPLY (RATHER THAN ARBITRATION RULES), THE PARTIES DESIRE THAT THEIR DISPUTES BE\nRESOLVED BY A JUDGE APPLYING SUCH APPLICABLE LAWS. THEREFORE, TO ACHIEVE THE\nBEST COMBINATION OF THE BENEFITS OF THE JUDICIAL SYSTEM AND OF ARBITRATION, THE\nPARTIES HERETO WAIVE ALL RIGHT TO TRIAL BY JURY IN ANY ACTION, SUIT OR\nPROCEEDING BROUGHT TO ENFORCE OR DEFEND ANY RIGHTS OR REMEDIES UNDER THIS\nAGREEMENT OR ANY DOCUMENTS RELATED HERETO.",
+   "start_char": 26321
+  },
+  {
+   "clause_id": "C049:s7.06",
+   "label": "s7.06",
+   "heading": "Article VII > 7.06 Submission to",
+   "text": "7.06. Submission to\nJurisdiction. Any legal action or proceeding with respect to this\nAgreement may be brought in the courts of the State of California and the United\nStates of America located in California and, by execution and delivery of this\nAgreement, each party hereby accepts for itself and in respect of its property,\ngenerally and unconditionally, the jurisdiction of the aforesaid courts. Each\nparty hereby irrevocably waives, in connection with any such action or\nproceeding, any objection, including, without limitation, any objection to the\nvenue or based on the grounds of forum non conveniens, which it may now or\nhereafter have to the bringing of any such action or proceeding in such\nrespective jurisdictions. Each party hereby irrevocably consents to the service\nof process of any of the aforementioned courts in any such action or proceeding\nby the mailing of copies thereof by registered or certified mail, postage\nprepaid, to it at its address as set forth herein.",
+   "start_char": 27707
+  },
+  {
+   "clause_id": "C049:s7.07",
+   "label": "s7.07",
+   "heading": "Article VII > 7.07 Severability",
+   "text": "7.07. Severability. It is the desire and intent of the\nparties that the provisions of this Agreement be enforced to the fullest extent\npermissible under the law and public policies applied in each jurisdiction in\nwhich enforcement is sought. Accordingly, in the event that any provision of\nthis Agreement would be held in any jurisdiction to be invalid, prohibited or\nunenforceable for any reason, such provision, as to such jurisdiction, shall be\nineffective, without invalidating the remaining provisions of this Agreement or\naffecting the validity or enforceability of such provision in any\njurisdiction.",
+   "start_char": 28695
+  },
+  {
+   "clause_id": "C049:s7.08",
+   "label": "s7.08",
+   "heading": "Article VII > 7.08 Counterparts;",
+   "text": "7.08. Counterparts;\nEffectiveness. This Agreement may be executed in any number of\ncounterparts, and each such counterpart of this Agreement shall be deemed to be\nan original instrument, but all such counterparts together shall constitute but\none agreement. Facsimile counterpart signatures to this Agreement shall be\nacceptable and binding. This Agreement shall become effective when each party\nhereto shall have received a counterpart hereof signed by the other party\nhereto.",
+   "start_char": 29304
+  },
+  {
+   "clause_id": "C049:s7.09",
+   "label": "s7.09",
+   "heading": "Article VII > 7.09 Entire",
+   "text": "7.09. Entire\nAgreement. This Agreement and the other writings and agreements\nreferred to in this Agreement or delivered pursuant to this Agreement contain\nthe entire understanding of the parties with respect to the subject matter\nhereof and supersedes all prior agreements and understandings among the parties\nwith respect thereto. None of this Agreement, the Ancillary Agreements, nor any\nprovision hereof or thereof, is intended to confer upon any Person other than\nthe parties hereto any rights or remedies hereunder.",
+   "start_char": 29784
+  },
+  {
+   "clause_id": "C049:s7.10",
+   "label": "s7.10",
+   "heading": "Article VII > 7.10 Bulk Sales",
+   "text": "7.10. Bulk Sales\nLaws. Buyer and Seller each hereby waive compliance by Seller\nwith the provisions of the \"bulk sales\", \"bulk transfer\" or similar laws of any\nstate. Seller agrees to indemnify and hold Buyer harmless against any and all\nclaims, losses, damages, liabilities, costs and expenses incurred by Buyer or\nany of its Affiliates as a result of any failure to comply with any such \"bulk\nsales\", \"bulk transfer\" or similar laws.",
+   "start_char": 30308
+  },
+  {
+   "clause_id": "C049:s7.11",
+   "label": "s7.11",
+   "heading": "Article VII > 7.11 Headings",
+   "text": "7.11. Headings. The section and paragraph headings contained\nin this Agreement are for reference purposes only and shall not affect in any\nway the meaning or interpretation of this Agreement.",
+   "start_char": 30745
+  },
+  {
+   "clause_id": "C049:s7.12",
+   "label": "s7.12",
+   "heading": "Article VII > 7.12 Preparation of",
+   "text": "7.12. Preparation of\nAgreement. Each party to this Agreement acknowledges that: (i)\nthe party had the advice of, or sufficient opportunity to obtain the advice of,\nlegal counsel separate and independent of legal counsel for any other party\nhereto; (ii) the terms of the transactions contemplated by this Agreement are\nfair and reasonable to such party; and (iii) such party has voluntarily entered\ninto the transactions contemplated by this Agreement without duress or coercion.\nEach party further acknowledges that such party was not represented by the legal\ncounsel of any other party hereto in connection with the transactions\ncontemplated by this Agreement, nor was he or it under any belief or\nunderstanding that such legal counsel was representing his or its interests.\nEach party agrees that no conflict, omission or ambiguity in this Agreement, or\nthe interpretation thereof, shall be presumed, implied or otherwise construed\nagainst any other party to this Agreement on the basis that such party was\nresponsible for drafting this Agreement.\n\n[SIGNATURE PAGE FOLLOWS]\n\n\n IN WITNESS WHEREOF, each\nof the undersigned has duly executed this Asset Purchase Agreement as of the\ndate first written above.\n\nCOMMUNICATE.COM, INC.\n\nBuyer:\n\nBy: /s/ C. Geoffrey Hampson\n\nName: Geoffrey C. Hampson \nTitle: President and Chief Operating\nOfficer \n\nFREQUENTTRAVELLER.COM, INC.\n\nSeller:\n\nBy: /s/ Graham Heal \nName:\nGraham Heal \nTitle: President and Director",
+   "start_char": 30938
+  },
+  {
+   "clause_id": "C049:exA",
+   "label": "exA",
+   "heading": "Exhibit A",
+   "text": "Exhibit A\n\nBIILL OF SALE \n\n This BILL OF SALE, dated as of\nNovember 12, 2007 is by and between Communicate.com, Inc., a Nevada\ncorporation (\"Buyer\"), and FrequentTraveller.com, Inc., a Nevada\ncorporation (\"Seller\").\n\nRECITALS\n\n WHEREAS, Buyer and Seller\nhave concurrently herewith consummated the purchase by Buyer of the Purchased\nAssets pursuant to the terms and conditions of the Asset Purchase Agreement\ndated November 12, 2007 between Buyer and Seller (the \"Asset Purchase\nAgreement\"; terms defined in the Asset Purchase Agreement and not\notherwise defined herein are being used herein as defined in the Asset Purchase\nAgreement);\n\n WHEREAS, pursuant to the\nAsset Purchase Agreement, Buyer has agreed to purchase and Seller has agreed to\nsell the Purchased Assets, and Buyer has agreed to assume the Assumed\nLiabilities;\n\n NOW, THEREFORE, in\nconsideration of the sale of the Purchase Assets and in accordance with the\nterms of the Asset Purchase Agreement, Buyer and Seller agree as follows:",
+   "start_char": 32392
+  },
+  {
+   "clause_id": "C049:exA.s1",
+   "label": "exA.s1",
+   "heading": "Exhibit A > 1 (a) Seller does hereby sell,",
+   "text": "1. (a) Seller does hereby sell,\ntransfer, assign, convey and deliver unto to Buyer all of the right, title and\ninterest of Seller in, to and under the Purchased Assets TO HAVE AND TO HOLD the\nPurchased Assets unto the Buyer and its successors and assigns, to and for its\nor their use forever.\n\n (b) Buyer does\nhereby accept all the right, title and interest of Seller in, to and under all\nof the Purchased Assets and Buyer assumes and agrees to pay, perform and\ndischarge promptly and fully when due all of the Assumed Liabilities.",
+   "start_char": 33390
+  },
+  {
+   "clause_id": "C049:exA.s2",
+   "label": "exA.s2",
+   "heading": "Exhibit A > 2 This Agreement shall be",
+   "text": "2. This Agreement shall be\nconstrued in accordance with and governed by the law of the State of Nevada,\nwithout regard to the conflicts of law rules of such state.",
+   "start_char": 33924
+  },
+  {
+   "clause_id": "C049:exA.s3",
+   "label": "exA.s3",
+   "heading": "Exhibit A > 3 This Agreement may be executed",
+   "text": "3. This Agreement may be executed\nin one or more counterparts, each of which shall be deemed to be an original,\nbut all of which together shall constitute one and the same instrument.\n\n[SIGNATURE PAGE FOLLOWS]\n\n\n IN WITNESS WHEREOF, each\nof the undersigned has duly executed this Bill of Sale as of the date first\nwritten above.\n\nCOMMUNICATE.COM, INC.\n\nBuyer:\n\nBy: /s/ C. Geoffrey Hampson \nName:\nC. Geoffrey Hampson \nTitle: Chairman and Chief Operating Officer \n\nFREQUENTTRAVELLER.COM, INC.\n\nSeller:\n\nBy: /s/ Graham Heal \nName: Graham\nHeal \nTitle: President and Director",
+   "start_char": 34090
+  },
+  {
+   "clause_id": "C049:exB",
+   "label": "exB",
+   "heading": "Exhibit B",
+   "text": "Exhibit B\n\nASSIGNMENT AND ASSUMPTION AGREEMENT\n\n This ASSIGNMENT AND ASSUMPTION\nAGREEMENT dated as of November 12, 2007 is made by and between\nCommunicate.com, Inc., a Nevada corporation (\"Buyer\"), and\nFrequentTraveller.com, Inc., a Nevada corporation (\"Seller\").\n\n WHEREAS, pursuant to that\ncertain Asset Purchase Agreement, dated November 12, 2007, by and among Buyer\nand Seller (the \"Asset Purchase Agreement\"), the parties hereto have agreed that\nat the closing thereunder (which closing is taking place as of the date hereof),\nSeller will transfer to Buyer and Buyer will accept and assume, only those\nliabilities and obligations of Seller arising from and after the Closing Date\nunder the Assumed Contracts set forth on Schedule A attached\nhereto, all liabilities and obligations specifically outlined on Schedule 2.03\nto the Asset Purchase Agreement. All capitalized terms not otherwise defined\nherein shall have the meanings ascribed to such terms in the Asset Purchase\nAgreement.\n\n NOW, THEREFORE, for good\nand valuable consideration, the receipt and sufficiency of which is hereby\nacknowledged, and in consideration of the covenants and agreements contained in\nthe Asset Purchase Agreement, the parties hereto, intending to be legally bound,\nhereby agree as follows:\n\n As of the date hereof, Seller\nhereby transfers and assigns to Buyer, and Buyer hereby accepts and assumes\nthose liabilities and obligations of Seller arising from and after the Closing\nDate under the Assumed Contracts set forth on Schedule A attached hereto. With\nthe exception of the liabilities and obligations to be assumed by Buyer pursuant\nto the preceding sentence, Buyer shall not assume and shall in no event be\nliable for any other debts, liabilities or obligations of Seller, whether fixed\nor contingent, known or unknown, liquidated or unliquidated, secured or\nunsecured, or otherwise and regardless of when they arose or arise. In the event\nof any inconsistency between the terms hereof and the terms of the Asset\nPurchase Agreement, the terms of the Asset Purchase Agreement shall control.\n\n[SIGNATURE PAGE FOLLOWS]\n\n\n IN WITNESS WHEREOF, the\nundersigned have caused this Assignment and Assumption Agreement to be signed in\ntheir respective names by their respective duly authorized officers on the date\nfirst above written.\n\nCOMMUNICATE.COM, INC.\n\nBuyer:\n\nBy: /s/ C. Geoffrey Hampson\nName:\nC. Geoffrey Hampson \nTitle: Chairman and Chief Operating Officer \n\nFREQUENTTRAVELLER.COM, INC.\n\nSeller:\n\nBy: /s/ Graham Heal \nName: Graham\nHeal \nTitle: President and Director",
+   "start_char": 34665
+  },
+  {
+   "clause_id": "C049:exA~2",
+   "label": "exA~2",
+   "heading": "Schedule A",
+   "text": "SCHEDULE A\nTO ASSIGNMENT AND ASSUMPTION\nAGREEMENT\n\nASSUMED CONTRACTS\n\nNone.\n\n\nSCHEDULE 2.01\n\nPURCHASED ASSETS\n\n(1) All Proprietary Rights owned, licensed, leased, or used\nor otherwise necessary for the ownership of the Business, by Seller\nof: \n (i) Frequenttraveller.com\n(single \u201cl\u201d, singular) \n (ii) Frequenttravellers.com\n(single \u201cl\u201d, plural) \n (iii)\nFrequenttraveller.com (double \u201cll\u201d, singular) \n (iv)\nFrequenttravellers.com (double \u201cll, plural) \n (v)\nFrequentravellers.com (single \u201ct\u201d, single \u201cl\u201d, plural)\n\n (vi) Frequentraveller.com (single \u201ct\u201d, double \u201cl\u201d,\nsingular) \n (vii) Frequentravellers.com (single \u201ct\u201d,\ndouble \u201cl\u201d, plural) \n (viii) GreatBritain.com\n\n (ix) Canadian.com \n (x)\nMalaysia.com \n (xi) Vietnam.com\n\n (xii) Indonesia.com \n\n(xiii) Brazil.com\n\n(2) List of all present\nsuppliers: \n (i) Vietventures - HCMC,\nVietnam\n (ii) Vietnam Travel Solutions \u2013 Hanoi,\nVietnam \n (iii) Exotissimo Travel \u2013 HCMC, Vietnam\n\n (iv) Peterson Travel \u2013 Kuala Lumpur, Malaysia\n\n (v) Bali Destination Travel \u2013 Bali, Indonesia\n\n (vi) BITourism \u2013 Rio de Janeiro, Brazil\n\n(3) List of all present customers:\nSeller\u2019s sales\nstaff in Bellingham, WA (Mr. Kevin Hamada) and HCMC, Vietnam (Ms. Phan Hoang Ai\nVy (Ms. Vy) hold and have access to all records with respect to 1) closed\nbookings & previously delivered services, 2) closed bookings with services\nnot yet delivered as of the date of this Agreement, and 3) current sales under\ndiscussion but not yet booked as of the date of this Agreement. All records\ndescribed under this section (3) are stored within the Seller\u2019s \u201cInquiry\nManagement System (IMS)\u201d and will be delivered to Buyer at the Closing.\n\n(4) All goodwill associated with the Business of the Purchased\nAssets, together with the right to represent to third parties that Buyer is the\nsuccessor to the Business\n\n(5) Any and all copies of records in Seller\u2019s possession\nrelating to or compiled in connection with its operation of the Business which\nare requested by the Buyer\n\n\nSCHEDULE 2.03\n\nASSUMED LIABILITIES\n\nNone.\n\n\nSCHEDULE 3.05\n\nREQUIRED CONSENTS\n\nNone.",
+   "start_char": 37226
+  }
+ ]
+}

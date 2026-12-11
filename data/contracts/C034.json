@@ -1,0 +1,746 @@
+{
+ "contract_id": "C034",
+ "meta": {
+  "contract_id": "C034",
+  "contract_type": "lease",
+  "company": "CHUY'S HOLDINGS, INC.  (CHUY)",
+  "cik": "1524931",
+  "accession": "0001193125-11-211974",
+  "filename": "dex1025.htm",
+  "exhibit": "EX-10.25",
+  "form": "S-1",
+  "filed": "2011-08-05",
+  "url": "https://www.sec.gov/Archives/edgar/data/1524931/000119312511211974/dex1025.htm",
+  "chars": "99070"
+ },
+ "clauses": [
+  {
+   "clause_id": "C034:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.25\nLEASE AGREEMENT, DATED NOVEMBER 1, 1998\n\nLease Agreement, dated November 1, 1998\nExhibit 10.25 \n LEASE AGREEMENT \n between \n\nYOUNG-ZAPP JOINT VENTURE II, a Texas joint venture, as Landlord \n and \n CHUY\u2019S OF RIVER OAKS, INC., a Texas corporation, as Tenant \n\nNovember 1, 1998 \n\nTABLE OF CONTENTS \n\nPAGE\n\n ARTICLE 1.\n\n Definitions and Basic Provisions\n\n\n ARTICLE 2.\n\n Lease Grant\n\n\n ARTICLE 3.\n\n Rent\n\n\n ARTICLE 4.\n\n Sales Reports and Records\n\n\n ARTICLE 5.\n\n Leasehold Improvements\n\n\n ARTICLE 6.\n\n Use\n\n\n ARTICLE 7.\n\n Maintenance and Repair\n\n\n ARTICLE 8.\n\n Alterations\n\n\n ARTICLE 9.\n\n Landlord\u2019s Right of Access\n\n\n ARTICLE 10.\n\n Signs: Store fronts\n\n\n ARTICLE 11.\n\n Utilities\n\n\n ARTICLE 12.\n\n Indemnity: Insurance\n\n\n ARTICLE 13.\n\n Fire or Other Casualty\n\n\n ARTICLE 14.\n\n Condemnation\n\n\n ARTICLE 15.\n\n Assignment and Subletting\n\n\n ARTICLE 16.\n\n Property Taxes\n\n\n ARTICLE 17.\n\n Events of Default\n\n\n ARTICLE 18.\n\n Remedies\n\n\n ARTICLE 19.\n\n Landlord\u2019s Lien\n\n\n ARTICLE 20.\n\n Holding Over\n\n\n ARTICLE 21.\n\n Subordination: Lender Provisions\n\n\n ARTICLE 22.\n\n Brokerage\n\n\n ARTICLE 23.\n\n Estoppel Certificates\n\n\n ARTICLE 24.\n\n Notices\n\n\n ARTICLE 25.\n\n Miscellaneous\n\n\n EXHIBIT A - LEGAL DESCRIPTION\n\n EXHIBIT B - OPTION TO RENEW\n\n ii \n\nLEASE AGREEMENT \n\nTHIS LEASE AGREEMENT is entered into as of November 1,1998, by and between the Landlord and the Tenant named below.\n\n W I T N E S S E T H: \n\nARTICLE 1. \n Definitions and Basic Provisions",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C034:s1.1",
+   "label": "s1.1",
+   "heading": "Article 1 > 1.1 (a) \u201cLandlord\u201d",
+   "text": "1.1 (a) \u201cLandlord\u201d: Young-Zapp Joint Venture II, a Texas joint venture.\n\n(b) Landlord\u2019s Address: c/o 1623 Toomey Road, Austin, Texas 78704, Attn.: Mike Young. \n\n(c) \u201cTenant\u201d: Chuy\u2019s of River Oaks, Inc., a Texas corporation. \n\n(d) Tenant\u2019s Address: c/o 1623 Toomey Road, Austin, Texas 78704, Attn.: Paul Brady. \n\n(e) Tenant\u2019s Trade Name: Chuy\u2019s Comida Deluxe. \n\n(f) \u201cPremises\u201d: Tracts 1 through 6 out of that certain real property described as Blocks\nSeventeen (17) and Eighteen (18) of DICKEY\u2019S WEST PARK ADDITION TO THE CITY OF HOUSTON, according to the map or plat thereof recorded in Volume 55, Page 45, Deed Records of Harris County, Texas, more particularly described by metes\nand bounds on Exhibit A attached hereto. A portion of the Premises contains the Building (as herein defined) and a portion of the Premises contains a parking facility (the \u201cParking Facility\u201d) to serve the Building, all as\ncurrently situated on the Premises. \n (g) \u201cBuilding\u201d: That certain building of\napproximately 8,860 square feet situated on the Premises. \n (h) \u201cCommencement Date\u201d:\nNovember 1, 1998. \n (i) \u201cLease Term\u201d: The period beginning on the Commencement\nDate and ending December 31, 2008. The Lease Term may be extended by Tenant for up to two (2) terms of five (5) years each in accordance with the provisions of Exhibit B attached hereto. The phrase \u201cLease\nTerm,\u201d as used herein, shall include all valid renewals or extensions thereof, unless the context clearly indicates to the contrary. \n (j) \u201cLease Year\u201d: The first Lease Year shall begin on the Commencement Date and end on December 31, 1999. Each successive Lease Year shall consist of the twelve month period during the\nLease Term which immediately follows the preceding Lease Year. \n\n(k) \u201cBase Rent\u201d: The initial Base Rent shall be\n$24,500.00 per month, payable as provided in Section 3.1 below. The Base Rent shall increase in accordance with the provisions of Exhibit B and Section 3.2 below. The Base Rent is comprised of (i) rent for the lease of\nthe Building (the \u201cBuilding Base Rent\u201d), which initial Building Base Rent shall be $19,500.00 per month, and (ii) rent for the lease of the Parking Facility (the \u201cParking Base Rent\u201d), which initial Parking Base Rent shall be\n$5,000.00 per month. The Building Base Rent and the Parking Base Rent shall together comprise the Base Rent. \n (1) \u201cPercentage Rent\u201d: Percentage Rent shall be calculated by multiplying six percent (6%) (the \u201cRate\u201d) by Tenant\u2019s Gross Sales (as defined in Section 3.4 below) for\neach calendar year during the Lease Term, and subtracting the Building Base Rent payable for such calendar year. Percentage Rent shall be payable in accordance with the provisions of Section 3.3 below. \n\n(m) Initial Tax Escrow Payment: $3,500.00 per month. \n\n(n) \u201cPermitted Use\u201d: Use as a Chuy\u2019s Comida Deluxe restaurant and related facilities, or\nsuch other first class restaurant as Landlord may approve. \n (o) \u201cSecurity Deposit\u201d:\nNone required.",
+   "start_char": 1438
+  },
+  {
+   "clause_id": "C034:s1.2",
+   "label": "s1.2",
+   "heading": "Article 1 > 1.2 Each of the foregoing definitions and basic provisions shall be used in conjunct",
+   "text": "1.2 Each of the foregoing definitions and basic provisions shall be used in conjunction with,\nand limited by references thereto in, other provisions of this Lease. \n ARTICLE 2. \n\nLease Grant",
+   "start_char": 4393
+  },
+  {
+   "clause_id": "C034:s2.1",
+   "label": "s2.1",
+   "heading": "Article 2 > 2.1 Landlord hereby leases, demises and lets unto Tenant, and Tenant hereby takes fr",
+   "text": "2.1 Landlord hereby leases, demises and lets unto Tenant, and Tenant hereby takes from Landlord, the Premises beginning on the Commencement Date and ending on the last day of the Lease Term unless sooner\nterminated as herein provided. \n ARTICLE 3. \n Rent",
+   "start_char": 4586
+  },
+  {
+   "clause_id": "C034:s3.1",
+   "label": "s3.1",
+   "heading": "Article 3 > 3.1 Tenant agrees to pay to Landlord in",
+   "text": "3.1 Tenant agrees to pay to Landlord in\nmonthly installments the \u201cAdjusted Rent\u201d, which is the sum of the monthly Base Rent and the monthly Tax Escrow Payment (as each may vary from time to time), without deduction or setoff, for each month of the Lease Term. The Adjusted Rent\nshall be due and payable without demand beginning on the Commencement Date and continuing thereafter on or before the first day of each succeeding month during the Lease Term.",
+   "start_char": 4843
+  },
+  {
+   "clause_id": "C034:s3.2",
+   "label": "s3.2",
+   "heading": "Article 3 > 3.2 Base Rent shall be adjusted on the first day of the third (3rd) Lease Year and o",
+   "text": "3.2 Base Rent shall be adjusted on the first day of the third (3rd) Lease Year and on the first\nday of each second Lease Year thereafter (i.e., the fifth (5th), seventh (7th), and ninth (9th) Lease Year; each such day an \u201cAdjustment Date\u201d), in accordance with the provisions of this Section 3.2 to reflect increases in the cost of living, as measured by the United States\nDepartment of Labor\u2019s Bureau of Labor Statistics, Consumer \n\n\nPrice Index, Unadjusted, All Urban Consumers, All Items, U.S. City Average (1982-84 = 100), or the successor of that index (the \u201cCPI\u201d). If the CPI ceases to be published, Landlord shall\nselect a substitute index which Landlord reasonably anticipates will yield a result substantially similar to the result produced by the CPI for purposes of the adjustment to be made pursuant to this Section. \n\nOn each Adjustment Date, Landlord shall compare the CPI figure published just prior to the applicable Adjustment Date\n(the \u201cCurrent CPI\u201d) to the CPI figure published just prior to the Commencement Date (the \u201cComparative CPI\u201d). If on any Adjustment Date, the Current CPI exceeds the Comparative CPI, then beginning on the applicable Adjustment\nDate, the monthly Base Rent shall be increased to equal an amount determined by multiplying the initial Base Rent by a fraction, the numerator of which is the Current CPI and the denominator of which is the Comparative CPI. In no event, however,\nshall the Base Rent payable for any month of the Lease Term be less than the Base Rent payable for the immediately preceding calendar month. \n Landlord shall notify Tenant of any adjustment to the Base Rent made by reason of this Section by the applicable Adjustment Date (or as soon thereafter as is reasonably practical), and thereafter Tenant\nshall pay the Base Rent, as so adjusted, until the next Adjustment Date. If Landlord notifies Tenant of a change in the Base Rent after an Adjustment Date, Tenant shall pay the difference between the Base Rent actually paid prior to such notice and\nthe Base Rent actually due on or after such Adjustment Date, together with Tenant\u2019s next payment of Adjusted Rent.",
+   "start_char": 5300
+  },
+  {
+   "clause_id": "C034:s3.3",
+   "label": "s3.3",
+   "heading": "Article 3 > 3.3 In addition to the Adjusted Rent, Tenant shall pay to Landlord Percentage Rent t",
+   "text": "3.3 In addition to the Adjusted Rent, Tenant shall pay to Landlord Percentage Rent to the extent that the product of Tenant\u2019s Gross Sales for any calendar year or partial calendar year during the\nLease Term, multiplied by the Rate, exceeds the Building Base Rent payable by Tenant during such calendar year or partial calendar year. The amount at which Tenant\u2019s total Gross Sales for any calendar year, when multiplied by the Rate, equals\nthe Building Base Rent payable by Tenant during the applicable calendar year is referred to herein as the \u201cBreakpoint\u201d. The Percentage Rent shall be payable on a monthly basis in arrears beginning on the tenth (10th) day of the first\nmonth in any calendar year which follows the month during which the Breakpoint occurs. Each monthly payment shall be equal to the product of the Rate multiplied by the Gross Sales made during the immediately preceding month; provided, however, that\nwith respect to the month during which the Breakpoint occurs, the Percentage Rent payment shall equal the Rate multiplied by the amount of Gross Sales made in such month after the Breakpoint was met. A final payment of Percentage Rent shall be made\nwithin sixty (60) days after the termination of this Lease, based on the final statement of Gross Sales to be provided to Landlord pursuant to Section 4.1 below.",
+   "start_char": 7430
+  },
+  {
+   "clause_id": "C034:s3.4",
+   "label": "s3.4",
+   "heading": "Article 3 > 3.4 The term \u201cGross Sales\u201d as used herein shall be construed to include the entire a",
+   "text": "3.4 The term \u201cGross Sales\u201d as used herein shall be construed to include the entire amount of the sales price,\nwhether for cash or otherwise, of all sales of food, beverages, or other merchandise (including gift and merchandise certificates) or services and any other receipts whatsoever from any and all business conducted (including without limitation,\ninterest, time price differential, finance charges, service charges and credit sales), in or from the Premises, including, but not limited to, mail or telephone orders received or filled at the Premises, deposits not refunded to purchasers, orders\ntaken, although said orders may be filled elsewhere, sales to employees, sales through vending machines or other devices, and sales by any sublessee, concessionaire or licensee or otherwise in or from the Premises. Each sale upon installment or\ncredit shall be treated as a sale for the full price in the month during which such sale was made, irrespective of the time when Tenant receives payments from its customer. No deduction shall be allowed for uncollected or uncollectible credit\naccounts. Gross Sales shall not include, however, (i) any sums collected and paid out for any sales or direct excise tax imposed by any duly constituted governmental authority, (ii) the amount of returns to shippers or manufacturers,\n(iii) the amount of any cash or credit refund made upon any sale \n\n\nwhere the merchandise sold, or some part thereof, is thereafter returned by purchaser and accepted by Tenant, or (iv) sales of Tenant\u2019s fixtures.",
+   "start_char": 8766
+  },
+  {
+   "clause_id": "C034:s3.5",
+   "label": "s3.5",
+   "heading": "Article 3 > 3.5 If all or part of any sum which Tenant owes to Landlord hereunder is not receive",
+   "text": "3.5 If all or part of any sum which Tenant owes to Landlord hereunder is not received within five (5) days after the\ndue date thereof, then (without in any way implying Landlord\u2019s consent to such late payment) Tenant, to the extent permitted by law, agrees to pay, in addition to the amount so due, a late payment charge equal to five percent (5%) of the\namount which is overdue, it being understood that said late payment charge shall be to reimburse Landlord for the additional costs and expenses which Landlord presently expects to incur in connection with the handling and processing of late payments\nby Tenant to Landlord. Further, if Tenant fails to pay all or any part of any sum due hereunder within ten (10) days after the due date thereof, then, in any such event, Tenant shall pay Landlord interest on such overdue amount(s) from the due\ndate thereof until paid at an annual rate (the \u201cPast Due Rate\u201d) which equals the lesser of (i) eighteen percent (18%) or (ii) the highest rate then permitted by law.",
+   "start_char": 10306
+  },
+  {
+   "clause_id": "C034:s3.6",
+   "label": "s3.6",
+   "heading": "Article 3 > 3.6 Tenant\u2019s covenants and obligations to pay Adjusted Rent, Percentage Rent and any",
+   "text": "3.6 Tenant\u2019s covenants and obligations to pay Adjusted Rent, Percentage Rent and any other sum due hereunder\n(collectively, the \u201cRent\u201d) shall be unconditional and independent of any other covenant or condition imposed on either Landlord or Tenant, whether under this Lease, at law or in equity. The provisions of this Section 3 shall expressly\nsurvive expiration or termination of this Lease. \n ARTICLE 4. \n\nSales Reports and Records",
+   "start_char": 11323
+  },
+  {
+   "clause_id": "C034:s4.1",
+   "label": "s4.1",
+   "heading": "Article 4 > 4.1 Beginning on the tenth (10th) day of the second full calendar month of the Lease",
+   "text": "4.1 Beginning on the tenth (10th) day of the second full calendar month of the Lease Term, and continuing on or before the tenth (10th) day of each calendar month thereafter during the Lease Term\nand within ten (10) days after termination of this Lease, Tenant shall prepare and deliver to Landlord at Landlord\u2019s Address a statement of Gross Sales made during the preceding calendar month. In addition, within sixty (60) days\nafter the expiration of each calendar year during the Lease Term and within sixty (60) days after termination of this Lease, Tenant shall prepare and deliver to Landlord at Landlord\u2019s Address a statement of Gross Sales during the preceding\ncalendar year (or partial calendar year), confirmed as being correct by an officer of Tenant\u2019s general partner, or if Landlord so requests, by an independent certified public accountant. Tenant shall furnish similar statements for its\nlicensees, concessionaires and subtenants, if any. All such statements shall be in such form as Landlord may require. If any such confirmed statement discloses an error in the calculation of Percentage Rent for any period, an appropriate adjustment\nof Percentage Rent shall be made, subject, however, to Landlord\u2019s rights under Section 4.3 below. In addition, Tenant shall deliver to Landlord, at Landlord\u2019s Address, copies of all Texas Sales and Use Tax Returns filed by Tenant with\nthe Office of the Comptroller of Public Accounts of the State of Texas within ten (10) days after filing same.",
+   "start_char": 11759
+  },
+  {
+   "clause_id": "C034:s4.2",
+   "label": "s4.2",
+   "heading": "Article 4 > 4.2 Tenant shall keep in the Premises or at some other location in Houston, Texas wh",
+   "text": "4.2 Tenant shall keep in the Premises or at some other location in Houston, Texas which has been approved in writing by Landlord, a permanent, accurate set of books and records of all sales of merchandise\nand revenue derived from business in or from the Premises, and all supporting records such as tax reports, banking records, cash register tapes, sales slips and other sales records. All such books and records shall be retained and preserved for at\nleast twenty-four (24) months after the end of the calendar year \n\n\nto which they relate, and shall be subject to inspection, copying and audit by Landlord and Landlord\u2019s agents at all reasonable times.",
+   "start_char": 13256
+  },
+  {
+   "clause_id": "C034:s4.3",
+   "label": "s4.3",
+   "heading": "Article 4 > 4.3 If Landlord is not satisfied with any monthly or annual statement of Gross Sales",
+   "text": "4.3 If Landlord is not satisfied with any monthly or annual statement of Gross Sales submitted by Tenant, Landlord shall\nhave the right to have its auditors make a special audit of all books and records, wherever located, pertaining to sales made in or from the Premises during the period in question. If any audited statement is found to be incorrect to an extent of\nmore than two percent (2%) over the figures submitted by Tenant, Tenant shall pay for such audit. Tenant shall pay promptly to Landlord any deficiency or Landlord shall refund promptly to Tenant any overpayment, as the case may be, which is\nestablished by such audit. \n ARTICLE 5. \n Leasehold Improvements",
+   "start_char": 13915
+  },
+  {
+   "clause_id": "C034:s5.1",
+   "label": "s5.1",
+   "heading": "Article 5 > 5.1 Tenant",
+   "text": "5.1 Tenant\nacknowledges and agrees that Landlord has not made, and will not make any representations or warranties, express or implied (expressly including, without limitation, warranties of habitability or fitness for a particular purpose) as to the condition\nof the Premises or the Building or with respect to the suitability of either for the purpose herein intended. THIS INCLUDES LATENT OR PATENT DEFECTS IN THE BUILDING OR THE PREMISES, WHICH ARE EXPRESSLY WAIVED BY TENANT. By Tenant\u2019s execution of\nthis Lease, Tenant agrees to accept same in their \u201cAS IS\u201d condition, and as suitable for the purpose herein intended. Tenant understands that Tenant may not require Landlord to maintain or repair in any manner the Building or the\nPremises. \n ARTICLE 6. \n Use",
+   "start_char": 14590
+  },
+  {
+   "clause_id": "C034:s6.1",
+   "label": "s6.1",
+   "heading": "Article 6 > 6.1 Tenant shall use the Premises only for the",
+   "text": "6.1 Tenant shall use the Premises only for the\nPermitted Use and for no other purpose or purposes without Landlord\u2019s prior written consent. Tenant shall use in the transaction of business from the Premises the trade name specified in Section 1.1 (e) above and no other trade name\nwithout Landlord\u2019s prior written consent. Tenant shall not at any time leave the Premises vacant, but shall in good faith continuously throughout the Lease Term conduct and carry on upon the Premises the type of business for which the Premises\nare leased. Tenant shall operate its business with a complete menu of all items offered by other Chuy\u2019s Comida Deluxe locations, and with sufficient foods and beverages of a fresh, first class quality, and in an efficient, high class and\nreputable manner so as to produce the maximum amount of sales from the Premises consistent with good business practices, and shall, except during reasonable periods for repairing, cleaning and decorating, keep the Premises open to the public for\nbusiness with adequate and competent personnel in attendance on all days (except for holidays approved in writing by Landlord) and during all hours (including evenings) established by Tenant from time to time as Tenant\u2019s business hours, except\nto the extent Tenant may be prohibited from being open for business by applicable law, ordinance or government regulation.",
+   "start_char": 15357
+  },
+  {
+   "clause_id": "C034:s6.2",
+   "label": "s6.2",
+   "heading": "Article 6 > 6.2 Tenant shall not occupy or use the Premises, or permit any portion of",
+   "text": "6.2 Tenant shall not occupy or use the Premises, or permit any portion of\nthe Premises to be occupied or used, for any use or purpose which is unlawful in part or in whole or deemed by Landlord to be disreputable in any manner or extra hazardous on account of fire, nor keep anything upon the Premises nor permit anything\nto be done on or around the Premises that will in any way invalidate, or increase the rate of insurance on the Building.",
+   "start_char": 16736
+  },
+  {
+   "clause_id": "C034:s6.3",
+   "label": "s6.3",
+   "heading": "Article 6 > 6.3 Tenant shall not permit any objectionable or unpleasant odors to emanate from th",
+   "text": "6.3 Tenant shall not permit any objectionable or unpleasant odors to emanate from the Premises; nor place or permit any radio, television, loud-speaker or amplifier outside the Building; nor place an\nantenna, awning or other projection on the exterior of the Building; nor take any other action which in the exclusive judgment of Landlord would constitute a nuisance or would disturb or endanger neighboring properties; nor do anything which would\ntend to injure the reputation of the Premises.",
+   "start_char": 17180
+  },
+  {
+   "clause_id": "C034:s6.4",
+   "label": "s6.4",
+   "heading": "Article 6 > 6.4 Tenant shall maintain the Premises in a clean, healthful",
+   "text": "6.4 Tenant shall maintain the Premises in a clean, healthful\nand safe condition. Tenant shall store all trash and garbage on the Premises in a neat and sanitary manner and arrange for the regular pick-up of such trash and garbage at Tenant\u2019s expense. Tenant shall not operate an incinerator or burn trash\nor garbage upon the Premises.",
+   "start_char": 17677
+  },
+  {
+   "clause_id": "C034:s6.5",
+   "label": "s6.5",
+   "heading": "Article 6 > 6.5 Tenant shall procure, at Tenant\u2019s sole expense, any permits and",
+   "text": "6.5 Tenant shall procure, at Tenant\u2019s sole expense, any permits and\nlicenses required for the transaction of business in the Premises and, at Tenant\u2019s sole expense, will comply with all laws, ordinances, orders, rules and regulations (state, federal, municipal and other agencies or bodies having any\njurisdiction thereof) with reference to the use, condition or occupancy of the Premises.",
+   "start_char": 18014
+  },
+  {
+   "clause_id": "C034:s6.6",
+   "label": "s6.6",
+   "heading": "Article 6 > 6.6 Tenant shall",
+   "text": "6.6 Tenant shall\nkeep all exterior electric signs lighted from dusk until at least 12:00 A.M. every day, including Sundays and holidays.",
+   "start_char": 18406
+  },
+  {
+   "clause_id": "C034:s6.7",
+   "label": "s6.7",
+   "heading": "Article 6 > 6.7 Tenant shall include the address and identity of its business activities in the",
+   "text": "6.7 Tenant shall include the address and identity of its business activities in the Premises in all advertisements made by Tenant in which the address and identity of any similar local business activity\nof Tenant is mentioned. \n ARTICLE 7. \n Maintenance and Repair",
+   "start_char": 18545
+  },
+  {
+   "clause_id": "C034:s7.1",
+   "label": "s7.1",
+   "heading": "Article 7 > 7.1 Tenant shall,",
+   "text": "7.1 Tenant shall,\nthroughout the Lease Term, keep and maintain the Building and the Premises in a good, clean condition of repair and maintenance, at a standard superior or equal to the standard of repair and maintenance for a first class restaurant in Houston,\nTexas. This obligation includes, but is not limited to the roof, foundation, air conditioning and heating systems, plumbing and electrical systems, water and sewer facilities and gas lines from their point of entry onto the Premises; all interior,\nexterior and structural components of the Building; and all driveways, parking areas, landscaping, drainage or filtration facilities or other improvements situated upon the Premises. Tenant shall not perform any acts or carry on any practices which\nmight damage the structural integrity of the Building. If any repairs or maintenance required to be made by Tenant are not made within ten (10) days after written notice from Landlord to Tenant, Landlord may (but has no obligation to) make such\nrepairs or perform such maintenance, without liability to Tenant for any loss or damage which may result to its stock or business by reason of such repairs or maintenance, and Tenant shall pay to Landlord, as additional Rent hereunder, the cost of\nsuch repairs or maintenance plus twenty percent (20%) of such cost (as an administrative fee) within ten (10) days after \n\n\nTenant\u2019s receipt of a statement from Landlord. Tenant further agrees not to commit or allow any waste or damage to be committed on any portion of the Premises. Tenant agrees that upon the\nexpiration or earlier termination of this Lease, Tenant shall deliver up said Premises to Landlord in as good condition as of the delivery of the Premises to Tenant, ordinary wear and tear excepted. Tenant further acknowledges that Landlord shall\nnot be required to perform any maintenance or to make any improvements or repairs of any kind or character on or to the Building, the Premises, or any portion thereof, during the Lease Term. \n\nARTICLE 8. \n\nAlterations",
+   "start_char": 18812
+  },
+  {
+   "clause_id": "C034:s8.1",
+   "label": "s8.1",
+   "heading": "Article 8 > 8.1 Tenant shall not make any alterations, additions or improvements to the Premises",
+   "text": "8.1 Tenant shall not make any alterations, additions or improvements to the Premises without the prior written consent of Landlord, except for the installation of unattached, movable trade fixtures which\nmay be installed without drilling, cutting or otherwise defacing the Building. All alterations, additions, improvements or fixtures (whether temporary or permanent in character) made in or upon the Premises, either by Landlord or Tenant, shall be\nLandlord\u2019s property on termination of this Lease and shall remain a part of the Premises without compensation to Tenant, or at Landlord\u2019s election, shall be removed by Tenant. If Tenant is not then in default, all furniture, unattached,\nmovable trade fixtures and equipment installed in the Premises by Tenant may be removed by Tenant at the termination of this Lease if Tenant so elects, and shall be so removed if required by Landlord, or if not so removed shall, at the option of\nLandlord, become the property of Landlord. In the event Landlord requires the removal of any alterations, additions, improvements or fixtures, Tenant shall, at its expense, repair and restore any portion of the Premises which is damaged by such\nremoval. All such installations, removals and restorations shall be accomplished in good, workmanlike manner so as not to damage the Premises or the primary structure or structural qualities of the Building or the plumbing, electrical lines or other\nutilities.",
+   "start_char": 20843
+  },
+  {
+   "clause_id": "C034:s8.2",
+   "label": "s8.2",
+   "heading": "Article 8 > 8.2 Any construction work done by Tenant upon the Premises shall be performed in a g",
+   "text": "8.2 Any construction work done by Tenant upon the Premises shall be performed in a good and\nworkmanlike manner, in compliance with all governmental requirements, and the requirements of any contract or deed of trust to which Landlord may be a party. Tenant agrees to indemnify Landlord and hold Landlord harmless against any loss, liability\nor damage resulting from such work. Tenant shall, upon Landlord\u2019s request, furnish bonds or other security satisfactory to Landlord against any such loss, liability or damage.",
+   "start_char": 22285
+  },
+  {
+   "clause_id": "C034:s8.3",
+   "label": "s8.3",
+   "heading": "Article 8 > 8.3 Tenant will not permit any mechanic\u2019s lien or liens to be placed upon the Premis",
+   "text": "8.3 Tenant will not permit any mechanic\u2019s lien or liens to be placed upon the Premises, or any portion thereof,\ncaused by or resulting from any work performed, materials furnished or obligation incurred by or at the request of Tenant, and in the case of the filing of any such lien, Tenant will immediately pay and discharge the same. If any lien remains\nagainst the Premises for fifteen (15) days, Landlord shall have the right and privilege at Landlord\u2019s option of paying the same or any portion thereof without inquiry as to the validity thereof, and any amounts so paid, including expenses\nand interest, shall be so much additional rent hereunder due from Tenant to Landlord and shall be repaid to Landlord (together with interest at the Past Due Rate from the date paid by Landlord) within ten (10) days after Tenant\u2019s receipt\nof a statement from Landlord therefor. \n\n\nARTICLE 9. \n Landlord\u2019s Right of Access",
+   "start_char": 22805
+  },
+  {
+   "clause_id": "C034:s9.1",
+   "label": "s9.1",
+   "heading": "Article 9 > 9.1 Landlord may",
+   "text": "9.1 Landlord may\nenter upon the Premises at all reasonable hours (or, if an emergency, at any hour) (a) to inspect same or clean or make repairs or alterations or additions as Landlord may deem necessary (but without any obligation to do so), (b) to show\nthe Premises to prospective tenants, purchasers or lenders or (c) for any other reasonable purpose; and Tenant shall not be entitled to any abatement or reduction of Rent by reason thereof, nor shall such be deemed to be an actual or\nconstructive eviction. \n ARTICLE 10. \n Signs; Store fronts",
+   "start_char": 23720
+  },
+  {
+   "clause_id": "C034:s10.1",
+   "label": "s10.1",
+   "heading": "Article 10 > 10.1 Without Landlord\u2019s",
+   "text": "10.1 Without Landlord\u2019s\nprior written consent, Tenant shall not (i) make any changes to or paint the store front; (ii) install any exterior lighting, decorations or paintings; or (iii) erect or install any signs, window or door lettering, placards,\ndecorations or advertising media of any type which can be viewed from the exterior of the Building. All signs, decorations and advertising media shall be subject to Landlord\u2019s prior written approval as to construction, method of attachment,\nsize, shape, height, lighting, color and general appearance. All signs shall be kept in good condition and in proper operating order at all times, and shall comply with all ordinances and regulations of the City of Houston. Tenant, at Tenant\u2019s\nsole expense, shall obtain permits from the City of Houston for all of Tenant\u2019s signs.",
+   "start_char": 24270
+  },
+  {
+   "clause_id": "C034:s10.2",
+   "label": "s10.2",
+   "heading": "Article 10 > 10.2 Tenant shall",
+   "text": "10.2 Tenant shall\nhave all of Tenant\u2019s signs erected or installed and fully operative on or before the date upon which Tenant commences business from the Premises. Upon vacation of the Premises, Tenant must remove its signs. If and when Tenant removes or alters\nits signs (for any reason including vacation), Tenant shall repair, repaint, and/or replace the Building fascia surface where signs are or were attached. \n ARTICLE 11. \n Utilities",
+   "start_char": 25093
+  },
+  {
+   "clause_id": "C034:s11.1",
+   "label": "s11.1",
+   "heading": "Article 11 > 11.1 Tenant shall timely pay all charges for electricity, water, gas, telephone servi",
+   "text": "11.1 Tenant shall timely pay all charges for electricity, water, gas, telephone service, sewer service and other\nutilities furnished to the Premises (including without limitation all connection fees) and promptly shall pay any maintenance charges therefor.",
+   "start_char": 25538
+  },
+  {
+   "clause_id": "C034:s11.2",
+   "label": "s11.2",
+   "heading": "Article 11 > 11.2 Landlord shall not be liable for any interruption or failure whatsoever in utili",
+   "text": "11.2 Landlord shall not be liable for any interruption or failure whatsoever in utility service. \n ARTICLE 12. \n Indemnity; Insurance",
+   "start_char": 25796
+  },
+  {
+   "clause_id": "C034:s12.1",
+   "label": "s12.1",
+   "heading": "Article 12 > 12.1 Landlord shall not be liable or responsible to Tenant for any loss or damage to",
+   "text": "12.1 Landlord shall not be liable or responsible to Tenant for any loss or damage to any property or person occasioned by\ntheft, act of God, public enemy, injunction, riot, strike, insurrection, war, court \n\n\norder, requisition or order of governmental body or authority, any similar matter, or any other cause whatsoever, except for the negligence or wilful misconduct of Landlord or Landlord\u2019s\nduly authorized agents or employees. Landlord shall not be liable to Tenant, or to Tenant\u2019s agents, servants, employees, customers or invitees and Tenant shall indemnify, defend and hold Landlord harmless from and against any and all fines,\nsuits, claims, demands, losses, liabilities, actions and costs (including court costs and attorney\u2019s fees) arising from (a) any injury to person or damage to property caused by any act, omission or neglect of Tenant, Tenant\u2019s agents,\nservants, employees, customers or invitees, (b) Tenant\u2019s use of the Premises or the conduct of Tenant\u2019s business or profession, (c) any activity, work, or thing done, permitted or suffered by Tenant in or about the Premises or\n(d) any breach or default in the performance of any obligation on Tenant\u2019s part to be performed under the terms of this Lease. THIS INDEMNITY SHALL APPLY REGARDLESS OF WHETHER THE LOSS IN QUESTION ARISES OR IS ALLEGED TO ARISE IN PART\nFROM ANY NEGLIGENT ACT OR OMISSION OF LANDLORD OR LANDLORD\u2019S AGENTS OR EMPLOYEES, FROM STRICT LIABILITY OF ANY SUCH PERSONS OR OTHERWISE, BUT IN SUCH EVENT TENANT SHALL NOT BE RESPONSIBLE FOR THAT PORTION OF ANY LOSS WHICH IS HELD TO BE CAUSED\nBY THE NEGLIGENCE OR STRICT LIABILITY OF LANDLORD OR LANDLORD\u2019S AGENTS OR EMPLOYEES.",
+   "start_char": 25933
+  },
+  {
+   "clause_id": "C034:s12.2",
+   "label": "s12.2",
+   "heading": "Article 12 > 12.2 Landlord,",
+   "text": "12.2 Landlord,\nat Tenant\u2019s sole cost, may maintain commercial general liability insurance, rent loss insurance and fire and extended coverage insurance upon the Building in such amounts as Landlord may from time to time determine (\u201cLandlord\u2019s\nInsurance\u201d). Tenant shall pay the cost of Landlord\u2019s Insurance to Landlord within thirty (30) days after Landlord delivers to Tenant a statement for same.",
+   "start_char": 27596
+  },
+  {
+   "clause_id": "C034:s12.3",
+   "label": "s12.3",
+   "heading": "Article 12 > 12.3 Tenant, at Tenant\u2019s sole expense, shall obtain and maintain during the Lease Ter",
+   "text": "12.3 Tenant, at Tenant\u2019s sole expense, shall obtain and maintain during the Lease Term property insurance for full\nreplacement cost (without deduction for depreciation) upon all improvements and fixtures situated in the Premises and not covered by Landlord\u2019s Insurance, and upon the contents of the Premises, which insurance shall provide protection against\nperils included within any ISO Special Form property insurance policy written by an admitted insurer in Texas, together with insurance against sprinkler damage (but Landlord makes no representation that the Building is equipped with a sprinkler\nsystem). Tenant expressly agrees that the proceeds of any such insurance shall be used for the repair or replacement of the property damaged or destroyed unless this Lease terminates as provided herein.",
+   "start_char": 27997
+  },
+  {
+   "clause_id": "C034:s12.4",
+   "label": "s12.4",
+   "heading": "Article 12 > 12.4 Each party hereto hereby waives any cause of action it might have against the ot",
+   "text": "12.4 Each party hereto hereby waives any cause of action it might have against the other party on account of any loss or\ndamage that is insured against under any property insurance policy (to the extent that such loss or damage is recoverable under such insurance policy) that covers the Building, the Premises, Landlord\u2019s or Tenant\u2019s fixtures, personal\nproperty or business and which names Landlord or Tenant, as the case may be, as a party insured. Each party hereto agrees that it will provide to the other party evidence that its insurance carrier has endorsed all applicable policies waiving the\ncarrier\u2019s rights of recovery under subrogation or otherwise against the other party.",
+   "start_char": 28805
+  },
+  {
+   "clause_id": "C034:s12.5",
+   "label": "s12.5",
+   "heading": "Article 12 > 12.5 Tenant shall,",
+   "text": "12.5 Tenant shall,\nat Tenant\u2019s expense, maintain a policy or policies of commercial general liability insurance and liquor liability insurance pertaining to Tenant\u2019s use and occupancy of the Premises hereunder; such insurance to afford protection with limits\nof not less than Two Million Dollars ($2,000,000) combined single limit coverage for bodily injury, death to any one person or property damage in any one occurrence. Additionally, Tenant shall maintain umbrella liability coverage with limits\nof not less than Five Million and No/100 Dollars ($5,000,000.00) in excess of the underlying coverages. The insurance coverage required under this Article 12 shall extend to any liability of Tenant arising out of Tenant\u2019s indemnity\n\n\nobligations under this Lease. The adequacy of the coverage afforded by said insurance shall be subject to review by Landlord from time to time, and if Landlord is advised by Landlord\u2019s\ninsurance agent that a prudent businessman in Harris County, Texas, operating a business similar to that operated by Tenant upon the Premises, would increase the limits of said insurance, Tenant shall to that extent increase the insurance coverage\nrequired by this Section 12.5. In addition to the remedies provided in Article 18 of this Lease, if Tenant fails to maintain the insurance required by this Section, Landlord may, but is not obligated to, obtain such insurance, and Tenant shall\npay to Landlord upon demand as additional Rent the premium cost thereof plus interest at the Past Due Rate from the date of payment by Landlord until repaid by Tenant.",
+   "start_char": 29492
+  },
+  {
+   "clause_id": "C034:s12.6",
+   "label": "s12.6",
+   "heading": "Article 12 > 12.6 All policies of insurance which Tenant is required to carry shall be issued in t",
+   "text": "12.6 All policies of insurance which Tenant is required to carry shall be issued in the forms required herein by good and\nsolvent insurance companies licensed to do business in the State of Texas with a Best\u2019s Rating of \u201cA\u201d or higher and a Financial Size Category of VIII or higher. Each such policy shall be issued in the name of Tenant, but Landlord and\nany other party in interest designated by Landlord (such as Landlord\u2019s lender, partners, partners\u2019 officers, brokers or property managers) shall be named as additional insured parties on the liability policies described herein under a Form\nCG 2026 1185 (or equivalent). Such policies shall be for the mutual and joint benefit and protection of Tenant, Landlord and any such other party in interest. Executed copies of each policy of commercial general liability insurance shall be\ndelivered to Landlord and such other additional insured parties as Landlord may request prior to the delivery of the Premises to Tenant. Thereafter copies of each commercial general liability insurance policy shall be so delivered within thirty\n(30) days before the expiration of each existing policy. If any insurance policy required hereunder shall expire or terminate, a renewal or additional policy shall be procured and maintained by Tenant in like manner and to like extent. All such\npolicies shall contain a provision that the company writing said policy will give to Landlord and other additional insured parties at least thirty (30) days notice in writing in advance of any cancellation or lapse. Tenant\u2019s liability\npolicies shall be written as primary policies which do not contribute to and are not in excess of coverage which Landlord may carry. \n ARTICLE 13. \n Fire or Other Casualty",
+   "start_char": 31075
+  },
+  {
+   "clause_id": "C034:s13.1",
+   "label": "s13.1",
+   "heading": "Article 13 > 13.1 Tenant immediately shall deliver written notice to Landlord of any damage caused",
+   "text": "13.1 Tenant immediately shall deliver written notice to Landlord of any damage caused to the Building by fire or other\ncasualty.",
+   "start_char": 32811
+  },
+  {
+   "clause_id": "C034:s13.2",
+   "label": "s13.2",
+   "heading": "Article 13 > 13.2 If the Building shall be damaged or destroyed by fire or other casualty and Land",
+   "text": "13.2 If the Building shall be damaged or destroyed by fire or other casualty and Landlord does not\nelect to terminate this Lease as hereinafter provided, Landlord shall proceed with reasonable diligence and at its sole cost and expense to rebuild and repair the Building, and this Lease shall continue in full force and effect. If the Building\nshall be destroyed or materially damaged, then Landlord may elect either to terminate this Lease as hereinafter provided or to proceed to rebuild and repair the Building. If Landlord elects to terminate this Lease it shall give written notice of\nsuch election to Tenant within ninety (90) days after the occurrence of such casualty, and this Lease shall terminate as of the date of such notice. If Landlord should not elect to terminate this Lease, Landlord shall proceed with reasonable\ndiligence and at its sole cost and expense to rebuild and repair the Premises; provided, however, that if any Holder (defined below) of an Encumbrance (defined below) requires that the insurance proceeds be applied under such Encumbrance as a result\nof any such casualty, Landlord shall have no obligation to rebuild and this Lease shall terminate upon notice to Tenant. So long as the casualty does not result from any willful or negligent action or inaction of Tenant or Tenant\u2019s, agents,\nemployees, customers, contractors, or invitees, Landlord shall allow Tenant a \n\n\nreduction of Base Rent during the time the Building is unfit for occupancy, which reduction shall be based upon the proportion of square feet of the Building unfit for occupancy to the total\nsquare feet in the Building. Any insurance which may be carried by Landlord or Tenant against loss or damage to the Building shall be for the sole benefit of the party carrying such insurance and under its sole control.",
+   "start_char": 32941
+  },
+  {
+   "clause_id": "C034:s13.3",
+   "label": "s13.3",
+   "heading": "Article 13 > 13.3 Landlord\u2019s obligation to repair shall be limited to the restoration of the Build",
+   "text": "13.3 Landlord\u2019s obligation to repair shall be limited to the restoration of the Building, and further shall be\nlimited to the extent of insurance proceeds available to Landlord for such restoration. In no event shall Landlord be obligated to rebuild, or otherwise be liable for, any damage to Tenant\u2019s fixtures, signs, furnishings, equipment or personal\nproperty within the Building.",
+   "start_char": 34759
+  },
+  {
+   "clause_id": "C034:s13.4",
+   "label": "s13.4",
+   "heading": "Article 13 > 13.4 Tenant agrees that during any period of reconstruction or repair of the",
+   "text": "13.4 Tenant agrees that during any period of reconstruction or repair of the\nBuilding, Tenant will continue the operation of its business within the Building to the extent practicable. \n ARTICLE 14.\n\n Condemnation",
+   "start_char": 35144
+  },
+  {
+   "clause_id": "C034:s14.1",
+   "label": "s14.1",
+   "heading": "Article 14 > 14.1 If any portion of the Premises shall be taken or condemned in whole or in part f",
+   "text": "14.1 If any portion of the Premises shall be taken or condemned in whole or in part for public purposes, or sold in lieu of condemnation, and following such taking, the remainder of the Premises shall be\nunsuitable for the conduct of Tenant\u2019s business in Landlord\u2019s reasonable opinion, either this Lease shall remain in full force and effect, but Tenant shall vacate the Premises and the Rent shall abate during the unexpired portion of the\nLease Term, effective as of the date physical possession is taken by the condemning authority, or Landlord, in Landlord\u2019s sole discretion, may elect to terminate this Lease.",
+   "start_char": 35360
+  },
+  {
+   "clause_id": "C034:s14.2",
+   "label": "s14.2",
+   "heading": "Article 14 > 14.2 If a portion of the Premises shall be taken as aforesaid, but following such tak",
+   "text": "14.2 If a portion of the Premises shall be taken as aforesaid, but following such taking the remainder of the Premises is\nsuitable for the conduct of Tenant\u2019s business, in Landlord\u2019s reasonable opinion, this Lease shall not terminate. In the event of such a taking, Landlord shall make all necessary repairs or alterations necessary to restore the Building to\nan architectural whole.",
+   "start_char": 35978
+  },
+  {
+   "clause_id": "C034:s14.3",
+   "label": "s14.3",
+   "heading": "Article 14 > 14.3 In the event of any taking of the Premises, all compensation awarded for any",
+   "text": "14.3 In the event of any taking of the Premises, all compensation awarded for any\ntaking (or sale proceeds in lieu thereof) shall be the property of Landlord, and Tenant hereby assigns Tenant\u2019s interest in any such award to Landlord; provided, however, that if a separate award is made to Tenant for loss of business or for\nthe taking of Tenant\u2019s fixtures, Landlord shall have no interest in that award. \n ARTICLE 15. \n\nAssignment and Subletting",
+   "start_char": 36363
+  },
+  {
+   "clause_id": "C034:s15.1",
+   "label": "s15.1",
+   "heading": "Article 15 > 15.1 Tenant shall not assign this Lease, nor sublet the Premises or any part thereof,",
+   "text": "15.1 Tenant shall not assign this Lease, nor sublet the Premises or any part thereof, without the prior written consent of Landlord. No assignment or subletting by Tenant shall relieve Tenant of any\nobligations under this Lease. Consent of Landlord to a particular assignment or sublease or other transaction shall not be deemed a consent to any other or subsequent transaction.",
+   "start_char": 36811
+  },
+  {
+   "clause_id": "C034:s15.2",
+   "label": "s15.2",
+   "heading": "Article 15 > 15.2 If Landlord consents to any subletting or assignment by Tenant, and",
+   "text": "15.2 If Landlord consents to any subletting or assignment by Tenant, and\nsubsequently any category of rent received by Tenant under any such sublease is in excess of the same category of rent payable to Landlord under this Lease, or any additional consideration is paid to Tenant by the assignee under any such assignment,\nLandlord may, at its option, either (1) declare such excess rent under any sublease or such additional consideration for any assignment to be due and payable by Tenant to Landlord as additional rent hereunder, or (2) cancel this Lease and\nat Landlord\u2019s option, enter into a lease directly with such assignee or subtenant, without liability to Tenant.",
+   "start_char": 37194
+  },
+  {
+   "clause_id": "C034:s15.3",
+   "label": "s15.3",
+   "heading": "Article 15 > 15.3 If Tenant requests Landlord\u2019s consent to an assignment of this Lease or a sublea",
+   "text": "15.3 If Tenant requests Landlord\u2019s consent to an assignment of this Lease or a sublease of the Premises, Landlord may elect, at Landlord\u2019s sole option, to terminate this Lease, and if Landlord\nchooses, to enter into a lease directly with the proposed assignee or subtenant. Landlord shall have thirty (30) days after the date Tenant notifies Landlord that Tenant desires to assign this Lease or sublet the Premises to notify Tenant of\nLandlord\u2019s election to terminate, and if applicable, to enter into such a new lease. Tenant shall cooperate with Landlord to effect any such new lease.",
+   "start_char": 37869
+  },
+  {
+   "clause_id": "C034:s15.4",
+   "label": "s15.4",
+   "heading": "Article 15 > 15.4 Landlord shall have the right to transfer and assign, in whole or in part, all i",
+   "text": "15.4 Landlord shall have the right to transfer and assign, in whole or in part, all its rights and obligations hereunder and in the Building and Premises, and in such event and upon assumption by the\ntransferee of Landlord\u2019s obligations hereunder (any such transferee to have the benefit of, and be subject to, the provisions of this Lease), no further liability or obligation shall thereafter accrue against Landlord hereunder. Tenant agrees\nto look solely to such successor in interest to Landlord for the performance of any of Landlord\u2019s obligations hereunder.",
+   "start_char": 38458
+  },
+  {
+   "clause_id": "C034:s15.5",
+   "label": "s15.5",
+   "heading": "Article 15 > 15.5 Any liquidation of Tenant or any change in the ownership interests in Tenant or",
+   "text": "15.5 Any liquidation of Tenant or any change in the ownership interests in Tenant or in the general partner of Tenant shall constitute an assignment for the purpose of this Lease. Tenant shall not sell,\ntransfer, exchange, distribute or otherwise dispose of more than thirty percent (30%) of its assets (excluding the Lease) without the prior written consent of Landlord.",
+   "start_char": 39024
+  },
+  {
+   "clause_id": "C034:s15.6",
+   "label": "s15.6",
+   "heading": "Article 15 > 15.6 Tenant agrees that it shall not place (or permit any employee or agent to place)",
+   "text": "15.6 Tenant agrees that it shall not place (or permit any employee or agent to place) any signs on or about the Premises,\nnor conduct (or permit any employee or agent to conduct) any public advertising which includes any pictures, renderings, sketches or other representations of any kind of the Premises (or a portion thereof) with respect to any proposed assignment of\nthis Lease or subletting of the Premises or any part thereof, without Landlord\u2019s prior written consent.",
+   "start_char": 39399
+  },
+  {
+   "clause_id": "C034:s15.7",
+   "label": "s15.7",
+   "heading": "Article 15 > 15.7 Tenant shall not mortgage, pledge, hypothecate or otherwise encumber (or grant a",
+   "text": "15.7 Tenant shall not mortgage, pledge, hypothecate or otherwise encumber (or grant a security interest in) this Lease or\nany of Tenant\u2019s rights hereunder.",
+   "start_char": 39876
+  },
+  {
+   "clause_id": "C034:s15.8",
+   "label": "s15.8",
+   "heading": "Article 15 > 15.8 Landlord may charge a reasonable fee for processing any request",
+   "text": "15.8 Landlord may charge a reasonable fee for processing any request\nby Tenant for an assignment or sublease of the Premises. Acceptance of such fee by Landlord shall not be deemed Landlord\u2019s consent to any such action.",
+   "start_char": 40033
+  },
+  {
+   "clause_id": "C034:s15.9",
+   "label": "s15.9",
+   "heading": "Article 15 > 15.9 If Tenant assigns this Lease or sublets the Premises with Landlord\u2019s consent as",
+   "text": "15.9 If Tenant assigns this Lease or sublets the Premises with Landlord\u2019s consent as provided herein, any option then held by Tenant (such as an option to renew this Lease) shall terminate\nautomatically concurrently with the assignment or sublease. \n\n\nARTICLE 16. \n Property Taxes",
+   "start_char": 40255
+  },
+  {
+   "clause_id": "C034:s16.1",
+   "label": "s16.1",
+   "heading": "Article 16 > 16.1 Tenant shall pay all taxes",
+   "text": "16.1 Tenant shall pay all taxes\nlevied or assessed against all personal property, furniture, fixtures or equipment placed by Tenant upon the Premises. If any such taxes are levied against Landlord or Landlord\u2019s property and if Landlord elects to pay the same or if the\nassessed value of Landlord\u2019s property is increased by inclusion of personal property and trade fixtures placed by Tenant on the Premises and Landlord elects to pay the taxes based on such increase, Tenant shall pay to Landlord upon demand that\npart of such taxes for which Tenant is primarily liable hereunder.",
+   "start_char": 40538
+  },
+  {
+   "clause_id": "C034:s16.2",
+   "label": "s16.2",
+   "heading": "Article 16 > 16.2 Tenant shall pay all real property",
+   "text": "16.2 Tenant shall pay all real property\ntaxes, general and special assessments, license fees and other charges of every description (the \u201cTaxes\u201d) which during the Lease Term may be levied upon or assessed against the Premises and all interests therein and all improvements and\nother property thereon, whether belonging to Landlord or Tenant, or to which either of them may become liable. If, at any time during the Lease Term, the present method of taxation shall be changed so that in lieu of the whole or any part of any\ntaxes, assessments, levies or charges levied, assessed or imposed on the Premises and the Building, there shall be levied, assessed or imposed on Landlord a capital levy or other tax directly on the rents received therefrom and/or a franchise tax,\nassessment, levy or charge measured by or based, in whole or in part, upon such rents from the Premises, then all such taxes, assessments, levies or charges, or the part thereof so measured or based, shall be deemed included within the term\n\u201cTaxes\u201d for the purposes of this Article.",
+   "start_char": 41120
+  },
+  {
+   "clause_id": "C034:s16.3",
+   "label": "s16.3",
+   "heading": "Article 16 > 16.3 As a component of Adjusted Rent, Tenant shall",
+   "text": "16.3 As a component of Adjusted Rent, Tenant shall\ndeposit with Landlord each month an amount (a \u201cTax Escrow Payment\u201d) equal to one-twelfth (1/12) of the Taxes for the applicable calendar year. Tenant expressly authorizes Landlord to use the funds deposited pursuant to this Section to\npay such cost. The initial Tax Escrow Payment is the amount specified in Section 1.1 (m) above. The Tax Escrow Payment shall be based upon Landlord\u2019s estimate of the cost of the Taxes for any calendar year of the Lease Term, and shall\nbe reconciled annually. If the reconciliation reveals that Tenant\u2019s total Tax Escrow Payments are less than the actual cost of the Taxes, Tenant shall pay the difference to Landlord within ten (10) days after Landlord delivers to Tenant a\nstatement therefor. If the reconciliation reveals that Tenant\u2019s total Tax Escrow Payments are more than the actual cost of the Taxes, Landlord shall credit the difference to Tenant\u2019s Tax Escrow Payment account. With respect to any partial\ncalendar year at the beginning or end of the Lease Term, Tenant\u2019s obligation to pay the Taxes shall be limited to the payment of Taxes attributable to the portion of the calendar year which lies within the Lease Term. Landlord shall have no\nobligation to pay interest to Tenant for Tax Escrow Payments made by Tenant and Landlord may commingle the funds received by Tenant pursuant to this Section with Landlord\u2019s general funds. Tenant\u2019s obligation to pay the Taxes shall survive\nthe termination of this Lease, and a final reconciliation of Tenant\u2019s Tax Payments shall be made within thirty (30) days after Landlord\u2019s receipt of a tax bill for such final year of this Lease. \n\nARTICLE 17. \n Events of Default",
+   "start_char": 42176
+  },
+  {
+   "clause_id": "C034:s17.1",
+   "label": "s17.1",
+   "heading": "Article 17 > 17.1 The following events shall",
+   "text": "17.1 The following events shall\nbe deemed to be events of default by Tenant under this Lease: \n\n\n(a) Tenant shall fail to pay when due any Rent or other sums\npayable by Tenant hereunder. \n (b) Tenant shall fail to comply with or observe any other\nprovision of this Lease within fifteen (15) days after written notice by Landlord to Tenant specifying wherein Tenant has failed to comply with or observe such provision; provided, however, that if the nature of Tenant\u2019s obligation is such\nthat more than fifteen (15) days are required for its performance, then Tenant shall not be deemed to be in default if Tenant shall commence such performance within such fifteen-day period and thereafter diligently prosecute same to completion.\n\n (c) Tenant shall make an assignment for the benefit of creditors. \n\n(d) Any petition shall be filed by or against Tenant under any section or chapter of the United States\nBankruptcy Code, as amended, or under any similar law or statute of the United States or any State thereof; or Tenant shall be adjudged bankrupt or insolvent in proceedings filed thereunder; or Tenant shall admit that it cannot meet its financial\nobligations as they become due. \n (e) A receiver or trustee shall be appointed for all or\nsubstantially all of the assets of Tenant. \n (f) Tenant shall abandon the Premises. For purposes\nof this Lease, Tenant shall be deemed to have abandoned the Premises if Tenant fails to utilize the Premises for the purpose permitted herein for five (5) or more consecutive days. \n\n(g) Tenant shall remove any movable property or goods from the Premises to the prejudice of the\nlessor\u2019s privilege and lien in favor of Landlord. \n (h) The business operated by Tenant\nshall be closed for failure to pay sales tax required by the State of Texas, or for any other reason. \n If Landlord is required\nto notify Tenant of any default under the provisions of this Lease, such obligation shall terminate following the second notice of default delivered to Tenant within any twelve (12) month period during the Lease Term",
+   "start_char": 43886
+  },
+  {
+   "clause_id": "C034:s17.2",
+   "label": "s17.2",
+   "heading": "Article 17 > 17.2 Landlord shall not be in default in the performance of any obligation required t",
+   "text": "17.2 Landlord shall not be in default in the performance of any obligation required to be performed by Landlord hereunder\nunless and until Landlord fails to perform such obligation within thirty (30) days after written notice from Tenant to Landlord specifying in detail Landlord\u2019s failure; provided, however, that if the nature of Landlord\u2019s obligation is\nsuch that more than thirty (30) days are appropriate for performance, then Landlord shall not be deemed to be in default if Landlord begins performing within said thirty-day period and diligently continues performance through completion. Unless\nand until Landlord fails to so cure any default after such notice, Tenant shall not have any remedy or cause of action by reason thereof. To the extent permitted by applicable law, Tenant hereby waives the provisions of \u00a791.004(b) of the Texas\nProperty Code (or any successor thereto), and any other laws which may grant to Tenant a lien upon any of Landlord\u2019s property or upon any Rent due to Landlord. The obligations of the landlord\n\n\nhereunder will be binding upon the owner of the Premises only during the period of such ownership and not before or after such time. Upon the transfer by an owner of its interest in the Premises,\nsuch owner shall thereupon be released and discharged from all covenants and obligations of the landlord thereafter accruing, (but such covenants and obligations shall be binding during the Lease Term upon each new owner for the duration of such\nowner\u2019s ownership). Notwithstanding any other provision hereof, Landlord shall have no personal liability hereunder whatsoever for any damages, consequential or otherwise, and Tenant shall not recover any personal or money judgment against\nLandlord for any reason. \n ARTICLE 18. \n Remedies",
+   "start_char": 45940
+  },
+  {
+   "clause_id": "C034:s18.1",
+   "label": "s18.1",
+   "heading": "Article 18 > 18.1 Upon the occurrence of any event of",
+   "text": "18.1 Upon the occurrence of any event of\ndefault by Tenant, Landlord shall have the option to pursue any and all remedies which Landlord then may have hereunder or at law or in equity, including, without limitation, any one or more of the following, in each case, without any notice or\ndemand whatsoever. \n (a) Terminate this Lease by notice in writing to Tenant in which event\nTenant shall immediately surrender the Premises to Landlord, and if Tenant fails to do so, Landlord may, without prejudice to any other remedy which it may have for possession or arrearage in rent, enter upon and take possession of the Premises. To\nthe extent permitted by Texas law, Tenant agrees to pay to Landlord on demand the amount of all loss and damage which Landlord may suffer by reason of such termination, whether through inability to relet the Premises on satisfactory terms or\notherwise, including the amounts described in (b)(i) to (b)(vi) below. \n (b) Enter upon and take\npossession of the Premises, and relet all or any part of the Premises on such reasonable terms as Landlord may elect (including, without limitation, such concessions and free rent as Landlord deems necessary or desirable) and receive the rent\ntherefor, and Tenant agrees (i) to pay to Landlord on demand any deficiency that may arise by reason of such reletting for the remainder of the Lease Term, and (ii) that Tenant shall not be entitled to any rent or other payments received\nby Landlord in connection with such reletting even if such rent or other payments exceed the amounts that otherwise would be payable to Landlord under this Lease. Tenant shall be liable immediately to Landlord for all costs Landlord incurs in\nrepossessing and reletting the Premises, including, without limitation, brokers\u2019 commissions, reasonable attorney\u2019s fees incurred in connection with the reletting and in connection with Tenant\u2019s default hereunder, expenses of\nrepairing, altering and remodeling the Premises required by the reletting, and like costs. Alternatively, Landlord may repossess the Premises and sue to recover the following amounts: \n\n(i) the worth at the time of award of any unpaid rent which had been earned at the time of termination (of\npossession or of this Lease, as applicable); plus \n (ii) the worth at the time of award of the\namount by which the unpaid rent which would have been earned after such termination until the time of award \n\n\nexceeds the amount of such rental loss which Tenant proves could have been reasonably avoided; plus \n\n(iii) the worth at the time of award of the amount by which the unpaid rent for the balance of the Lease\nTerm after the time of award exceeds the amount of such rental loss that Tenant proves could have been reasonably avoided; plus \n (iv) any other amount, including court costs, expenses of repossessing the Premises and expenses of restoring the Premises to a good condition of repair, necessary to compensate Landlord for all the\ndetriment proximately caused by Tenant\u2019s failure to perform Tenant\u2019s obligations under this Lease or which in the ordinary course of things would be likely to result therefrom; \n\n(v) at Landlord\u2019s election, such other amounts in addition to or in lieu of the foregoing as may be\npermitted from time to time by applicable law; and \n (vi) all reasonable attorneys\u2019 fees\nincurred by Landlord relating to the default and termination of this Lease plus interest on all sums due Landlord by Tenant at the Past Due Rate. \n As used in subparagraphs (i) and (ii) above, the \u201cworth at the time of award\u201d is to be computed by allowing interest at the Past Due Rate. \n\nAs used in subparagraph (iii) above, the \u201cworth at the time of award\u201d is to be computed by discounting such\namount at the discount rate of the Federal Reserve Bank of New York at the time of the award plus one percent (1%). \n The term \u201cRent\u201d as used herein shall be deemed to be and to mean the Base Rent, the Tax Escrow Payment, and all other sums required to be paid by Tenant pursuant to the terms of this Lease.\n\n For the purpose of computing the amount of Tenant\u2019s liability under this Section 18.1 for Percentage\nRent after default, the annual Percentage Rent for which Tenant shall be liable after termination of Tenant\u2019s right to possession shall be the average of the annual Percentage Rent payments owed by Tenant during the lesser of twenty-four\n(24) months before such termination or the portion of the Lease Term expired before such termination. Tenant will also owe Percentage Rent for any period between the previous payment of Percentage Rent and the date of termination (unless such\npayment previously was made by Tenant); and upon such termination Tenant will be obligated to submit to Landlord a statement showing accurately Gross Sales made since submission of its last previous statement, together with such additional\nsupporting financial records as Landlord may require. The provisions of this subparagraph relating to Percentage Rent payable by Tenant hereunder are included solely for the purpose of providing for the payment of rent in excess of the Base Rent,\nand providing for a method whereby such rent is to be \n\n\nmeasured, ascertained and paid, and shall be cumulative with and not in limitation of all other remedies provided for Landlord herein. \n\n(c) Make such payments or enter upon the Premises and perform whatever Tenant is obligated to do under the\nterms of this Lease; and Tenant agrees to reimburse Landlord on demand for any expenses which Landlord may incur in thus effecting compliance with Tenant\u2019s obligations under this Lease (including reasonable attorney\u2019s fees), and Tenant\nfurther agrees that Landlord shall not be liable for, and expressly releases Landlord from, any damages resulting from such actions, expressly including damages arising from Landlord\u2019s negligent acts or omissions.",
+   "start_char": 47713
+  },
+  {
+   "clause_id": "C034:s18.2",
+   "label": "s18.2",
+   "heading": "Article 18 > 18.2 Landlord may alter and/or change all locks or other security devices at the Prem",
+   "text": "18.2 Landlord may alter and/or change all locks or other security devices at the Premises in connection with any entry\nupon the Premises by Landlord as permitted in this Article. Landlord may lock out, expel or remove Tenant and any other person who may be occupying the Premises or any part thereof without being liable for prosecution or any claim for damages\ntherefor, expressly including damages arising from Landlord\u2019s negligent acts or omissions upon the Premises. If Landlord alters or changes any lock or other security device, Landlord shall place a written notice on the main\nentrance of the Premises stating the name and location or telephone number of the person from whom the new key, combination or means of access may be obtained. The new key, combination or means of access shall be provided only during Landlord\u2019s\nregular business hours and Landlord shall not be required to provide to Tenant such new key, combination or means of access unless and until Tenant has cured all defaults hereunder. The provisions of this Section 18.2 supersede all provisions\nof \u00a793.002 of the Texas Property Code (or any successor thereto). No re-entry or taking possession of the Premises by Landlord shall be construed as an election by Landlord to terminate this Lease unless a written notice of such intention be\ngiven to Tenant. Notwithstanding any such reletting or re-entry or taking possession, Landlord may at any time thereafter terminate this Lease for a previous default.",
+   "start_char": 53562
+  },
+  {
+   "clause_id": "C034:s18.3",
+   "label": "s18.3",
+   "heading": "Article 18 > 18.3 Landlord may collect, from time to time, by suit or otherwise, each installment",
+   "text": "18.3 Landlord may collect, from time to time, by suit or otherwise, each installment of rent (or portion thereof as\nrepresents any deficiency after a reletting) as it becomes due hereunder. Pursuit of any of the foregoing remedies shall not preclude pursuit of any of the other remedies herein provided or any other remedies provided by law, nor shall pursuit of\nany remedy herein provided constitute a forfeiture or waiver of any rent due to Landlord hereunder or of any damages accruing to Landlord by reason of the violation of any of the terms, provisions and covenants herein contained. Landlord\u2019s\nacceptance of rent following an event of default hereunder shall not be construed as Landlord\u2019s waiver of such event of default. No waiver by Landlord of any violation or breach of any of the terms, provisions and covenants herein contained\nshall be deemed or construed to constitute a waiver of any other violation or default. No payment by Tenant or receipt by Landlord of any amount less than the amounts due by Tenant hereunder shall be deemed to be other than on account of the amounts\ndue by Tenant hereunder, nor shall any endorsement or statement on any check or document accompanying any payment be deemed an accord and satisfaction.",
+   "start_char": 55047
+  },
+  {
+   "clause_id": "C034:s18.4",
+   "label": "s18.4",
+   "heading": "Article 18 > 18.4 If Landlord terminates Tenant\u2019s right of possession of the Premises without term",
+   "text": "18.4 If Landlord terminates Tenant\u2019s right of possession of the Premises without terminating this Lease, Landlord shall make reasonable efforts to relet all or any part of the Premises on such terms\nas Landlord shall deem reasonable (including, without limitation, such concessions, leasehold improvements, and free rent as Landlord deems necessary or desirable) by, within sixty (60) days after such termination of possession of the Premises,\n(i) placing a \u201cFor Lease\u201d sign at the Premises, (ii) either (a) advertising the Premises in commercial real estate marketing publications in Harris County, Texas, or (b) entering into a\n\n\nlisting agreement with a real estate agent for the lease of the Premises, and (iii) showing the Premises to prospective tenants who request to see the Premises. Tenant expressly agrees\nthat if Landlord takes the measures set forth in this Section, Landlord shall be deemed to have taking objectively reasonable measures to relet the Premises.",
+   "start_char": 56294
+  },
+  {
+   "clause_id": "C034:s18.5",
+   "label": "s18.5",
+   "heading": "Article 18 > 18.5 If Landlord takes possession of the Premises as permitted herein, then Landlord",
+   "text": "18.5 If Landlord takes possession of the Premises as permitted herein, then Landlord may keep in place and use all of the\nfurniture, fixtures and equipment at the Premises, including that which is owned by or leased to Tenant at all times prior to any foreclosure thereon by Landlord or repossession thereof by a lessor thereof or third party having a lien thereon.\nLandlord also may remove from the Premises (without the necessity of obtaining a distress warrant, writ of sequestration or other legal process) all or any portion of such furniture, fixtures, equipment and other property located thereon and place\nsame in storage at any premises within Harris County, Texas; and in such event, Tenant shall be liable to Landlord for costs incurred by Landlord in connection with such removal and storage and shall indemnify and hold Landlord harmless from all\nloss, damage, cost, expense and liability in connection with such removal and storage. Landlord shall also have the right to relinquish possession of all or any portion of such furniture, fixtures, equipment and other property to any person\n(\u201cClaimant\u201d) claiming to be entitled to possession thereof who presents to Landlord a copy of any instrument represented to Landlord by Claimant to have been executed by Tenant (or any predecessor of Tenant) granting Claimant the right\nunder various circumstances to take possession of such furniture, fixtures, equipment or other property, without the necessity on the part of Landlord to inquire into the authenticity of said instrument\u2019s copy of Tenant\u2019s or Tenant\u2019s\npredecessor\u2019s signature thereon and without the necessity of Landlord\u2019s making any nature of investigation or inquiry as to the validity of the factual or legal basis upon which Claimant purports to act. Tenant agrees to indemnify and hold\nLandlord harmless from all cost, expense, loss, damage and liability incident to Landlord\u2019s relinquishment of possession of all or any portion of such furniture, fixtures, equipment or other property to Claimant, expressly including\ncosts, expenses, loss, damage or liability arising out of Landlord\u2019s negligent acts or omissions. The rights of Landlord herein stated shall be in addition to any and all other rights which Landlord has or may hereafter have at law or\nin equity; and Tenant stipulates and agrees that the rights herein granted Landlord are commercially reasonable. \n ARTICLE\n19. Landlord\u2019s Lien",
+   "start_char": 57272
+  },
+  {
+   "clause_id": "C034:s19.1",
+   "label": "s19.1",
+   "heading": "Article 18 > 19.1 TENANT HEREBY GRANTS TO LANDLORD A FIRST AND PRIOR LIEN AND SECURITY INTEREST ON",
+   "text": "19.1 TENANT HEREBY GRANTS TO LANDLORD A FIRST AND PRIOR LIEN AND SECURITY INTEREST ON ALL PROPERTY OF TENANT,\nINCLUDING BUT NOT LIMITED TO ALL FIXTURES, MACHINERY, EQUIPMENT, FURNISHINGS, INVENTORY AND OTHER ARTICLES OF PERSONAL PROPERTY, NOW OR HEREAFTER PLACED IN OR UPON THE PREMISES, AND ALSO UPON THE PROCEEDS OF ANY INSURANCE WHICH MAY ACCRUE TO TENANT\nBY REASON OF DESTRUCTION OF OR DAMAGE TO ANY SUCH PROPERTY. WITHOUT LANDLORD\u2019S PRIOR WRITTEN CONSENT, SUCH PROPERTY SHALL NOT BE REMOVED FROM THE PREMISES AT ANY TIME WHEN A DEFAULT EXISTS UNDER THIS LEASE. THIS LIEN AND SECURITY INTEREST SHALL\nSECURE TENANT\u2019S PERFORMANCE HEREUNDER, AND SHALL BE IN ADDITION TO AND CUMULATIVE OF LANDLORD\u2019S LIENS PROVIDED BY LAW. THIS LEASE SHALL CONSTITUTE A SECURITY AGREEMENT UNDER THE UNIFORM COMMERCIAL CODE SO THAT LANDLORD SHALL HAVE AND\nMAY \n\n\nENFORCE A SECURITY INTEREST ON ALL OF SAID PROPERTY. UPON THE OCCURRENCE OF AN EVENT OF DEFAULT UNDER THIS LEASE, THIS LIEN MAY BE FORECLOSED WITH OR WITHOUT COURT PROCEEDINGS, BY PUBLIC OR\nPRIVATE SALE, AND LANDLORD SHALL HAVE THE RIGHT TO BECOME THE PURCHASER UPON BEING THE HIGHEST BIDDER AT SUCH SALE. UPON EXECUTION OF THIS LEASE, AND FROM TIME TO TIME THEREAFTER UPON LANDLORD\u2019S REQUEST, TENANT SHALL EXECUTE AS DEBTOR\nSUCH FINANCING STATEMENTS OR EXTENSIONS OR CHANGE INSTRUMENTS AS LANDLORD MAY NOW OR HEREAFTER REQUEST IN ORDER THAT SUCH SECURITY INTEREST OR INTEREST MAY BE AND REMAIN PERFECTED PURSUANT TO SAID CODE. LANDLORD MAY AT ITS ELECTION AT ANY TIME FILE\nA COPY OF THIS LEASE AS A FINANCING STATEMENT. LANDLORD, AS SECURED PARTY, SHALL BE ENTITLED TO ALL OF THE RIGHTS AND REMEDIES AFFORDED A SECURED PARTY UNDER SAID UNIFORM COMMERCIAL CODE, WHICH RIGHTS AND REMEDIES SHALL IN ADDITION TO AND CUMULATIVE\nOF LANDLORD\u2019S LIENS AND RIGHTS PROVIDED BY LAW OR BY THE OTHER TERMS AND PROVISIONS OF THIS LEASE. \n ARTICLE 20.\n\n Holding Over",
+   "start_char": 59695
+  },
+  {
+   "clause_id": "C034:s20.1",
+   "label": "s20.1",
+   "heading": "Article 20 > 20.1 Should Tenant fail to surrender the Premises, or any part thereof, upon the expi",
+   "text": "20.1 Should Tenant fail to surrender the Premises, or any part thereof, upon the expiration of the Lease Term, unless otherwise agreed in writing by Landlord, such holding over shall constitute and be\nconstrued as a tenancy at will only, at a daily rental equal to two hundred percent (200%) of the sum of (a) one-thirtieth (1/30) of the monthly Base Rent payable for the last month of the Lease Term and (b) one-thirtieth\n(1/30) of the Percentage Rent payable for the last month of the Lease Term. All provisions of this Lease except for those pertaining to Base Rent, Percentage Rent and Lease Term shall apply to Tenant\u2019s holdover occupancy. The inclusion of\nthe preceding sentences shall not be construed as Landlord\u2019s consent for Tenant to hold over. \n ARTICLE 21.\n\n Subordination; Lender Provisions",
+   "start_char": 61593
+  },
+  {
+   "clause_id": "C034:s21.1",
+   "label": "s21.1",
+   "heading": "Article 21 > 21.1 This Lease is and shall be, at the option and upon written declaration of Landlo",
+   "text": "21.1 This Lease is and shall be, at the option and upon written declaration of Landlord, subject, subordinate and\ninferior to any deeds of trust, mortgages or other instruments of security, as well as to any ground leases, master leases or primary leases (collectively, \u201cEncumbrances\u201d), that now or hereafter cover all or any part of the Premises or any\ninterest of Landlord therein, and to any and all advances made on the security thereof, and to any and all increases, renewals, modifications, extensions and replacements thereof. Landlord hereby expressly reserves the right, at its option and\ndeclaration, to place Encumbrances on and against the Premises and/or any part thereof and/or any interest of Landlord therein, superior in effect to this Lease and the estate created hereby. To further assure the foregoing subordination, Tenant\nshall, upon Landlord\u2019s request, together with the request of any mortgagee or beneficiary under any such deed of trust or mortgage, or of any lessor under any such ground lease, master lease or primary lease (collectively, a\n\u201cHolder\u201d), execute any instrument (including without limitation an amendment to this Lease that does not \n\n\nmaterially and adversely affect Tenant\u2019s rights or duties hereunder) or instruments intended to subordinate this Lease or to evidence the subordination of this Lease to any such Encumbrance.",
+   "start_char": 62401
+  },
+  {
+   "clause_id": "C034:s21.2",
+   "label": "s21.2",
+   "heading": "Article 21 > 21.2 In the event of the enforcement by any Holder of its rights under any Encumbranc",
+   "text": "21.2 In the event of the enforcement by any Holder of its rights under any Encumbrance, Tenant will, upon\nrequest of any person or party succeeding to the interest of Landlord as a result of such enforcement, attorn to and automatically become the tenant of such successor in interest without change in the terms or other provisions of this Lease, and\nthis Lease shall continue in full force and effect; provided, however, that such successor in interest shall not be bound by (i) any payment of rent or additional rent for more than one month in advance except prepayments in the nature of\nsecurity for the performance by Tenant of its obligations under this Lease actually delivered to the successor in interest, or (ii) any amendment or modification of this Lease made without the written consent of the Holder or successor in\ninterest. Upon request by such successor in interest, Tenant shall execute and deliver an instrument confirming the attornment herein provided for. At Tenant\u2019s request, Landlord shall use reasonable efforts to obtain a nondisturbance agreement\nfrom any Holder.",
+   "start_char": 63770
+  },
+  {
+   "clause_id": "C034:s21.3",
+   "label": "s21.3",
+   "heading": "Article 21 > 21.3 If the Premises or any part thereof is at any time subject to an Encumbrance, th",
+   "text": "21.3 If the Premises or any part thereof is at any time subject to an Encumbrance, this\nLease or any of the Rent is assigned to the Holder thereof, and Tenant is given written notice thereof, including the post office address of such assignee, Tenant shall not exercise any remedy for a default on the part of Landlord without first\ngiving written notice by certified mail, return receipt requested, to such Holder, specifying the default in reasonable detail, and affording such Holder a reasonable opportunity to make performance, at its election, for and on behalf of Landlord.\n\n ARTICLE 22. \n Brokerage",
+   "start_char": 64863
+  },
+  {
+   "clause_id": "C034:s22.1",
+   "label": "s22.1",
+   "heading": "Article 22 > 22.1 Tenant warrants that it has had no",
+   "text": "22.1 Tenant warrants that it has had no\ndealings with any broker or agent in connection with the negotiations or execution of this Lease, and Tenant agrees to indemnify Landlord against all costs, expenses, attorneys\u2019 fees or other liability for commissions or other compensations or\ncharges claimed by any broker or agent claiming the same by, through or under Tenant for this Lease, or any renewals, extensions, amendments, addenda or expansions with respect to this Lease. \n\nARTICLE 23. \n Estoppel Certificates",
+   "start_char": 65472
+  },
+  {
+   "clause_id": "C034:s23.1",
+   "label": "s23.1",
+   "heading": "Article 23 > 23.1 Tenant shall furnish",
+   "text": "23.1 Tenant shall furnish\nfrom time to time when requested by Landlord, a Holder or prospective Holder, or a prospective purchaser of the Premises, a certificate signed by Tenant confirming and containing such factual certifications and representations deemed appropriate by\nthe party requesting the certificate, and Tenant shall, within ten (10) days after receipt of said proposed certificate from Landlord, return a fully executed copy of said certificate to Landlord. Tenant\u2019s failure to return a fully\nexecuted copy of such certificate to Landlord within the foregoing ten-day period, shall be an event of default under this Lease without the necessity of any further notice from Landlord, and Landlord immediately may exercise all rights under\nArticle 18 above. \n\n\nARTICLE 24. \n Notices",
+   "start_char": 65988
+  },
+  {
+   "clause_id": "C034:s24.1",
+   "label": "s24.1",
+   "heading": "Article 24 > 24.1 Each provision of this Lease, or of",
+   "text": "24.1 Each provision of this Lease, or of\nany applicable governmental laws, ordinances, regulations, and other requirements with reference to the sending, mailing or delivery of any notice, or with reference to the making of any payment or request by Tenant or Landlord, shall be deemed to\nbe complied with when and if the following steps are taken: \n (a) A1J Rent and other payments\nrequired to be made by Tenant to Landlord hereunder shall be payable to, and must be received by, Landlord on the date due and at Landlord\u2019s Address set forth in Section 1.1(b) or at such other address as Landlord may specify from time to\ntime by written notice delivered in accordance herewith (following any such notice, the new address shall be deemed \u201cLandlord\u2019s Address\u201d). \n\n(b) Any notice, request or document (excluding Rent and other payments) permitted or required to be\ndelivered hereunder must be in writing and shall be deemed to be received upon receipt if hand delivered, and whether or not received when deposited in the United States mail, postage prepaid, certified mail (with or without return receipt\nrequested), addressed to Landlord at Landlord\u2019s Address and addressed to Tenant at Tenant\u2019s Address set forth in Section 1.1 (d) or at such other address as either of said parties have theretofore specified by written notice\ndelivered in accordance herewith; provided, however, that in all events Landlord shall have the right to give Tenant notice at the Premises. \n If and when included within the term \u201cTenant\u201d as used in this instrument there are more than one person, firm or corporation, all shall arrange among themselves for their joint execution of such\nnotices specifying some individual at some specific address for the receipt of notices and payments to Tenant. All parties included with term \u201cTenant\u201d shall be bound by notices and payments given in accordance with the provisions of this\nArticle to the same effect as if each had received such notice or payment. \n ARTICLE 25. \n\nMiscellaneous",
+   "start_char": 66783
+  },
+  {
+   "clause_id": "C034:s25.1",
+   "label": "s25.1",
+   "heading": "Article 25 > 25.1 If any clause or provision of this Lease is illegal, invalid or unenforceable un",
+   "text": "25.1 If any clause or provision of this Lease is illegal, invalid or unenforceable under present or future laws effective during the Lease Term, then and in that event, it is the intention of the parties\nhereto that the remainder of this Lease shall not be affected thereby, and it is also the intention of the parties to this Lease that in lieu of each clause or provision of this Lease that is illegal, invalid or unenforceable, there be added as a\npart of this Lease a clause or provision as similar in terms to such illegal, invalid or unenforceable clause or provision as may be possible and be legal, valid and enforceable.",
+   "start_char": 68794
+  },
+  {
+   "clause_id": "C034:s25.2",
+   "label": "s25.2",
+   "heading": "Article 25 > 25.2 This Lease may not be altered, changed or amended, except by instrument in writi",
+   "text": "25.2 This Lease may not be altered, changed or amended, except by instrument in writing signed by both parties hereto. No\nprovision of this Lease shall be deemed to have been waived by Landlord unless such waiver be in writing signed by Landlord and addressed to Tenant, nor shall any custom or practice \n\n\nwhich may evolve between the parties in the administration of the terms hereof be construed to waive or lessen the right of Landlord to insist upon the performance by Tenant in strict accordance\nwith the terms hereof. The terms and conditions contained in this Lease shall apply to, inure to the benefit of, and be binding upon the parties hereto, and upon their respective successors in interest and legal representatives, except as otherwise\nherein expressly provided.",
+   "start_char": 69427
+  },
+  {
+   "clause_id": "C034:s25.3",
+   "label": "s25.3",
+   "heading": "Article 25 > 25.3 Tenant shall peaceably and quietly hold and enjoy the Premises for the Lease",
+   "text": "25.3 Tenant shall peaceably and quietly hold and enjoy the Premises for the Lease\nTerm, without hindrance from Landlord or Landlord\u2019s successors or assigns, subject to (i) the terms and conditions of this Lease, including the performance by Tenant of all of the terms and conditions of this Lease to be performed by\nTenant, including the payment of rent and other amounts due hereunder, and (ii) actions and claims of any person or entity holding superior title to that of Landlord.",
+   "start_char": 70206
+  },
+  {
+   "clause_id": "C034:s25.4",
+   "label": "s25.4",
+   "heading": "Article 25 > 25.4 Words of any gender used in this Lease shall be held and construed to include an",
+   "text": "25.4 Words of any gender used in this Lease shall be held and construed to include any other gender, and words in the\nsingular number shall be held to include the plural, unless the context otherwise requires.",
+   "start_char": 70692
+  },
+  {
+   "clause_id": "C034:s25.5",
+   "label": "s25.5",
+   "heading": "Article 25 > 25.5 If there be",
+   "text": "25.5 If there be\nmore than one Tenant, the obligations hereunder imposed upon Tenant shall be joint and several. If there be a guarantor of Tenant\u2019s obligations hereunder, the obligations hereunder imposed by Tenant shall be the joint and several obligations of\nTenant and such guarantor and Landlord need not first proceed against Tenant before proceeding against such guarantor nor shall any such guarantor be released from its guaranty for any reason whatsoever, including, without limitation, in case of any\namendments hereto, waivers hereof or failure to give such guarantor any notices hereunder.",
+   "start_char": 70903
+  },
+  {
+   "clause_id": "C034:s25.6",
+   "label": "s25.6",
+   "heading": "Article 25 > 25.6 The captions",
+   "text": "25.6 The captions\ncontained in this Lease are for convenience of reference only, and in no way limit or enlarge the terms and conditions of this Lease.",
+   "start_char": 71508
+  },
+  {
+   "clause_id": "C034:s25.7",
+   "label": "s25.7",
+   "heading": "Article 25 > 25.7 Any approval by Landlord or Landlord\u2019s architects and/or engineers of any of Ten",
+   "text": "25.7 Any approval by Landlord or Landlord\u2019s architects and/or engineers of any of Tenant\u2019s drawings, plans and specifications that are prepared in connection with any construction of\nimprovements on the Premises shall not in any way be construed or operate to bind Landlord or to constitute a representation or warranty of Landlord as to the adequacy or sufficiency of such drawings, plans and specifications, or the improvements to\nwhich they relate, for any use, purpose, or condition, but such approval shall merely be the consent of Landlord as may be required hereunder in connection with Tenant\u2019s construction of improvements in the Premises in accordance with such\ndrawings, plans and specifications.",
+   "start_char": 71662
+  },
+  {
+   "clause_id": "C034:s25.8",
+   "label": "s25.8",
+   "heading": "Article 25 > 25.8 Each and every covenant and agreement contained in this Lease is,",
+   "text": "25.8 Each and every covenant and agreement contained in this Lease is,\nand shall be construed to be, a separate and independent covenant and agreement.",
+   "start_char": 72372
+  },
+  {
+   "clause_id": "C034:s25.9",
+   "label": "s25.9",
+   "heading": "Article 25 > 25.9 There shall be no",
+   "text": "25.9 There shall be no\nmerger of this Lease or of the leasehold estate hereby created with the fee estate in the Premises or any part thereof by reason of the fact that the same person may acquire or hold, directly or indirectly, this Lease or the leasehold estate hereby\ncreated or any interest in this Lease or in such leasehold estate as well as the fee estate in the Premises or any interest in such fee estate.",
+   "start_char": 72526
+  },
+  {
+   "clause_id": "C034:s25.10",
+   "label": "s25.10",
+   "heading": "Article 25 > 25.10 Neither Landlord nor Landlord\u2019s agents or brokers have made any representations",
+   "text": "25.10 Neither Landlord nor Landlord\u2019s agents or brokers have made any representations or promises with respect to the Premises, or any portion thereof, except as herein expressly set forth and no\nrights, easements or licenses are acquired by Tenant by implication or otherwise except as expressly set forth in the provisions of this Lease.",
+   "start_char": 72944
+  },
+  {
+   "clause_id": "C034:s25.11",
+   "label": "s25.11",
+   "heading": "Article 25 > 25.11 The submission of this Lease to Tenant for examination does not",
+   "text": "25.11 The submission of this Lease to Tenant for examination does not\nconstitute an offer, reservation or option in favor of Tenant, and Tenant shall have no rights with respect to this Lease or the Premises unless and until Landlord shall execute a copy of this Lease and deliver the same to Tenant.",
+   "start_char": 73288
+  },
+  {
+   "clause_id": "C034:s25.12",
+   "label": "s25.12",
+   "heading": "Article 25 > 25.12 This Lease shall be subject to any and all easements, rights-of-way, covenants,",
+   "text": "25.12 This Lease shall be subject to any and all easements, rights-of-way, covenants, liens, conditions, restrictions,\noutstanding mineral interest and royalty interests, if any, relating to the Premises, to the extent, and only to the extent, same still may be in force and effect and either shown of record in the Office of the County Clerk of Harris County, Texas\nor apparent on the Premises.",
+   "start_char": 73591
+  },
+  {
+   "clause_id": "C034:s25.13",
+   "label": "s25.13",
+   "heading": "Article 25 > 25.13 This Lease has been executed in the State of Texas and shall be governed",
+   "text": "25.13 This Lease has been executed in the State of Texas and shall be governed\nin all respects by the laws of the State of Texas. It is the intent of Landlord and Tenant to conform strictly to all applicable state and federal usury laws. All agreements between Landlord and Tenant, whether now existing or hereafter arising and\nwhether written or oral, are hereby expressly limited so that in no contingency or event whatsoever shall the amount contracted for, charged or received by Landlord for the use, forbearance or detention of money hereunder exceed the maximum amount\nwhich Landlord is legally entitled to contract for, charge or collect under applicable state or federal law. If, from any circumstance whatsoever, fulfillment of any provision hereof at the time performance of such provision shall be due shall\ninvolve transcending the limit of validity prescribed by law, then the obligation to be fulfilled shall be automatically reduced to the limit of such validity, and if from any such circumstance, Landlord shall ever receive as interest or otherwise\nan amount in excess of the maximum that can be legally collected, then such amount which would be excessive interest shall be applied to the reduction of the Rent; and if such amount which would be excessive interest exceed the Rent, then such\nadditional amount shall be refunded to Tenant.",
+   "start_char": 73988
+  },
+  {
+   "clause_id": "C034:s25.14",
+   "label": "s25.14",
+   "heading": "Article 25 > 25.14 Nothing herein expressed or implied is intended, or",
+   "text": "25.14 Nothing herein expressed or implied is intended, or\nshall be construed, to confer upon or give to any person or entity, other than the parties hereto, any right or remedy under or by reason of this Lease.",
+   "start_char": 75349
+  },
+  {
+   "clause_id": "C034:s25.15",
+   "label": "s25.15",
+   "heading": "Article 25 > 25.15 This Lease is intended to be a \u201cNet Lease\u201d under which Landlord receives all of",
+   "text": "25.15 This Lease is intended to be a \u201cNet Lease\u201d under which Landlord receives all of the Adjusted Rent and Percentage Rent net of all expenses relating to or incurred in connection with the\nPremises. All such expenses incurred during the Lease Term shall be borne by Tenant.",
+   "start_char": 75562
+  },
+  {
+   "clause_id": "C034:s25.16",
+   "label": "s25.16",
+   "heading": "Article 25 > 25.16 Tenant shall not",
+   "text": "25.16 Tenant shall not\nbring or permit to remain on the Premises any asbestos, petroleum or petroleum products, explosives, toxic materials, or substances defined as hazardous wastes, hazardous materials, or hazardous substances under any federal, state, or local law or\nregulation (\u201cHazardous Materials\u201d), except ordinary products commonly used in connection with the Permitted Use and stored in the usual manner and quantities. Tenant\u2019s violation of the foregoing prohibition shall constitute a material\nbreach and default hereunder and Tenant shall indemnify, hold harmless and defend Landlord from and against any claims, damages, penalties, liabilities, and costs (including reasonable attorneys\u2019 fees and court costs) caused by or arising out\nof a violation of the foregoing prohibition. Tenant shall clean up, remove, remediate and repair, in conformance with the requirements of applicable law, any soil or ground water contamination and damage caused by Tenant\u2019s violation of this\nprovision in, on, under, or about the Premises during the Lease Term. Tenant shall immediately give Landlord written notice of any suspected breach of this Section, upon learning of the presence or any release of any Hazardous Materials and upon\nreceiving any notices from governmental agencies pertaining to Hazardous Materials which may affect the Premises. The obligations of Tenant hereunder shall survive the expiration or earlier termination, for any reason, of this lease. Landlord shall\nhave the right to enter upon the Premises from time to time to inspect same and to conduct thereon any environmental audit or assessment or perform any testing to confirm Tenant\u2019s \n\n\ncompliance with the provisions of this Section, and in the event any such audit, assessment or test reflects that Tenant is in violation of this Section, in addition to Tenant\u2019s other\nobligations contained herein, Tenant shall reimburse Landlord for the cost of such audit, assessment or test.",
+   "start_char": 75840
+  },
+  {
+   "clause_id": "C034:s25.17",
+   "label": "s25.17",
+   "heading": "Article 25 > 25.17 All exhibits and attachments, riders and addenda referred to in this Lease and t",
+   "text": "25.17 All exhibits and attachments, riders and addenda referred to in this Lease and the exhibits listed hereinbelow and\nattached hereto are incorporated into this Lease and made a part hereof for all intents and purposes as if fully set out herein. All capitalized terms used in such documents shall, unless otherwise defined therein, have the same meanings as are set\nforth herein. \n Exhibit A - Legal Description \n\nExhibit B - Option to Renew \n\n\nDATED as of the date first above written. \n\n LANDLORD:\n\n TENANT:\n\n Young-Zapp Joint Venture II,\n a Texas joint venture\n\n Chuy\u2019s of River Oaks, Inc.., a Texas corporation\n\n By:\n\n /s/ John Zapp\n\n By:\n\n /s/ John Zapp\n\n Name:\n\n John Zapp\n\n Name:\n\n John Zapp\n\n Title:\n\n Vice-President\n\n Title:\n\n Vice-President\n\n\nFirst Amendment to \n Lease Agreement \n This First Amendment to Lease Agreement (this\n\u201cAmendment\u201d) is made and entered into by and between Young Zapp River Oaks, Ltd., a Texas limited partnership formerly known as Young Zapp Joint Venture II, a Texas joint venture (\u201cLandlord\u201d), and Chuy\u2019s of River\nOaks, Inc., a Texas corporation (\u201cTenant\u201d). \n BACKGROUND INFORMATION: \n\nA. Landlord and Tenant entered into a certain Lease Agreement dated November 1, 1998 (the \u201cLease\u201d),\ncovering Tracts 1 through 6 out of that certain real property described as Blocks Seventeen (17) and Eighteen (18) of DICKEY\u2019S WEST PARK ADDITION TO THE CITY OF HOUSTON, according to the map or plat thereof recorded in Volume 55, Page\n45, Deed Records of Harris County, Texas, more particularly described therein. \n B. Landlord and Tenant have\nagreed to modify the Lease as more particularly described below. \n NOW THEREFORE, for good and valuable\nconsideration, the receipt and sufficiency of which are hereby acknowledged, Landlord and Tenant agree as follows:",
+   "start_char": 77805
+  },
+  {
+   "clause_id": "C034:s2",
+   "label": "s2",
+   "heading": "Article 25 > 2 Insurance",
+   "text": "2. Insurance. The first two (2) sentences of Section 12.5 of the Lease are amended in their\nentirety to read as follows: \n Tenant shall, at Tenant\u2019s expense, maintain a policy or policies of\ncommercial general liability insurance pertaining to Tenant\u2019s use and occupancy of the Premises hereunder; such insurance to afford protection with limits of not less than One Million Dollars ($1,000,000) for bodily injury, death to any\none person or property damage in any one occurrence, with a Two Million Dollar ($2,000,000) annual aggregate. Additionally, Tenant shall maintain umbrella liability coverage with limits of not less than Five Million and No/100 Dollars\n($5,000,000.00) in excess of the underlying coverages, and liquor liability insurance with limits of not less than One Million Dollars ($1,000,000) for bodily injury, death to any one person or property damage in any one occurrence, and a\nTwo Million Dollar ($2,000,000) annual aggregate.",
+   "start_char": 79733
+  },
+  {
+   "clause_id": "C034:s3",
+   "label": "s3",
+   "heading": "Article 25 > 3 Ratification",
+   "text": "3. Ratification. Except as expressly\nmodified by this Amendment, Landlord and Tenant hereby ratify and confirm the Lease. \n\n\nExecuted as of July 1, 2006. \n\n LANDLORD:\n\n YOUNG ZAPP RIVER OAKS, LTD., a Texas limited partnership formerly known as Young Zapp Joint Venture II, a Texas joint\nventure\n\n By:\n\n Young Zapp GP, LLC, a Texas limited liability company, General Partner\n\nBy:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n TENANT:\n\n CHUY\u2019S OF RIVER OAKS, INC., a Texas corporation\n\nBy:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n\nSecond Amendment to \n Lease Agreement \n This Second Amendment to Lease Agreement (this\n\u201cAmendment\u201d) is made and entered into by and between Young Zapp River Oaks, Ltd., a Texas limited partnership formerly known as Young Zapp Joint Venture II, a Texas joint venture (\u201cLandlord\u201d), and Chuy\u2019s of River\nOaks, Inc., a Texas corporation (\u201cTenant\u201d). \n BACKGROUND INFORMATION: \n\nA. Landlord and Tenant entered into a certain Lease Agreement dated November 1, 1998 (the \u201cLease\u201d),\ncovering Tracts 1 through 6 out of that certain real property described as Blocks Seventeen (17) and Eighteen (18) of DICKEY\u2019S WEST PARK ADDITION TO THE CITY OF HOUSTON, according to the map or plat thereof recorded in Volume 55, Page\n45, Deed Records of Harris County, Texas, more particularly described therein. The Lease was amended by First Amendment to Lease Agreement dated as of July 1, 2006. \n\nB. Landlord and Tenant have agreed to modify the Lease as more particularly described below. \n\nNOW THEREFORE, for good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged,\nLandlord and Tenant agree as follows:",
+   "start_char": 80686
+  },
+  {
+   "clause_id": "C034:s2~2",
+   "label": "s2~2",
+   "heading": "Article 25 > 2 Adjustment of Base",
+   "text": "2. Adjustment of Base\nRent. Section 3.2 of the Lease is amended in its entirety to read as follows: \n\nThe Building Base Rent shall be adjusted on the first day of the third (3rd) Lease Year and on\nthe first day of each second Lease Year thereafter (i.e., the fifth (5th), seventh (7th), and ninth (9th) Lease Year; each such day an \u201cAdjustment Date\u201d), in accordance with the provisions of this Section 3.2 to reflect increases in the cost of living, as measured by the United States\nDepartment of Labor\u2019s Bureau of Labor Statistics, Consumer Price Index, Unadjusted, All Urban Consumers, All Items, U.S. City Average (1982-84 = 100), or the successor of that index (the \u201cCPI\u201d). If the CPI ceases to be published,\nLandlord shall select a substitute index which Landlord reasonably anticipates will yield a result substantially similar to the result produced by the CPI for purposes of the adjustment to be made pursuant to this Section. \n\nOn each Adjustment Date, Landlord shall compare the CPI figure published just prior to the applicable Adjustment Date (the\n\u201cCurrent CPI\u201d) to the CPI figure published just prior to the Commencement Date (the \u201cComparative CPI\u201d). If on any Adjustment Date, the Current CPI exceeds the Comparative CPI, then beginning on the applicable Adjustment Date, the\nmonthly Building Base Rent shall be increased \n\n\nto equal an amount determined by multiplying the initial Building Base Rent by a fraction, the numerator of which is the Current CPI and the denominator of which is the Comparative CPI. In no\nevent, however, shall the Building Base Rent payable for any month of the Lease Term be less than the Building Base Rent payable for the immediately preceding calendar month. \n\nLandlord shall notify Tenant of any adjustment to the Building Base Rent made by reason of this Section by the applicable\nAdjustment Date (or as soon thereafter as is reasonably practical), and thereafter Tenant shall pay the Building Base Rent, as so adjusted, until the next Adjustment Date. If Landlord notifies Tenant of a change in the Building Base Rent after an\nAdjustment Date, Tenant shall pay the difference between the Building Base Rent actually paid prior to such notice and the Building Base Rent actually due on or after such Adjustment Date, together with Tenant\u2019s next payment of Adjusted Rent.\n\n The Parking Base Rent shall increase to $5,500.00 per month effective January 1, 2007, to $6,050\neffective January 1, 2012 (if Tenant exercises the first renewal option) and to $6,655.00 effective January 1, 2017 (if Tenant exercises the second renewal option).",
+   "start_char": 82497
+  },
+  {
+   "clause_id": "C034:s3~2",
+   "label": "s3~2",
+   "heading": "Article 25 > 3 Ratification",
+   "text": "3. Ratification. Except as expressly modified by this Amendment, Landlord and Tenant hereby ratify and\nconfirm the Lease. \n Executed as of September 30, 2006. \n\n LANDLORD:\n\n YOUNG ZAPP RIVER OAKS, LTD., a Texas limited partnership formerly known as Young Zapp Joint Venture II, a Texas joint\nventure\n\n By:\n\n Young Zapp GP, LLC, a Texas limited liability company, General Partner\n\n By:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n\n TENANT:\n\n CHUY\u2019S OF RIVER OAKS, INC., a Texas corporation\n\n By:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n\nThird Amendment to \n Lease Agreement \n This Third Amendment to Lease Agreement (this\n\u201cAmendment\u201d) is made and entered into by and between Young Zapp River Oaks, Ltd., a Texas limited partnership formerly known as Young Zapp Joint Venture II, a Texas joint venture (\u201cLandlord\u201d), and Chuy\u2019s of River\nOaks, Inc., a Texas corporation (\u201cTenant\u201d). \n BACKGROUND INFORMATION: \n\nA. Landlord and Tenant entered into a certain Lease Agreement dated November 1, 1998 (the \u201cLease\u201d),\ncovering Tracts 1 through 6 out of that certain real property described as Blocks Seventeen (17) and Eighteen (18) of DICKEY\u2019S WEST PARK ADDITION TO THE CITY OF HOUSTON, according to the map or plat thereof recorded in Volume 55, Page\n45, Deed Records of Harris County, Texas, more particularly described therein. The Lease was amended by First Amendment to Lease Agreement dated as of July 1, 2006 and by Second Amendment to Lease Agreement dated as of September 30, 2006.\n\n B. Landlord and Tenant have agreed to modify the Lease as more particularly described below. \n\nNOW THEREFORE, for good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged,\nLandlord and Tenant agree as follows:",
+   "start_char": 85085
+  },
+  {
+   "clause_id": "C034:s1.1~2",
+   "label": "s1.1~2",
+   "heading": "Article 25 > 1.1 (k) of the Lease is deleted and is replaced in its entirety by the following",
+   "text": "Section 1.1 (k) of the Lease is deleted and is replaced in its entirety by the following: \n (k) \u201cBase Rent\u201d: The initial Base Rent shall be $24,500.00 per month, payable as provided in Section 3.1 below. The Base Rent is comprised of (i) rent for the lease of the Building\n(the \u201cBuilding Base Rent\u201d), which initial Building Base Rent shall be $19,500.00 per month, and (ii) rent for the lease of the Parking Facility (the \u201cParking Base Rent\u201d), which initial Parking Base Rent shall be $5,000.00\nper month. The Building Base Rent and the Parking Base Rent shall together comprise the Base Rent. The Building Base Rent shall increase on January 1, 2001, January 1, 2003, January 1, 2005, and January 1, 2007, and to\nthe extent Tenant properly exercises the renewal options set forth in Exhibit B, on January 1, 2009, January 1, 2011, January 1, 2013, January 1, 2015 and January 1, 2017, all in accordance with\nthe provisions of Exhibit B and Section 3.2 below. The Parking Base Rent shall increase January 1, 2007, and to the extent Tenant properly exercises the renewal options set forth in Exhibit B, on January 1,\n2012 and January 1, 2017, all in accordance with the provisions of Exhibit B and Section 3.2 below",
+   "start_char": 86990
+  },
+  {
+   "clause_id": "C034:s4",
+   "label": "s4",
+   "heading": "Article 25 > 4 Ratification",
+   "text": "4. Ratification. Except as expressly modified by this\nAmendment, Landlord and Tenant hereby ratify and confirm the Lease. \n Executed as of October 15, 2006.\n\n LANDLORD:\n\n YOUNG ZAPP RIVER OAKS, LTD., a Texas limited partnership formerly known as Young Zapp Joint Venture II, a Texas joint\nventure\n\n By:\n\n Young Zapp GP, LLC, a Texas limited liability\n\ncompany, General Partner\n\n By:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n TENANT:\n\n CHUY\u2019S OF RIVER OAKS, INC., a Texas corporation\n\n By:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n\nChuy\u2019s No. 4 \n River Oaks \n Houston, Texas \n\nASSIGNMENT OF LEASE \n This Assignment of Lease (this \u201cAssignment\u201d) is executed as of the date set forth below (the \u201cEffective Date\u201d) between MY/ZP of River Oaks, Ltd., a Texas limited partnership formerly\nknown as Chuy\u2019s of River Oaks, Inc., a Texas corporation (\u201cAssignor\u201d), and Chuy\u2019s Opco, Inc., a Delaware corporation (\u201cAssignee\u201d). Young Zapp River Oaks, Ltd., a Texas limited partnership formerly known as Young Zapp\nJoint Venture II, a Texas joint venture (\u201cLandlord\u201d) is executing this Assignment solely for the purpose of evidencing Landlord\u2019s consent to this Assignment and of releasing Assignor from obligations of the tenant under the Lease that\narise from or after the Effective Date. \n Assignor desires to assign, transfer and convey to Assignee, and\nAssignee desires to accept from Assignor all of Assignor\u2019s right, title and interest in and to that certain Lease Agreement, dated November 1, 1998, as amended by First Amendment to Lease Agreement, dated as of July 1, 2006, by Second\nAmendment to Lease Agreement dated as of September 30, 2006 and by Third Amendment to Lease Agreement dated as of October 15, 2006, each between Assignor, as tenant, and Landlord, as landlord (as so amended, the \u201cLease\u201d).\n\n NOW, THEREFORE, for good and valuable consideration, the receipt and sufficiency of which are hereby\nacknowledged and confessed by Assignor, Assignor does hereby ASSIGN, TRANSFER, SET OVER and DELIVER to Assignee all of Assignor\u2019s rights under, and interest in and to, the Lease to the extent arising on and after the Effective Date (including\nwithout limitation all prepaid rent and expenses, such as tax or insurance escrow payments, paid by Assignor to Landlord prior to the Effective Date).",
+   "start_char": 88328
+  },
+  {
+   "clause_id": "C034:s1",
+   "label": "s1",
+   "heading": "Article 25 > 1 Assignee\u2019s Assumption of Obligations",
+   "text": "1. Assignee\u2019s Assumption of Obligations. This Assignment is made subject to all of the conditions and terms contained in the Lease. By executing this Assignment, Assignee assumes and\nagrees to perform all of the terms, covenants and conditions contained in the Lease and required to be performed by the tenant thereunder, from and after the Effective Date, but not prior thereto, including without limitation the obligation to pay\nall rent and other sums payable by the tenant in accordance with the terms of the Lease. Assignee further agrees to attorn to Landlord under the Lease.",
+   "start_char": 90649
+  },
+  {
+   "clause_id": "C034:s2~3",
+   "label": "s2~3",
+   "heading": "Article 25 > 2 Limited Release",
+   "text": "2. Limited Release. Landlord agrees that Assignor shall be released from all obligations of the tenant under the Lease that accrue under the Lease from and after the Effective Date. This\nAssignment shall not release, discharge or acquit Assignor from any obligation under the Lease arising prior to the Effective Date but Landlord and Assignor each advise Assignee that neither party is aware of any existing breach of the Lease by the\nother party. Landlord\u2019s consent to this Assignment shall not be deemed consent to any subsequent assignment of the Lease.",
+   "start_char": 91234
+  },
+  {
+   "clause_id": "C034:s3~3",
+   "label": "s3~3",
+   "heading": "Article 25 > 3 Ratification",
+   "text": "3. Ratification. Assignee ratifies and confirms the Lease and\nagrees that the Lease will continue in full force and effect, regardless of this Assignment.",
+   "start_char": 91796
+  },
+  {
+   "clause_id": "C034:s4~2",
+   "label": "s4~2",
+   "heading": "Article 25 > 4 Entirety",
+   "text": "4. Entirety. This Assignment embodies the entire agreement between the parties, and supersedes all prior agreements and understandings, if any, relating to the subject matter hereof.",
+   "start_char": 91952
+  },
+  {
+   "clause_id": "C034:s5",
+   "label": "s5",
+   "heading": "Article 25 > 5 Binding Effect",
+   "text": "5. Binding Effect. The terms of this Assignment shall be binding upon and inure to the benefit of the\nparties hereto and their respective successors, assigns and legal representatives.",
+   "start_char": 92136
+  },
+  {
+   "clause_id": "C034:s6",
+   "label": "s6",
+   "heading": "Article 25 > 6 Headings",
+   "text": "6. Headings.\nSection headings are for convenience of reference only and shall in no way affect the interpretation of this Assignment.",
+   "start_char": 92322
+  },
+  {
+   "clause_id": "C034:s7",
+   "label": "s7",
+   "heading": "Article 25 > 7 Governing Law",
+   "text": "7. Governing Law. This Assignment shall be governed by, and construed in accordance with, the laws of the State of Texas, regardless of the laws that might otherwise govern under applicable\nprinciples of conflicts of laws thereof.",
+   "start_char": 92458
+  },
+  {
+   "clause_id": "C034:s8",
+   "label": "s8",
+   "heading": "Article 25 > 8 Counterparts",
+   "text": "8. Counterparts. This Agreement may be executed in any\nnumber of counterparts and by different parties on separate counterparts, each of which, when executed and delivered, shall be deemed to be an original, and all of which, when taken together, shall constitute but one and the same Agreement. Delivery\nof an executed counterpart of this Agreement by telefacsimile or other electronic transmission shall be equally as effective as delivery of an original executed counterpart of this Agreement. Any party delivering an executed counterpart of this\nAgreement by telefacsimile or other electronic transmission also shall deliver an original executed counterpart of this Agreement but the failure to deliver an original executed counterpart shall not affect the validity, enforceability, and binding\neffect of this Agreement. \n IN WITNESS WHEREOF, Assignor and Assignee have caused this Assignment to be\nexecuted effective as of November 7, 2006 (the \u201cEffective Date\u201d). \n\nASSIGNOR:\n\n MY/ZP OF RIVER OAKS, LTD., a Texas limited partnership, formerly known as Chuy\u2019s of River Oaks, Inc., a Texas\ncorporation\n\n By:\n\n MY/ZP of River Oaks GP, LLC, a Texas limited liability company, General Partner\n\n By:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n\nASSIGNEE:\n\nCHUY\u2019S OPCO, INC., a Delaware corporation\n\n By:\n\n /s/ David J. Oddi\n\n Name: David J. Oddi\n\n Title: Vice President\n\n Landlord is executing this Assignment for the sole purpose of reflecting its\nconsent to the Assignment, and the limited release set forth in Paragraph 2 above, on the terms and conditions set forth herein. \n\n YOUNG ZAPP RIVER OAKS, LTD., a Texas limited partnership formerly known as Young Zapp Joint Venture II\n\n By:\n\n Young Zapp GP, LLC, a Texas limited liability company, General Partner\n\n By:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n Signature\nPage to \n River Oaks Lease Assignment \n\n\nFourth Amendment to \n Lease Agreement \n This Fourth Amendment to Lease Agreement (this\n\u201cAmendment\u201d) is made and entered into by and between Young Zapp River Oaks, Ltd., a Texas limited partnership formerly known as Young Zapp Joint Venture II, a Texas joint venture (\u201cLandlord\u201d), and Chuy\u2019s Opco,\nInc., a Delaware corporation (\u201cTenant\u201d). \n BACKGROUND INFORMATION: \n\nA. Landlord and Chuy\u2019s of River Oaks, Inc., a Texas corporation (\u201cCRO\u201d), entered into a\ncertain Lease Agreement dated November 1, 1998 (the \u201cOriginal Lease\u201d), covering Tracts 1 through 6 out of that certain real property described as Blocks Seventeen (17) and Eighteen (18) of DICKEY\u2019S WEST PARK ADDITION TO\nTHE CITY OF HOUSTON, a subdivision in Harris County, Texas, according to the map or plat thereof recorded in Volume 55, Page 45, Deed Records of Harris County, Texas. Landlord and CRO amended the Original Lease by First Amendment to Lease Agreement\ndated as of July 1, 2006, by Second Amendment to Lease Agreement dated as of September 30, 2006, and by Third Amendment to Lease Agreement dated as of October 15, 2006. CRO assigned the tenant\u2019s interest in and to the Original\nLease to Tenant by Assignment of Lease dated November 7, 2006 (the Original Lease, as so amended and assigned, is referred to herein as the \u201cLease\u201d). \n\nB. The initial Lease Term expired December 31, 2008. Landlord and Tenant agreed to extend the Lease Term through\nDecember 31, 2013, and to modify the Lease as more particularly described below. \n NOW THEREFORE, for good\nand valuable consideration, the receipt and sufficiency of which are hereby acknowledged, Landlord and Tenant agree as follows:",
+   "start_char": 92691
+  },
+  {
+   "clause_id": "C034:s2~4",
+   "label": "s2~4",
+   "heading": "Article 25 > 2 Lease Term",
+   "text": "2. Lease Term. Section 1.1 (i) of the Lease is deleted and is replaced in its entirety by the\nfollowing: \n (i) \u201cLease Term\u201d: The period beginning on the Commencement Date and\nending December 31, 2013. The Lease Term may be extended by Tenant for one (1) additional five (5) year term in accordance with the provisions of Exhibit B attached hereto. The phrase \u201cLease Term,\u201d as used\nherein, shall include all valid renewals or extensions thereof, unless the context clearly indicates to the contrary.",
+   "start_char": 96364
+  },
+  {
+   "clause_id": "C034:s3~4",
+   "label": "s3~4",
+   "heading": "Article 25 > 3 Base Rent",
+   "text": "3. Base Rent. Section 1.1 (k) of the Lease is deleted and is replaced in its entirety by the following: \n\n(k) \u201cBase Rent\u201d: The initial Base Rent shall be $24,500.00 per month, payable as provided in\nSection 3.1 below. The Base Rent is comprised of (i) rent for the lease of the Building (the \u201cBuilding Base Rent\u201d), which initial Building Base Rent shall be $19,500.00 per month, and (ii) rent for the lease of the Parking\nFacility (the \u201cParking Base Rent\u201d), which initial Parking Base Rent shall be $5,000.00 per month. \n\n\nThe Building Base Rent and the Parking Base Rent shall together comprise the Base Rent. The Building Base Rent shall increase on January 1, 2001, January 1,\n2003, January 1, 2005, January 1, 2007, January 1, 2009, January 1, 2011, January 1, 2013, and to the extent Tenant properly exercises the renewal option set forth in Exhibit B.\nJanuary 1, 2015 and January 1, 2017, all in accordance with the provisions of Exhibit B and Section 3.2 below. The Parking Base Rent shall increase January 1, 2007 and January 1, 2012, and to the extent Tenant\nproperly exercises the renewal option set forth in Exhibit B, on January 1, 2017, all in accordance with the provisions of Exhibit B and Section 3.2 below",
+   "start_char": 96864
+  },
+  {
+   "clause_id": "C034:s5~2",
+   "label": "s5~2",
+   "heading": "Article 25 > 5 Ratification",
+   "text": "5. Ratification. Except as expressly modified by this\nAmendment, Landlord and Tenant hereby ratify and confirm the Lease. \n Executed on the dates set forth below to\nbe effective as of December 31, 2008. \n\n LANDLORD:\n\n YOUNG ZAPP RIVER OAKS, LTD., a Texas limited partnership formerly known as Young Zapp Joint Venture II, a Texas joint\nventure\n\n By:\n\n Young Zapp GP, LLC, a Texas limited liability company, General Partner\n\n By:\n\n /s/ Michael R. Young\n\n Michael R. Young, President\n\n TENANT:\n\n CHUY\u2019S OPCO, INC., a Delaware corporation\n\n By:\n\n /s/ Sharon Russell\n\n Name:\n\n Sharon Russell\n\n Title:\n\n CFO",
+   "start_char": 98208
+  }
+ ]
+}

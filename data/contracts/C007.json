@@ -1,0 +1,445 @@
+{
+ "contract_id": "C007",
+ "meta": {
+  "contract_id": "C007",
+  "contract_type": "employment",
+  "company": "CASTLE BIOSCIENCES INC  (CSTL)",
+  "cik": "1447362",
+  "accession": "0001140361-19-011686",
+  "filename": "nt10000802x2_ex10-10.htm",
+  "exhibit": "EX-10.10",
+  "form": "S-1",
+  "filed": "2019-06-26",
+  "url": "https://www.sec.gov/Archives/edgar/data/1447362/000114036119011686/nt10000802x2_ex10-10.htm",
+  "chars": "69855"
+ },
+ "clauses": [
+  {
+   "clause_id": "C007:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.10\nEXHIBIT 10.10\n\nExhibit 10.10\n\nAMENDED AND RESTATED EXECUTIVE EMPLOYMENT AGREEMENT\n\nTHIS AMENDED AND RESTATED EXECUTIVE EMPLOYMENT AGREEMENT (this \u201cAgreement\u201d) is entered into as of September 20, 2012 (the \u201cEffective Date\u201d)\n by and between Castle Biosciences, Inc., a Delaware corporation (the \u201cCompany\u201d), and Derek Maetzold (\u201cExecutive\u201d) (collectively referred to as the \u201cParties\u201d or individually referred to as a \u201cParty\u201d). This Agreement\n amends and restates that certain Executive Employment Agreement dated June 1, 2008 (the \u201cPrior Agreement\u201d), by and between the Company and Executive.\n\nRECITALS\n\nWHEREAS, the Company desires to continue to employ Derek Maetzold as its President and Chief Executive Officer (CEO) and to enter into an amended and\n restated agreement embodying the terns of such employment; and\n\nWHEREAS, Executive desires to accept such continued employment and enter into such an amended and restated agreement.\n\nAGREEMENT\n\nNOW, THEREFORE, in consideration of the premises and mutual covenants herein and for other good and valuable consideration, the Parties agree as follows:",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C007:s1",
+   "label": "s1",
+   "heading": "1 Duties and Scope of Employment",
+   "text": "1. Duties and Scope of Employment.\n\n(a) Positions and Duties. As of the Effective Date, Executive will continue to serve as President and CEO of\n the Company. Executive will report directly to the Company\u2019s Board of Directors. Executive will render such business and professional services in the performance of his duties as are customarily associated with Executive\u2019s position within the\n Company and Executive agrees to perform such other duties and functions as shall from time to time be reasonably assigned or delegated to Executive by the Company\u2019s Board of Directors. The period of Executive\u2019s employment under this Agreement is\n referred to herein as the \u201cEmployment Term.\u201d\n\n(b) Obligations. During the Employment Term, Executive will perform his duties faithfully and to the best of\n his ability and will devote his full business efforts and time to the Company. For the duration of the Employment Term, Executive agrees not to engage in any other employment, occupation or consulting activity for any direct or indirect\n remuneration without the prior approval of the Company\u2019s Board of Directors (the \u201cBoard\u201d).",
+   "start_char": 1110
+  },
+  {
+   "clause_id": "C007:s2",
+   "label": "s2",
+   "heading": "2 At-Will Employment",
+   "text": "2. At-Will Employment.\n Subject to Sections 7, 8, and 9 below, the Company agrees to employ Executive, and Executive agrees to serve the Company, on an \u201cat-will\u201d basis, which means that either the Company or Executive may terminate Executive\u2019s employment with the\n Company at any time and for any or no reason.",
+   "start_char": 2233
+  },
+  {
+   "clause_id": "C007:s3",
+   "label": "s3",
+   "heading": "3 Compensation",
+   "text": "3. Compensation.\n\n(a) Base Salary. Beginning on the Effective Date\n and continuing during the Employment Term, the Company will pay Executive as compensation for his services a base salary (the \u201cBase Salary\u201d) of $300,000 per annum. The Base Salary shall be established and may be changed only by action of\n the Board. The Base Salary will be paid in regular installments in accordance with the Company\u2019s normal payroll practices (subject to required withholding). Any increase or decrease in Base Salary (together with the then existing Base Salary)\n shall serve as the \u201cBase Salary\u201d for future employment under this Agreement. The first and last payment will be adjusted, if necessary, to reflect a commencement or termination date other than the first or last working day of a pay\n period.\n\n(b) Stock Options. (i) Executive shall be entitled to receive periodic stock options as determined by the Board\n consistent with the terms of the Castle Biosciences, Inc. 2008 Stock Plan (the \u201cStock Plan\u201d) and a stock option agreement or agreements (\u201cStock Options\u201d). Such agreement or agreements shall provide that (i) the Stock Options shall be\n exercisable at a price per share equal to the fair market value of a share of the Company\u2019s Common Stock on the date such Stock Options were granted. (ii) 1/4th of the\n Stock Options shall vest on the one year anniversary of the effective date of such grant and 1/48th of the Stock Options shall vest each month following such one year\n anniversary, (iii) in the case of the termination of Executive\u2019s employment, the Stock Options shall accelerate as set forth below and the Stock Options shall remain exercisable by Executive for ninety (90) days following the date of termination.\n\n(c) Management Bonus. Executive will be entitled to be eligible for a Management Bolus Target of up to 100% of\n Base Salary, with the determination of whether and to what extent Executive has earned such bonus to be determined at the sole discretion of the Board, provided such bonus is dependent upon overall Company performance and Executive performance (\u201cManagement\n\n Bonus\u201d).",
+   "start_char": 2546
+  },
+  {
+   "clause_id": "C007:s4",
+   "label": "s4",
+   "heading": "4 Employee Benefits",
+   "text": "4. Employee Benefits. During\n the Employment Term, Executive will be entitled to participate in the standard employee benefit plans maintained by the Company of general applicability to other senior executives of the Company as such may be in effect from time to time. The\n Company reserves the right to cancel or change the benefit plans and programs it offers to its employees at any time.",
+   "start_char": 4653
+  },
+  {
+   "clause_id": "C007:s5",
+   "label": "s5",
+   "heading": "5 Vacation",
+   "text": "5. Vacation. Executive will\n be entitled to paid vacation of twenty (20) days per year in accordance with the Company\u2019s vacation policy, with the timing and duration of specific vacations mutually and reasonably agreed to by Executive and the Company.",
+   "start_char": 5046
+  },
+  {
+   "clause_id": "C007:s6",
+   "label": "s6",
+   "heading": "6 Business Expenses",
+   "text": "6. Business Expenses. During\n the Employment Term, the Company will reimburse Executive for reasonable travel, entertainment or other expenses incurred by Executive in the furtherance of or in connection with the performance of Executive\u2019s duties hereunder, in accordance with\n the Company\u2019s expense reimbursement policy as in effect from time to time.",
+   "start_char": 5299
+  },
+  {
+   "clause_id": "C007:s7",
+   "label": "s7",
+   "heading": "7 Termination on Death or Disability",
+   "text": "7. Termination on Death or Disability.\n\n(a) Executive\u2019s employment will terminate automatically upon Executive\u2019s\n death or, upon fourteen (14) days prior written notice from the Company, in the event of Disability.\n\n\n(b) Upon any termination for death or Disability, Executive shall be entitled to: (i) Executive\u2019s Base Salary through the effective date of termination;\n (ii) payment of unused earned vacation; (iii) the right to continue health care benefits under COBRA, at Executive\u2019s cost, to the extent required and available by law; (iv) reimbursement of expenses for which Executive is entitled to be reimbursed\n pursuant to Section 6 above, but for which Executive has not yet been reimbursed; and (v) immediate vesting of Executive\u2019s unvested Stock Options outstanding as of the date of termination; and (vi) no other severance or benefits of any kind, unless\n required by law or pursuant to any other written Company plans or policies, as then in effect.",
+   "start_char": 5653
+  },
+  {
+   "clause_id": "C007:s8",
+   "label": "s8",
+   "heading": "8 Involuntary Termination for Cause; Resignation without Good Reason.",
+   "text": "8. Involuntary Termination for Cause; Resignation without Good Reason.\n\n(a) Effectiveness. Notwithstanding any other provision of this Agreement, the Co any may terminate Executive\u2019s\n employment at any time for Cause, and Executive may at any time voluntarily resign without Good Reason. Termination for Cause shall be effective on the date the Company gives notice to Executive of such termination in accordance with this Agreement\n unless otherwise agreed by the Parties. Resignation by Executive without Good Reason shall be effective on the date Executive gives notice to the Company of such resignation in accordance with this Agreement unless otherwise agreed by the Parties.\n\n(b) Effect of Termination for Cause. In the case of the Company\u2019s termination of Executive\u2019s employment for\n Cause, Executive shall be entitled to receive: (i) Base Salary through the effective date of the termination; (ii) payment of unused earned vacation; (iii) reimbursement of all expenses for which Executive is entitled to be reimbursed pursuant to\n Section 6 above, but for which he has not yet been reimbursed; (iv) the right to continue health care benefits under COBRA, at Executive\u2019s cost, to the extent required and available by law; and (v) no other severance or benefits of any kind, unless\n required by law or pursuant to any other written Company plans or policies, as then in effect.\n\n(c) Effect of Termination for Resignation without Good Reason. In the case of the Executive\u2019s resignation from\n his employment without Good Reason, Executive shall be entitled to receive: (i) Base Salary through the effective date of the termination; (ii) payment of unused earned vacation; (iii) continuing severance pay at a rate equal to one-hundred percent\n (100%) of Executive\u2019s Base Salary, as then in effect (less applicable withholding), for a period of twelve (12) months from the late of such termination, to be paid in regular installments in accordance with the Company\u2019s normal payroll practices\n (subject to required withholding); (iv) reimbursement of all expenses for which Executive is entitled to be reimbursed pursuant to Section 6 above, but for which he has not yet been reimbursed; (v) the right to continue health care benefits under\n COBRA, at Executive\u2019s cost, to the extent required and available by law; and (vi) no other severance or benefits of any kind, unless required by law or pursuant to any other written Company plans or policies, as then in effect.\n\n(d) Conditions Precedent. Any severance payments contemplated by Section 8(c) above are conditional on: (i)\n Executive continuing to comply with the terms of this Agreement and the EPIA (as defined herein); and (ii) Executive and Company delivering, and not revoking, a separation agreement including a general mutual release of claims relating to\n Executive\u2019s employment in the form of Exhibit B hereto (with blanks completed in accordance with, and otherwise revised as necessary to conform to, the provisions of this Agreement) (as so completed and/or revised, the \u201cSeparation\n Agreement\u201d). Unless otherwise required by law, no severance payments under Section 8(c) will be paid and/or provided until after the expiration of any relevant revocation period. \n\n\nWithin five (5) days after Executive\u2019s termination pursuant to Section 8(c), the Company will deliver the Separation Agreement, executed by the Company, to Executive. Notwithstanding the foregoing, this Section 8(d)\n shall not limit Executive\u2019s ability to obtain expense reimbursements under Section 6 or any other compensation or benefits otherwise required by law or in accordance with written Company plans or policies, as then in effect. The Company will\n commence payment of any salary continuation or bonus payments that are conditioned on Executive\u2019s execution of a separation agreement on the sixtieth (60th) day\n following Executive\u2019s termination, provided that prior to such date the Separation Agreement described herein is effective at such time. The first payment thereof will include a catch-up payment covering the amount that would have otherwise been\n paid during the period between Executive\u2019s termination and the first payment date but for the application of this provision, and the balance of the installments will be payable in accordance with their original schedule.",
+   "start_char": 6619
+  },
+  {
+   "clause_id": "C007:s9",
+   "label": "s9",
+   "heading": "9 Involuntary Termination Without Cause;",
+   "text": "9. Involuntary Termination Without Cause;\n Resignation for Good Reason.\n\n(a) Effect of Termination. The Company shall be entitled to terminate Executive without Cause and Executive\n shall be entitled to resign for Good Reason, in each case at any time, subject to the following:\n\n(i) If, at any time prior to the occurrence of a Change of Control\n (discussed in Section 9(a)(ii) below), Executive is terminated by the Company involuntarily without Cause (excluding any termination due to death or Disability) or if Executive resigns with Good Reason, then, subject to the timing and limitations\n of Sections 9(b) and 26 below, Executive shall be entitled to receive: (A) Executive\u2019s Base Salary through the date of termination; (B) payment of unused earned vacation; (C) continuing severance pay at a rate equal to one-hundred percent (100%)\n of Executive\u2019s Base Salary, as then in effect, for a period of eighteen (18) months from the date of such termination, to be paid in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices\n (subject to required withholding) and Section 9(b) below, (D) eighteen (18) months\u2019 acceleration on the vesting of Executive\u2019s unvested Stock Options outstanding as of the date of termination; (E) reimbursement of all expenses for which Executive\n is entitled to be reimbursed pursuant to Section 6 above, but for which he has not yet been reimbursed; (F) the right to continue health care benefits under COBRA, to the extent required and available by law, at Company\u2019s cost for eighteen (18)\n months; (G) Management Bonus equal to the Executive\u2019s most recent Management Bonus or Management Bonus Target, whichever is greater, for the period through the effective date of termination and for the eighteen (18) month severance pay period, to\n be paid in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices (subject to required withholding) and Section 9(b) below, and (H) no other severance or benefits of any kind, unless required\n by law or pursuant to any written Company plans or policies, as then in effect.\n\n(ii) If, at any time following the occurrence of a Change of Control, Executive is terminated by the Company involuntarily without Cause (excluding any termination due to death or Disability)\n or if Executive resigns with Good Reason, then, subject to the timing and limitations of Sections 9(b) and 26 below, Executive shall be entitled to receive: (A) Executive\u2019s Base Salary through the date of termination; (B) payment of unused earned\n vacation; (C) continuing severance pay at a rate equal to one-hundred percent (100%) of Executive\u2019s Base Salary, as then in effect (less applicable withholding), for a period of thirty six (36) months from the date of such termination, to be paid\n in a lump sum after the date of termination in accordance with Section 9(b) below; \n\n\n (D) immediate vesting of Executive\u2019s unvested Stock Options outstanding as of the date of termination; (E) the right to continue health care benefits under COBRA, at Company\u2019s cost, to the extent available by law; (F) reimbursement of all\n expenses for which Executive is entitled to be reimbursed pursuant to Section 6 above, but for which he has not yet been reimbursed; (G) Management Bonus equal to the Executive\u2019s most recent Management Bonus or Management Bonus Target, whichever is\n greater, for the period through the effective date of termination and for the thirty-six (36) month severance pay period payable in a lump sum after the date of termination in accordance with Section 9(b) below; (H) reimbursement for all of\n Executive\u2019s attorney and tax advisor expenses related to analysis, compliance or enforcement of this agreement; and (I) no other severance or benefits of any kind, unless required by law or pursuant to any written Company plans or policies, as then\n in effect.\n\n(b) Conditions Precedent. Any severance payments contemplated by Section 9(a) above are conditional on: (i)\n Executive continuing to comply with the terms of this Agreement and the EPIA (as defined herein); (ii) Executive and Company delivering, and not revoking, a separation agreement including a general mutual release of claims relating to Executive\u2019s\n employment in the form of Exhibit B hereto (with blanks completed in accordance with, and otherwise revised as necessary to conform to, the provisions of this Agreement) (as so completed and/or revised, the \u201cSeparation Agreement\u201d);\n and (iii) in the event of a resignation for Good Reason, providing the Company with written notice of the acts or omissions constituting the grounds for Good Reason within ninety (90) days of the initial existence of the grounds for Good Reason and\n a reasonable opportunity for the Company to cure the conditions giving rise to such Good Reason, which shall not be less than thirty (30) days or greater than sixty (60) days following the date of notice from Executive (the \u201cCure Period\u201d).\n If the Company cures the conditions giving rise to such Good Reason within the Cure Period, Executive will not be entitled to severance payments contemplated by Section 9(a) above if Executive thereafter resigns from the Company based on such\n grounds. If the Company fails to cure the conditions giving rise to such Good Reason within the Cure Period, Executive must actually resign within thirty (30) days following the end of the Cure Period based on the Good Reason grounds previously\n identified. Unless otherwise required by law, no severance payments under Section 9(a) will be paid and/or provided until after the expiration of any relevant revocation period. Within live (5) days after Executive\u2019s termination pursuant to Section\n 9(a), the Company will deliver the Separation Agreement, executed by the Company, to Executive. Notwithstanding the foregoing, this Section 9(b) shall not limit Executive\u2019s ability to obtain expense reimbursements under Section 6 or any other\n compensation or benefits otherwise required by law or in accordance with written Company plans or policies, as then in effect. The Company will commence payment of any salary continuation or bonus payments that are conditioned on Executive\u2019s\n execution of a separation agreement on the sixtieth (60th) day following Executive\u2019s termination, provided that prior to such date the Separation Agreement described\n herein is effective at such time. The first payment thereof will include a catch-up payment covering the amount that would have otherwise been paid during the period between Executive\u2019s termination and the first payment date but for the application\n of this provision, and the balance of the installments will be payable in accordance with their original schedule.",
+   "start_char": 10946
+  },
+  {
+   "clause_id": "C007:s10",
+   "label": "s10",
+   "heading": "10 Definitions",
+   "text": "10. Definitions.\n\n(a) Cause. For purposes of this Agreement, \u201cCause\u201d shall mean: (i) the Executive\u2019s continued failure to substantially perform the material duties and obligations under\n this Agreement\n\n\n (for reasons other than death or Disability), which failure is not cured within sixty (60) days after receipt of written notice from the Company of such failure; (ii) Executive\u2019s failure or refusal to comply with reasonable written policies,\n standards and regulations established by the Company from time Ito time which failure is not cured within sixty (60) days after receipt of written notice of such failure from the Company; (iii) any material act of fraud, embezzlement, or other\n unlawful act committed by the Executive that is at the expense of or harms the Company; (iv) the Executive\u2019s knowing violation of a federal or state law or regulation applicable to the Company\u2019s business, which violation was or is reasonably likely\n to be materially injurious to the Company; (v) the Executive\u2019s material breach of the terms of this Agreement or the EPIA; or (vi) Executive\u2019s conviction of, the entering of a guilty plea or plea of nolo contendere or no contest (or the equivalent)\n with respect to either a felony or a crime (other than felonies or crimes relating to motor vehicles) that materially adversely affects the Company.\n\n(b) Change of Control. For purposes of this Agreement, \u201cChange of Control\u201d shall mean: (1) the\n acquisition of the Company by another entity by means of any transaction or series of related transactions (including, without limitation, any merger, consolidation or other form of reorganization in which outstanding shares of the Company are\n exchanged for securities or other consideration issued, or caused to be issued, by the acquiring entity or its subsidiary) (each a \u201cMerger Transaction\u201d), unless the Company\u2019s stockholders of record as constituted immediately prior to such\n Merger Transaction will, immediately after such Merger Transaction, hold at least a majority of the voting power of the surviving or acquiring entity in the same relative proportions, (ii) a sale of all or substantially all of the assets of the\n Company or the exclusive license of all or substantially all of the Company\u2019s intellectual property by means of any transaction or series of related transactions, or (iii) a liquidation, dissolution or winding up of the Company.\n\n(c) Good Reason. For purposes of this Agreement, \u201cGood Reason\u201d shall mean, without Executive\u2019s written\n consent: (i) there is a material reduction of the level of Executive\u2019s compensation (excluding any bonuses) (except where there is a general reduction applicable to the members of the Company\u2019s management team, defined as the Chief Executive\n Officer and all employees reporting directly to the Chief Executive Officer), (ii) there is a material reduction in Executive\u2019s overall responsibilities or authority, or scope of duties, it being understood that a reduction in Executive\u2019s\n responsibilities or authority following a Change of Control shall not constitute Good Reason unless there also occurs a demotion in Executive\u2019s title or position; (iii) there is a breach of a material term of this Agreement by the Company; or (iv)\n without the Executive\u2019s prior written consent, a material change in the geographic location at which Executive must perform his services; provided, that in no instance will the relocation of Executive to a facility or a location of fifty (50) miles\n or less from Executive\u2019s then current office location be deemed material for purposes of this Agreement.\n\n(d) Disability. For purposes of this Agreement, \u201cDisability\u201d means that Executive, at the time notice is\n given, has been unable to substantially perform Executive\u2019s duties under this Agreement for not less than one-hundred and twenty (120) work days within a twelve (12) consecutive month period as a result of Executive\u2019s incapacity due to a physical\n or mental condition and, if reasonable accommodation is required by law, after any reasonable accommodation.",
+   "start_char": 17713
+  },
+  {
+   "clause_id": "C007:s11",
+   "label": "s11",
+   "heading": "11 Non-Solicitation of Employees",
+   "text": "11. Non-Solicitation of Employees.\n During the period from the effective date of termination and continuing for one (1) year after such date, Executive shall not directly or indirectly, on Executive\u2019s own behalf or for any other person or entity solicit for employment any\n person who was employed by the Company or any of its affiliates on the date of termination and continues to be employed by Company, provided that Executive shall be able to engage in non-targeted advertisements and recruiting activities. Executive\n is not barred from hiring said employees provided that such employees initiated employment discussions by responding to non-targeted recruiting activities or self-initiated communication.",
+   "start_char": 21770
+  },
+  {
+   "clause_id": "C007:s12",
+   "label": "s12",
+   "heading": "12 Assignment",
+   "text": "12. Assignment. This Agreement\n will be binding upon and inure to the benefit of: (a) the heirs, executors and legal representatives of Executive upon Executive\u2019s death, and (b) any successor of the Company. Any such successor of the Company will be deemed substituted for the\n Company under the terms of this Agreement for all purposes. For this purpose, \u201csuccessor\u201d means any person, firm, corporation or other business entity which at any time, whether by purchase, merger or otherwise, directly or indirectly\n acquires all or substantially all of the assets or business of the Company. None of the rights of Executive to receive any form of compensation payable pursuant to this Agreement may be assigned or transferred except by will or the laws of\n descent and distribution. Any other attempted assignment, transfer, conveyance or other disposition of Executive\u2019s right to compensation or other benefits will be null and void.",
+   "start_char": 22482
+  },
+  {
+   "clause_id": "C007:s13",
+   "label": "s13",
+   "heading": "13 Notices",
+   "text": "13. Notices. All notices,\n requests, demands and other communications called for under this Agreement shall be in writing and shall be delivered personally by hand or by courier, mailed by United States first-class mail, postage prepaid, or sent by facsimile directed to\n the Party to be notified at the address or facsimile number indicated for such Party on the signature page to this Agreement, or at such other address or facsimile number as such Party may designate by ten (10) days\u2019 advance written notice to the\n other Parties hereto. All such notices and other communications shall be deemed given upon personal delivery, three (3) days after the date of mailing, or upon confirmation of facsimile transfer.",
+   "start_char": 23416
+  },
+  {
+   "clause_id": "C007:s14",
+   "label": "s14",
+   "heading": "14 Severability",
+   "text": "14. Severability. In the event\n that any provision of this Agreement becomes or is declared by a court of competent jurisdiction to be illegal, unenforceable or void, this Agreement will continue in full force and effect without said provision.",
+   "start_char": 24133
+  },
+  {
+   "clause_id": "C007:s15",
+   "label": "s15",
+   "heading": "15 Company Matters",
+   "text": "15. Company Matters.\n\n(a) Proprietary Information and Inventions. Executive acknowledges and agrees that he has signed, is bound by,\n and will continue to abide by the terms of the Employee Proprietary Information Agreement, which he executed on July 1, 2008 (\u201cEPIA\u201d), including the provisions governing the non-disclosure of confidential information and restrictive covenants\n contained therein. A copy of the EPIA is attached hereto as Exhibit A.\n\n(b) Ventures. If, during his employment, Executive is engaged in or associated with planning or implementing of\n any project, program or venture involving the Company and any third parties, all rights in such project, program or venture shall belong to the Company (or third party, to the extent provided in any agreement between the Company and the third\n party). Except as approved by the Board in writing, Executive shall not be entitled to any interest in such project, program or venture or to any commission, finder\u2019s fee or other compensation in connection therewith other than the salary or other\n compensation to be paid to Executive as provided in this Agreement.\n\n\n(c) Resignation on Termination. On termination of his employment, regardless of the reason for such\n termination, Executive shall immediately (and with contemporaneous effect) resign any offices or other positions that he may hold in the Company or any affiliate, unless otherwise agreed in writing by the Parties.\n\n(d) Notification of New Employer. In the event that Executive leaves the employ of the Company, Executive\n grants consent to notification by the Company to Executive\u2019s new employer about his rights and obligations under this Agreement and the EPIA.",
+   "start_char": 24379
+  },
+  {
+   "clause_id": "C007:s16",
+   "label": "s16",
+   "heading": "16 Arbitration",
+   "text": "16. Arbitration.\n\n(a) General. In consideration of Executive\u2019s service to the Company, its promise to arbitrate all employment\n related disputes and Executive\u2019s receipt of the compensation and other benefits paid to Executive by the Company, at present and in the future, Executive agrees that any and all controversies, claims, or disputes with anyone (including the Company\n and any employee, officer, director, stockholder or benefit plan of the Company in their capacity as such or otherwise) arising out of, relating to, or resulting from Executive\u2019s service to the Company under this Agreement or otherwise or the\n termination of Executive\u2019s service with the Company, including any breach of this Agreement, shall be subject to binding arbitration before the Judicial Arbitration & Mediation Services (\u201cJAMS\u201d) pursuant to its Employment Arbitration\n Rules & Procedures (\u201cJAMS Rules\u201d) and pursuant to Texas law, which shall be held in Harris County, Texas. To the extent the JAMS Rules conflict with Texas law, Texas law shall take precedence. Disputes which Executive agrees to\n arbitrate, and thereby agrees to waive any right to a trial by jury, include, to the extent permissible by law, any statutory claims under state or federal law, including, but not limited to, claims under Title VII of the Civil Rights Act of 1964,\n the Americans with Disabilities Act of 1990, the Age Discrimination in Employment Act of 1967, the Older Workers Benefit Protection Act, the Texas Labor Code, claims of harassment, discrimination or wrongful termination and any statutory claims.\n Executive further understands that this Agreement to arbitrate also applies to any disputes that the Company may have with Executive.\n\n(b) Procedure. Any arbitration will be administered by JAMS and a neutral arbitrator will be selected in a\n manner consistent with the JAMS Rules. The arbitration proceedings will allow for discovery according to the JAMS Rules. The arbitrator shall have the power to decide any motions brought by any Party to the arbitration, including motions for\n summary judgment and/or adjudication and motions to dismiss and demurrers, prior to any arbitration hearing. The arbitrator shall issue a written decision including findings of fact and conclusions of law on the merits of its award. The arbitrator\n shall have the power to award any remedies, excepting attorneys\u2019 fees and costs, available under applicable law. To the extent permitted by law, the Company shall pay the administrative fees associated with the arbitration, except for the first\n $300.00 in administrative fees for any arbitration that is initiated by Executive, and each of the Parties shall separately pay its counsel fees and expenses. The arbitrator shall administer and conduct any arbitration in a manner consistent with\n the JAMS Rules.\n\n(c) Remedy. Arbitration shall be the sole, exclusive and final remedy for any dispute between Executive and the\n Company. Accordingly, except as otherwise provided herein, neither Executive nor the Company will be permitted to pursue court action regarding claims that are subject to arbitration. Notwithstanding, the arbitrator will not have the authority to\n disregard or refuse to enforce any lawful Company policy, and the arbitrator shall not order or require the Company to adopt a policy not otherwise required by law, which the Company has not adopted.\n\n\n(d) Availability of Equitable Relief. Any Party may also petition the court for injunctive or other equitable\n relief where either Party alleges or claims a violation of this Agreement or the EPIA. In the event that either Party seeks such relief, no bond shall be required and the prevailing Party shall be entitled to recover reasonable costs and attorneys\u2019\n fees. Any such relief will be filed in any state or federal court serving Travis County, Texas.\n\n(e) EXECUTIVE ACKNOWLEDGES AND UNDERSTANDS THAT THIS ARBITRATION CLAUSE CONSTITUTES A WAIVER OF EXECUTIVE\u2019S RIGHT TO A JURY TRIAL AND RELATES TO THE\n RESOLUTION OF ALL DISPUTES RELATING TO ALL ASPECTS OF THE EMPLOYER/EMPLOYEE RELATIONSHIP, INCLUDING BUT NOT LIMITED TO, DISCRIMINATION CLAIMS.",
+   "start_char": 26071
+  },
+  {
+   "clause_id": "C007:s17",
+   "label": "s17",
+   "heading": "17 Integration",
+   "text": "17. Integration. This\n Agreement, together with the EPIA, the Stock Plan and the agreement or agreements evidencing Stock Options, represent the entire agreement and understanding between the Parties as to the subject matter herein and supersedes all prior or\n contemporaneous agreements whether written or oral, including, but not limited to, the Prior Agreement. No waiver, alteration or modification of any of the provisions of this Agreement will be binding unless in writing and signed by duly\n authorized representatives of the Parties hereto.",
+   "start_char": 30213
+  },
+  {
+   "clause_id": "C007:s18",
+   "label": "s18",
+   "heading": "18 Tax Withholding",
+   "text": "18. Tax Withholding. All\n payments made pursuant to this Agreement will be subject to withholding of applicable taxes.",
+   "start_char": 30764
+  },
+  {
+   "clause_id": "C007:s19",
+   "label": "s19",
+   "heading": "19 Waiver",
+   "text": "19. Waiver. No Party shall be\n deemed to have waived any right, power or privilege under this Agreement or any provisions hereof unless such waiver shall have been duly executed in writing and acknowledged by the Party to be charged with such waiver. The failure of any Party\n at any time to insist on performance of any of the provisions of this Agreement shall in no way be construed to be a waiver of such provisions, nor in any way to affect the validity of this Agreement or any part hereof. No waiver of any breach of\n this Agreement shall be held to be a waiver of any other subsequent breach.",
+   "start_char": 30884
+  },
+  {
+   "clause_id": "C007:s20",
+   "label": "s20",
+   "heading": "20 Governing Law",
+   "text": "20. Governing Law. This\n Agreement will be governed by the laws of the State of Texas, with out regard for conflict of law provisions.",
+   "start_char": 31486
+  },
+  {
+   "clause_id": "C007:s21",
+   "label": "s21",
+   "heading": "21 Conflict Waiver",
+   "text": "21. Conflict Waiver. Each of\n the Parties to this Agreement understands that Streusand, Landon & Ozburn, LIP, is serving as counsel to the Company in connection with the transactions contemplated hereby, and that discussion of such transactions with Executive could be\n construed to create a conflict of interest. By executing this Agreement, the Parties hereto acknowledge the potential conflict of interest and waive the right to claim any conflict of interest at a later date. Furthermore, by executing this\n Agreement, the Parties acknowledge that if a conflict of interest exists and any litigation arises between Executive and the Company, Streusand, Landon & Ozburn, LLP would represent the Company. Executive represents and warrants that he has\n had the opportunity to seek independent counsel in his review of this and all related agreements and that he is not relying on Streusand, Landon & Ozburn, LLP for any legal, tax or other advice relating to such agreements.",
+   "start_char": 31622
+  },
+  {
+   "clause_id": "C007:s22",
+   "label": "s22",
+   "heading": "22 Acknowledgment",
+   "text": "22. Acknowledgment. Executive\n acknowledges that he has had the opportunity to discuss this matter with and obtain advice from his legal counsel, has ha l sufficient time to, and has carefully read,\u2019 and fully understands all the provisions of this Agreement, and is knowingly\n and voluntarily entering into this Agreement.",
+   "start_char": 32601
+  },
+  {
+   "clause_id": "C007:s23",
+   "label": "s23",
+   "heading": "23 Counterparts",
+   "text": "23. Counterparts. This\n Agreement may be executed in multiple counterparts, each of which shall be deemed to be an original, and all such counterparts shall constitute but one instrument.",
+   "start_char": 32926
+  },
+  {
+   "clause_id": "C007:s24",
+   "label": "s24",
+   "heading": "24 Effect of Headings",
+   "text": "24. Effect of Headings. The section and subsection headings contained herein are for convenience only and shall not affect the construction hereof",
+   "start_char": 33115
+  },
+  {
+   "clause_id": "C007:s25",
+   "label": "s25",
+   "heading": "25 Construction of Agreement",
+   "text": "25. Construction of Agreement.\n This Agreement has been negotiated by the respective Parties, and the language shall not be construed for or against either Party.",
+   "start_char": 33263
+  },
+  {
+   "clause_id": "C007:s26",
+   "label": "s26",
+   "heading": "26 Section 409A",
+   "text": "26. Section 409A.\n\n(a) Notwithstanding anything to the contrary in this Agreement, if Executive is a \u201cspecified employee\u201d within the meaning of Section 409A of the Internal\n Revenue Code of 1986, as amended (the \u201cCode\u201d) and the final regulations and any guidance promulgated thereunder (\u201cSection 409A\u201d) at the time of Executive\u2019s termination (other than due to death), and the severance payable to Executive,\n if any, pursuant to this Agreement, when considered together with any other severance payments or separation benefits that are considered deferred compensation under Section 409A (together, the \u201cDeferred Compensation Separation Benefits\u201d)\n that are payable within the first six (6) months following Executive\u2019s termination of employment, will become payable on the first payroll date that occurs on or after the date six (6) months and one (1) day following the date of Executive\u2019s\n termination of employment. All subsequent Deferred Compensation Separation Benefits, if any, will be payable in accordance with the payment schedule applicable to each payment or benefit. Notwithstanding anything herein to the contrary, if\n Executive dies following his termination but prior to the six (6) month anniversary of his termination, then any payments delayed in accordance with this paragraph will be payable in a lump sum as soon as administratively practicable after the date\n of Executive\u2019s death and all other Deferred Compensation Separation Benefits will be payable in accordance with the payment schedule applicable to each payment or benefit. Each payment and benefit payable wider this Agreement is intended to\n constitute separate payments for purposes of Section 1.409A-2(b)(2) of the Treasury Regulations, a termination of employment shall be determined consistent with the rules relating to a \u201cseparation from service\u201d as defined in Section 409, and a\n Change of Control shall be determined consistent with a \u201cchange in control event\u201d under Section 409A.\n\n(b) Any amount paid under the Agreement that satisfies the requirements of the \u201cshort-term deferral\u201d rule set forth in Section 1.409A-1(b)(4) of the\n Treasury Regulations shall not constitute Deferred Compensation Separation Benefits for purposes of Section 26(a) above.\n\n\n(c) Any amount paid under the Agreement that qualifies as a payment made\n as a result of an involuntary separation from service pursuant to Section 1.409A-1(b)(9)(iii) of the Treasury Regulations that does not exceed the Section 409A Limit shall not constitute Deferred Compensation Separation Benefits for purposes of\n Section 26(a) above. For purposes of this Section 26, \u201dSection 409A Limit\u201d will mean the lesser of two (2) times: (A) Executive\u2019s annualized compensation based upon the annual rate of pay paid to Executive during the Company\u2019s\n taxable year preceding the Company\u2019s taxable year of Executive\u2019s termination of employment as determined under Treasury Regulation 1.409A-1(b)(9)(iii)(A)(1) and any Internal Revenue Service guidance issued with respect thereto; or (B) the maximum\n amount that may be taken into account under a qualified plan pursuant to Section 401(a)(17) of the Code for the year in which Executive\u2019s employment is terminated.\n\n(d) The foregoing provisions are intended to comply with the requirements of Section 409A so that none of the severance payments and benefits to be\n provided hereunder will be subject to the additional tax imposed under Section 409A, and any ambiguities herein will be interpreted to so comply. The Company and Executive agree to work together in good faith to consider amendments to this\n Agreement and to take such reasonable actions which are necessary, appropriate or desirable to avoid imposition of any additional tax or income recognition prior to actual payment to Executive under Section 409A.\n\n[Remainder of page is intentionally blank; Signature page follows]\n\n\nIN WITNESS WHEREOF, each of the Parties has executed this Agreement as of the day and ear first above written.\n\n\u201cCOMPANY\u201d\n\nCASTLE BIOSCIENCES, INC.\n\nBy:\n\n/s/ Derek Maetzold\n\nName: Derek Maetzold\n\nTitle: Director and Officer\n\nAddress:\n\n2014 San Miguel Drive\n\nFriendswood, Texas 77546\n\n\u201cEXECUTIVE\u201d\n\n/s/ Derek Maetzold\n\nDerek Maetzold\n\nAddress:\n\n2014 San Miguel Drive\n\nFriendswood, Texas 77546\n\nFax Number:\n\nCASTLE BIOSCIENCES, INC.\n\nAMENDED AND RESTATED EXECUTIVE EMPLOYMENT AGREEMENT\n\nSIGNATURE PAGE",
+   "start_char": 33427
+  },
+  {
+   "clause_id": "C007:exA",
+   "label": "exA",
+   "heading": "Exhibit A",
+   "text": "EXHIBIT A\n\nEMPLOYEE PROPRIETARY INFORMATION AGREEMENT",
+   "start_char": 37808
+  },
+  {
+   "clause_id": "C007:exB",
+   "label": "exB",
+   "heading": "Exhibit B",
+   "text": "EXHIBIT B\n\nSEPARATION AGREEMENT\n\nSEPARATION AGREEMENT\n\nTHIS SEPARATION AGREEMENT (this \u201cAgreement\u201d) is entered into by and between Castle Biosciences, Inc., a Delaware corporation (the \u201cCompany\u201d)\n\n and Derek Maetzold (\u201cExecutive\u201d), as of the date signed by Executive below. This Agreement sets forth the mutual agreement of the Company and Executive regarding Executive\u2019s separation from employment.\n\nExecutive and the Company are parties to that Amended and Restated Executive Employment Agreement dated as of September __, 2012 (the \u201cEmployment\n Agreement\u201d).\n\nIn consideration of the mutual covenants and promises below, and for other good and valuable consideration, the receipt and sufficiency of which are\n hereby acknowledged, the Company and Executive agree as follows:",
+   "start_char": 37863
+  },
+  {
+   "clause_id": "C007:exB.s1",
+   "label": "exB.s1",
+   "heading": "Exhibit B > 1 Last Day of Employment",
+   "text": "1. Last Day of Employment.\n Executive\u2019s employment with the Company terminated on ____________ (the \u201cSeparation Date\u201d). Executive has been or will be paid all wages earned through the Separation Date. Executive has been or will be paid all unused vacation earned\n through the Separation Date. Executive has been or will be reimbursed in the amount of all expenses for which Executive is entitled to be reimbursed under the Employment Agreement.",
+   "start_char": 38641
+  },
+  {
+   "clause_id": "C007:exB.s2",
+   "label": "exB.s2",
+   "heading": "Exhibit B > 2 Stock and Options",
+   "text": "2. Stock and Options.\n Executive acknowledges that as of the Separation Date, Executive was vested in ____________ options and no more (\u201cVested Options\u201d). The exercise of Executive\u2019s Vested Options shall continue to be governed by the terms and conditions of the\n Stock Option Agreement(s) dated ____________ and ____________ between the Company and Executive (each an \u201cOption Agreement\u201d), including that Executive shall be allowed to exercise the Vested Options for a period of three months after the\n Separation Date. Executive acknowledges that the Shares (as such term is defined in the Restricted Stock Purchase Agreement dated as of October 29, 2007 by and between the Company and Executive (the \u201cRSPA\u201d)) will continue to be governed by\n the terms and conditions of the RSPA.",
+   "start_char": 39087
+  },
+  {
+   "clause_id": "C007:exB.s3",
+   "label": "exB.s3",
+   "heading": "Exhibit B > 3 Separation Payment",
+   "text": "3. Separation Payment.\n The Company shall pay Executive a severance payment in the total gross amount of $_________, less applicable withholdings and deductions (\u201cSeparation Payment\u201d). The Separation Payment will be paid in accordance with the Company\u2019s standard\n payroll practices and the terms of Section ____ of the Employment Agreement, on the ____________ regularly-scheduled paydays following the expiration of ten (10) days after Executive signs and returns this Agreement",
+   "start_char": 39870
+  },
+  {
+   "clause_id": "C007:exB.s4",
+   "label": "exB.s4",
+   "heading": "Exhibit B > 4 Bonus Payment",
+   "text": "4. Bonus Payment.\n The Company shall pay Executive a bonus payment in the total gross amount of $_________, less applicable withholdings and deductions (\u201cBonus Payment\u201d). The Bonus Payment will be paid in accordance with the Company\u2019s standard payroll\n practices and the terms of Section ____ of the Employment Agreement, on the regularly-scheduled paydays following the expiration of ten (10) days after Executive signs and returns this Agreement.",
+   "start_char": 40351
+  },
+  {
+   "clause_id": "C007:exB.s5",
+   "label": "exB.s5",
+   "heading": "Exhibit B > 5 Benefits",
+   "text": "5. Benefits. Executive\u2019s health insurance benefits shall cease on ____________, ____, subject to Executive\u2019s right to continue Executive\u2019s health insurance under COBRA (as defined herein). The Company shall\n pay the cost of Executive\u2019s COBRA premiums for a period of ____________ months following the Separation Date, if and as set forth in the Employment Agreement. Executive\u2019s participation in all other benefits and incidents of employment, including\n but not limited to, vesting in stock options, and the accrual of bonuses, vacation, and sick leave, cease as of the Separation Date.",
+   "start_char": 40801
+  },
+  {
+   "clause_id": "C007:exB.s6",
+   "label": "exB.s6",
+   "heading": "Exhibit B > 6 Release by Executive",
+   "text": "6. Release by Executive.\n Executive, on Executive\u2019s own behalf and Executive\u2019s heirs, successors and assigns, forever releases the Company, and its affiliates, parents, subsidiaries, shareholders, owners, officers, directors, board members, trustees, agents, attorneys,\n representatives, employees, successors and assigns, from and against any and all claims, damages, causes of action, and liabilities whatsoever, whether known or unknown, absolute or contingent, accrued or unaccrued, that Executive may have or\n claim to have up to the Separation Date. This release includes, but is not limited to: claims for breach of contract; promissory estoppel; fraud; misrepresentation; wages or benefits owed; right to purchase, or actual purchase of, shares of stock\n of the Company, including, without limitation, any claims for breach of fiduciary duty, breach of any duty under applicable corporate law, and securities fraud under any state or federal law; covenants of good faith and fair dealing; claims for\n torts, including defamation, intentional or negligent infliction of emotional distress, tortious interference with contract, tortious interference with prospective business relations, negligence and any other wrongful conduct; claims for\n harassment and discrimination; claims for wrongful discharge or retaliation; claims under the Americans With Disabilities Act, Title VII of the Civil Rights Act of 1964, as amended, the Civil Rights Act of 1991, the Civil Rights Acts of 1868 and\n 1873, the Pregnancy Discrimination Act, the Family and Medical Leave Act, the Age Discrimination in Employment Act, the Older Worker Benefit Protection Act, the Executive Retirement Income Security Act, the Fair Labor Standards Act, the\n Consolidated Omnibus Budget Reconciliation Act; the Texas Labor Code; the Texas Payday Act; all Texas anti-discrimination, wage and hour, and other statutes and regulations related to or governing the employment relationship; and any similar\n federal, state or local laws; and any and all claims arising from or in any way connected with Executive\u2019s employment, association or other contacts with the Company and the termination of Executive\u2019s employment. This release also includes, but\n is not limited to, all claims based upon any violation of any state, local or municipal employment laws, regulations, executive orders or other requirements. It is Executive\u2019s express intent to enter into this full and final compromise of any and\n all claims against the Company whatsoever up to the date Executive signs this Agreement. Notwithstanding the foregoing, this Release is not intended to waive or release any claims under the Age Discrimination in Employment Act that arise after\n the date Executive signs this Agreement, any rights Executive may have to continue his health insurance benefits under certain provisions of the Comprehensive Omnibus Budget Reconciliation Act of 1986 (\u201cCOBRA\u201d), any claim for benefits for\n work-related injury or illness under any applicable workers\u2019 compensation law, or any other claim or cause of action that cannot be waived under applicable law.",
+   "start_char": 41390
+  },
+  {
+   "clause_id": "C007:exB.s7",
+   "label": "exB.s7",
+   "heading": "Exhibit B > 7 Release by Company",
+   "text": "7. Release by Company.\n The Company forever releases the Executive, and Executive\u2019s heirs, successors and assigns, from and against any and all claims, damages, causes of action, and liabilities whatsoever, whether known or unknown, absolute or contingent, accrued or\n unaccrued, that the Company may have or claim to have up to the Separation Date. This release includes, but is not limited to: claims for breach of contract; promissory estoppel; fraud; misrepresentation; covenants of good faith and fair dealing;\n claims for torts, including defamation, intentional or negligent infliction of emotional distress, negligence and any other wrongful conduct. It is the Company\u2019s express intent to enter into this full and final compromise of any and all\n claims against the Executive whatsoever up to the Separation Date. Notwithstanding the foregoing, this Release is not intended to waive or release any claims against Executive for breach of the EPIA of which the Company is currently unaware, and\n this Release is not intended to waive and release any claims against Executive in the event Executive breaches or otherwise fails to comply with his continuing obligations under the EPIA as set forth in Paragraph 11 below.",
+   "start_char": 44507
+  },
+  {
+   "clause_id": "C007:exB.s8",
+   "label": "exB.s8",
+   "heading": "Exhibit B > 8 No Admission of Liability",
+   "text": "8. No Admission of Liability.\n This Agreement does not constitute and shall not be construed as, an admission by the Company of any breach of contract or other violation of any right of Executive, or any harm to Executive of any kind whatsoever, or of any violation of any\n Federal, State, or Local statute, law, or regulation. To the contrary, the Company denies any wrongdoing and denies any liability whatsoever to Executive.",
+   "start_char": 45733
+  },
+  {
+   "clause_id": "C007:exB.s9",
+   "label": "exB.s9",
+   "heading": "Exhibit B > 9 Confidential Agreement",
+   "text": "9. Confidential Agreement.\n Executive agrees to keep the terms of this Agreement confidential, unless compelled by law to disclose the terms. Executive may disclose the terms of this Agreement only to Executive\u2019s financial advisor, attorney, spouse, and if compelled by law,\n duly authorized governmental agencies, but if Executive does so, Executive will instruct each such person that this Agreement and its terms must be kept strictly confidential. If compelled by law or otherwise to disclose the terms of this\n Agreement to a third party, Executive will immediately notify a representative of the Company of such request or order seeking disclosure.",
+   "start_char": 46163
+  },
+  {
+   "clause_id": "C007:exB.s10",
+   "label": "exB.s10",
+   "heading": "Exhibit B > 10 Non-Disparagement",
+   "text": "10. Non-Disparagement.\n Executive agrees not to make critical or disparaging remarks about the Company or its parents, subsidiaries, affiliates, officers, directors, board members, agents, employees, representatives, predecessors, successors, and assigns, including but\n not limited to critical or disparaging comments concerning the quality of the Company\u2019s facilities and services or the Company\u2019s business or employment practices. In tarn, the Company agrees that it will not make critical or disparaging remarks\n about Executive and, in response to any request for employment references for Executive directed to the Company\u2019s Human Resources Department, will only provide the inclusive dates of employment and Executive\u2019s position with the Company.",
+   "start_char": 46819
+  },
+  {
+   "clause_id": "C007:exB.s11",
+   "label": "exB.s11",
+   "heading": "Exhibit B > 11 Confidentiality of the",
+   "text": "11. Confidentiality of the\n Company\u2019s Proprietary Information. Executive\u2019s obligations relating to confidential information that Executive received or had access to during the course of employment shall be defined and managed under Section 2 of Executive\u2019s\n Proprietary Information Agreement dated July 1, 2008 by and between the Company and Executive (the \u201cEPIA\u201d). The rights and obligations of Executive and the Company under the EPIA survive the execution of this Agreement and remain in full\n force and effect.",
+   "start_char": 47574
+  },
+  {
+   "clause_id": "C007:exB.s12",
+   "label": "exB.s12",
+   "heading": "Exhibit B > 12 Attorneys\u2019 Fees",
+   "text": "12. Attorneys\u2019 Fees.\n In the event that either party brings an action to enforce or effect the rights under this Agreement, the prevailing party shall be entitled to recover from the non-prevailing party its costs and expenses, including costs of mediation,\n arbitration, litigation, court fees, and reasonable attorneys\u2019 fees incurred in connection with such action.",
+   "start_char": 48090
+  },
+  {
+   "clause_id": "C007:exB.s13",
+   "label": "exB.s13",
+   "heading": "Exhibit B > 13 Entire Agreement",
+   "text": "13. Entire Agreement.\n The undersigned affirm that the terms stated herein constitute the only consideration for their signing this Agreement, that no other promises or agreements of any kind have been made by any person or entity to cause them to execute this\n Agreement, and that they fully understand the meaning and intent of this Agreement, including, but not limited to, its final and binding effect. This Agreement, together with the Employment Agreement, the Option Agreement(s), the Company\u2019s 2008\n Stock Plan, and the EPIA, contains the entire understanding between the parties hereto concerning the subject matter contained herein and supersedes any prior agreements between the parties.",
+   "start_char": 48459
+  },
+  {
+   "clause_id": "C007:exB.s14",
+   "label": "exB.s14",
+   "heading": "Exhibit B > 14 Governing Law and Venue",
+   "text": "14. Governing Law and Venue.\n This Agreement is entered into in the State of Texas, and shall in all respects be interpreted, enforced, and governed by the internal laws of the State of Texas. The venue for resolution of any claims or disputes concerning this Agreement shall\n be solely in the state or federal courts located in Harris County, Texas. The language of this Agreement shall be construed as a whole, according to its fair meaning, and shall not be construed strictly for or against either of the parties.",
+   "start_char": 49159
+  },
+  {
+   "clause_id": "C007:exB.s15",
+   "label": "exB.s15",
+   "heading": "Exhibit B > 15 Illegal or Invalid",
+   "text": "15. Illegal or Invalid\n Provisions; Waiver. It is expressly understood and agreed that if any term of this Agreement becomes, or is, declared illegal, invalid, unenforceable, or void, then such provision shall be fully severable, and in lieu of such\n provision, there shall be added automatically, as a part of this Agreement, a provision as similar as may be possible to such provision and still be legal, valid, and enforceable. The remainder of the Agreement shall not be impaired thereby, and\n the Agreement shall otherwise remain in full force and effect. The terms and conditions of this Agreement may be waived only by a written instrument executed by the party waiving compliance. The failure of any party at any time to require\n performance of any provision hereof shall, in no manner, affect the right at a later date to enforce the same. No waiver by any party of any condition, or breach by any party of any provision, term, covenant, representation, or warranty contained\n in this Agreement, whether by conduct or otherwise, in any one or more instances, shall be deemed to be, or construed as, a further or continuing waiver of any such condition, or of the breach of any other provision, term, covenant,\n representation, or warranty of this Agreement",
+   "start_char": 49678
+  },
+  {
+   "clause_id": "C007:exB.s16",
+   "label": "exB.s16",
+   "heading": "Exhibit B > 16 Acknowledgement",
+   "text": "16. Acknowledgement.\n Executive acknowledges that Executive is fully aware of all facts with regard to Executive\u2019s rights, including Executive\u2019s rights under the Age Discrimination in Employment Act (\u201cADEA\u201d). Executive understands and acknowledges that\n Executive is waiving any and all claims Executive may have against the Company under the ADEA. Executive also understands and acknowledges that Executive is not waiving or releasing claims under the ADEA that may arise after the date of the\n execution of this Agreement. Executive further understands and acknowledges that Executive was given at least twenty-one (21) days to consider this Agreement and that Executive is only waiving rights in exchange for payments and other\n consideration in addition to what Executive would otherwise be entitled. Executive acknowledges that this Agreement is a binding, legal document. Executive does not rely upon any representation by the Company in entering into this Agreement\n except those contained herein. Executive is advised to consult with an attorney prior to signing this Agreement, and by the signature below states that Executive has either had an opportunity to consult with an\n attorney with respect to this Agreement or freely waived any opportunity to do so.",
+   "start_char": 50945
+  },
+  {
+   "clause_id": "C007:exB.s17",
+   "label": "exB.s17",
+   "heading": "Exhibit B > 17 Revocation",
+   "text": "17. Revocation.\n Executive may revoke this Agreement at any time, and for any reason, for a period of seven (7) days following Executive\u2019s signing of the Agreement. Written notice of revocation must be provided to the Company no later than the seventh day\n following Executive\u2019s execution of this Agreement by delivery of notice of revocation to ____________ (the \u201cDesignated Recipient\u201d) at the following address: ________________________. For the revocation to be effective, written notice must\n be received by the Designated Recipient, no later than on the seventh calendar day after Executive signs this Agreement. The Agreement is not effective or enforceable until expiration of the seven (7) day period without such revocation. However,\n this Agreement becomes fully effective, valid, and irrevocable if it has not been revoked within the seven-day period immediately following Executive\u2019s signing of the Agreement",
+   "start_char": 52215
+  },
+  {
+   "clause_id": "C007:exB.s18",
+   "label": "exB.s18",
+   "heading": "Exhibit B > 18 General",
+   "text": "18. General.\n Executive acknowledges that the consideration recited in this Agreement is adequate to make it final and binding, and is in addition to payments or benefits to which Executive would otherwise be entitled. The Company and Executive agree that the\n covenants and/or provisions of this Agreement may not be modified by any subsequent agreement unless the modifying agreement is in writing and is signed by both parties. EXECUTIVE FURTHER STATES THAT EXECUTIVE HAS CAREFULLY READ THE FOREGOING\n SEPARATION AGREEMENT, THAT EXECUTIVE KNOWS AND UNDERSTANDS THE CONTENTS THEREOF, THAT EXECUTIVE EXECUTES THE SAME AS HIS/HER OWN FREE ACT AND DEED, AND THAT EXECUTIVE EXECUTES THIS SEPARATION AGREEMENT KNOWINGLY AND VOLUNTARILY.",
+   "start_char": 53137
+  },
+  {
+   "clause_id": "C007:exB.s19",
+   "label": "exB.s19",
+   "heading": "Exhibit B > 19 Execution of Agreement",
+   "text": "19. Execution of Agreement.\n This Agreement may be executed in a number of identical counterparts, each of which shall be deemed an original for all purposes.\n\nDELIVERED TO EXECUTIVE ON ____________ ______, ____.\n\nEXECUTIVE HAS TWENTY-ONE (21) DAYS FROM THE DATE SET FORTH ABOVE TO CONSIDER AND EXECUTE THIS AGREEMENT. EXECUTIVE MAY EXECUTE THIS AGREEMENT PRIOR TO\n THE EXPIRATION OF THIS TWENTY-ONE (21) DAY PERIOD. TO THE EXTENT EXECUTIVE DOES SO, EXECUTIVE IS ACTING OF EXECUTIVE\u2019S OWN FREE WILL AND ACCORD AND FULLY EXECUTING THIS AGREEMENT AT THAT TIME, SUBJECT TO THE SEVEN (7) DAY REVOCATION PERIOD PROVIDED\n IN PARAGRAPH 17 ABOVE.\n\nACCEPTED AND AGREED:\n\nDate:\n\nDerek Maetzold\n\nCASTLE BIOSCIENCES, INC.\n\nBy:\n\nDate:\n\nName:\n\nTitle:\n\nCASTLE BIOSCIENCES, INC.\n\nAMENDMENT TO EXECUTIVE EMPLOYMENT AGREEMENT\n\nTHIS AMENDMENT TO AMENDED AND RESTATED EXECUTIVE EMPLOYMENT AGREEMENT (this \u201cAmendment Agreement\u201d) is entered into as of Feb 15, 2017\n (the \u201cEffective Date\u201d) by and between Castle Biosciences, Inc., a Delaware corporation (the \u201cCompany\u201d), and Derek Maetzold (\u201cExecutive\u201d) (collectively referred to as the \u201cParties\u201d or individually referred to as a \u201cParty\u201d).\n\nR E C I T A L S\n\nWHEREAS, Parties entered into the AMENDED AND RESTATED EXECUTIVE EMPLOYMENT AGREEMENT on September 20, 2012 (the \u201cEmployment Agreement\u201d); and\n\nWHEREAS, the Company and Executive desire to amend the Employment Agreement as set forth below in this Amendment Agreement.\n\nA G R E E M E N T\n\nNOW, THEREFORE, the Parties agree as follows:",
+   "start_char": 53872
+  },
+  {
+   "clause_id": "C007:exB.s1~2",
+   "label": "exB.s1~2",
+   "heading": "Exhibit B > 1 The Base Salary provided for under Section 3(a) of the",
+   "text": "1. The Base Salary provided for under Section 3(a) of the\n Employment Agreement shall be increased from $300,000 per annum to $400,000 per annum and to reduce the Management Bonus Target limit provided for under Section 3(c) of the Employment Agreement from 100% of Base Salary to 50% of Base Salary\n such that the Executive\u2019s total cash compensation, assuming 100% Management Bonus Target payout, would be the same ($600,000) before and after the amendment set forth in this paragraph 1; provided, however, that should the Base Salary hereafter\n be reduced below $400,000, then the Management Bonus Target will thereupon be increased so that the annual Base Salary amount as so reduced plus a 100% payout at such increased Management Bonus Target would be equal to $600,000. The foregoing\n change in Base Salary and Management Bonus Target will be retroactively applied beginning January 1, 2017.",
+   "start_char": 55391
+  },
+  {
+   "clause_id": "C007:exB.s2~2",
+   "label": "exB.s2~2",
+   "heading": "Exhibit B > 2 Clause (ii) of Section 8(d) of the Employment Agreement",
+   "text": "2. Clause (ii) of Section 8(d) of the Employment Agreement\n currently reads as follows:\n\n\u201c(ii) Executive and Company delivering, and not revoking, a separation agreement including a general mutual release of claims relating to Executive\u2019s\n employment in the form of Exhibit B hereto (with blanks completed in accordance with, and otherwise revised as necessary to conform to, the provisions of this Agreement) (as so completed and/or revised, the \u201cSeparation Agreement\u201d).\u201d\n\nAnd, shall be amended and restated to read as follows:\n\n\u201c(ii) Executive and Company delivering, and not revoking, a separation agreement including a general release of claims relating to Executive\u2019s employment in the form of\n Exhibit B hereto (with blanks completed in accordance with, and otherwise revised as necessary to conform to, the provisions of this Agreement) (as so completed and/or revised, the \u201cSeparation Agreement\u201d); provided, however, that Section 7\n (Release by Company) shall be deleted from such Separation Agreement and replaced with \u201c7. Intentionally Left Blank\u201d and no such release shall be provided by the Company.\u201d",
+   "start_char": 56290
+  },
+  {
+   "clause_id": "C007:exB.s3~2",
+   "label": "exB.s3~2",
+   "heading": "Exhibit B > 3 Clause (C) of Section 9(a)(i) of the Employment",
+   "text": "3. Clause (C) of Section 9(a)(i) of the Employment\n Agreement currently reads as follows:\n\n\u201c(C) continuing severance pay at a rate equal to one-hundred percent (100%) of Executive\u2019s Base Salary, as then in effect, for a period of eighteen\n (18) months from the date of such termination, to be paid in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices (subject to required withholding) and Section 9(b) below;\u201d\n\nAnd, shall be amended and restated to read as follows:\n\n\u201c(C) continuing severance pay at a rate equal to one-hundred fifty percent (150%) of Executive\u2019s total annual Base Salary, as then in effect, to be\n paid in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices (subject to required withholding) and Section 9(b) below;\u201d",
+   "start_char": 57405
+  },
+  {
+   "clause_id": "C007:exB.s4~2",
+   "label": "exB.s4~2",
+   "heading": "Exhibit B > 4 Clause (G) of Section 9(a)(i) of the Employment",
+   "text": "4. Clause (G) of Section 9(a)(i) of the Employment\n Agreement currently reads as follows:\n\n\u201c(G) Management Bonus equal to the Executive\u2019s most recent Management Bonus or Management Bonus Target, whichever is greater, for the period through\n the effective date of termination and for the eighteen (18) month severance pay period, to be paid in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices (subject to required withholding)\n and Section 9(b) below, and\u201d\n\nAnd, shall be amended and restated to read as follows:\n\n\u201c(G) Management Bonus equal to one-hundred fifty percent (150%) of the Executive\u2019s most recent Management Bonus or Management Bonus Target, whichever\n is greater, to be paid in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices (subject to required withholding) and Section 9(b) below, and\u201d",
+   "start_char": 58257
+  },
+  {
+   "clause_id": "C007:exB.s5~2",
+   "label": "exB.s5~2",
+   "heading": "Exhibit B > 5 Clause (C) of Section 9(a)(ii) of the Employment",
+   "text": "5. Clause (C) of Section 9(a)(ii) of the Employment\n Agreement currently reads as follows:\n\n\u201c(C) continuing severance pay at a rate equal to one-hundred percent (100%) of Executive\u2019s Base Salary, as then in effect (less applicable\n withholding), for a period of thirty six (36) months from the date of such termination, to be paid in a lump sum after the date of termination in accordance with Section 9(b) below;\u201d\n\nAnd, shall be amended and restated to read as follows:\n\n\u201c(C) severance pay equal to three hundred percent (300%) of Executive\u2019s Base Salary, as then in effect (less applicable withholding), payable in a\n lump sum after the date of termination in accordance with Section 9(b) below,\u201d",
+   "start_char": 59180
+  },
+  {
+   "clause_id": "C007:exB.s6~2",
+   "label": "exB.s6~2",
+   "heading": "Exhibit B > 6 Clause (E) of Section 9(a)(ii) of the Employment",
+   "text": "6. Clause (E) of Section 9(a)(ii) of the Employment\n Agreement currently reads as follows:\n\n\u201c(E) the right to continue health care benefits under COBRA, at Company\u2019s cost, to the extent available by law;\u201d\n\nAnd, shall be amended and restated to read as follows:\n\n\u201c(E) the right to continue health care benefits under COBRA, at Company\u2019s cost, to the extent available by law, at Company\u2019s cost not to exceed three\n (3) years;\u201d",
+   "start_char": 59881
+  },
+  {
+   "clause_id": "C007:exB.s7~2",
+   "label": "exB.s7~2",
+   "heading": "Exhibit B > 7 Clause (G) of Section 9(a)(ii) of the Employment",
+   "text": "7. Clause (G) of Section 9(a)(ii) of the Employment\n Agreement currently reads as follows:\n\n\u201c(G) Management Bonus equal to the Executive\u2019s most recent Management Bonus or Management Bonus Target, whichever is greater, for the period through\n the effective date of termination and for the thirty-six (36) month severance pay period payable in a lump sum after the date of termination in accordance with Section 9(b) below;\u201d\n\nAnd, shall be amended and restated to read in its entirety as follows:\n\n\u201c(G) Management Bonus equal to the three hundred percent (300%) of Executive\u2019s most recent Management Bonus or Management Bonus Target, whichever is\n greater, payable in a lump sum after the date of termination in accordance with Section 9(b) below;\u201d",
+   "start_char": 60307
+  },
+  {
+   "clause_id": "C007:exB.s8~2",
+   "label": "exB.s8~2",
+   "heading": "Exhibit B > 8 Except as expressly amended above, the Employment",
+   "text": "8. Except as expressly amended above, the Employment\n Agreement shall continue in full force and effect in accordance with its terms.\n\n[Remainder of page is intentionally blank; Signature page follows]\n\n\nIN WITNESS WHEREOF, each of the Parties has executed this Amendment Agreement as of the day and year first\n above written.\n\n\u201cCOMPANY\u201d\n\nCastle Biosciences, Inc.\n\nBy:\n\n/s/ Dan Bradbury\n\nName: Dan Bradbury\n\nTitle: Chair of Board of Directors\n\nAddress:\n\n2014 San Miguel Drive\n\nFriendswood, Texas 77546\n\n\u201cEXECUTIVE\u201d\n\n/s/ Derek Maetzold\n\nDerek Maetzold\n\nAddress:\n\n2014 San Miguel Drive\n\nFriendswood, Texas 77546\n\nCASTLE BIOSCIENCES, INC.\n\nEXECUTIVE EMPLOYMENT AGREEMENT\n\nSIGNATURE PAGE\n\nCASTLE BIOSCIENCES, INC.\n\nSECOND AMENDMENT TO EXECUTIVE EMPLOYMENT AGREEMENT\n\nTHIS SECOND AMENDMENT TO THE AMENDED AND RESTATED EXECUTIVE EMPLOYMENT AGREEMENT (this \u201cAmendment Agreement\u201d) is entered into as of\n June 24, 2019 (the \u201cEffective Date\u201d) by and between Castle Biosciences, Inc., a Delaware corporation (the \u201cCompany\u201d), and Derek Maetzold (\u201cExecutive\u201d) (collectively referred to as the \u201cParties\u201d or individually\n referred to as a \u201cParty\u201d).\n\nR E C I T A L S\n\nWHEREAS, the Parties entered into the AMENDED AND RESTATED EXECUTIVE EMPLOYMENT AGREEMENT, effective September 20, 2012, as amended on February 15,\n 2017 (the \u201cEmployment Agreement\u201d); and\n\nWHEREAS, the Company and Executive desire to further amend the Employment Agreement as set forth below in this Amendment Agreement.\n\nA G R E E M E N T\n\nNOW, THEREFORE, the Parties agree as follows:",
+   "start_char": 61055
+  },
+  {
+   "clause_id": "C007:exB.s1~3",
+   "label": "exB.s1~3",
+   "heading": "Exhibit B > 1 The Base Salary provided for under Section 3(a) of the",
+   "text": "1. The Base Salary provided for under Section 3(a) of the\n Employment Agreement shall be $445,000 per annum and the Management Bonus Target limit provided for under Section 3(c) of the Employment Agreement shall be 60% of Base Salary; provided, however, that Executive\u2019s Base Salary and Management\n Bonus Target shall be subject to increase by the Board from time to time in the discretion of the Board.",
+   "start_char": 62595
+  },
+  {
+   "clause_id": "C007:exB.s2~3",
+   "label": "exB.s2~3",
+   "heading": "Exhibit B > 2 Clause (C) of Section 9(a)(i) of the Employment",
+   "text": "2. Clause (C) of Section 9(a)(i) of the Employment\n Agreement currently reads as follows:\n\n\u201c(C) continuing severance pay at a rate equal to one-hundred fifty percent (150%) of Executive\u2019s total annual Base Salary, as then in effect, to be\n paid in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices (subject to required withholding) and Section 9(b) below;\u201d\n\nand, shall be amended and restated to read in its entirety as follows:\n\n\u201c(C) aggregate severance pay equal to one-hundred fifty percent (150%) of Executive\u2019s total annual Base Salary, as then in effect, payable as\n follows: (i) fifty percent (50%) of Executive\u2019s total annual Base Salary, as then in effect (less applicable withholdings), shall be payable in a lump sum after the date of termination in accordance with Section 9(b) below; and (ii) the\n remaining one-hundred percent (100%) of Executive\u2019s total annual Base Salary, as then in effect, shall be payable in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices (subject to\n required withholding) and Section 9(b) below;\u201d",
+   "start_char": 63000
+  },
+  {
+   "clause_id": "C007:exB.s3~3",
+   "label": "exB.s3~3",
+   "heading": "Exhibit B > 3 Clause (C) of Section 9(a)(ii) of the Employment",
+   "text": "3. Clause (C) of Section 9(a)(ii) of the Employment\n Agreement currently reads as follows:\n\n\u201c(C) severance pay equal to three hundred percent (300%) of Executive\u2019s Base Salary, as then in effect (less applicable withholding), payable in a\n lump sum after the date of termination in accordance with Section 9(b) below;\u201d\n\nand, shall be amended and restated to read in its entirety as follows:\n\n\u201c(C) aggregate severance pay equal to three-hundred percent (300%) of Executive\u2019s total annual Base Salary, as then in effect, payable as follows:\n (i) two-hundred percent (200%) of Executive\u2019s total annual Base Salary, as then in effect (less applicable withholdings), shall be payable in a lump sum after the date of termination in accordance with Section 9(b) below; and (ii) the remaining\n one-hundred percent (100%) of Executive\u2019s total annual Base Salary, as then in effect, shall be payable in equal regular installments over twelve (12) months in accordance with the Company\u2019s normal payroll practices (subject to required\n withholding) and Section 9(b) below;\u201d",
+   "start_char": 64157
+  },
+  {
+   "clause_id": "C007:exB.s4~3",
+   "label": "exB.s4~3",
+   "heading": "Exhibit B > 4 A new Section 27 of the Employment Agreement shall be",
+   "text": "4. A new Section 27 of the Employment Agreement shall be\n added after Section 26 of the Employment Agreement and shall read in its entirety as follows:\n\n\u201c27. Section 280G.\n\n(a) Notwithstanding anything in this Agreement to the\n contrary, if any payment or distribution Executive would receive pursuant to this Agreement or otherwise (\u201cPayment\u201d) would (i) constitute a \u201cparachute payment\u201d within the meaning of Section 280G of the Code, and (ii) but for this\n sentence, be subject to the excise tax imposed by Section 4999 of the Code (the \u201cExcise Tax\u201d), then the Company shall cause to be determined, before any amounts of the Payment are paid to Executive, which of the following alternative\n forms of payment would maximize Executive\u2019s after-tax proceeds: (A) payment in full of the entire amount of the Payment (a \u201cFull Payment\u201d), or (B) payment of only a part of the Payment so that Executive receives that largest Payment\n possible without being subject to the Excise Tax (a \u201cReduced Payment\u201d), whichever of the foregoing amounts, taking into account the applicable federal, state and local income taxes and the Excise Tax (all computed at the highest\n marginal rate, net of the maximum reduction in federal income taxes which could be obtained from a deduction of such state and local taxes), results in Executive\u2019s receipt, on an after-tax basis, of the greater amount of the Payment,\n notwithstanding that all or some portion the Payment may be subject to the Excise Tax.\n\n(b) If a Reduced Payment is made pursuant to this Section\n 27, (i) the Payment shall be paid only to the extent permitted under the Reduced Payment alternative, and Executive shall have no rights to any additional payments and/or benefits constituting the Payment, and (ii) reduction in payments\n and/or benefits will occur in the following order: (1) reduction of cash payments; (2) cancellation of accelerated vesting of equity awards other than stock options; (3) cancellation of accelerated vesting of stock options; and (4) reduction\n of other benefits payable to Executive. In the event that acceleration of compensation from Executive\u2019s equity awards is to be reduced, such acceleration of vesting shall be canceled in the reverse order of the date of grant.\n\n(c) The independent registered public accounting firm\n engaged by the Company as of the day prior to the effective date of the Change of Control shall make all determinations required to be made under this Section 27. If the independent registered public accounting firm so engaged by the Company\n is serving as accountant or auditor for the individual, group or entity effecting the Change of Control, the Company shall appoint a nationally recognized independent registered public accounting firm to make the determinations required\n hereunder. The Company shall bear all expenses with respect to the determinations by such independent registered public accounting firm required to be made hereunder.\n\n(d) The independent registered public accounting firm\n engaged to make the determinations hereunder shall provide its calculations, together with detailed supporting documentation, to the Company and Executive within thirty (30) calendar days after the date on which Executive\u2019s right to a Payment\n is triggered (if requested at that time by the Company or Executive) or such other time as requested by the Company. If the independent registered public accounting firm determines that no Excise Tax is payable with respect to a Payment,\n either before or after the application of the Reduced Amount, it shall furnish the Company and Executive with an opinion reasonably acceptable to Executive that no Excise Tax will be imposed with respect to such Payment. \n\n\nAny good faith determinations of the accounting firm made hereunder shall be final, binding and conclusive upon the Company and Executive.\u201d",
+   "start_char": 65220
+  },
+  {
+   "clause_id": "C007:exB.s5~3",
+   "label": "exB.s5~3",
+   "heading": "Exhibit B > 5 Except as expressly amended above, the Employment",
+   "text": "5. Except as expressly amended above, the Employment\n Agreement shall continue in full force and effect in accordance with its terms.\n\n[Remainder of page is intentionally blank; Signature page follows]\n\n\nIN WITNESS WHEREOF, each of the Parties has executed this Amendment Agreement as of the day and year first\n above written.\n\n\u201cCOMPANY\u201d\n\nCastle Biosciences, Inc.\n\nBy:\n\n /s/ Daniel M. Bradbury\n\nName: Dan Bradbury\n\nTitle: Chair of Board of Directors\n\nAddress:\n\n820 S. Friendswood Drive, Suite 201\n\nFriendswood, TX 77546\n\n\u201cEXECUTIVE\u201d\n\n /s/ Derek Maetzold\n\nDerek Maetzold\n\nAddress:\n\n820 S. Friendswood Drive, Suite 201\n\nFriendswood, TX 77546\n\nCASTLE BIOSCIENCES, INC.\n\nEXECUTIVE EMPLOYMENT AGREEMENT\n\nSIGNATURE PAGE",
+   "start_char": 69076
+  }
+ ]
+}

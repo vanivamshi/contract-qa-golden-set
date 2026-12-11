@@ -1,0 +1,151 @@
+{
+ "contract_id": "C004",
+ "meta": {
+  "contract_id": "C004",
+  "contract_type": "employment",
+  "company": "UNIVERSAL HOSPITAL SERVICES INC",
+  "cik": "886171",
+  "accession": "0000950134-01-506108",
+  "filename": "c63694a1ex10-5.txt",
+  "exhibit": "EX-10.5",
+  "form": "S-1",
+  "filed": "2001-09-05",
+  "url": "https://www.sec.gov/Archives/edgar/data/886171/000095013401506108/c63694a1ex10-5.txt",
+  "chars": "21511"
+ },
+ "clauses": [
+  {
+   "clause_id": "C004:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "<DOCUMENT>\n<TYPE>EX-10.5\n<SEQUENCE>9\n<FILENAME>c63694a1ex10-5.txt\n<DESCRIPTION>EMPLOYMENT AGREEMENT\n<TEXT>\n<PAGE> 1\n\n EXHIBIT 10.5\n\n July 25, 2001\n\nMr. David E. Dovenberg\nUniversal Hospital Services, Inc.\n1250 Northland Plaza\n3800 West 80th Street\nBloomington, MN 55431\n\nDear Mr. Dovenberg:\n\n You currently serve as President and Chief Executive Officer of\nUniversal Hospital Services, Inc. (the \"Company\") pursuant to that certain\nemployment agreement dated as of November 25, 1997 (the \"1997 Employment\nAgreement\"). This Employment Agreement replaces the 1997 Employment Agreement\nand sets forth the agreed terms of your new employment agreement with the\nCompany. For good and valuable consideration, the parties hereto agree as\nfollows:",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C004:s1",
+   "label": "s1",
+   "heading": "1 Position; Duties. The Company agrees to employ you, and you agree to",
+   "text": "1. Position; Duties. The Company agrees to employ you, and you agree to\nserve and accept employment, for the Term (as defined below) as President and\nChief Executive Officer of the Company, subject to the direction and control of\nthe Board of Directors of the Company (the \"Board\"), and, in connection\ntherewith, to reside in the United States, to oversee and direct the operations\nof the Company and to perform such other duties as the Board may from time to\ntime reasonably direct. Your place of employment will be in the Minneapolis,\nMinnesota area. During the Term, you agree to devote all of your time, energy,\nexperience and talents during regular business hours, and as otherwise\nreasonably necessary, to such employment, to devote your best efforts to advance\nthe interests of the Company and not to engage in any other business activities\nof a material nature, as an employee, director (except as a director of each of\nLund International Holdings, Inc. and the Hennepin County Unit of the American\nCancer Society), consultant or in any other capacity, whether or not you receive\nany compensation therefor, without the prior written consent of the Board. You\nwill not be given duties inconsistent with your executive position.",
+   "start_char": 741
+  },
+  {
+   "clause_id": "C004:s2",
+   "label": "s2",
+   "heading": "2 Term of Employment Agreement",
+   "text": "2. Term of Employment Agreement. The term of your employment hereunder\nwill begin as of July 25, 2001 and end as of the close of business on July 25,\n2004, subject to earlier termination pursuant to the terms hereof (including the\nRenewal Term, as defined in the next sentence, the \"Term\"). Following the\ninitial Term, this Agreement will automatically be renewed for successive\none-year terms (each a \"Renewal Term\") unless notice of termination is given by\neither party upon not less than 30 days' written notice prior to the date on\nwhich such renewal would otherwise occur. In the event that your employment is\nnot renewed following the expiration of the Term or following the expiration of\nthe first Renewal Term immediately succeeding the Term, the Company shall pay to\nyou your base salary and provide you with the benefits provided hereunder for\neighteen months following such non-renewal.\n\n<PAGE> 2",
+   "start_char": 1978
+  },
+  {
+   "clause_id": "C004:s3",
+   "label": "s3",
+   "heading": "3 Compensation and Benefits",
+   "text": "3. Compensation and Benefits.\n\n (a) Base Salary. Your base salary will be at annual rate of\n $218,000, payable in equal bi-weekly installments, provided that upon\n completion of the currently proposed initial public offering of the\n Company's common stock, your base salary will be increased to $243,000.\n Such base salary will be adjusted annually based on changes in the\n consumer price index (all urban consumers, U.S. city average). The\n Board will annually review your base salary beginning in 2002 and make\n annual adjustments as it deems appropriate. Necessary withholding\n taxes, FICA contributions and the like will be deducted from your base\n salary.\n\n (b) Bonus; Options. In addition to your base salary, beginning\n in 2002 you shall be entitled to receive a bonus of up to 200% of your\n base salary, based on the achievement of the annual EBITDA targets\n contained in Exhibit A (such targets to be subject to adjustment by the\n Board of Directors of the Company, in good faith, to reflect any\n acquisitions, dispositions and material changes to capital spending).\n The amount of such bonus would rise linearly from 0% of base salary to\n 200% of base salary based on achievement of EBITDA of 90% to 110% of\n target EBITDA. No bonus shall be payable if EBITDA is 90% or less of\n target EBITDA. You will also be entitled to receive certain stock\n options pursuant to one or more executive or employee stock option\n plans at the discretion of the Board, consistent with past practices.\n\n (c) Other. You will be entitled to such health, life,\n disability, vacation, pension, sick leave and other benefits as are\n generally made available by the Company to its executive employees.\n Your benefits will also consist of five weeks paid vacation time, club\n membership, an annual physical exam and reimbursement of up to $5,000\n annually for tax preparation and financial planning costs.",
+   "start_char": 2888
+  },
+  {
+   "clause_id": "C004:s4",
+   "label": "s4",
+   "heading": "4 Termination",
+   "text": "4. Termination.\n\n (a) Death. This Employment Agreement will automatically\n terminate upon your death. In the event of such termination, the\n Company will pay to your legal representatives your base salary in\n monthly installments and continue to provide the benefits provided\n hereunder, in each case for eighteen months following such termination.\n\n (b) Disability. If during the Term you become physically or\n mentally disabled, whether totally or partially, either permanently or\n so that you are unable substantially and competently to perform your\n duties hereunder for a period of 90 consecutive days or for 90 days\n during any six-month period during the Term (a \"Disability\"), the\n Company may terminate your employment hereunder by written notice to\n you. In the event of such termination, the Company will pay to you your\n base salary in monthly installments and continue to provide the\n benefits provided hereunder, in each case for eighteen months following\n such termination.\n\n (c) Cause. Your employment hereunder may be terminated at any\n time by the Company for Cause (as defined herein) by written notice to\n you. In the event of such termination, all of your rights to payments\n (other than payment for services already\n\n<PAGE> 3\n\n rendered) and any other benefits otherwise due hereunder will cease\n immediately. The Company will have \"Cause\" for termination of your\n employment hereunder if any of the following has occurred.\n\n (i) your continued failure, whether willful,\n intentional or grossly negligent, after written notice, to\n perform substantially your duties hereunder (other than as a\n result of a Disability);\n\n (ii) dishonesty in the performance of your duties\n hereunder:\n\n (iii) conviction or confession of an act or acts on\n your part constituting a felony under the laws of the United\n States or any state thereof;\n\n (iv) any other willful act or omission on your part\n which is materially injurious to the financial condition or\n business reputation of the Company or any of its subsidiaries;\n\n (v) you have breached any provision of this\n Employment Agreement contained in Paragraphs 6, 7 and 8\n hereof; or\n\n (vi) you have breached any provision of this\n Employment Agreement (other than paragraphs 6, 7 or 8 hereof)\n and such breach will not have been cured within sixty days\n after notice thereof from the Company to you.\n\n (d) Without Cause. Your employment hereunder may be terminated\n at any time by the Company without Cause by written notice to you. In\n the event of such termination, the Company shall continue to pay you\n your base salary through the date which is eighteen months from the\n Date of Termination (as defined herein). It is acknowledged and agreed\n that termination of your employment upon expiration of the Term, or any\n Renewal Term, shall not be deemed to constitute a termination without\n Cause for purposes of this Employment Agreement or for any other\n purpose.\n\n (e) Resignation Without Good Reason. You may terminate your\n employment hereunder upon sixty days' prior written notice to the\n Company, without Good Reason (as defined herein). In the event of such\n termination, all of your rights to payment (other than payment for\n services already rendered) and any other benefits otherwise due\n hereunder will cease upon the date of such termination. It is\n acknowledged and agreed that termination of your employment upon\n expiration of the Term will not be deemed to constitute resignation\n without Good Reason for purposes of this Employment Agreement or any\n other purpose.\n\n (f) Resignation For Good Reason. You may terminate your\n employment hereunder at any time upon thirty days' written notice to\n the Company, for Good Reason. In the event of such termination, the\n Company will continue to pay you your base salary though the date which\n is eighteen months from the Date of Termination.\n\n You will have \"Good Reason\" for termination of your employment\nhereunder if, other than for Cause, any of the following has occurred:\n\n<PAGE> 4\n\n (i) your base salary has been reduced other than in\n connection with an across-the-board reduction (of\n approximately the same percentage) in executive compensation\n to Executive Employees imposed by the Board in response to\n negative financial results or other adverse circumstances\n affecting the Company;\n\n (ii) the Company has reduced or reassigned a\n material portion of your duties hereunder or has required you\n to relocate outside the greater Minneapolis, Minnesota area;\n\n (iii) your illness, that in the good faith\n determination of the Board of Directors of the Company is\n likely to result in you becoming disabled and unable to\n continue your employment with the Company; or\n\n (iv) the Company has breached this Employment\n Agreement in any material respect.\n\n (g) Date and Effect of Termination. The date of termination of\n your employment hereunder, pursuant to this Paragraph 4, will be, (i)\n in the case of Paragraph 4(a), the date of your death, (ii) in the case\n of Paragraphs 4(b), (c) or (d), the date specified as your last date of\n employment in the Company's notice to you of such termination or (iii)\n in the case of Paragraph 4(e) or 4(f), the date specified in your\n notice to the Company of such termination (in each case, the \"Date of\n Termination\"). Upon any termination of your employment hereunder\n pursuant to this Paragraph 4, you will not be entitled to any further\n payments or benefits of any nature pursuant to this Employment\n Agreement, or as a result of such termination, except as specifically\n provided for in this Employment Agreement, the Stockholders' Agreement\n between the Company and the equity security holders of the Company, in\n any stock option plans adopted by the Company in accordance with\n Paragraph 3(b) hereof, or as may be required by law.\n\n (h) Other Employment. Notwithstanding anything in this\n Employment Agreement to the contrary, if your employment hereunder is\n terminated pursuant to Paragraph 4(d) or if you terminate your\n employment pursuant to Paragraph 4(d) or (f), and if prior to the date\n which is eighteen months after the Date of Termination you find other\n employment, the amount of payments or benefits payable to you after\n such termination in accordance with the terms of this Employment\n Agreement will be reduced by the value of your compensation in your new\n employment through the date which is eighteen months after the Date of\n Termination.",
+   "start_char": 4781
+  },
+  {
+   "clause_id": "C004:s5",
+   "label": "s5",
+   "heading": "5 Acknowledgment",
+   "text": "5. Acknowledgment. You agree and acknowledge that in the course of\nrendering services to the Company and its clients and customers, you will have\naccess to and become acquainted with confidential information about the\nprofessional, business and financial affairs of the Company and its affiliates.\nYou acknowledge that the Company is engaged and will be engaged in a highly\ncompetitive business, and the success of the Company in the marketplace depends\nupon its good will and reputation for quality and dependability. You agree and\nacknowledge that reasonable limits on your ability to engage in activities\ncompetitive with the Company are warranted to protect its substantial investment\nin developing and maintaining its status in the marketplace, reputation and good\nwill. You recognize that in order to guard the legitimate interests of the\nCompany and its affiliates, it is necessary for the Company to protect\n\n<PAGE> 5\n\nall confidential information. The existence of any claim or cause of action by\nyou against the Company shall not constitute and shall not be asserted as a\ndefense to the enforcement by the Company of this Employment Agreement. You\nfurther agree that your obligations under Paragraphs 6, 7 and 8 hereof shall be\nabsolute and unconditional.",
+   "start_char": 11227
+  },
+  {
+   "clause_id": "C004:s6",
+   "label": "s6",
+   "heading": "6 Confidentiality",
+   "text": "6. Confidentiality. You agree that during and at all times after the\nTerm, you will keep secret all confidential matters and materials of the Company\n(including its subsidiaries and affiliates), including, without limitation,\nknow-how, trade secrets, real estate plans and practices, individual office\nresults, customer lists, pricing policies, operational methods, any information\nrelating to the Company (including any of its subsidiaries and affiliates)\nproducts, processes, customers and services and other business and financial\naffairs of the Company (collectively, the \"Confidential Information\"), to which\nyou had or may have access and will not disclose such Confidential Information\nto any person other than the Company, their respective authorized employees and\nsuch other person to whom you have been instructed to make disclosure by the\nBoard, in each case only to the extent required in the course of your service to\nthe Company hereunder or as otherwise expressly required in connection with\ncourt process. \"Confidential Information\" will not include any information which\nis in the public domain during or after the term, provided such information is\nnot in the public domain as a consequence of disclosure by you in violation of\nthis Employment Agreement.",
+   "start_char": 12495
+  },
+  {
+   "clause_id": "C004:s7",
+   "label": "s7",
+   "heading": "7 Non-competition",
+   "text": "7. Non-competition. During the Prohibition Period (as hereinafter\ndefined), you will not, in any capacity, whether for your own account or for any\nother person or organization, directly or indirectly, within the United States\nand Canada (a) own, operate, manage or control, (b) serve as an officer,\ndirector, partner, employee, agent, consultant, advisor or developer or in any\nsimilar capacity to, or (c) have any financial interest in, or aid or assist\nanyone else in the conduct of, any person or enterprise which is engaged in a\nbusiness competitive with the activities of the business actually conducted by\nthe Company. As used herein, \"Prohibition Period\" means the period from and\nafter the date hereof to and including the later of (i) the date which is\neighteen months from the Date of Termination, if your employment hereunder is\nterminated by the Company without Cause or by you for Good Reason or (ii) the\ndate which is twelve months from the Date of Termination, if your employment\nhereunder is terminated other than as set forth in the preceding clause (i).",
+   "start_char": 13770
+  },
+  {
+   "clause_id": "C004:s8",
+   "label": "s8",
+   "heading": "8 Non-solicitation",
+   "text": "8. Non-solicitation. During the Prohibition Period, you will not,\ndirectly or indirectly, hire, recruit, solicit, call upon, divert, take away,\nentice or in any other manner persuade or attempt to do any of the foregoing\nwith respect to, any employee, independent contractor, dealer, supplier, client,\ncustomer or business contact of the Company or any of its subsidiaries to\ndiscontinue his or her position or relationship, or violate any agreement, with\nthe Company or any of its subsidiaries as employee, independent contractor,\ndealer, supplier, client, customer or business contact, except with the prior\nwritten consent of the Board, which consent will be given at the sole discretion\nof the Board.",
+   "start_char": 14844
+  },
+  {
+   "clause_id": "C004:s9",
+   "label": "s9",
+   "heading": "9 Modification",
+   "text": "9. Modification. You agree and acknowledge that the duration, scope and\ngeographic area of the covenants described in Paragraphs 6, 7 and 8 are fair,\nreasonable and necessary in order to protect the good will and other legitimate\ninterest of the Company and its subsidiaries, that adequate consideration has\nbeen received by you for such obligations, and that these obligations do not\nprevent you from earning a livelihood. If, however, for any reason any court of\ncompetent jurisdiction determines that any restriction contained in Paragraphs\n6, 7 or 8\n\n<PAGE> 6\n\nare not reasonable, that consideration is inadequate or that you have been\nprevented unlawfully from earning a livelihood, such restriction will be\ninterpreted, modified or rewritten to include as much of the duration, scope and\ngeographic area identified in such Paragraphs 6, 7 or 8 as will render such\nrestrictions valid and enforceable.",
+   "start_char": 15551
+  },
+  {
+   "clause_id": "C004:s10",
+   "label": "s10",
+   "heading": "10 Equitable Relief",
+   "text": "10. Equitable Relief. You acknowledge that the Company will suffer\nirreparable harm as a result of a breach of this Employment Agreement by you for\nwhich an adequate monetary remedy does not exist and a remedy at law may prove\nto be inadequate. Accordingly, in the event of any actual or threatened breach\nby you of any provision of this Employment Agreement, the Company will, in\naddition to any other remedies permitted by law, be entitled to obtain remedies\nin equity, including without limitation specific performance, injunctive relief,\na temporary restraining order and/or a permanent injunction in any court of\ncompetent jurisdiction, to prevent or otherwise restrain any such breach without\nthe necessity of proving damages, posting a bond or other security, and to\nrecover any and all costs and expenses, including reasonable counsel fees,\nincurred in enforcing this Employment Agreement against you, and you hereby\nconsent to the entry of such relief against you and agree not to contest such\nentry. Such relief will be in addition to and not in substitution of any other\nremedies available to the Company. The existence of any claim or cause of action\nby you against the Company or any of its subsidiaries, whether predicated on\nthis Employment Agreement or otherwise, will not constitute a defense to the\nenforcement by the Company of this Employment Agreement. You agree not to defend\non the basis that there is an adequate remedy at law.",
+   "start_char": 16459
+  },
+  {
+   "clause_id": "C004:s11",
+   "label": "s11",
+   "heading": "11 Life Insurance",
+   "text": "11. Life Insurance. The Company may, at its discretion and at any time\nafter the execution of this Employment Agreement, apply for and procure, as\nowner and for its own benefit, and at its own expense, insurance on your life,\nin such amount and in such form or forms as the Company may determine. You will\nhave no right or interest whatsoever in such policy or policies, but you agree\nthat you will, at the request of the Company, submit yourself to such medical\nexaminations, supply such information and execute and deliver such documents as\nmay be required by the insurance company or companies to which the Company or\nany such subsidiary has applied for such insurance.",
+   "start_char": 17913
+  },
+  {
+   "clause_id": "C004:s12",
+   "label": "s12",
+   "heading": "12 Successors; Assigns; Amendment; Notice. This Employment Agreement",
+   "text": "12. Successors; Assigns; Amendment; Notice. This Employment Agreement\nwill be binding upon and will inure to the benefit of the Company and will not\nbe assigned by the Company without your prior written consent. This Employment\nAgreement will be binding upon you and will inure to the benefit of your heirs,\nexecutors, administrators and legal representatives, but will not be assignable\nby you. This Employment Agreement may be amended or altered only by the written\nagreement of the Company and you. All notices or other communications permitted\nor required under this Employment Agreement will be in writing and will be\ndeemed to have been duly given if delivered by hand, by facsimile transmission\nto the Company (if confirmed) or mailed (certified or registered mail, postage\nprepaid, return receipt requested) to you or the Company at the respective\naddresses on the first page of this Employment Agreement, or such other address\nas will be furnished in writing by like notice by you or the Company to the\nother.",
+   "start_char": 18588
+  },
+  {
+   "clause_id": "C004:s13",
+   "label": "s13",
+   "heading": "13 Entire Agreement",
+   "text": "13. Entire Agreement. This Employment Agreement embodies the entire\nagreement and understanding between you and the Company with respect to the\nsubject matter hereof and supersedes all such prior agreements and\nunderstandings.\n\n<PAGE> 7",
+   "start_char": 19609
+  },
+  {
+   "clause_id": "C004:s14",
+   "label": "s14",
+   "heading": "14 Severability",
+   "text": "14. Severability. If any term, provision, covenant or restriction of\nthis Employment Agreement is held by a court of competent jurisdiction to be\ninvalid, void or unenforceable, the remainder of the terms, provisions,\ncovenants and restrictions of this Employment Agreement will remain in full\nforce and effect and will in no way be affected, impaired or invalidated.",
+   "start_char": 19848
+  },
+  {
+   "clause_id": "C004:s15",
+   "label": "s15",
+   "heading": "15 Governing Law",
+   "text": "15. Governing Law. This Employment Agreement will be governed by and\nconstrued and enforced in accordance with the laws of state of Minnesota\napplicable to contracts made and to be performed in such state without giving\neffect to the principles of conflicts of laws thereof.",
+   "start_char": 20218
+  },
+  {
+   "clause_id": "C004:s16",
+   "label": "s16",
+   "heading": "16 Counterparts",
+   "text": "16. Counterparts. This Employment Agreement may be executed in two or\nmore counterparts, each of which will be deemed an original but all of which\ntogether will constitute one and the same instrument, and all signatures need\nnot appear on any one counterpart.",
+   "start_char": 20495
+  },
+  {
+   "clause_id": "C004:s17",
+   "label": "s17",
+   "heading": "17 Headings",
+   "text": "17. Headings. All headings in this Employment Agreement are for\npurposes of reference only and will not be construed to limit or affect the\nsubstance of this Employment Agreement.\n\n If you accept and agree to the foregoing, please sign and return a\ncounterpart of this letter to the Company at the above address, whereupon this\nletter will become a binding Employment Agreement between you and the Company as\nof the date hereof.\n\n Very truly yours,\n\n UNIVERSAL HOSPITAL SERVICES, INC.\n\n By:\n ---------------------------------\n Name:\n ---------------------------------\n Title:\n ---------------------------------\n\nAccepted and agreed to:\n\n----------------------------\nDavid E. Dovenberg\n\n<PAGE> 8",
+   "start_char": 20757
+  },
+  {
+   "clause_id": "C004:exA",
+   "label": "exA",
+   "heading": "Exhibit A",
+   "text": "EXHIBIT A\n\n [Annual EBITDA Targets]\n\n</TEXT>\n</DOCUMENT>",
+   "start_char": 21454
+  }
+ ]
+}

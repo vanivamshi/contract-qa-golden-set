@@ -1,0 +1,424 @@
+{
+ "contract_id": "C035",
+ "meta": {
+  "contract_id": "C035",
+  "contract_type": "lease",
+  "company": "ExOne Co",
+  "cik": "1561627",
+  "accession": "0001193125-13-007023",
+  "filename": "d461168dex1011.htm",
+  "exhibit": "EX-10.11",
+  "form": "S-1",
+  "filed": "2013-01-08",
+  "url": "https://www.sec.gov/Archives/edgar/data/1561627/000119312513007023/d461168dex1011.htm",
+  "chars": "62413"
+ },
+ "clauses": [
+  {
+   "clause_id": "C035:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.11\nTROY METAL FABRICATING, LLC BUILDING LEASE DATED 03/31/08\n\nTroy Metal Fabricating, LLC Building Lease Dated 03/31/08\nExhibit 10.11 \n LEASE AGREEMENT \n THIS LEASE is made as of the 31st day of March 2008, by and between TROY METAL FABRICATING, LLC\n(\u201cLandlord\u201d) and ProMetal RCT, LLC (\u201cTenant\u201d). \n ARTICLE 1: BASIC LEASE PROVISIONS",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C035:s1.1",
+   "label": "s1.1",
+   "heading": "Article 1 BASIC LEASE PROVISIONS > 1.1 Premises",
+   "text": "1.1 Premises:\n (a)\nLand. That certain parcel of land situated at 2341 Alger Street, Troy, MI 48084 (the \u201cLocation\u201d), consisting of approximately 1.35 acres, and being more particularly described on Exhibit A attached hereto, together with all\nimprovements now or hereafter located thereon and any and all appurtenances, rights, privileges and easements benefiting, belonging or pertaining thereto (the \u201cLand\u201d). \n\n(b) Buildings. All the buildings located on the Land and the related outbuildings, storage sheds and vaults, all being more\nparticularly described on Exhibit A attached hereto (the \u201cBuildings\u201d and together with the Land, the \u201cPromises\u201d).",
+   "start_char": 341
+  },
+  {
+   "clause_id": "C035:s1.2",
+   "label": "s1.2",
+   "heading": "Article 1 BASIC LEASE PROVISIONS > 1.2 Term",
+   "text": "1.2 Term:\n The Lease\nshall commence on the Commencement Date and the Term of this Lease shall be for a period of ten (10) years thereafter, unless sooner terminated or renewed pursuant to the provisions hereof.\n1.3 Commencement Date:\n\nApril 1, 2008\n1.4 Expiration Date:\n\nMarch 31, 2018",
+   "start_char": 994
+  },
+  {
+   "clause_id": "C035:s1.5",
+   "label": "s1.5",
+   "heading": "Article 1 BASIC LEASE PROVISIONS > 1.5 Permitted Uses",
+   "text": "1.5 Permitted Uses:\n\n General office and manufacturing or any other lawful use agreed upon in writing by Landlord.",
+   "start_char": 1284
+  },
+  {
+   "clause_id": "C035:s1.6",
+   "label": "s1.6",
+   "heading": "Article 1 BASIC LEASE PROVISIONS > 1.6 Tenant\u2019s Address",
+   "text": "1.6 Tenant\u2019s Address:\n\n2341 Alger St.\n\nTroy, Michigan 48083",
+   "start_char": 1400
+  },
+  {
+   "clause_id": "C035:s1.7",
+   "label": "s1.7",
+   "heading": "Article 1 BASIC LEASE PROVISIONS > 1.7 Landlord\u2019s Address",
+   "text": "1.7 Landlord\u2019s Address:\n\nS. Kent Rockwell\n\n960 Penn Ave. Suite 100\n\nPittsburgh, PA 15222\n1.8 Brokers:\n\nNone\n1.9 Security Deposit:\n\nNone",
+   "start_char": 1461
+  },
+  {
+   "clause_id": "C035:s1.10",
+   "label": "s1.10",
+   "heading": "Article 1 BASIC LEASE PROVISIONS > 1.10 Rent",
+   "text": "1.10 Rent:\n\n Troy Lease Agreement/cr\n\nPage 1\n\n(a) Base Rent: Base Rent in the amount of One Hundred Thirty Seven Thousand Five Hundred\nThirty Six and 00/100 ($137,536) per annum shall be paid equal successive monthly installments of $11,461.30. \n (b) Additional\nRent: (i) Utilities (See Section 4.2); (ii) Real Estate Taxes (See Section 4.3); (iii) Maintenance expenses (See Sections 6.1 and 6.2; (iv) Insurance (See Section 7.2) \n\n(c) This is a triple net lease.",
+   "start_char": 1600
+  },
+  {
+   "clause_id": "C035:s1.10~2",
+   "label": "s1.10~2",
+   "heading": "Article 1 BASIC LEASE PROVISIONS > 1.10 Exhibits",
+   "text": "1.10 Exhibits:\n The\nfollowing Exhibits and Schedules are attached to and made a part of this Lease: \n\n Exhibit \u201cA\u201d\n\nLegal Description of Land\n\n Exhibit \u201cA-I\u201d\n\nDescription of Buildings\n\n Exhibit \u201cB\u201d\n\nRules and Regulations\n\n Exhibit \u201cC\u201d\n\nForm of Estoppel Certificate\n\n ARTICLE 2: LEASE OF PREMISES",
+   "start_char": 2066
+  },
+  {
+   "clause_id": "C035:s2.1",
+   "label": "s2.1",
+   "heading": "Article 2 LEASE OF PREMISES > 2.1 Lease",
+   "text": "2.1 Lease:\n Landlord\nhereby leases to Tenant and Tenant hereby takes and hires from Landlord the Premise, as defined in Article 1, for the Term and upon the conditions and agreements set forth in this Lease. Tenant and its agents, employees and invitees shall have\nexclusive use of and access to and from the Premises. Landlord warrants that at the time Landlord delivers possession of the Premises to Tenant, Landlord shall hold good and marketable title to the Premises, subject only to (i) such exceptions\nas shall be described on Landlord\u2019s title insurance policy with respect to the Land, a copy of which has been delivered by Landlord to Tenant, (ii) any liens which may be placed upon the Premises from time to time to secure financing that\nmay be obtained by Landlord, and (iii) such other matters that will not materially or adversely interfere with Tenant\u2019s use or occupancy of the Premises, including, without limitation, utility easements deemed by Landlord to be necessary\nor desirable for the development of the Premises.",
+   "start_char": 2364
+  },
+  {
+   "clause_id": "C035:s2.2",
+   "label": "s2.2",
+   "heading": "Article 2 LEASE OF PREMISES > 2.2 Condition of Premises",
+   "text": "2.2 Condition of Premises.\n Tenant acknowledges and agrees that, except as expressly set forth in this Lease, there have been no representations or warranties made by Landlord with respect to the Premises or with respect to its\nsuitability for the conduct of Tenant\u2019s business. Landlord represents and warrants to Tenant that on the date of this Lease the Premises (inclusive of all improvements) contains no structural defects, all mechanical, plumbing, electrical, HVAC,\nnatural gas and other building systems installed in the improvements are in good operating condition and repair. To the Landlord\u2019s knowledge, all utility services available at the Premises are in quantities that have been sufficient for the\nprior tenant\u2019s use and Landlord, has received no notice of, and has no knowledge that, the Premises does not comply with any applicable laws, ordinances, rules or regulations of \n\n Troy Lease Agreement/cr\n\nPage 2\n\ngovernmental authorities having appropriate jurisdiction. Landlord and Tenant acknowledge and agree that, concerning items which may be reasonably determined by an inspection of the Premises, the\nPremises are in substantially the condition described on Schedule 2.2 attached hereto. \n ARTICLE 3: BASE RENT",
+   "start_char": 3402
+  },
+  {
+   "clause_id": "C035:s3.1",
+   "label": "s3.1",
+   "heading": "Article 3 BASE RENT > 3.1 Time and Manner of Payment",
+   "text": "3.1 Time and Manner of Payment:\n Tenant shall pay Landlord Base Rent in monthly installments as set forth in Article 1 of this Lease. On the first day of the first calendar month of the Term and on the first day of each calendar month\nthereafter, Tenant shall pay Landlord the monthly installment of Base Rent, in advance, without offset, deduction or prior demand. Base Rent shall be payable at Landlord\u2019s address or at such other place as Landlord may designate in writing.",
+   "start_char": 4638
+  },
+  {
+   "clause_id": "C035:s3.2",
+   "label": "s3.2",
+   "heading": "Article 3 BASE RENT > 3.2 Termination; Advance Payments:",
+   "text": "3.2 Termination; Advance Payments:\n Upon termination of this Lease for any reason not resulting from Tenant\u2019s default, Landlord shall refund to Tenant any Rent paid in advance or other advance payments made by Tenant to Landlord, which\napply to any time periods after the termination of the Lease. \n ARTICLE 4: OTHER CHARGES PAYABLE",
+   "start_char": 5115
+  },
+  {
+   "clause_id": "C035:s4.1",
+   "label": "s4.1",
+   "heading": "Article 4 OTHER CHARGES PAYABLE > 4.1 Additional Rent",
+   "text": "4.1 Additional Rent:\n\nAll charges payable by Tenant other than Base Rent are called \u201cAdditional Rent.\u201d Unless this Lease provides otherwise, Tenant\nshall pay all Additional Rent then due within 30 days after Tenant\u2019s receipt of an invoice for such Additional Rent. The term \u201cRent\u201d as used herein shall mean Base Rent and Additional Rent.",
+   "start_char": 5450
+  },
+  {
+   "clause_id": "C035:s4.2",
+   "label": "s4.2",
+   "heading": "Article 4 OTHER CHARGES PAYABLE > 4.2 Utilities",
+   "text": "4.2 Utilities:\n As\nAdditional Rent, Tenant shall pay, directly to the appropriate supplier when due, the cost of all utilities consumed at the Premises, all of which shall be separately metered or sub-metered. Tenant shall, during the Term, be responsible for\nobtaining and paying for telephone, gas, electricity, water, sewage, garbage pick up, janitorial services, cable television, cleaning, internet, security services and any and all other utilities and services of any nature whatsoever used in, on or\nfor the account of the Premises or any part thereof and for paying directly to the provider all costs and charges for such utilities and services prior to the same becoming delinquent. Landlord shall in no way be responsible for providing or paying\nfor such utilities and services and Tenant shall indemnify, defend and hold Landlord harmless from any liability therefore, including reasonable attorneys\u2019 fees. Tenant shall have the right to enter into reasonable agreements with utility\ncompanies and governmental agencies creating easements in favor of such utility companies or governmental agencies as may be required in order to service any of the improvements on the Premises, and Landlord covenants and agrees to consent thereto\nand to execute any and all documents and to undertake any and all actions in order to effectuate the same, as long as same do not materially adversely affect Landlord. \n\n Troy Lease Agreement/cr\n\nPage 3",
+   "start_char": 5790
+  },
+  {
+   "clause_id": "C035:s4.3",
+   "label": "s4.3",
+   "heading": "Article 4 OTHER CHARGES PAYABLE > 4.3 Real Estate Taxes",
+   "text": "4.3 Real Estate Taxes:\n\nAs Additional Rent, Tenant shall pay, at its sole cost and expense, any and all real estate taxes relating to the Premises during the\nTerm of this Lease directly to the applicable taxing bodies on or prior to the due date for such taxes. The term \u201creal estate taxes\u201d shall mean all taxes and assessments (whether general or special) levied, assessed or imposed at any time\nby any governmental body or authority upon or against the Premises, this Lease, and the improvements to any portion of the Premises, and includes any tax, assessment or licensing fees levied, assessed or imposed at any time by any governmental body\nor authority relating to operations at the Premises or in connection with the receipt of income or rents from the Premises to the extent that same shall be in lieu of (and/or in lieu of an increase in) all or a portion of any of the aforesaid taxes\nor assessments upon or against the Premises. \n Tenant shall have the right in its own name to contest or review in good faith\nany real estate taxes imposed on the Premises by legal proceedings, or in such other manner as it may deem suitable. Any such proceeding shall be conducted at the sole expense of Tenant. In the event of such contest, Tenant shall give Landlord\nwritten notice within ten days after the institution of such legal proceeding by Tenant. Further, in the event of such contest, Landlord shall have the right to require that Tenant furnish such security, if any, as may be required in such legal\nproceeding or as may be reasonably required by Landlord at any time after the same shall have become due. Nothing herein contained, however, shall be so construed as to allow such contested real estate taxes to remain unpaid for such length of time\nshall permit the Leased Premises or any part thereof to be sold, liened or encumbered by any party or governmental authority for the nonpayment of the same. \n At the request aid at the expense of Tenant, Landlord shall join in any such proceeding, but shall not be subjected to any liability for the payment of any costs or expenses in connection with any\nproceeding brought by Tenant. \n ARTICLE 5: ENVIRONMENTAL MATTERS; COMPLIANCE WITH LAWS",
+   "start_char": 7238
+  },
+  {
+   "clause_id": "C035:s5.1",
+   "label": "s5.1",
+   "heading": "Article 5 ENVIRONMENTAL MATTERS; COMPLIANCE WITH LAWS > 5.1 Hazardous Materials",
+   "text": "5.1 Hazardous Materials:\n (a) Landlord shall deliver to Tenant a satisfactory Phase I Environmental Assessment Report for the Premises (the \u201cPhase I\u201d). Landlord covenants and represents that, except as set forth on the\nPhase I, to Landlord\u2019s best knowledge the Premises does not contain (i) asbestos in any form; (ii) urea formaldehyde foam insulation; (iii) transformers or other equipment that contain dielectric fluid containing levels of\npolychlorinated biphenyls in excess of 50 parts per million; or (iv) any other chemical, material, air pollutant, toxic pollutant, waste, or substance that is: \n (1) regulated as toxic or hazardous a pollutant or contaminant or constitutes a municipal, residual or hazardous waste or exposure to which is prohibited, limited to regulation by the Resource\nConservation and Recovery Act (\u201cRCRA\u201d) (42 U.S.C. \u00a7 6901, et seq.), the Comprehensive Environmental Response, Compensation and Liability Act (\u201cCERCLA\u201d) (42 U.S.C. \u00a7 9601, et seq., the Hazardous Materials Transportation\nAct, as amended, (49 U.S.C. \u00a7 1801, et seq. \u201cTSCA\u201d) (15 U.S.C. \u00a7 2601, et seq.), the Toxic Substances Control Act, and Clean Air Act, as amended (42 U.S.C. \u00a7 7401) and the Clean Water Act, (\u201cCWA\u201d) (33 U.S.C. \u00a7\n1251, et seq.) or any amendment thereto, or any other federal, state, county, regional, local or other governmental statute, regulation, or authority, or which, even if not so regulated, may or could pose a hazard to the health and safety of the\noccupants of the Premises or the owners of properties adjacent to the Premises and is either (2) present in amounts in excess of that permitted or deemed safe under applicable law or (3) handled, stored or otherwise used in any way that is\nprohibited or deemed unsafe under applicable law. (The substances described in (i), (ii), (iii) or (iv) above are referred to collectively herein as \u201cHazardous Materials\u201d). \n\n Troy Lease Agreement/cr\n\nPage 4\n\n(b) Landlord shall indemnify Tenant and hold Tenant, its directors, officers, employees,\nagents, successors and assigns, harmless from and against all loss, damage, and expense (including, without limitation, attorneys\u2019 fees, environmental experts\u2019 fees, and costs incurred in the investigation, defense, and settlement of\nclaims) associated with or arising in connection with Hazardous Materials or environmental laws to the extent such arise out of the generation or presence of Hazardous Materials at or on the Premises which were released, discharged or generated\nprior to the date of this . Lease (Effective Commencement Date). Landlord shall additionally indemnify Tenant and hold Tenant, its directors, officers, employees, agents, successors and assigns, harmless from and against all loss, damage, and\nexpense, (including, without limitation, attorneys\u2019 fees, environmental experts\u2019 fees, and costs incurred in the investigation, defense, and settlement of claims) associated with or arising in connection with Hazardous Materials or\nenvironmental laws to the extent caused by any act or omission of the Landlord or its agents, contractors, licensees, permitted sublessees, invitees, representatives or any person for whose conduct the Landlord is legally responsible or relating to\nor in connection with the leasing, subleasing, operation, management, maintenance, occupancy, possession, use, non-use or condition of the Premises. The foregoing indemnifications are not intended to, and shall not be construed as giving rise to,\nany third party beneficiary status for the benefit of any third party claimant. \n (c) Tenant agrees that, at all times during\nthe Term, Tenant shall: \n (1) obtain and maintain, at Tenant\u2019s expense, any federal, state or local governmental permits\nrequired or necessary for the operation of Tenant\u2019s business at the Premises in connection with environmental matters or Hazardous Materials; \n (2) use commercially reasonable efforts to prevent the discharge or leakage of Hazardous Materials from the Premises which may result directly from Tenant\u2019s operations at the Premises, and to follow\nany reasonable directive from Landlord aimed at minimizing or preventing any such leakage or discharge; \n (3) indemnify and\nhold Landlord harmless from any and all demands, claims causes of action, penalties, liabilities, damages and expenses (including without limitation reasonable attorneys\u2019 fees, environmental experts\u2019 fees, and other costs incurred in the\ninvestigation, defense, and settlement of claims) incurred by Landlord as a result of the presence of Hazardous Materials in or about the Premises caused by any act or omission of the Tenant or its agents, contractors, licensees, permitted\nsublessees, invitees, representatives or any, person for whose conduct the Lessee is legally responsible or relating to or in connection with the leasing, subleasing, operation, management, maintenance, occupancy, possession, use, non-use or\ncondition of the Premises. \n\n Troy Lease Agreement/cr\n\nPage 5",
+   "start_char": 9442
+  },
+  {
+   "clause_id": "C035:s5.2",
+   "label": "s5.2",
+   "heading": "Article 5 ENVIRONMENTAL MATTERS; COMPLIANCE WITH LAWS > 5.2 Compliance",
+   "text": "5.2 Compliance:\n\nTenant shall comply with all federal, state and local laws, regulations and ordinances in existence from time to time and applicable to\nits activities at the Premises. Tenant agrees to operate Tenant\u2019s facility at the Premises in accordance with certain standards which have been developed by Landlord, in its reasonable discretion, which standards have been provided to Tenant by\nLandlord and are attached hereto as Exhibit B, so long as such standards may be complied with at no extra cost to Tenant. \n\nARTICLE 6: MAINTENANCE, REPAIRS AND ALTERATIONS",
+   "start_char": 14399
+  },
+  {
+   "clause_id": "C035:s6.1",
+   "label": "s6.1",
+   "heading": "Article 6 MAINTENANCE, REPAIRS AND ALTERATIONS > 6.1 Repairs",
+   "text": "6.1 Repairs:\n Tenant\nshall promptly make, at its sole cost and expense, any and all repairs necessary to maintain the Premises and shall keep and maintain the Premises and the mechanical systems therein (including, without limitation, the plumbing, electrical, security,\ncable and HVAC systems) and all landscaping and laws on the Premises in good repair, and in an orderly condition, consistent with other similar buildings in or near the Location. Landlord shall assign to Tenant any warranties held by Landlord with\nrespect to the portions of the Premises for which Tenant has repair or maintenance responsibility in accordance with this Lease. Without limiting the generality of the foregoing, Tenant shall make all repairs necessary to maintain the roof,\nfoundation, exterior walls, interior structural walls, floor slabs (including floor coverings such as, without limitation, tiles or carpeting) and all other items which constitute a structural component part of the Buildings and to maintain the\nparking lots and driveways on the Premises. Tenant will commence such repairs described above promptly, but in all events no later than five (5) business days after receipt of notice by Landlord that such repair is needed, and shall diligently\npursue such repairs to completion as soon as reasonably possible after commencement of the same. In the event of an emergency (imminent and serious danger to persons or property) or if Tenant fails to begin such repairs within five (5) business\ndays following receipt of such written notice or fails to diligently pursue the same to completion, and Landlord provides further written notice (a \u201cSecond Notice\u201d) of such failure to Tenant, and Tenant fails to commence repairs within two\n(2) days after receipt of the Second Notice or to diligently pursue repairs, Landlord shall be entitled to, but \n\n Troy Lease Agreement/cr\n\nPage 6\n\nshall not be obligated to, make such repairs. Tenant shall pay Landlord within ten (10) days after written demand therefore the reasonable costs incurred by Landlord in connection with making\nsuch repairs. In no event shall Tenant be obligated under this Paragraph to repair any damage caused by any act, omission or negligence of Landlord or its employees, agents, invitees, licensees, subtenants or contractors. The Tenant shall not have\nliability for failure to provide Tenant a notice of the need for any such repair. All repairs under this Paragraph 6.1 shall be made in a proper and workmanlike manner and with the use of only first class materials.",
+   "start_char": 14971
+  },
+  {
+   "clause_id": "C035:s6.2",
+   "label": "s6.2",
+   "heading": "Article 6 MAINTENANCE, REPAIRS AND ALTERATIONS > 6.2 Tenant\u2019s Day-to-Day Maintenance",
+   "text": "6.2 Tenant\u2019s Day-to-Day Maintenance:\n Tenant shall provide for cleaning, landscaping, ice and snow removal and HVAC and other mechanical system service and maintenance and policing the driveway and parking lot.",
+   "start_char": 17511
+  },
+  {
+   "clause_id": "C035:s6.3",
+   "label": "s6.3",
+   "heading": "Article 6 MAINTENANCE, REPAIRS AND ALTERATIONS > 6.3 Alterations, Additions and Improvements",
+   "text": "6.3 Alterations, Additions and Improvements:\n (a) Tenant shall not make any structural alternations, additions or improvements to the Premises without written consent of Landlord, which consent shall not be unreasonably withheld. In addition, no such\nwork shall be performed unless and until Landlord shall have approved all plans and specifications therefore. Tenant shall submit plans and specifications depicting its proposed, structural work to Landlord for review and approval, which shall be\ndeemed given unless Tenant is advised otherwise within twenty (20) days after the submission thereof. All such structural alterations, additions, and improvements, if agreed to, shall be made in accordance with all applicable laws and\nregulations and shall remain for the benefit of Landlord after the Term, and Tenant shall not have any obligation to remove the same. Prior to the commencement of any such work or the delivery of any materials, supplies or equipment to the Premises,\nall contractors shall have duly and effectively waived any right of such contractor and its subcontractors to claim or file a mechanic\u2019s or materialman\u2019s lien against the Premises or any portion thereof or interest therein with respect to\nall work, materials, supplies and equipment at any time performed or supplied, to the Premises or any portion thereof. Tenant acknowledges and agrees that any approval which, Landlord may give with respect to any work to be performed by or on behalf\nof the Tenant under this Paragraph or any other provision of this Lease, or with respect to any contractors or subcontractors to perform the same, or with respect to any plans or specifications related thereto shall be solely for Landlord\u2019s own\nprotection and shall not be construed to provide any warranty, representation or other assurance of any kind as to the adequacy, quality or legality thereof or as to any other matter whatsoever, and Tenant shall be solely responsible for such\nmatters and shall indemnify, defend and hold Landlord harmless from and against all liability, damage, loss, claims, cost and expense (including reasonable attorneys\u2019 fees) relating to any such work or other matters. \n\n(b) All alterations, additions or improvements shall be made in a proper and workmanlike maimer and with the use of only first class\nmaterials. Tenant agrees to fully pay for same and to indemnify, defend and hold Landlord harmless from all expenses, liens, claims or damages (including reasonable attorneys\u2019 fees) to persons or property arising there from or related thereto.\n\n Troy Lease Agreement/cr\n\nPage 7\n\n(c) All alterations, additions, improvements and installations (except Tenant\u2019s trade,\nfixtures and equipment which may be made to the Premises) shall, upon expiration or sooner termination of the Term, by lapse of time or otherwise, become the property of Landlord and remain upon and be surrendered with the Premises. Notwithstanding\nthe provisions of this Paragraph 6.3, personal property, business and trade fixtures and machinery, other than that which is affixed to the Premises so that it cannot be removed without material damage to the Premises, shall remain the property of\nTenant and may be removed by Tenant at any time during the Term hereof. \n (d) Tenant agrees to repair any damage to the\nPremises caused by, or in connection with, the removal of any articles of personal property, business or trade fixtures, including, without limitation thereto, repairing the floor and patching the walls where reasonably required by Landlord, to\nLandlord\u2019s reasonable satisfaction. \n (e) Tenant shall not permit any mechanics\u2019 or materialmen\u2019s liens to be\nfiled against the fee of the Premises or against Landlord\u2019s interest in the Premises by reason of work, lab of, services or materials supplied or claimed to have been supplied to Tenant or anyone holding the Premises through or under Tenant,\nwhether prior or subsequent to the commencement of the Term. If any such mechanics\u2019 or materialmen\u2019s lien shall at any time be filed against the Premises as a result of any alterations, additions, improvements, repairs or installations\nperformed by or on behalf of Tenant, and Tenant shall fail to remove the lien by satisfaction or bonding over within 30 days thereafter, it shall constitute a breach of this Lease. \n\nARTICLE 7: DAMAGE OR DESTRUCTION",
+   "start_char": 17724
+  },
+  {
+   "clause_id": "C035:s7.1",
+   "label": "s7.1",
+   "heading": "Article 7 DAMAGE OR DESTRUCTION > 7.1 Casualty",
+   "text": "7.1 Casualty:\n (a) If\nthe Premises or any portion thereof shall be damaged by fire or other casualty, rendering the same materially unfit for the operation of the business of Tenant, and if, in the Landlord\u2019s reasonable judgment, the same cannot reasonably be\nrepaired or restored within one hundred twenty (120) days from the date of commencement of such repair or restoration, or if Landlord shall not be obligated to restore the Premises by reason of the terms of subsection (b) below and shall\nelect not to restore the same, then this Lease shall cease and terminate from the date of such damage, provided that, if any such restoration by Landlord shall not have been completed within such one hundred twenty (120) day period, then\nLandlord shall have such additional time as may be reasonably necessary to complete such restoration, provided that such additional time does not exceed one hundred twenty (120) days, and if so completed, this Lease shall not be terminated. If\nthis Lease shall so terminate, Tenant shall pay Rent apportioned to the time of the damage (or such later date as Tenant may cease any use of the Premises) and shall immediately surrender the Premises to Landlord, without further liability or\nobligation of Tenant and Landlord hereunder, provided, however, that nothing \n\n Troy Lease Agreement/cr\n\nPage 8\n\ncontained herein shall release Tenant from any liability or obligation arising or incurred prior to the time of such damage or casualty and Tenant\u2019s cessation of use of the Premises.\n\n (b) If Landlord shall have determined that any such damage can be repaired within a period of one hundred twenty\n(120) days from the date of commencement of such repair or restoration, or if this Lease shall not have been terminated as hereinabove provided, then in either such event, Landlord shall re-enter and repair said damage and the Rent shall be\nequitably abated for the period during which such repairs are being made, provided that Landlord shall not have any obligation to repair or replace any portion of the Premises other than the improvements originally erected or installed by Landlord\nat its expense and in place at the time of such fire or other casualty. Notwithstanding anything in this Lease to the contrary, Landlord shall not be obligated to make any restoration and Tenant shall not be obligated to accept any restoration and\neither party may instead terminate this Lease if (1) such casualty shall (A) occur during the last three (3) years of the then applicable Term, including any extended Term, (exclusive of any unexercised options to extend the Term\nwhich may be provided in this Lease, unless, within ten (10) days after demand made by Landlord after such casualty, Tenant shall elect to extend the Term to the extent permitted by the terms of this Lease, and as a result thereof there shall\nthen be in excess of three (3) years remaining in the Term) and (B) exceeds twenty (20%) of the usable space of the Building or otherwise prevents Tenant from conducting Tenant\u2019s business at the Premises as Tenant had previously\nconducted its business, or (2) there may not be adequate insurance proceeds available for use by Landlord (by reason of the requirements of Landlord\u2019s mortgage or otherwise) to pay in full the cost of such restoration.",
+   "start_char": 22070
+  },
+  {
+   "clause_id": "C035:s7.2",
+   "label": "s7.2",
+   "heading": "Article 7 DAMAGE OR DESTRUCTION > 7.2 Insurance",
+   "text": "7.2 Insurance:\n\nTenant shall procure, at Tenant\u2019s sole cost and expense, casualty and hazard insurance covering the improvements at the Premises for\nthe full replacement cost thereof, providing protection against perils included in the standard state form of \u201call- risk\u201d insurance policy. Tenant shall also procure general liability insurance with minimum limits of Two Million Dollars\n($2,000,000) for each occurrence and with a general aggregate limit of Two Million Dollars ($2,000,000), plus umbrella coverage of at least $10,000,000. Each policy shall name Landlord as an additional insured and shall be carried by insurers\nlicensed to do business in the State of Pennsylvania. Tenant shall furnish Landlord with certificates evidencing such coverage. Tenant shall notify Landlord in the event of any cancellation or non-renewal of any such policy. Tenant shall notify\nLandlord in writing, as soon as practicable, of any claim, demand, or action arising out of an occurrence covered hereunder of which Tenant has knowledge.",
+   "start_char": 25364
+  },
+  {
+   "clause_id": "C035:s7.3",
+   "label": "s7.3",
+   "heading": "Article 7 DAMAGE OR DESTRUCTION > 7.3 Mutual Waiver of Subrogation",
+   "text": "7.3 Mutual Waiver of Subrogation:\n Landlord and Tenant hereby release each other and anyone claiming through or under the other by way of subrogation from all liability for any loss of or damage to property, including improvements,\nbuildings and personal property, whether or not caused by the negligence or fault of the other party. Landlord and Tenant shall cause each policy of property insurance concerning the Premises carried by them to be\n\n Troy Lease Agreement/cr\n\nPage 9\n\nwritten to provide that the insurer waives all rights of recovery by way of subrogation against the other party hereto in connection with any loss or damage covered by the policy. \n\nARTICLE 8: CONDEMNATION",
+   "start_char": 26395
+  },
+  {
+   "clause_id": "C035:s8.1",
+   "label": "s8.1",
+   "heading": "Article 8 CONDEMNATION > 8.1 Award",
+   "text": "8.1 Award:\n In the\nevent that the Premises, or such portion thereof as shall prevent the use of the Premises by Tenant for the business of Tenant as the Tenant conducted prior to such event, shall be taken or condemned for any public or quasi-pubic use or purpose by a\ncompetent authority, or by any right of eminent domain, or conveyed to such competent authority in lieu of such taking or condemnation, then this Lease shall terminate as of the date title vests in the condemn or pursuant to such taking or\nconveyance. The compensation or award attributable to any taking or condemnation of the Premises or any portion thereof, or the consideration for such conveyance, shall be apportioned between Landlord and Tenant based upon the fair market value of\nthe interests of Landlord and Tenant immediately prior to such taking. Tenant shall additionally be entitled to such award as may be allowed for moving expenses, fixtures and other equipment installed by it and any other compensation allowed under\nthe laws of the Commonwealth of Pennsylvania. If Tenant\u2019s business is, in the reasonable discretion of Tenant, not materially and substantially curtailed by the taking of a portion of the Premises, then this Lease shall continue as to that\nportion of the Premises remaining after the taking with the Base Rent being equitably abated.",
+   "start_char": 27084
+  },
+  {
+   "clause_id": "C035:s8.2",
+   "label": "s8.2",
+   "heading": "Article 8 CONDEMNATION > 8.2 Termination",
+   "text": "8.2 Termination:\n In\nthe event of any termination of this Lease as the result of provisions of this Article 8, with the exception of Tenant\u2019s rights under Section 8.1, the parties, effective as of such termination, shall be released, each to the other, from\nall liability and obligations thereafter arising under this Lease and this Lease shall become null and void and of no further force or effect. \n ARTICLE 9: ASSIGNMENT AND SUBLETTING",
+   "start_char": 28425
+  },
+  {
+   "clause_id": "C035:s9.1",
+   "label": "s9.1",
+   "heading": "Article 9 ASSIGNMENT AND SUBLETTING > 9.1 Right to Assign or Sublet",
+   "text": "9.1 Right to Assign or Sublet:\n Tenant shall have the right, without prior consent of Landlord, to assign this Lease, or to sublet all or any portion of the Premises to any affiliate of Tenant. Additionally, Tenant shall have the right\nto assign this Lease, or sublet all or any portion of the Premises, with the consent of Landlord, which shall not be unreasonably withheld, delayed or conditioned, to any third party, provided that the proposed assignee or subtenant meets the\ncriteria reasonable landlords in and around the Location use to select tenants having similar leasehold obligations. Tenant shall send Landlord a copy of any sublease or assignment and assumption agreement at least fifteen (15) days prior to\nthe full execution and delivery thereof by Tenant and the subtenant or assignee. Any transfer of this Lease from Tenant by merger, consolidation or dissolution or any change in \n\n Troy Lease Agreement/cr\n\nPage 10\n\nownership of the majority of the voting stock in Tenant shall not constitute an assignment for purposes of this Article 9. Any assignment or subletting of the Premises by Tenant shall be subject\nto any approval right given to the Landlord\u2019s mortgage lender, and its successors or assigns.",
+   "start_char": 28867
+  },
+  {
+   "clause_id": "C035:s9.2",
+   "label": "s9.2",
+   "heading": "Article 9 ASSIGNMENT AND SUBLETTING > 9.2 Transfer of Premises",
+   "text": "9.2 Transfer of Premises:\n In the event of any transfer of Landlord\u2019s interest in the Premises, other than a transfer for security purposes only, provided that the assignee landlord agrees in writing, in form and substance\nacceptable to Tenant, to assume all obligations of Landlord to Tenant arising out of this Lease, Landlord shall be automatically relieved of any and all obligations and liabilities on the part of Landlord arising out of this Lease which accrue from\nand after the date of such transfer and Tenant agrees to attorn to the transferee. \n ARTICLE 10: DEFAULTS; REMEDIES",
+   "start_char": 30093
+  },
+  {
+   "clause_id": "C035:s10.1",
+   "label": "s10.1",
+   "heading": "Article 10 DEFAULTS; REMEDIES > 10.1 Defaults by Tenant",
+   "text": "10.1 Defaults by Tenant:\n If (a) Tenant shall fail to timely pay any Rent or any other sum provided for under this Lease as the same becomes due and payable (provided that (i) as to the payment of Base Rent, a default\nshall not be deemed to have occurred unless the same shall remain unpaid for a period of ten (10) days after it shall have become due and payable, and (ii) as to other payments to be made by Tenant under this Lease for which a period for\npayment after notice shall not be set forth in this Lease, a default shall not be deemed to have occurred unless the same shall remain unpaid for a period thirty (30) days after notice or demand to Tenant,) or (b) Tenant shall fail to\nmaintain any insurance pursuant to the terms of this Lease, or (c) bankruptcy or other insolvency proceedings shall be instituted by or against Tenant, or (d) an assignment shall be made by Tenant for the benefit of creditors, or\n(e) Tenant shall breach or fail to perform any other term or condition or covenant of this Lease and such failure shall not be cured within thirty (30) days after written notice thereof from Landlord (or if such default is incapable of\nbeing cured in a reasonable manner within thirty (30) days, Tenant has not commenced to cure the same within said thirty (30) day period and thereafter diligently prosecutes the same to completion, but in no event exceeding ninety\n(90) days and Tenant shall not thereafter cure such default), then and in any such event Tenant shall be in default hereunder. Landlord shall have the duties and obligation to use commercially reasonable efforts to mitigate said damage and\nTenant shall surrender and deliver up the Premises to Landlord and upon any default by Tenant in so doing, Landlord shall have the right to recover possession by summary proceedings or otherwise and to apply for the appointment of a receiver and for\nother ancillary relief in such action, provided that Tenant shall have ten (10) days written notice after such application may have been filed and before any hearing thereon and Landlord shall again have and enjoy the Premises, as if this Lease\nhad never been made.",
+   "start_char": 30682
+  },
+  {
+   "clause_id": "C035:s10.2",
+   "label": "s10.2",
+   "heading": "Article 10 DEFAULTS; REMEDIES > 10.2 Remedies Upon Tenant\u2019s Default",
+   "text": "10.2 Remedies Upon Tenant\u2019s Default:\n In the event of any Tenant default hereunder, Landlord may at its option declare the entire Base Rent and additional Rent payable directly to Landlord for the\n\n Troy Lease Agreement/cr\n\nPage 11\n\nbalance of the Term (exclusive of any unexercised options) to be immediately due and payable, provided that the maximum amount of such accelerated rent may not exceed three (3) years of Base\nRent, and the same shall thereupon at once become due and payable as if by the terms of this Lease it were all payable in advance. In such event, any item of Rent other than Base Rent for any future period which shall be so declared immediately due\nand payable shall be paid based on an estimate thereof by Landlord for the balance of the Term, and in making such estimate Landlord shall be entitled to assume that the amount of such item of Rent shall increase annually by four percent\n(4%) of the amount determined for the preceding annual period. In addition to the foregoing remedy, in the event of any default hereunder, Landlord may exercise anyone or more of the following remedies: (i) Landlord may declare this Lease\nterminated; (ii) Landlord may re-enter and take possession of the Premises without terminating this Lease and may relet the Premises for the account of Tenant; and (iii) Landlord may pursue such other rights and remedies which may be\navailable to Landlord at law or in equity, including damages.",
+   "start_char": 32828
+  },
+  {
+   "clause_id": "C035:s10.3",
+   "label": "s10.3",
+   "heading": "Article 10 DEFAULTS; REMEDIES > 10.3 Remedies Upon Landlord\u2019s Default",
+   "text": "10.3 Remedies Upon Landlord\u2019s Default:\n In the event that Landlord shall at any time be in default in the observance or performance of any of the covenants and agreements required to be performed and observed by Landlord hereunder and any such\ndefault shall continue for a period of thirty (30) days after written notice to Landlord \u201c(or if such default is incapable of being cured in a reasonable manner within thirty (30) days, if Landlord has not commenced to cure the same\nwithin said thirty (30) day period and thereafter diligently prosecutes the same to completion, but in no event\u201d exceeding ninety (90) days) and Landlord shall not thereafter cure such default, Tenant shall be entitled, at its\nelection, to exercise concurrently or successively anyone or more of the following rights, in addition to all remedies otherwise provided in this Lease and otherwise available at law or in equity under the laws of the United States or the state in\nwhich the Premises are located \n (a) to bring suit for the collection of any amounts for which Landlord may be in default, or\nfor the performance of any other covenant or agreement devolving \u201cupon Landlord, without terminating this Lease; and/or \n\n(b) to terminate this Lease upon thirty (30) days additional written notice to Landlord without waiving \u201cTenant\u2019s rights\nto damages for Landlord\u2019s failure to perform its obligations hereunder.\u201d If Tenant shall elect to terminate this Lease as aforesaid, all rights and obligations of Tenant, and of any permitted successors or assigns, shall cease and\nterminate, except that Tenant shall have and retain full right to sue for all damages to Tenant by reason of any such breach. \n\nARTICLE 11: QUIET ENJOYMENT; ESTOPPEL; SUBORDINATION AND NON-DISTURBANCE",
+   "start_char": 34276
+  },
+  {
+   "clause_id": "C035:s11.1",
+   "label": "s11.1",
+   "heading": "Article 11 QUIET ENJOYMENT; ESTOPPEL; SUBORDINATION AND NON-DISTURBANCE > 11.1 Quiet Enjoyment",
+   "text": "11.1 Quiet Enjoyment:\n\nIf and so long as Tenant pays the Rent reserved hereunder and other sums due hereunder and observes and performs all of the covenants,\nconditions and provisions on Tenant\u2019s part to be observed and performed hereunder, Tenant shall and may \n\n Troy Lease Agreement/cr\n\nPage 12\n\npeaceably and quietly have, hold and enjoy the Premises for the entire Term without hindrance or interference by Landlord or anyone claiming by, through or under Landlord, subject to all the\nprovisions of this Lease.",
+   "start_char": 36031
+  },
+  {
+   "clause_id": "C035:s11.2",
+   "label": "s11.2",
+   "heading": "Article 11 QUIET ENJOYMENT; ESTOPPEL; SUBORDINATION AND NON-DISTURBANCE > 11.2 Estoppel Certificates",
+   "text": "11.2 Estoppel Certificates:\n Within 30 days following any written request which one of the parties hereto may make from time to time, the other party shall execute and deliver to the requesting party a statement in the form attached\nas Exhibit \u201cC\u201d hereto, certifying: (a) the date of commencement of this Lease; (b) the fact that this .Lease is unmodified and in full force and effect (or, if there have been modifications to this Lease, that this Lease, as\nmodified, is in full force and effect, and stating the date and nature of such modifications); (c) the date to which the Rent and other sums payable under this Lease have been paid; and (d) the fact that there are no current defaults under\nthis Lease by either Landlord or Tenant except as specified in the certifying party\u2019s statement.",
+   "start_char": 36549
+  },
+  {
+   "clause_id": "C035:s11.3",
+   "label": "s11.3",
+   "heading": "Article 11 QUIET ENJOYMENT; ESTOPPEL; SUBORDINATION AND NON-DISTURBANCE > 11.3 Subordination to Mortgagee/Attornment",
+   "text": "11.3 Subordination to Mortgagee/Attornment:\n Tenant agrees that this Lease is and shall be at all times subject and subordinate to the lien of any mortgage or mortgages now or hereafter placed upon the Landlord\u2019s interest in the land of which\nthe Premises are a part (the holder of any such mortgage hereinafter referred to as mortgagee), and to any and all advances to be made under such mortgages, and all renewals, modifications, extensions, consolidations and replacements thereof;\nprovided that Landlord .shall provide to Tenant a \u201cNon- Disturbance Agreement\u201d in reasonably acceptable form, from Landlord\u2019s mortgagee. Tenant agrees to execute and deliver, upon demand, such further instrument subordinating this\nLease to the lien of any such mortgage or mortgages as shall be desired by the Landlord and any mortgagees or proposed mortgagees. \n Tenant shall, in the event of the sale or assignment of Landlord\u2019s interest in the Premises, or in the event of any proceedings brought for the foreclosure of, or in the event of the exercise of the\npower of sale under any mortgage covering the land constituting the Premises, attorn to and recognize such purchaser or mortgagee as Landlord under this Lease so long as such purchaser or mortgagee has agreed not to disturb Tenant\u2019s occupancy\nunder this Lease. \n ARTICLE 12: INDEMNIFICATION AND LIMITATION ON LIABILITY",
+   "start_char": 37346
+  },
+  {
+   "clause_id": "C035:s12.1",
+   "label": "s12.1",
+   "heading": "Article 12 INDEMNIFICATION AND LIMITATION ON LIABILITY > 12.1 Tenant Indemnification",
+   "text": "12.1 Tenant Indemnification:\n Tenant hereby agrees to indemnify and hold Landlord harmless from any and all demands, claims, causes of action, penalties, liabilities, damages and expenses (including without limitation, attorneys\u2019\nfees, environmental experts\u2019 fees, and costs \u2022incurred in the investigation, defense, and settlement of claims) incurred by Landlord as a result of the breach by Tenant of any obligation under this Lease.",
+   "start_char": 38716
+  },
+  {
+   "clause_id": "C035:s12.2",
+   "label": "s12.2",
+   "heading": "Article 12 INDEMNIFICATION AND LIMITATION ON LIABILITY > 12.2 Landlord Indemnification",
+   "text": "12.2 Landlord Indemnification:\n Landlord hereby agrees to indemnify and hold Tenant harmless from any and all demands, claims, causes of action, penalties, liabilities, damages and expenses\n\n Troy Lease Agreement/cr\n\nPage 13\n\n(including without limitation, attorneys\u2019 fees, environmental experts\u2019 fees, and costs incurred in the investigation, defense, and settlement of claims) incurred by Tenant as a result\nof the breach by Landlord of any obligation under this Lease.",
+   "start_char": 39153
+  },
+  {
+   "clause_id": "C035:s12.3",
+   "label": "s12.3",
+   "heading": "Article 12 INDEMNIFICATION AND LIMITATION ON LIABILITY > 12.3 Limitation on liability",
+   "text": "12.3 Limitation on liability:\n Neither party shall be liable to the other for punitive, exemplary or consequential damages for a breach of any obligation under this Lease, except only to the extent such punitive, exemplary or\nconsequential damages are contained as part of an award to a third party claimant. \n ARTICLE 13: CLAIMS AND DISPUTE\nRESOLUTION",
+   "start_char": 39627
+  },
+  {
+   "clause_id": "C035:s13.1",
+   "label": "s13.1",
+   "heading": "Article 13 CLAIMS AND DISPUTE > 13.1 Notice of Indemnification Claims",
+   "text": "13.1 Notice of Indemnification Claims:\n (a) Third Party Claims: \n (1) If any third party shall notify either party (the\n\u201cIndemnified Party\u201d) with respect to any matter (a \u201cThird Party Claim\u201d) which may give rise to a claim .for indemnification against the other party (the \u201cIndemnifying Party\u201d) under this Lease, then the\nIndemnified Party shall promptly (and in any event within ten business days- after receiving notice of the Third Party Claim) notify the Indemnifying Party thereof in writing; provided, however, that failure to give such notification\nshall not affect the indemnification provided hereunder except to the extent the Indemnifying Party shall have been actually and materially prejudiced as a result of such failure. \n\n(2) The Indemnifying Party will have the right at any time to assume and thereafter conduct the defense of the Third Party Claim with\ncounsel of its choice reasonably satisfactory to the Indemnified Party; provided, however, that the Indemnifying Party will not consent to the entry of any judgment or enter into any settlement with respect to the Third Party Claim\nwithout the prior written consent of the Indemnified Party (not to be withheld or delayed unreasonably) unless the judgment or proposed settlement releases the Indemnified Party completely in connection with such Third Party Claim and that would not\notherwise adversely affect the Indemnified Party. Notwithstanding the foregoing, the Indemnifying Party shall not be entitled to assume the defense of any Third Party Claim (and shall be liable for the reasonable fees and expenses of counsel\nincurred by the Indemnified Party in defending such Third Party Claim) if the Third Party Claim seeks an order, injunction or other equitable relief or relief for other than money damages against the Indemnified Party that the Indemnified Party\nreasonably determines, after conferring with its outside, counsel, cannot be separated from any related claim for money damages. If such equitable relief or other relief portion of the Third Party Claim can be so separated from that for money\ndamages, the Indemnifying Party shall be entitled to assume the defense of the portion relating to money damages. \n (3) Unless\nand until the Indemnifying Party assumes the defense of the Third Party Claim as provided above, however, the Indemnified Party may defend \n\n Troy Lease Agreement/cr\n\nPage 14\n\nagainst the Third Party Claim in any manner it reasonably may deem appropriate. Notwithstanding the above, the Indemnified Party will not consent to the entry of any judgment or enter into any\nsettlement with respect to the Third Party Claim without the prior written consent of the Indemnifying Party (not to be withheld or delayed unreasonably. \n (4) The party defending a Third Party Claim shall conduct the defense actively and diligently, and all parties shall cooperate in the defense of such claim. Such cooperation shall include the provision\nand access to the defending party of documents, information, books and records reasonably requested by the defending party and material to such claim, and making available employees as may be reasonably requested by the party defending such claim\nand as shall be reasonably required in connection with the defense of such claim and litigation resulting there from. \n (b)\nOther Claims. In the event an Indemnified Party should have a claim against an Indemnifying Party that does not involve a Third Party Claim being asserted against or sought to be collected from such Indemnified Party, the Indemnified Party\nshall deliver notice of such claim with reasonable promptness and detailing the basis for such claim or claims to the Indemnifying Party. As long as the notice is provided within the relevant survival period, if any, set forth in subparagraph\n(a) above, the failure by an Indemnified Party so to notify the Indemnifying Party shall not relieve the Indemnifying Party from any liability that it may have to such Indemnified Party, except to the extent that the Indemnifying Party shall\nhave been actually and materially prejudiced as a result of such failure. The Indemnifying Party shall notify the Indemnified Party within ten (10) business days following its receipt of such notice if the Indemnifying Party disputes its\nliability to the Indemnified Party, provided that the failure by an Indemnifying Party so to timely notify the Indemnified Party shall not affect any defense the Indemnifying Party may have to such Indemnified Party, except to the extent that the\nIndemnified Party shall have been actually and materially prejudiced as a result of such failure. The Indemnifying Party and the Indemnified Party shall proceed in good faith to negotiate a resolution of such dispute.",
+   "start_char": 39982
+  },
+  {
+   "clause_id": "C035:s13.2",
+   "label": "s13.2",
+   "heading": "Article 13 CLAIMS AND DISPUTE > 13.2 Arbitration",
+   "text": "13.2 Arbitration: Any controversy or claim arising out of or relating to this Lease or any related agreement shall be\nsettled by arbitration in accordance with the following provisions: \n (a) Disputes Covered. The agreement of the\nparties to arbitrate covers all disputes of every kind relating to or arising out of this Lease. Disputes include actions for breach of contract with respect to this Lease, as well as any claim based upon tort or any other causes of action relating\nto the transactions\u2019 contemplated by this Lease, such as claims based upon an allegation of fraud or misrepresentation and claims based upon a federal or state statute. In addition, the arbitrators selected according to procedures set forth\nbelow shall determine the arbitrability of any matter brought to them, and their decision shall be final and binding on the parties. \n\n Troy Lease Agreement/cr\n\nPage 15\n\n(b) Forum. The forum for the arbitration shall be Pittsburgh, Pennsylvania.\n\n (c) Law. The governing law for the arbitration shall be the law of the Commonwealth of Pennsylvania, without\nreference to its conflicts of laws provisions. \n (d) Selection. There shall be three arbitrators, unless the parties\nare able to agree on a single arbitrator. In the absence of such agreement within ten (10) days after the initiation of an arbitration proceeding, Landlord shall select one arbitrator and Tenant shall select one arbitrator, and those two\narbitrators shall then select, within ten (10) days, a third arbitrator. If those two arbitrators are unable to select a third arbitrator within such ten (10)-day period, a third arbitrator shall be appointed by the commercial panel of the\nAmerican Arbitration Association. The decision in writing of at least two of the three arbitrators shall be final and binding upon the parties. \n (e) Administration. The arbitration shall be administered by the American Arbitration Association. \n (f) Rules. The rules of arbitration shall be the Commercial Arbitration Rules of the American Arbitration Association, as modified by any other instructions that the parties may agree upon at the\ntime, except that each party shall have the right to conduct discovery in any manner and to the extent authorized by the Federal Rules of Civil Procedure as interpreted by the federal courts. If there is any conflict between those Rules and this\nprovision, this provision shall prevail. \n (g) Substantive Law. The arbitrators shall be bound by and shall strictly\nenforce the terms of this Lease and may not limit, expand or otherwise modify its terms. The arbitrators shall make a good faith effort to apply substantive applicable law, but an arbitration decision shall not be subject to review because of errors\nof law. The arbitrators shall be bound to honor claims of privilege or work-product doctrine recognized at law, but the arbitrators shall have the discretion to determine whether any such claim of privilege or work product doctrine applies.\n\n (h) Decision. The arbitrators\u2019 decision shall provide a reasoned basis for the resolution of each dispute and\nfor any award. The arbitrators shall not have power to award damages in connection with any dispute in excess of actual compensatory damages and shall not multiply actual damages or award consequential or punitive damages. \n\n(i) Expenses. Each party shall bear its own fees and expenses with respect to the arbitration and any proceeding related thereto\nand the parties shall share equally the fees and expenses of the American Arbitration Association and the arbitrators. \n (j)\nRemedies; Award. The arbitrators shall have power and authority to award any remedy or judgment that could be awarded by a court of law in the \n\n Troy Lease Agreement/cr\n\nPage 16\n\nCommonwealth of Pennsylvania. The award rendered by arbitration shall be final and binding upon the parties, and judgment upon the award may be entered in any court of competent jurisdiction in\nthe United States. \n ARTICLE 14: OPTION TO EXTEND TERM",
+   "start_char": 44721
+  },
+  {
+   "clause_id": "C035:s14.1",
+   "label": "s14.1",
+   "heading": "Article 14 OPTION TO EXTEND TERM > 14.1 Exercise of Options",
+   "text": "14.1 Exercise of Options:\n Provided Tenant is not in default (beyond applicable notice and grace periods) pursuant to any of the terms and conditions of this Lease, Tenant shall have the option (the \u201cOption\u201d) to extend\nthe term of this Lease for an additional five (5) year period (the \u201cOption Period\u201d) for the period commencing on the date following the Expiration Date upon the terms and conditions contained in this Lease, except, as provided in this\nParagraph 14.1. To exercise the Option, Tenant shall give Landlord notice (the \u201cExtension Notice\u201d) of the intent to exercise said Option not less than nine months prior to the date on which the Option Period which is the subject of the\nnotice will commence. In the event Tenant shall exercise the Option, this Lease will terminate in its entirety at the end of the Option Period and Tenant will have no further Options to renew or extend the Term of this Lease.",
+   "start_char": 48713
+  },
+  {
+   "clause_id": "C035:s14.2",
+   "label": "s14.2",
+   "heading": "Article 14 OPTION TO EXTEND TERM > 14.2 Determination of Base Rent",
+   "text": "14.2 Determination of Base Rent\n The Base Rent for the Option Period shall be determined as follows: \n (a)\nLandlord and Tenant will have thirty (30) days after Landlord receives the Extension Notice within which to agree on the amount which is equal to the fair market rental value of the Premises as of the commencement date of the Option Period, as\ndefined in subsection (b) below. If they agree on the Base Rent within thirty (30) days, they will amend this Lease by stating the Base Rent. \n (b) If Landlord and Tenant are unable to agree on the Base Rent for the Option Period within thirty (30) days, the Base Rent for the Option Period will be equal to the fair market rental value of the\nPremises as of the commencement date of the Option Period as determined in accordance with subsection (c) hereof As used in this Lease, the \u201cfair market rental value of the Premises\u201d means what a landlord under no compulsion to lease\nthe Premises, and a tenant under no compulsion to lease the Premises, would determine as Base Rent (including initial monthly rent and rental increases) for the Option Period, as of the commencement of the Option Period, taking into consideration\nthe uses permitted under this Lease, the quality, size, design and location of the Premises, and the rent for comparable buildings located in the vicinity of \u2018the Project. \n\n(c) Within thirty (30) days after the expiration of the thirty (30) day period set forth in subparagraph (b) above,\nLandlord and Tenant shall each, at their cost, appoint one licensed real estate appraiser, and the two appraisers so appointed shall jointly attempt to determine and agree upon the amount which is the then fair market rental value of the Premises.\nIf they are unable to agree, then each appraiser so appointed \n\n Troy Lease Agreement/cr\n\nPage 17\n\nshall set one value, and notify the other appraiser, of the value set by him or her, concurrently with such appraiser\u2019s receipt of the value set by the other appraiser. The two appraisers\nthen shall, together, select a third licensed appraiser (the cost of which shall be shared equally by the Landlord and Tenant), who shall make a determination of the then fair market rental value, after reviewing the reports of the first two\nappraisers appointed by the parties, and after doing such independent research as he/she deems appropriate. The value determined by the third appraiser shall be the Base Rent for the Premises during the Option Period. \n\nARTICLE 15: SURRENDER OF PROPERTY; HOLDING OVER",
+   "start_char": 49631
+  },
+  {
+   "clause_id": "C035:s15.1",
+   "label": "s15.1",
+   "heading": "Article 15 SURRENDER OF PROPERTY; HOLDING OVER > 15.1 Surrender",
+   "text": "15.1 Surrender:\n At\nthe end of the Term of this Lease, or of the Option Period as the case may be, Tenant shall surrender the Premises to Landlord, together with all additions and improvements thereto, in broom-clean condition and in good order and repair except for\nordinary wear and tear and for repairs and damages for which Tenant is not obligated to make repairs under this Lease. Unless Landlord shall have obtained a court order preventing Tenant from doing so, Tenant shall have the right at the end of the\nTerm hereof to remove any equipment, furniture, trade fixtures or other personal property placed in the Premises by Tenant removable by Tenant without material damage to a Building, provided that Tenant promptly repairs any damage to the Premises\ncaused by such removal. Tenant shall surrender the Premises to Landlord at the end of the Term without notice of any kind. The provisions of this Paragraph shall survive the expiration or sooner termination of this Lease, including the Option\nPeriod.",
+   "start_char": 52144
+  },
+  {
+   "clause_id": "C035:s15.2",
+   "label": "s15.2",
+   "heading": "Article 15 SURRENDER OF PROPERTY; HOLDING OVER > 15.2 Holdover",
+   "text": "15.2 Holdover:\n Should\nTenant continue to occupy the Premises after the Term ends (a \u201cHoldover\u201d) then: \n (a) if the Holdover is ,with\nLandlord\u2019s written consent, it shall be a three month- to-three-month tenancy, terminable on ninety (90) days advance notice by either party. Tenant shall pay at the beginning of each month Base Rent and Additional Rent equal to the amount\ndue in the last full month immediately preceding the Holdover ,period; \n (b) if the Holdover is without Landlord\u2019s\nwritten consent, it shall be a \u2018month-to-month tenancy, terminable on thirty (30) days advance notice by either party. Tenant shall pay by the first day of each month 125% of Base Rent and 100% of the Additional Rent which was due in the\nlast full month immediately proceeding the Holdover period. \n\n Troy Lease Agreement/cr\n\nPage 18\n\nARTICLE 16: MISCELLANEOUS PROVISIONS",
+   "start_char": 53159
+  },
+  {
+   "clause_id": "C035:s16.1",
+   "label": "s16.1",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.1 Severability",
+   "text": "16.1 Severability:\n A\ndetermination by a court of competent jurisdiction that any provision of this Lease or any part thereof is illegal or unenforceable shall not cancel or invalidate the remainder of such provision of this Lease, which shall remain in -full force and\neffect.",
+   "start_char": 54022
+  },
+  {
+   "clause_id": "C035:s16.2",
+   "label": "s16.2",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.2 Interpretation",
+   "text": "16.2 Interpretation:\n\nThe captions of the Articles or Sections or Paragraphs of this Lease are to assist the parties in reading this Lease and are not a part\n.of the terms or provisions of this Lease. Whenever required by the context of this\u2019 Lease, the singular shall include the plural and the plural shall include the singular. The masculine, feminine and neuter genders shall each include the\nother. In any provision relating to the conduct, acts or omissions of Tenant or Landlord, the term \u201cTenant\u201d or \u201cLandlord\u201d, as the case may be, shall include the particular party\u2019s agents, employees, contractors, invitees and\nsuccessors.",
+   "start_char": 54302
+  },
+  {
+   "clause_id": "C035:s16.3",
+   "label": "s16.3",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.3 Incorporation of Prior Agreements",
+   "text": "16.3 Incorporation of Prior Agreements:\n Modifications: This Lease is the only agreement between the parties pertaining to the lease of the Premises and no other agreements are effective. All amendments to this Lease shall be in writing and\nsigned by all parties.\u2019",
+   "start_char": 54938
+  },
+  {
+   "clause_id": "C035:s16.4",
+   "label": "s16.4",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.4 Notices",
+   "text": "16.4 Notices:\n All\nnotices required or permitted under this Lease shall be in writing and shall be personally delivered or sent by overnight courier. Notices to Tenant or Landlord shall be delivered to the address specified in Article 1 above. All notices shall be\neffective two days after dispatch or upon delivery, whichever is earlier. Either party may change its notice address upon written notice to the other party.",
+   "start_char": 55205
+  },
+  {
+   "clause_id": "C035:s16.5",
+   "label": "s16.5",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.5 No Recordation",
+   "text": "16.5 No Recordation:\n\nNeither party shall record this Lease without prior written consent from the other party.",
+   "start_char": 55629
+  },
+  {
+   "clause_id": "C035:s16.6",
+   "label": "s16.6",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.6 Binding Effect; Choice of Law:",
+   "text": "16.6 Binding Effect; Choice of Law:\n This Lease binds any party who legally acquires any rights or interest in this Lease from Landlord or Tenant. However, Landlord shall have no obligation to Tenant\u2019s successor unless the rights or\ninterests of Tenant\u2019s successor are acquired in accordance with the terms of this Lease. The laws of the state in which the Premises are located shall govern this Lease.",
+   "start_char": 55743
+  },
+  {
+   "clause_id": "C035:s16.7",
+   "label": "s16.7",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.7 Corporate Authority",
+   "text": "16.7 Corporate Authority:\n Each person signing this Lease on behalf of a party hereto represents and warrants that he has full authority to do so and that this Lease binds the corporation.",
+   "start_char": 56148
+  },
+  {
+   "clause_id": "C035:s16.8",
+   "label": "s16.8",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.8 Force Majeure",
+   "text": "16.8 Force Majeure:\n\nIf either party cannot perform any of its obligations due to events beyond the party\u2019s control, other than the payment of money, the\ntime provided for performing such obligations shall be extended by a period of time equal to the duration of such events. Events beyond a party\u2019s control include, but are not limited to, acts of God, war, civil commotion, labor disputes,\nstrikes, fire, flood or other casualty, shortages of labor or material, government regulation or restriction and weather conditions. \n\n Troy Lease Agreement/cr\n\nPage 19",
+   "start_char": 56339
+  },
+  {
+   "clause_id": "C035:s16.9",
+   "label": "s16.9",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.9 Execution of Lease",
+   "text": "16.9 Execution of Lease:\n This Lease may be executed in counterparts and, when all counterpart documents are executed, the counterparts shall constitute a single binding instrument.",
+   "start_char": 56901
+  },
+  {
+   "clause_id": "C035:s16.10",
+   "label": "s16.10",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.10 Survival",
+   "text": "16.10 Survival:\n All\nrepresentations and warranties of Landlord and Tenant shall survive the termination of this Lease.",
+   "start_char": 57085
+  },
+  {
+   "clause_id": "C035:s16.11",
+   "label": "s16.11",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 16.11 No Brokers",
+   "text": "16.11 No Brokers:\n Landlord and Tenant each warrant that they have dealt with .no real estate broker in connection with this transaction. \n\n Troy Lease Agreement/cr\n\nPage 20\n\nIN WITNESS WHEREOF the parties hereto have executed this Lease as of the day and year\nfirst above written. \n\nLANDLORD:\n\nTroy Metal Fabricating, LLC\n\n /s/ S. Kent Rockwell\n\n Attest\n\nBy:\n\nS. Kent Rockwell\n\nIts:\n\nManager\n\nTENANT:\n\nPROMETAL RCT, LLC\n\n /s/ David J. Burns\n\n Witness\n\nBy:\n\nDavid J. Burns\n\nIts:\n\nPresident\n\n Troy Lease Agreement/cr\n\nPage 21\n\nEXHIBIT \u201cA\u201d \n\nDESCRIPTION OF LAND \n\nLand in the City of Troy, County of Oakland, and State of Michigan, described as: \n Lots 5 and 6 of Jack Elwell\u2019s Industrial Park Subdivision, according to the Plat thereof as recorded in Liber 178 of Plats, pages 13 through 16 of the Oakland County Records. \n\nTax Identification No. 20-26-200-060 \n\n Troy Lease Agreement/cr\n\nPage 22\n\nEXHIBIT \u201cA-1\u201d \n\nDESCRIPTION OF BUILDINGS \n\nThe building at 2341 Alger Street was constructed in 1985 and contains 19,648 square feet of rental area. The building improvements are in average\noverall condition for their age and use. The Property is currently utilized as a light industrial manufacturing facility. \n\n Troy Lease Agreement/cr\n\nPage 23\n\nEXHIBIT \u201cB\u201d \n\nRules and Regulations \n The following are general rules and regulations applicable to the Premises and shall be referred to as \u201cRules and Regulations\u201d. The Rules and Regulations shall be applied and enforced in a\ncommercially reasonable manner consistent with enforcement of rules at similar mixed \u2013use facilities.",
+   "start_char": 57207
+  },
+  {
+   "clause_id": "C035:s1",
+   "label": "s1",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 1 Loading and",
+   "text": "1. Loading and\nUnloading, Deliveries of Equipment, Merchandise and Supplies. \n\n(a)\nAll loading and unloading of goods shall be done through the existing bays and entrances provided for such purpose. \n\n(b)\nThe manner of delivery or shipping of goods to and from the Premises Shall be subject to commercially reasonable rules and regulations that Landlord determines are\nnecessary for the safety of the Premises.",
+   "start_char": 58783
+  },
+  {
+   "clause_id": "C035:s2",
+   "label": "s2",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 2 Garbage and Refuse",
+   "text": "2. Garbage and Refuse \n\nAll garbage and refuse shall be kept in the kind of container specified by applicable municipal regulation, shall be\nsorted and separated for recycling, if required. Tenant shall not burn any trash or garbage of any kind in or about the Premises. Tenant shall comply with all requirements of Landlord or any governmental authority with respect to recycling.",
+   "start_char": 59196
+  },
+  {
+   "clause_id": "C035:s3",
+   "label": "s3",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 3 Outside Areas",
+   "text": "3. Outside Areas \n The outside areas of the Premises shall be kept clean and free from snow, ice, dirt and rubbish by the Tenant and Tenant shall not place or permit any obstructions in such areas. \n\nTenant will keep all exterior and interior surfaces clean, including, without limitation, all windows, awnings and signs,\nand will maintain the rest of the Premises and all sidewalks and loading areas in a clean and orderly condition and free of insects, rodents, vermin and other pests.",
+   "start_char": 59580
+  },
+  {
+   "clause_id": "C035:s4",
+   "label": "s4",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 4 Aerials and Other Devices",
+   "text": "4. Aerials and Other Devices \n\n(a)\nNo aerial or device shall be erected on the roof or exterior walls of the Premises, or on the grounds, without the prior written consent of Landlord which shall not be\nunreasonably withheld, delayed or conditioned. Any aerial or device so installed without such written consent shall be subject to removal. \n\n Troy Lease Agreement/cr\n\nPage 24\n\nNo dogs, cats or other animals shall be allowed in or on the Premises.\n12. No Unlawful Practices",
+   "start_char": 60070
+  },
+  {
+   "clause_id": "C035:s13",
+   "label": "s13",
+   "heading": "Article 16 MISCELLANEOUS PROVISIONS > 13 No part of the Premises shall be used for any unlawful acts or practices",
+   "text": "13. No part of the Premises shall be used for any unlawful acts or practices. \n\nTenant agrees that Landlord may amend, modify, delete or add any additional reasonable rules and regulations for the use and care of the\nPremises, provided such rules and regulations do not materially increase Tenant\u2019s obligations under the Lease. \n Tenant\nagrees to comply with all such additional rules and regulations or amendments, modifications or additions thereto upon notice to Tenant from Landlord. \n Tenant agrees that any breach by Tenant of any of the rules and regulations contained herein or any additions, modifications, amendments or deletions thereof shall constitute a default. \n\n Troy Lease Agreement/cr\n\nPage 25\n\nEXHIBIT \u201cC\u201d \n\nESTOPPEL CERTIFICATE \n\ni.\nThe undersigned is the Tenant under that certain Lease dated \n\n by and between \n\n (\u201cLandlord\u201d) and \n\n as Tenant (the \u201cLease\u201d), covering those \n certain premises commonly known and designated as\n\n consisting of\n\nsquare feet (\u201cPremises\u201d). \n\nii.\nThe Lease has not been modified, changed, altered or amended in any respect (except as indicated following this sentence) and is the only Lease or agreement between the\nundersigned and the Landlord affecting the Premises. If none, state \u201cnone\u201d. \n\niii.\nThe undersigned has accepted and now occupies the Premises. The Lease term began\n\n and the rent for the Premises has been paid to and including\n\n . No rent has been prepaid for more than\n months. \n\niv.\nThe Lease is not in default and is in full force and effect. \n\nv.\nThe undersigned has received or will receive payment or credit for Tenant improvement work in the total amount of $\n (or if other than cash, described below). If not,\nstate \u201cnone\u201d. \n\n Dated this\n day of\n , \n . \n\nTENANT\n\n By:\n\n Its:\n\n Troy Lease Agreement/cr\n\nPage 26",
+   "start_char": 60550
+  }
+ ]
+}

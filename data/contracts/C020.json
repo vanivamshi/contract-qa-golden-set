@@ -1,0 +1,921 @@
+{
+ "contract_id": "C020",
+ "meta": {
+  "contract_id": "C020",
+  "contract_type": "license",
+  "company": "Myriant Corp",
+  "cik": "1485026",
+  "accession": "0000950123-11-076718",
+  "filename": "b86680a4exv10w25.htm",
+  "exhibit": "EX-10.25",
+  "form": "S-1",
+  "filed": "2011-08-12",
+  "url": "https://www.sec.gov/Archives/edgar/data/1485026/000095012311076718/b86680a4exv10w25.htm",
+  "chars": "85759"
+ },
+ "clauses": [
+  {
+   "clause_id": "C020:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.25\nEX-10.25\n\nexv10w25\n\nExhibit 10.25\n\n*** Text Omitted and Filed Separately\n\nConfidential Treatment Requested\n\nUnder 17 C.F.R. \u00a7\u00a7 200.80(b)(4)\n\nand 203.406\n\nAgreement No. A6126\n\nSTANDARD EXCLUSIVE LICENSE AGREEMENT\n\nWITH SUBLICENSING TERMS\n\nAppendix A \u2014 Development Plan\n\nAppendix B \u2014 Development Report\n\nAppendix C \u2014 UFRF Royalty Report\n\nAppendix D \u2014 Milestones\n\n This Agreement is made effective the 30 day of November, 2007, (the \u201cEffective Date\u201d) by and\nbetween the University of Florida Research Foundation, Inc. (hereinafter called \u201cUFRF\u201d), a\nnonstock, nonprofit Florida corporation, and BioEnergy International LLC having an address at 99\nLongwater Circle, Norwell, MA 02061 (hereinafter called \u201cLicensee\u201d), a corporation organized and\nexisting under the laws of Delaware;\n\n WHEREAS, UFRF owns certain inventions that are described in the \u201cLicensed Patents\u201d defined\nbelow, and UFRF is willing to grant a license to Licensee under any one or all of the Licensed\nPatents and Licensee desires a license under all of them;\n\n NOW, THEREFORE, in consideration of the mutual covenants and agreements set forth below, the\nparties covenant and agree as follows:",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C020:s1.1",
+   "label": "s1.1",
+   "heading": "1.1 \u201cLicensed Patents\u201d shall refer to and mean all of the following",
+   "text": "1.1 \u201cLicensed Patents\u201d shall refer to and mean all of the following\nUFRF intellectual property:\n\n1.1.1 the United States patent(s)/patent\napplication(s) entitled \u201cSuccinate and Malate Production by Engineered\nE. coli\u201d filed in the United States Patent Office on March 2007, and\nassigned Registration Number/Serial Number 60/895,806 and all United\nStates patents and foreign patents and foreign patent applications\nbased on this U.S. application.",
+   "start_char": 1190
+  },
+  {
+   "clause_id": "C020:s1.1.2",
+   "label": "s1.1.2",
+   "heading": "1.1.2 United States and Foreign patents issued from",
+   "text": "1.1.2 United States and Foreign patents issued from\nthe applications listed in 1.1.1 above and from divisionals and\ncontinuations of these applications, to the extent the claims are\ndirected to subject matter specifically described in the applications\nlisted in 1.1.1 above and are dominated by the claims of those patent\napplications and patents issuing thereon or reissues thereof and any\nand all foreign patents and patent applications corresponding thereto,\nall to the extent owned or controlled by the University of Florida.\n\n***\n\nConfidential Treatment Requested",
+   "start_char": 1637
+  },
+  {
+   "clause_id": "C020:s1.2",
+   "label": "s1.2",
+   "heading": "1.2 \u201cLicensed Product\u201d and \u201cLicensed Process\u201d shall mean;",
+   "text": "1.2 \u201cLicensed Product\u201d and \u201cLicensed Process\u201d shall mean;",
+   "start_char": 2207
+  },
+  {
+   "clause_id": "C020:s1.2.1",
+   "label": "s1.2.1",
+   "heading": "1.2.1 In the case of a Licensed Product, any product",
+   "text": "1.2.1 In the case of a Licensed Product, any product\nor part thereof developed by or on behalf of Licensee that:\n\n(a)\n\nis covered in whole or in part by\nan issued, unexpired claim or a pending claim contained in the\nLicensed Patents, in any country in which any product is made,\nused or sold; or\n\n(b)\n\nis manufactured by using a\nprocess which is covered in whole or in part by an issued,\nunexpired claim or a pending claim contained in the Licensed\nPatents, in any country in which any such process is used or in\nwhich any such product is used or sold",
+   "start_char": 2266
+  },
+  {
+   "clause_id": "C020:s1.2.2",
+   "label": "s1.2.2",
+   "heading": "1.2.2 In the case of a Licensed Process",
+   "text": "1.2.2 In the case of a Licensed Process:\n\n(a)\n\nany process which is covered in\nwhole or in part by an issued, unexpired claim or a pending\nclaim contained in the Licensed Patents in any country in which\nsuch process is practiced.",
+   "start_char": 2819
+  },
+  {
+   "clause_id": "C020:s1.3",
+   "label": "s1.3",
+   "heading": "1.3 \u201cNet Sales\u201d shall mean the amount invoiced on sales of Licensed",
+   "text": "1.3 \u201cNet Sales\u201d shall mean the amount invoiced on sales of Licensed\nProduct and/or Licensed Processes after deducting, if not already deducted in\nthe amount invoiced:\n\n\u2022\n\nTrade and/or quantity discounts\n\n\u2022\n\nCredits on returns and allowances\n\n\u2022\n\nOutbound transportation costs paid\n\nThe \u201cNet Sales\u201d for a Licensed Product or Licensed Process that is\ntransferred to a third party for promotional purposes without charge or at a\ndiscount shall be the average invoiced price to the customer of that type of\nLicensed Product and/or Licensed Process during the applicable calendar\nquarter.",
+   "start_char": 3050
+  },
+  {
+   "clause_id": "C020:s1.4",
+   "label": "s1.4",
+   "heading": "1.4 The term \u201cAffiliate\u201d shall mean (a) any person or entity which",
+   "text": "1.4 The term \u201cAffiliate\u201d shall mean (a) any person or entity which\ncontrols at least fifty percent (50%) of the equity of voting stock of the\nLicensee or (b) an person or entity fifty percent (50%) of whose equity or\nvoting stock is owned or controlled by the Licensee or (c) any person or entity\nof which at least fifty percent (50%) of the equity or voting stock is owned or\ncontrolled by the same person or entity owning or controlling at least fifty\npercent (50%) of Licensee or (d) any entity in which any officer, employee, or\ndirector is also an officer, employee, or director of Licensee or any person\nwho is an officer, employee or director of Licensee.\n\n***\n\nConfidential Treatment Requested\n\n2 of 26",
+   "start_char": 3634
+  },
+  {
+   "clause_id": "C020:s1.5",
+   "label": "s1.5",
+   "heading": "1.5 The term \u201cSublicensee\u201d shall mean any third party to whom",
+   "text": "1.5 The term \u201cSublicensee\u201d shall mean any third party to whom\nLicensee confers the right to make, use or sell Licensed Product and/or\nLicensed Processes,",
+   "start_char": 4347
+  },
+  {
+   "clause_id": "C020:s1.6",
+   "label": "s1.6",
+   "heading": "1.6 \u201cDevelopment Plan\u201d shall mean a written report summarizing the",
+   "text": "1.6 \u201cDevelopment Plan\u201d shall mean a written report summarizing the\ndevelopment activities that are to be undertaken by the Licensee to bring\nLicensed Products and/or Licensed Processes to the market. The Development\nPlan is attached as Appendix A.",
+   "start_char": 4502
+  },
+  {
+   "clause_id": "C020:s1.7",
+   "label": "s1.7",
+   "heading": "1.7 \u201cDevelopment Report\u201d shall mean a written account of Licensee\u2019s",
+   "text": "1.7 \u201cDevelopment Report\u201d shall mean a written account of Licensee\u2019s\nprogress under the Appendix B",
+   "start_char": 4751
+  },
+  {
+   "clause_id": "C020:s1.9",
+   "label": "s1.9",
+   "heading": "1.9 \u201cLicensed Territory\u201d shall be worldwide",
+   "text": "1.9 \u201cLicensed Territory\u201d shall be worldwide\n2.1 License",
+   "start_char": 4960
+  },
+  {
+   "clause_id": "C020:s2.1.1",
+   "label": "s2.1.1",
+   "heading": "2.1.1 License Under Licensed Patents",
+   "text": "2.1.1 License Under Licensed Patents\n\nUFRF hereby grants to Licensee an exclusive license, limited to the\nLicensed Field and the Licensed Territory, under the Licensed Patents\nto make, use and sell Licensed Products and/or Licensed Processes.\nUFRF reserves to itself and the University of Florida the right to\nmake and use licensed Products and/or Licensed Processes solely for\ntheir internal research, clinical, and educational purposes. In\naddition, UFRF reserves to itself, as well as to the University of\nFlorida and to all non-profit research institutions, the right to use\nmaterials that might be covered under Licensed Patents solely for\ntheir internal research, educational, and clinical purposes and to\nmeet all applicable governmental requirements governing the ability\nto transfer materials.\n2.2 Sublicense.",
+   "start_char": 5035
+  },
+  {
+   "clause_id": "C020:s2.2.1",
+   "label": "s2.2.1",
+   "heading": "2.2.1 Licensee may grant written, Sublicenses to",
+   "text": "2.2.1 Licensee may grant written, Sublicenses to\nthird parties subject to UFRF prior review and consent which review and\nconsent shall not be unreasonably withheld. Any agreement granting a\nSublicense shall state that the Sublicense is subject to the\ntermination provisions as defined in Section 9.8 of this Agreement.\nLicensee shall have the same responsibility for the activities of any\nSublicensee or Affiliate as if the activities were directly those of\nLicensee.\n\n***\n\nConfidential Treatment Requested\n\n3 of 26",
+   "start_char": 5856
+  },
+  {
+   "clause_id": "C020:s2.2.2",
+   "label": "s2.2.2",
+   "heading": "2.2.2 In respect to \u201cSublicenses granted by Licensee",
+   "text": "2.2.2 In respect to \u201cSublicenses granted by Licensee\nunder 2.2.1, Licensee shall pay to UFRF an amount equal to [...***...]\nof all royalties received by Licensee for Licensed Products sold by\nsuch Sublicensee. In addition, if Licensee receives any fees, minimum\nroyalties, or other payments in consideration for any rights granted\nunder a Sublicense, and such payments are not based directly upon the\namount or value of Licensed Products sold by the Sublicensee, then\nLicensee shall pay UFRF [...***...] of all of such payments in the\nmanner specified in Section 4.4. Licensee shall not receive from\nSublicensees anything of value in lieu of cash payments in\nconsideration for any Sublicense under this Agreement without the\nexpress prior written permission of UFRF.",
+   "start_char": 6374
+  },
+  {
+   "clause_id": "C020:s2.2.3",
+   "label": "s2.2.3",
+   "heading": "2.2.3 \u201cPermitted Deductions\u201d means funds received as",
+   "text": "2.2.3 \u201cPermitted Deductions\u201d means funds received as\nconsideration for equity purchases of LICENSEE\u2019S securities by a\nsublicense (provided that fair and commercially reasonable sublicense\nfees are collected in conjunction with such transaction) and any other\npayments received by LICENSEE from any sublicense for purposes of\npaying or reimbursing LICENSEE for any future research requested by the\nsublicense, for development, testing, or engineering services actually\nundertaken by or for LICENSEE related to any Licensed Product or\nLicensed Process. For greater clarity, reimbursement by the sublicense\nof future research expenses incurred by or for Licensee after the\nEffective Date of this Agreement for research which has not been\nrequested by sublicense and has been conducted by Licensee as Licensee\ndiligent pursuit of the Licensed Patents shall not be considered a\nPermitted Deduction.",
+   "start_char": 7142
+  },
+  {
+   "clause_id": "C020:s2.2.4",
+   "label": "s2.2.4",
+   "heading": "2.2.4 Licensee shall provide UFRF with an unredacted",
+   "text": "2.2.4 Licensee shall provide UFRF with an unredacted\ncopy of each sublicense agreement and any agreement which transfers\nintellectual property rights granted hereunder, within thirty (30) days\nprior to the execution of the sublicense agreement.",
+   "start_char": 8037
+  },
+  {
+   "clause_id": "C020:s2.2.5",
+   "label": "s2.2.5",
+   "heading": "2.2.5 If Licensee is unable or unwilling to serve or",
+   "text": "2.2.5 If Licensee is unable or unwilling to serve or\ndevelop a potential market or market territory for which there is a\ncompany willing to be a sublicensee , Licensee will, at UFRF\u2019s request,\nnegotiate in good faith a sublicense with any such sublicensee.\n3.1 Development.",
+   "start_char": 8283
+  },
+  {
+   "clause_id": "C020:s3.1.1",
+   "label": "s3.1.1",
+   "heading": "3.1.1 Licensee agrees to and warrants that",
+   "text": "3.1.1 Licensee agrees to and warrants that:\n\n***\n\nConfidential Treatment Requested\n\n4 of 26 \n\n(a)\n\nit has, or will obtain the\nexpertise necessary to independently evaluate the inventions of\nthe Licensed Patents;\n\n(b)\n\nit will establish and actively\nand diligently pursue the Development Plan (see Appendix A) to\nthe end that the inventions of the Licensed Patents will be\nutilized to provide Licensed Products and/or Licensed Processes\nfor sale in the retail market within the Licensed Field;\n\n(c)\n\nit will diligently develop\nmarkets for Licensed Products and Licensed Processes;\n\n(d)\n\nand until the date of first\ncommercial sale of Licensed Products or Licensed Products or\nLicensed Processes, it will supply UFRF with a written\nDevelopment Report annually fifteen (15) days after the end of\nthe calendar year (see Appendix B)\n\nUFRF\u2019s review of Licensee\u2019s Development Plan is solely to\nverify the existence of Licensee\u2019s commitment to development\nactivity and to ensure compliance with Licensee\u2019s obligations\nto commercialize the inventions of the Licensed Patents as\nset forth above.",
+   "start_char": 8584
+  },
+  {
+   "clause_id": "C020:s3.1.2",
+   "label": "s3.1.2",
+   "heading": "3.1.2 Licensee agrees that (three years after the",
+   "text": "3.1.2 Licensee agrees that (three years after the\nEffective Date of this Agreement the Licensee would have achieved one\nof the following milestones: a) Completion of at least one sublicense\nfor rights under the Licensed Patents or Licensed Process or b)\nProduction of 10 Kilogram sample quantities of the License Products by\nthe Licensee. If neither of these milestones is met by the License,\nthen the License shall pay UFRF $12,500.00 for a one-time,\nnon-refundable, 2-year extension to meet either milestone. Failure to\nmeet either milestone after the 2-year extension is a material breach\nof this Agreement and grounds for termination pursuant to Section 9.3\nhereto.",
+   "start_char": 9671
+  },
+  {
+   "clause_id": "C020:s3.1.3",
+   "label": "s3.1.3",
+   "heading": "3.1.3 Licensee agrees that the first commercial sale",
+   "text": "3.1.3 Licensee agrees that the first commercial sale\nof one or more products to the customer shall occur on or before August\n1, 2011 or UFRF shall have the right to terminate the Agreement\npursuant to Section 9.4 hereto. In addition, Licensee will meet the\nmilestones shown in Appendix D or UFRF shall have the right to\nterminate the Agreement pursuant to Section 9.4. Licensee will notify\nUFRF in writing as each milestone is met.",
+   "start_char": 10342
+  },
+  {
+   "clause_id": "C020:s3.1.4",
+   "label": "s3.1.4",
+   "heading": "3.1.4 Upon written request by Licensee to negotiate",
+   "text": "3.1.4 Upon written request by Licensee to negotiate\nextensions of any Milestones Due Dates set forth in Appendix D, such\nrequest to be\n\n***\n\nConfidential Treatment Requested\n\n5 of 26 \n\nreceived by UFRF no less than ninety (90) days prior to any of the\nDue Dates subject of such request, set forth in this Section 3.1.4,\nsuch request fully describing Licensees Commercially Reasonable\nEfforts to achieve the Milestone required to be met by such Due Date.\nUFRF shall consider in good faith such requests. Upon granting such\nrequests. UFRF and Licensee shall negotiate such extensions in good\nfaith.",
+   "start_char": 10775
+  },
+  {
+   "clause_id": "C020:s4.1",
+   "label": "s4.1",
+   "heading": "4.1 License Issue Fee",
+   "text": "4.1 License Issue Fee.\n\nLicensee agrees to pay to UTRF a License Issue Fee of nine thousand dollars\n($9,000) within thirty (30) days of the Effective Date.\n4.2 Royalty",
+   "start_char": 11393
+  },
+  {
+   "clause_id": "C020:s4.2.1",
+   "label": "s4.2.1",
+   "heading": "4.2.1 Royalty on Licensed Patents",
+   "text": "4.2.1 Royalty on Licensed Patents. In\naddition to the Section 4.1 License Issue Fee. Licensee agrees to pay\nto UFRF as earned royalties a royalty calculated as a percentage of Net\nSales or Licensed Products which, if not for this Agreement, would\ninfringe Licensed Patents, in accordance with the terms and conditions\nor this Agreement. The royalty is deemed earned as of the earlier of\nthe date the Licensed Product and/or Licensed Process is actually sold\nand paid for, the date an invoice is sent by Licensee or its\nSublicensee(s), or the dale a Licensed Product and/or licensed Process\nis transferred to a third party for any promotional reasons. If the\nLicense Product and/or Licensed Process is sold by the Licensee the\nroyalty shall remain fixed while this Agreement is in effect at a rate\nof [...***...] of Net Sales. If the License Product and/or Licensed\nProcess is sold by the Sublicensee the royalty shall be paid to UFRF as\nspecified in Section 2.2.2.\n4.3 Other Payments.",
+   "start_char": 11563
+  },
+  {
+   "clause_id": "C020:s4.3.1",
+   "label": "s4.3.1",
+   "heading": "4.3.1 Licensee agrees to pay UFRF Minimum Royalty",
+   "text": "4.3.1 Licensee agrees to pay UFRF Minimum Royalty\npayments, as follows:\n\nPayment\n\nYear\n\n$[...***...]\n\n2011 and every year thereafter on the same date, for\n\nthe life of this Agreement\n\nThe Minimum Royalty shall be paid in arrears on a quarterly basis for\neach year in which this Agreement is in effect. The first Minimum\nRoyalty payment shall be due on April 1, 2011, and payable by April\n30, 2011 and shall be in the amount of $[...***...]. The Minimum\nRoyalty for a given year shall be paid in quarterly installments by\nApril 30, July 31, October 31, January\n\n***\n\nConfidential Treatment Requested\n\n6 of 26 \n\n31 for each of the previous quarter, respectively. Any Minimum\nRoyalty paid in a calendar year will be credited against the earned\nroyalties for that calendar year. It is understood that the Minimum\nRoyalties will be applied to earned royalties on a calendar year\nbasis, and that sales of Licensed Products and/or Licensed Processes\nrequiring the payment of earned royalties made during a prior or\nsubsequent calendar year shall have no effect on the annual Minimum\nRoyalty due UFRF for other than the same calendar year in which the\nroyalties were earned.",
+   "start_char": 12550
+  },
+  {
+   "clause_id": "C020:s4.3.2",
+   "label": "s4.3.2",
+   "heading": "4.3.2 In addition to all other payments required",
+   "text": "4.3.2 In addition to all other payments required\nunder this Agreement, Licensee agrees to pay UFRF Milestone payments,\nas follows per each Licensed Product:\n\nFor Succinic Acid Applications:\n\nEvent\n\nPayment\n\nDate\n\nSuccessful genetic engineering or\nprocess development to remove genes\nto reduce by products to less than\n10 milli-moles per mole of product\nSuccinic acid\n\nN/A\n\nDecember 31, 2009\n\nPilot scale production of the\nLicensed Product (production of an\naggregate 1,000 Kilos of polymer\ngrade Succinic Acid)\n\n$10,000\n\nJune 30, 2010\n\nThe Core US licensed patent\n\n$9,000.00\n\nDecember 31, 2009\n\nCustomers commit to purchase an\naggregate 500 metric tons of polymer\ngrade Succinic acid\n\n$30,000.00\n\nDecember 31st, 2011\n\nFor Malic Acid Applications:\n\nEvent\n\nPayment\n\nDate\n\nCompletion of market assessment and\nsubmission of written commercial plan\nto UFRF, resulting in Licensee\u2019s\ndecision to proceed with commercial\ndevelopment\n\nN/A\n\nJanuary 31st, 2009\n\n***\n\nConfidential Treatment Requested\n\n7 of 26 \n\nEvent\n\nPayment\n\nDate\n\nPilot scale production of the\nLicensed Product (production of an\naggregate 1,000 Kilos of Malic Acid)\n\n$10,000.00\n\nJune 30, 2011\n\nCustomers\u2019 commitment to purchase an\naggregate 500 metric tons of polymer\ngrade Malic Acid\n\n$30,000.00\n\nJune 30, 2012\n\nUpon completion of favorable market assessment on January 31st,\n2009, Licensee shall provide UFRF additional commercial milestones\nwith associated payments and dates.\n4.4 Accounting for Payments.",
+   "start_char": 13718
+  },
+  {
+   "clause_id": "C020:s4.4.1",
+   "label": "s4.4.1",
+   "heading": "4.4.1 Amounts owing to UFRF under Sections 2",
+   "text": "4.4.1 Amounts owing to UFRF under Sections 2.2 and\n4.2 shall be paid on a quarterly basis after the amount of Minimum\nRoyalties paid is exceeded, with such amounts due and received by UFRF\non or before the thirtieth day following the end of the calendar\nquarter ending on March 31, June 30, September 30 or December 31 in\nwhich such amounts were earned. All amounts owing to UFRF pursuant to\nthis agreement which remain unpaid more than thirty (30) days after\nthey are due to UFRF shall accrue interest until paid at the rate of\nthe lesser of (a) [...***...] per month or (b) the maximum amount\nallowed under applicable law. However, in no event shall this interest\nprovision be construed as a grant of permission for any payment delays.\nLicensee shall also be responsible for repayment to UFRF of any\nattorney, collection agency, or other out-of-pocket UFRF expenses\nrequired to collect overdue payments due from this Section 4.4.1.\nSection 7.2 or any other applicable section of this Agreement.",
+   "start_char": 15187
+  },
+  {
+   "clause_id": "C020:s4.4.2",
+   "label": "s4.4.2",
+   "heading": "4.4.2 Except as otherwise directed, all amounts",
+   "text": "4.4.2 Except as otherwise directed, all amounts\nowing to UFRF under this Agreement shall be paid in U.S. dollars to\nUFRF at the Following address:\n\nUniversity of Florida Research Foundation, Inc.\n\n223 Grinter Hall\n\nPO Box 115500\n\nGainesville, Florida 32611-5500\n\nAttention: Business Manager\n\nAll royalties owing with respect to Net Sales slated in currencies\nother than U.S. dollars shall be converted at the rate shown in the\nFederal Reserve Noon Valuation \u2014 Value of Foreign Currencies on the\nday preceding the payment.\n\n***\n\nConfidential Treatment Requested\n\n8 of 26",
+   "start_char": 16185
+  },
+  {
+   "clause_id": "C020:s4.4.3",
+   "label": "s4.4.3",
+   "heading": "4.4.3 A certified full accounting statement showing",
+   "text": "4.4.3 A certified full accounting statement showing\nhow any amounts payable to UFRF under Section 4.2 have been calculated\nshall be submitted to UFRF on the date of each such payment. In\naddition to being certified, such accounting statements shall contain a\nwritten representation signed by an executive officer or Licensee that\nstates that the statements are true, accurate, and fairly represent all\namounts payable to UFRF pursuant to this Agreement. Such accounting\nshall be on a per-country and product line, model or trade name basis\nand shall be summarized on the form shown in Appendix C of this\nAgreement. In the event no payment is owed to UFRF because the amount\nof Minimum Royalties paid has not been exceeded or otherwise, an\naccounting demonstrating that fact shall be supplied to UFRF.",
+   "start_char": 16757
+  },
+  {
+   "clause_id": "C020:s4.4.4",
+   "label": "s4.4.4",
+   "heading": "4.4.4 UFRF is exempt from paying income taxes under",
+   "text": "4.4.4 UFRF is exempt from paying income taxes under\nU.S. law. Therefore, all payments due under this Agreement shall he\nmade without deduction for taxes, assessments or other charges of any\nkind which may he imposed on UFRF by any government outside of the\nUnited States or any political subdivision of such government with\nrespect to any amounts payable to UFRF pursuant to this Agreement. All\nsuch taxes, assessments, or other charges shall be assumed by Licensee.",
+   "start_char": 17559
+  },
+  {
+   "clause_id": "C020:s5.1",
+   "label": "s5.1",
+   "heading": "5.1 UFRF warrants that, except as otherwise provided under Section",
+   "text": "5.1 UFRF warrants that, except as otherwise provided under Section\n17.1 of this Agreement with respect to U.S. Government interests, it is the\nowner of the Licensed Patents or otherwise has the right to grant the licenses\ngranted to Licensee in this Agreement. However, nothing in this Agreement\nshall be construed as:\n\n5.1.1 a warranty or representation by UFRF as to the\nvalidity or scope of any right included in the Licensed Patents:\n\n5.1.2 a warranty or representation that anything\nmade, used, sold or otherwise disposed of under the license granted in\nthis Agreement will or will not infringe patents of third parties;\n\n5.1.3 an obligation to bring or prosecute actions or\nsuits against third parties for infringement of Licensed Patents;\n\n5.1.4 an obligation to furnish any know-how not\nprovided in Licensed Patents or any services other than those specified\nin this Agreement; or\n\n5.1.5 a warranty or representation by UFRF that it\nwill not grant licenses to others to make, use or sell products not\ncovered by the claims of\n\n***\n\nConfidential Treatment Requested\n\n9 of 26 \n\nthe Licensed Patents which may be similar and/or compete with\nproducts made or sold by Licensee.",
+   "start_char": 18081
+  },
+  {
+   "clause_id": "C020:s5.2",
+   "label": "s5.2",
+   "heading": "5.2 EXCEPT AS OTHERWISE EXPRESSLY SET FORTH IN THIS AGREEMENT, UFRF",
+   "text": "5.2 EXCEPT AS OTHERWISE EXPRESSLY SET FORTH IN THIS AGREEMENT, UFRF\nMAKES NO REPRESENTATIONS AND EXTENDS NO WARRANTIES OF ANY KIND, EITHER EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE, AND VALIDITY OF PATENT RIGHTS CLAIMS, ISSUED OR\nPENDING. UFRF ASSUMES NO RESPONSIBILITIES WHATSOEVER WITH RESPECT TO USE,\nSALE, OR OTHER DISPOSITION BY LICENSEE, ITS SUBLICENSEE(S), OR THEIR VENDEES OR\nOTHER TRANSFEREES OF PRODUCT INCORPORATING OR MADE BY USE OF INVENTIONS\nLICENSED UNDER THIS AGREEMENT.",
+   "start_char": 19263
+  },
+  {
+   "clause_id": "C020:s6.1",
+   "label": "s6.1",
+   "heading": "6.1 Licensee and its Sublicensee(s) shall keep books and records",
+   "text": "6.1 Licensee and its Sublicensee(s) shall keep books and records\nsufficient to verify the accuracy and completeness of Licensee\u2019s and its\nSublicensee(s)\u2019s accounting referred to above, including without limitation,\ninventory, purchase and invoice records, manufacturing records, sales analysis,\ngeneral ledgers, financial statements, and tax returns relating to the Licensed\nProducts and/or Licensed Processes. Such books and records shall be preserved\nfor a period not less than six years after they are created, both during and\nafter the term of this Agreement.",
+   "start_char": 19848
+  },
+  {
+   "clause_id": "C020:s6.2",
+   "label": "s6.2",
+   "heading": "6.2 Licensee and its Sublicensee(s) shall take all steps necessary",
+   "text": "6.2 Licensee and its Sublicensee(s) shall take all steps necessary\nso that UFRF may, within thirty (30) days of its written request, audit, review\nand/or copy all of the books and records at a single U.S. location to verify\nthe accuracy of Licensee\u2019s and its Sublicensee(s)\u2019s accounting. Such review\nmay be performed by any authorized employees of UFRF as well as by any\nattorneys and/or accountants designated by UFRF, upon reasonable notice and\nduring, regular business hours. If a deficiency with regard to any payment\nhereunder is determined, Licensee and its Sublicensee(s) shall pay the\ndeficiency within thirty (30) days of receiving notice thereof along with\napplicable interest as described in Section 4A.1. If a royalty payment\ndeficiency for a calendar year exceeds three percent (3%) of the royalties paid\nfor that year, then Licensee and its Sublicensee(s) shall be responsible for\npaying UFRF\u2019s out-or-pocket expenses incurred with respect to such review.",
+   "start_char": 20413
+  },
+  {
+   "clause_id": "C020:s6.3",
+   "label": "s6.3",
+   "heading": "6.3 At any time during the term of this agreement, UFRF may request",
+   "text": "6.3 At any time during the term of this agreement, UFRF may request\nin writing that Licensee verify the calculation of any past payments owed to\nUFRF through the means of a self-audit. Within ninety (90) days of the\nrequest, Licensee shall complete a self-audit of its books and records to\nverify the accuracy and completeness of the payments owed. Within thirty\n\n***\n\nConfidential Treatment Requested\n\n10 of 26 \n\n(31) days of the completion of the self-audit, Licensee shall submit to UFRF\na report detailing the findings of the self-audit and the manner in which it\nwas conducted in order to verify the accuracy and completeness of the\npayments owed. If Licensee has determined through its self-audit that there\nis any payment deficiency. Licensee shall pay UFRF the deficiency along\nwith applicable interest under Section 4.4.1 with the submission of the\nself-audit report to UFRF.",
+   "start_char": 21384
+  },
+  {
+   "clause_id": "C020:s7.1",
+   "label": "s7.1",
+   "heading": "7.1 UFRF shall diligently prosecute and maintain the Licensed",
+   "text": "7.1 UFRF shall diligently prosecute and maintain the Licensed\nPatents using counsel of its choice. UFRF shall provide Licensee with copies\nof all patent applications amendments, and other filings with the United States\nPatent and Trademark Office and foreign patent offices. UFRF will also provide\nLicensee with copies of office actions and other communications received by\nUFRF from the United States Patent and Trademark Office and foreign patent\noffices relating to Licensed Patents. Licensee agrees to keep such information\nconfidential.",
+   "start_char": 22300
+  },
+  {
+   "clause_id": "C020:s7.2",
+   "label": "s7.2",
+   "heading": "7.2 Licensee shall pay to UFRF within 30 days of the receipt of",
+   "text": "7.2 Licensee shall pay to UFRF within 30 days of the receipt of\ninvoice, a sum which represents costs of preparation, filing, prosecution,\nissuance, and maintenance of the Licensed Patents incurred prior to the\nEffective Date.",
+   "start_char": 22843
+  },
+  {
+   "clause_id": "C020:s7.3",
+   "label": "s7.3",
+   "heading": "7.3 Licensee shall be responsible for and pay all past and future",
+   "text": "7.3 Licensee shall be responsible for and pay all past and future\ncosts and expenses, subsequent to and separate of those expenses cited in\nsection 7.2, incurred by UFRF for the preparation, filing, prosecution,\nissuance, and maintenance of the Licensed Patents within thirty (30) days of\nreceipt of an invoice from UFRF. It shall be the responsibility of Licensee to\nkeep UFRF apprised of the \u201csmall entity\u201d status of Licensee and all\nSublicensees with respect to the U.S. patent laws and with respect to the\npatent laws of any other countries, if applicable, and to inform UFRF of any\nchanges in such status, within thirty days of any such change.",
+   "start_char": 23071
+  },
+  {
+   "clause_id": "C020:s8.1",
+   "label": "s8.1",
+   "heading": "8.1 Licensee shall inform UFRF promptly in writing of any alleged",
+   "text": "8.1 Licensee shall inform UFRF promptly in writing of any alleged\ninfringement of the Licensed Patents by a third party and of any available\nevidence thereof.",
+   "start_char": 23761
+  },
+  {
+   "clause_id": "C020:s8.2",
+   "label": "s8.2",
+   "heading": "8.2 During the term of this Agreement, UFRF shall have the right,",
+   "text": "8.2 During the term of this Agreement, UFRF shall have the right,\nbut shall not be obligated, to prosecute at its own expense any such\ninfringements of the Licensed Patents. If UFRF prosecutes any such\ninfringement, Licensee agrees that UFRF may include Licensee as a co-plaintiff\nin any such suit, without expense to Licensee. In the event that UFRF shall\nundertake the enforcement by litigation and/or defense of the Licensed Patents\nby litigation, any recovery of damages by UFRF for any such suit shall be\napplied first in satisfaction of any unreimbursed expenses and\n\n***\n\nConfidential Treatment Requested\n\n11 of 26 \n\nlegal fees of UFRF relating to the suit. The balance remaining from any\nsuch recovery shall be divided equally between Licensee and UFRF.",
+   "start_char": 23921
+  },
+  {
+   "clause_id": "C020:s8.3",
+   "label": "s8.3",
+   "heading": "8.3 If within six (6) months after having been notified of any",
+   "text": "8.3 If within six (6) months after having been notified of any\nalleged infringement, UFRF shall have been unsuccessful in persuading the\nalleged infringer to desist and shall not have brought and shall not be\ndiligently prosecuting an infringement action, or if UFRF shall notify Licensee\nat any time prior thereto of its intention not to bring suit against any\nalleged infringer, then, and in those events only, Licensee shall have the\nright, but shall not be obligated, to prosecute at its own expense any\ninfringement of the Licensed Patents, and Licensee may, for such purposes, use\nthe name of UFRF as party plaintiff. No settlement, consent judgment or other\nvoluntary final disposition of the suit may be entered into without the consent\nof UFRF, which consent shall not unreasonably be withheld. Licensee shall\nindemnify UFRF against any order for costs that may be made against UFRF in\nsuch proceedings.",
+   "start_char": 24684
+  },
+  {
+   "clause_id": "C020:s8.4",
+   "label": "s8.4",
+   "heading": "8.4 In the event that Licensee shall undertake the enforcement by",
+   "text": "8.4 In the event that Licensee shall undertake the enforcement by\nlitigation and/or defense of the licensed Patents by litigation, any recovery\nof damages by Licensee for any such suit shall be applied first in satisfaction\nof any unreimbursed expenses and legal fees of Licensee relating to the suit,\nand next toward reimbursement of UFRF for any legal fees, and unreimbursed\nexpenses. The balance remaining from any such recovery shall be divided\nequally between Licensee and UFRF.",
+   "start_char": 25598
+  },
+  {
+   "clause_id": "C020:s8.5",
+   "label": "s8.5",
+   "heading": "8.5 In any infringement suit that either party may institute to",
+   "text": "8.5 In any infringement suit that either party may institute to\nenforce the Licensed Patents pursuant to this Agreement, the other parry hereto\nshall, at the request and expense of the party initiating such suit, cooperate\nin all respects and, to the extent possible, have its employees testify when\nrequested and make available relevant records, papers, information, samples,\nspecimens, and the like.",
+   "start_char": 26083
+  },
+  {
+   "clause_id": "C020:s8.6",
+   "label": "s8.6",
+   "heading": "8.6 In the event a declaratory judgment action alleging invalidity",
+   "text": "8.6 In the event a declaratory judgment action alleging invalidity\nor noninfringement of any of the Licensed Patents shall be brought against\nLicensee, UFRF, at its option, shall have the right within thirty (30) days\nafter commencement of such action, to intervene and take over the sole defense\nof the action at its own expense.",
+   "start_char": 26486
+  },
+  {
+   "clause_id": "C020:s8.7",
+   "label": "s8.7",
+   "heading": "8.7 In the event Licensee contents the validity of any Licensed",
+   "text": "8.7 In the event Licensee contents the validity of any Licensed\nPatents, Licensee shall continue to pay 50% of the royalties owed to UFRF and\nmake other payments pursuant to this Agreement with respect to that patent as\nif such content were not underway until the patent is adjudicated invalid or\nunenforceable by a court of last resort. Upon resolution of any such contest,\nthe Licensee\u2019s obligation to pay royalties to UFRF shall be retroactively\nrestored. Any balance of royalties due to UFRF under 8.7 shall be paid to UFRF\nwithin 30 days of the resolution of any such contest.\n\n***\n\nConfidential Treatment Requested\n\n12 of 26",
+   "start_char": 26818
+  },
+  {
+   "clause_id": "C020:s9.1",
+   "label": "s9.1",
+   "heading": "9.1 The term of this license shall begin on the Effective Date of",
+   "text": "9.1 The term of this license shall begin on the Effective Date of\nthis Agreement and continue until the earlier of the date that no Licensed\nPatent remains an enforceable patent or the payment of earned royalties under\nSection 4.2 once begun, ceases for more than two (2) calendar quarters.",
+   "start_char": 27483
+  },
+  {
+   "clause_id": "C020:s9.2",
+   "label": "s9.2",
+   "heading": "9.2 Licensee may terminate this Agreement at any time by giving at",
+   "text": "9.2 Licensee may terminate this Agreement at any time by giving at\nleast sixty (60) days written notice of such termination to UFRF. Such a\nnotice shall be accompanied by a statement of the reasons for termination.",
+   "start_char": 27775
+  },
+  {
+   "clause_id": "C020:s9.3",
+   "label": "s9.3",
+   "heading": "9.3 UFRF may terminate this Agreement by giving Licensee at least",
+   "text": "9.3 UFRF may terminate this Agreement by giving Licensee at least\nthirty (30) days written notice of Licensee:\n\n9.3.1 is delinquent on any report or payment\n\n9.3.2 provides any false report\n\n9.3.3 is late in paying royalties or any amounts due\nto UFRF in two (2) consecutive calendar quarters\n\n9.3.4 fails to achieve the milestones described in\nSection 3.1.3 after the 2 year extension has lapsed\n\nTermination under this Section 9.3 will take effect 30 days after\nwritten notice by UFRF unless Licensee remedies the problem in that\n30-day period.",
+   "start_char": 27991
+  },
+  {
+   "clause_id": "C020:s9.4",
+   "label": "s9.4",
+   "heading": "9.4 UFRF may terminate this Agreement by giving Licensee at least",
+   "text": "9.4 UFRF may terminate this Agreement by giving Licensee at least\nninety (90) days written notice if Licensee:\n\n9.4.1 is not diligently developing and\ncommercializing Licensed Product and Licensed Process\n\n9.4.2 misses a milestone described in Appendix D; or\n\n9.4.3 is a breach of any provision\n\nTermination under this Section 9.4 will take effect 90 days after\nwritten notice by UFRF unless Licensee remedies the problem in that\n90-day period.",
+   "start_char": 28539
+  },
+  {
+   "clause_id": "C020:s9.5",
+   "label": "s9.5",
+   "heading": "9.5 UFRF may immediately terminate this Agreement upon the",
+   "text": "9.5 UFRF may immediately terminate this Agreement upon the\noccurrence of the second separate default by Licensee within any consecutive\nthree-year period for failure to pay royalties, patent or any other expenses\nwhen due.\n\n***\n\nConfidential Treatment Requested\n\n13 of 26",
+   "start_char": 28985
+  },
+  {
+   "clause_id": "C020:s9.6",
+   "label": "s9.6",
+   "heading": "9.6 Upon the termination of this Agreement for any reason, nothing",
+   "text": "9.6 Upon the termination of this Agreement for any reason, nothing\nherein shall be construed to release either party from any obligation that\nmatured prior to the effective date of such termination. Licensee shall remain\nobligated to provide an accounting for and to pay royalties earned to the date\nof termination, and any Minimum Royalties shall be prorated as of the date of\ntermination by the number of days elapsed in the applicable calendar year.\nLicensee may, however, after the effective date of such termination, sell all\nLicensed Products, and complete Licensed Products in the process of manufacture\nat the time of such termination and sell the same, provided that Licensee shall\nremain obligated to provide an accounting for and to pay running royalties\nthereon.",
+   "start_char": 29259
+  },
+  {
+   "clause_id": "C020:s9.7",
+   "label": "s9.7",
+   "heading": "9.7 Licensee shall he obligated to deliver to UFRF, within ninety",
+   "text": "9.7 Licensee shall he obligated to deliver to UFRF, within ninety\ndays of the date of termination of this agreement, complete and unredacted\ncopies of all documentation prepared for or submitted for all regulatory\napprovals of Licensed Products or Licensed Processes.",
+   "start_char": 30035
+  },
+  {
+   "clause_id": "C020:s9.8",
+   "label": "s9.8",
+   "heading": "9.8 Upon termination of this Agreement for any reason, any",
+   "text": "9.8 Upon termination of this Agreement for any reason, any\nsublicensee not then in default, as determined by UFRF, shall receive from\nUFRF, a grant similar in scope as the grant set forth in the Sublicense\nAgreement with the Licensee and other rights in the Sublicense Agreement\nreasonably necessary to continue the business of such sublicensee except the\nUFRF shall be under no obligation to grant any rights which UFRF does not have\nor to perform any services for which it is unsuited. All payments required to\nbe made by such sublicensee shall, from the date of termination of this\nAgreement, be paid to UFRF.",
+   "start_char": 30304
+  },
+  {
+   "clause_id": "C020:s11.1",
+   "label": "s11.1",
+   "heading": "11.1 Mandatory Procedures",
+   "text": "11.1 Mandatory Procedures.\n\nIn the event either party intends to file a lawsuit against the other with\nrespect to any matter in connection with this Agreement, compliance with the\nprocedures set forth in this Section shall be a condition precedent to the\nfiling of such Lawsuit, other than for injunctive relief. Either party may\nterminate this Agreement as provided in this Agreement without following the\nprocedures set forth in this section.",
+   "start_char": 31096
+  },
+  {
+   "clause_id": "C020:s11.1.1",
+   "label": "s11.1.1",
+   "heading": "11.1.1 When a party intends to invoke the procedures set forth in this",
+   "text": "11.1.1 When a party intends to invoke the procedures set forth in this\nsection, written notice shall be provided to the other party. Within\nthirty (30) days of the date of such notice, the parties agree that\nrepresentatives designated by the parties shall meet at mutually\n\n***\n\nConfidential Treatment Requested\n\n14 of 26 \n\nagreeable times and engage in good faith negotiations at a mutually\nconvenient location to resolve such dispute.",
+   "start_char": 31542
+  },
+  {
+   "clause_id": "C020:s11.1.2",
+   "label": "s11.1.2",
+   "heading": "11.1.2 If the parties fail to meet within the time period set forth in",
+   "text": "11.1.2 If the parties fail to meet within the time period set forth in\nsection 11.1.1 above or if either party subsequently determines that\nnegotiations between the representatives of the parties are at an\nimpasse, the party declaring that the negotiations are at an impasse\nshall give notice to the other party stating with particularity the\nissues that remain in dispute.",
+   "start_char": 31980
+  },
+  {
+   "clause_id": "C020:s11.1.3",
+   "label": "s11.1.3",
+   "heading": "11.1.3 Not more than 15 days after the giving of such notice of issues, each",
+   "text": "11.1.3 Not more than 15 days after the giving of such notice of issues, each\nparty shall deliver to the other party a list of the names and\naddresses of at least three individuals, any one of whom would be\nacceptable as a neutral advisor in the dispute (the \u201cNeutral Advisor\u201d)\nto the party delivering the list. Any individual proposed as a Neutral\nAdvisor shall have experience in determining, mediating, evaluating, or\ntrying intellectual property and shall not be affiliated with the party\nthat is proposing such individual.",
+   "start_char": 32355
+  },
+  {
+   "clause_id": "C020:s11.1.4",
+   "label": "s11.1.4",
+   "heading": "11.1.4 Within 10 days after delivery of such lists, the parties shall agree",
+   "text": "11.1.4 Within 10 days after delivery of such lists, the parties shall agree\non a Neutral Advisor. If they are unable to so agree within that time,\nwithin 5 days, they shall each select one individual from the lists.\nWithin 5 days, the individuals so selected shall meet and appoint a\nthird individual from the lists to serve as the Neutral Advisor.\nWithin 30 days after the selection of a Neutral Advisor;\n\n(a)\n\nThe parties shall each provide a\nwritten statement of the issues in dispute to the Neutral\nAdvisor.\n\n(b)\n\nThe parties shall meet with the\nNeutral Advisor in Gainesville, Florida on a date and time\nestablished by the Neutral Advisor. The meeting must be\nattended by persons authorized to make final decisions on behalf\nof each party with respect to the dispute. At the meeting, each\nparty shall make a presentation with respect to its position\nconcerning the dispute. The Neutral Advisor will then discuss\nthe issues separately with each party and attempt to resolve all\nissues in the dispute. At the meeting, the parties will enter\ninto a written settlement agreement with respect to all issues\nthat are resolved. Such settlement agreement shall be final and\nbinding with respect to such resolved issues and may not be the\nsubject of any lawsuit between the parties, other than a suit\nfor enforcement of the settlement agreement.",
+   "start_char": 32883
+  },
+  {
+   "clause_id": "C020:s11.1.5",
+   "label": "s11.1.5",
+   "heading": "11.1.5 The expenses of the neutral advisor shall be shared by the parties",
+   "text": "11.1.5 The expenses of the neutral advisor shall be shared by the parties\nequally. All other out-of-pocket costs and expenses for the\n\n***\n\nConfidential Treatment Requested\n\n15 of 26 \n\nalternative dispute resolution procedure required under this Section\nshall be paid by the party incurring the same.",
+   "start_char": 34226
+  },
+  {
+   "clause_id": "C020:s11.1.6",
+   "label": "s11.1.6",
+   "heading": "11.1.6 Positions taken and statements made during this alternative dispute",
+   "text": "11.1.6 Positions taken and statements made during this alternative dispute\nresolution procedure shall be deemed settlement negotiations and shall\nnot be admissible for any purpose in its subsequent proceeding.",
+   "start_char": 34528
+  },
+  {
+   "clause_id": "C020:s11.2",
+   "label": "s11.2",
+   "heading": "11.2 Failure to Resolve Dispute",
+   "text": "11.2 Failure to Resolve Dispute.\n\nIf any issue is not resolved at the meeting with the Neutral Advisor, either\nparty may file appropriate administrative or judicial proceedings with\nrespect to the issue that remains in dispute. No new issues may be included\nin the lawsuit without the mandatory procedures set forth in this section\nhaving first been followed.",
+   "start_char": 34739
+  },
+  {
+   "clause_id": "C020:s11.3",
+   "label": "s11.3",
+   "heading": "11.3 Survival",
+   "text": "11.3 Survival.\n\nThe provisions of this Section shall survive termination of this Agreement.",
+   "start_char": 35100
+  },
+  {
+   "clause_id": "C020:s12.1",
+   "label": "s12.1",
+   "heading": "12.1 Licensee and its Sublicensee(s) shall, at all times during the",
+   "text": "12.1 Licensee and its Sublicensee(s) shall, at all times during the\nterm of this Agreement and thereafter, indemnify, defend and hold UFRF, the\nFlorida Board of Governors, the University of Florida Board of Trustees, the\nUniversity of Florida, and each of their directors, officers, employees, and\nagents, and the inventors of the Licensed Patents, regardless of whether such\ninventors are employed by the University of Florida at the time of the claim,\nharmless against all claims and expenses, including legal expenses and\nreasonable attorneys fees, whether arising from a third party claim or\nresulting from UFRF\u2019s enforcing this indemnification clause against Licensee,\narising out of the death of or injury to any person or persons or out of any\ndamage to property and against any other claim, proceeding, demand, expense and\nliability of any kind whatsoever (other than patent infringement claims)\nresulting from the production, manufacture, salt, use, lease, consumption,\nmarketing, or advertisement of Licensed Products or Licensed Process(es) or\narising from any right or obligation of Licensee hereunder. Notwithstanding\nthe above, UFRF at all times reserves the right to retain counsel of its own to\ndefend UFRF\u2019s, the Florida Board of Governors\u2019, the University of Florida Board\nof Trustees\u2019, the University of Florida\u2019s, and the inventor\u2019s interests.",
+   "start_char": 35244
+  },
+  {
+   "clause_id": "C020:s12.2",
+   "label": "s12.2",
+   "heading": "12.2 Licensee warrants that it now maintains and will continue to",
+   "text": "12.2 Licensee warrants that it now maintains and will continue to\nmaintain liability insurance coverage appropriate to the risk involved in\nproducing, manufacturing, selling, marketing, using, leasing, consuming, or\nadvertising the products subject to this Agreement and that such insurance\ncoverage lists UFRF, the Florida Board of Governors, the University of Florida\nBoard of Trustees, the University of Florida, and the inventors of\n\n***\n\nConfidential Treatment Requested\n\n16 of 26 \n\nthe Licensed Patents as additional insureds. Within ninety (90) days after\nthe execution of this Agreement and thereafter annually between January 1\nand January 31 of each year. Licensee will present evidence to UFRF that\nthe coverage is being maintained with UFRF, the University of Florida, and\nits inventors listed as additional insureds. To addition, Licensee shall\nprovide UFRF with at least thirty (30) days prior written notice of any\nchange in or cancellation of the insurance coverage.",
+   "start_char": 36609
+  },
+  {
+   "clause_id": "C020:s13",
+   "label": "s13",
+   "heading": "13 Use of Names",
+   "text": "Section 13 Use of Names\n\nLicensee and its Sublicensee(s) shall not use the names of UFRF, or of the\nUniversity of Florida, nor of any of either institution\u2019s employees, agents, or\naffiliates, nor the name of any inventor of Licensed Patents, nor any adaptation of\nsuch names, in any sales promotion, advertising, or any other form of publicity\nwithout the prior written approval of UFRF in each case, except that Licensee may\nstate that it has received a license from UFRF under one or more or the patents\nand/or applications comprising the Licensed Patents.",
+   "start_char": 37593
+  },
+  {
+   "clause_id": "C020:s14.1",
+   "label": "s14.1",
+   "heading": "14.1 This Agreement shall be construed in accordance with the",
+   "text": "14.1 This Agreement shall be construed in accordance with the\ninternal laws or the State of Florida.",
+   "start_char": 38179
+  },
+  {
+   "clause_id": "C020:s14.2",
+   "label": "s14.2",
+   "heading": "14.2 The parties hereto are independent contractors and not joint",
+   "text": "14.2 The parties hereto are independent contractors and not joint\nventurers or partners.",
+   "start_char": 38281
+  },
+  {
+   "clause_id": "C020:s14.3",
+   "label": "s14.3",
+   "heading": "14.3 Licensee shall insure that it applies patent markings that meet",
+   "text": "14.3 Licensee shall insure that it applies patent markings that meet\nall requirements of U.S. law, 35 U.S.C. \u00a7287, with respect to all Licensed\nProducts subject to this Agreement.",
+   "start_char": 38371
+  },
+  {
+   "clause_id": "C020:s14.4",
+   "label": "s14.4",
+   "heading": "14.4 This Agreement constitutes the full understanding between the",
+   "text": "14.4 This Agreement constitutes the full understanding between the\nparties with reference to the subject matter hereof, and no statements or\nagreements by or between the parties, whether orally or in writing, shall vary\nor modify the written terms of this Agreement. Neither party shall claim any\namendment, modification, or release from any provisions of this Agreement by\nmutual agreement, acknowledgment, or otherwise, unless such mutual agreement is\nin writing, signed by the other party, and specifically states that it is an\namendment to this Agreement.",
+   "start_char": 38552
+  },
+  {
+   "clause_id": "C020:s14.5",
+   "label": "s14.5",
+   "heading": "14.5 Licensee shall not encumber or otherwise grant a security",
+   "text": "14.5 Licensee shall not encumber or otherwise grant a security\ninterest in any of the rights granted hereunder to any third party.",
+   "start_char": 39113
+  },
+  {
+   "clause_id": "C020:s14.6",
+   "label": "s14.6",
+   "heading": "14.6 Licensee acknowledges that it is subject to and agrees to abide",
+   "text": "14.6 Licensee acknowledges that it is subject to and agrees to abide\nby the United States laws and regulations (including the Export Administration\nAct of 1979 and Arms Export Contract Act) controlling the export of technical\ndata, computer software, laboratory prototypes, biological material, and other\ncommodities. The transfer of such items may require a license from the\ncognizant agency of the U.S. Government or written\n\n***\n\nConfidential Treatment Requested\n\n17 of 26 \n\nassurances by Licensee that it shall not export such items to certain\nforeign countries without prior approval of such agency. UFRF neither\nrepresents that a license is or is not required or that, if required, it\nshall be issued.",
+   "start_char": 39245
+  },
+  {
+   "clause_id": "C020:s14.7",
+   "label": "s14.7",
+   "heading": "14.7 Licensee is responsible for any and all wire/bank fees",
+   "text": "14.7 Licensee is responsible for any and all wire/bank fees\nassociated with all payments due to UFRF pursuant to this agreement.",
+   "start_char": 39954
+  },
+  {
+   "clause_id": "C020:s15",
+   "label": "s15",
+   "heading": "15 Notices",
+   "text": "Section 15 Notices\n\nAny notice required to be given pursuant to the provisions of this Agreement shall\nbe in writing and shall be deemed to have been given\n\n\u2022\n\nwhen delivered personally,\n\n\u2022\n\nif sent by facsimile transmission, when receipt thereof is\nacknowledged at the facsimile number of the recipient as set forth\nbelow.\n\n\u2022\n\nthe second day following the day on which the notice has been\ndelivered prepaid to a national air courier service, or\n\n\u2022\n\nfive (5) business days following deposit in the U.S. mail if sent\ncertified mail, return receipt requested:",
+   "start_char": 40084
+  },
+  {
+   "clause_id": "C020:s15.1",
+   "label": "s15.1",
+   "heading": "15.1 If to the University of Florida Research Foundation, Inc",
+   "text": "15.1 If to the University of Florida Research Foundation, Inc.:\n\nPresident\n\nUniversity of Florida Research Foundation, Inc.\n\n223 Grinter Hall\n\nUniversity of Florida\n\nPost Office Box 115500\n\nGainesville, FL 32611-5500\n\nFacsimile Number: 352-846-0491\n\nwith a copy to:\n\nOffice of Technology Licensing\n\nAttn: Director\n\n308 Walker Hall\n\nUniversity of Florida\n\nPost Office Box 115500\n\nGainesville, Florida 32611-5500\n\nFacsimile Number: 352-392-6600",
+   "start_char": 40643
+  },
+  {
+   "clause_id": "C020:s15.2",
+   "label": "s15.2",
+   "heading": "15.2 If to Licensee",
+   "text": "15.2 If to Licensee:\n\nStephen J. Gatto\n\nChief Executive Officer\n\nBioEnergy International, LLC",
+   "start_char": 41087
+  },
+  {
+   "clause_id": "C020:s99",
+   "label": "s99",
+   "heading": "99 Longwater Circle",
+   "text": "99 Longwater Circle\n\nNorwell, MA 02061\n\n***\n\nConfidential Treatment Requested\n\n18 of 26 \n\nFacsimile Number: 781-681-5055",
+   "start_char": 41182
+  },
+  {
+   "clause_id": "C020:s16.1",
+   "label": "s16.1",
+   "heading": "16.1 No agreement between the parties shall exist unless the duly",
+   "text": "16.1 No agreement between the parties shall exist unless the duly\nauthorized representative of Licensee and the Director of the Office of\nTechnology Transfer of UFRF have signed this document within thirty (30) days\nof the Effective Date written on the first page of this Agreement.",
+   "start_char": 41349
+  },
+  {
+   "clause_id": "C020:s16.2",
+   "label": "s16.2",
+   "heading": "16.2 UFRF and Licensee hereby warrant and represent that the persons",
+   "text": "16.2 UFRF and Licensee hereby warrant and represent that the persons\nsigning this Agreement have authority to execute this Agreement on behalf of\nthe party for whom they have signed.",
+   "start_char": 41633
+  },
+  {
+   "clause_id": "C020:s16.3",
+   "label": "s16.3",
+   "heading": "16.3 Force Majeure",
+   "text": "16.3 Force Majeure\n\nNo default, delay, or failure to perform on the part of Licensee or UFRF\nshall be considered a default, delay or failure to perform otherwise\nchargeable hereunder, if such default, delay or failure to perform is due to\ncauses beyond either party\u2019s reasonable control including, but not limited\nto: strikes, lockouts, or inactions of governmental authorities, epidemics,\nwar, embargoes, fire, earthquake, acts of God, or default of common carrier.\nIn the even of such default, delay or failure to perform, any date or times\nby which either party is otherwise scheduled to perform shall be extended\nautomatically for a period of time equal in duration to the time lost by\nreason of the excused default, delay or failure to perform.",
+   "start_char": 41817
+  },
+  {
+   "clause_id": "C020:s17.1",
+   "label": "s17.1",
+   "heading": "17.1 It is understood that the United States Government (through any",
+   "text": "17.1 It is understood that the United States Government (through any\nof its agencies or otherwise) has funded research, Grant Nos DE-FG02-96ER20222\nand DE-FG36-04G014019 during the course of or under which any of the inventions\nof the Licensed Patents were conceived or made. The United States Government\nis entitled, as a right, under the provisions of 35 U.S.C. \u00a7202-212 and\napplicable regulations of Title 37 of the Code of Federal Regulations, to a\nnon-exclusive, nontransferable, irrevocable, paid-up license to practice or\nhave practiced the inventions of such Licensed Patents for governmental\npurposes. Any license granted to Licensee in this Agreement shall be subject\nto such right.",
+   "start_char": 42615
+  },
+  {
+   "clause_id": "C020:s17.2",
+   "label": "s17.2",
+   "heading": "17.2 Licensee agrees that for Licensed Products covered by the",
+   "text": "17.2 Licensee agrees that for Licensed Products covered by the\nLicensed Patents that are subject to the non-exclusive royalty-free license to\nthe United States Government, said Licensed Products will be manufactured\nsubstantially in the United States. Licensee further agrees that it shall\nabide by all requirement and limitations of U.S. Code, Title 35, Chapter 18,\nand implementing regulations thereof, for all patent applications and patents\ninvented in whole or in part with federal money.",
+   "start_char": 43309
+  },
+  {
+   "clause_id": "C020:s18.1",
+   "label": "s18.1",
+   "heading": "18.1 Each Party shall maintain all information of the other Party",
+   "text": "18.1 Each Party shall maintain all information of the other Party\nwhich is treated by such other Party as proprietary or confidential (referred\nto herein as \u201cConfidential Information\u201d) in confidence, and shall not disclose,\ndivulge or otherwise communicate such confidential information to others, or\nuse it for any purpose, except pursuant to, and in order to carry out, the\nterms and objectives of this Agreement, and each party hereby agrees to\nexercise every reasonable precaution to prevent and restrain the unauthorized\ndisclosure of such confidential information by any of its Affiliates,\ndirectors, officers, employees, consultants, subcontractors, sublicensees or\nagents. Licensee\u2019s Confidential Information includes but is not limited to the\nDevelopment Plan, Development Reports and all other financial and business\nreports, strategies, and agreements (including Sublicenses) of Licensee. The\nparties agree to keep the terms of this Agreement confidential, provided that\neach party may disclose this Agreement to their authorized agents and investors\nwho are bound by similar confidentiality provisions. Notwithstanding the\nforegoing, Confidential Information of a party shall not include information\nwhich: (a) was lawfully known by the receiving party prior to disclosure of\nsuch information by the disclosing party to the receiving party; (b) was or\nbecomes generally available in the public domain, without the fault of the\nreceiving party; (c) is subsequently disclosed to the receiving party by a\nthird party having a lawful right to make such disclosure; (d) is required by\nlaw, rule, regulation or legal process to be disclosed, provided that the\nreceiving party making such disclosure shall take all reasonable steps to\nrestrict and maintain to the extent possible confidentiality of such disclosure\nand shall provided reasonable notice to the other party to allow such party the\nopportunity to oppose the required disclosure; or (e) has been independently\ndeveloped by employees or others on behalf of the receiving party without\naccess to or use of disclosing party\u2019s information as demonstrated by written\nrecord. Each party\u2019s obligations under this Section 18 shall extend for a\nperiod of five (5) years from termination or expiration of this Agreement.",
+   "start_char": 43882
+  },
+  {
+   "clause_id": "C020:s19",
+   "label": "s19",
+   "heading": "19 University Rules and Regulations",
+   "text": "Section 19 University Rules and Regulations",
+   "start_char": 46161
+  },
+  {
+   "clause_id": "C020:s19.1",
+   "label": "s19.1",
+   "heading": "19.1 Licensee understands and agrees that University of Florida",
+   "text": "19.1 Licensee understands and agrees that University of Florida\npersonnel who are engaged by Licensee, whether as consultants, employees or\notherwise, or who possess a material financial interest in Licensee, are\nsubject to the University of Florida\u2019s rule regarding outside activities and\nfinancial interests set forth in Florida Administrative Code Rule 6C1-1.011,\nthe University of Florida\u2019s Intellectual Property Policy, and a monitoring plan\nwhich addresses conflicts of interest associated therewith. Any term of\ncondition of an agreement between Licensee and such University of Florida\npersonnel which seeks to vary or override such personnel\u2019s obligations to the\nUniversity of Florida may not be enforced against such personnel, the\nUniversity of Florida or UFRF, without the express written consent of an\nindividual authorized to vary or waive such obligations on\n\n***\n\nConfidential Treatment Requested\n\n20 of 26 \n\nbehalf of the University of Florida and UFRF. Furthermore, should an\ninterest of Licensee conflict with the interest of the University of\nFlorida, University of Florida personnel are obligated to resolve such\nconflicts according to the guidelines and policies set forth by the\nUniversity of Florida.\n\n IN WITNESS WHEREOF, the parties hereto have duly executed this Agreement on the dates\nindicated below.\n\nUNIVERSITY OF FLORIDA RESEARCH FOUNDATION, INC.\n\nBy:\n\n/s/ David L. Day\n\nDate: November 30, 2007\n\nDavid L. Day\n\nDirector, Office of Technology Licensing\n\nBIOENERGY INTERNATIONAL, LLC\n\nBy:\n\n/s/ Stephen J. Gatto\n\nDate: November 30, 2007\n\nStephen J. Gatto\n\nChief Executive Officer\n\n***\n\nConfidential Treatment Requested\n\n21 of 26 \n\nAppendix A \u2014 Development Plan\n\nAPPENDIX A: SUCCINIC ACID DEVELOPMENT\n\n BioEnergy (BE) will focus on the development of the licensed biocatalyst for commercial\nproduction and sale of succinic acid and its derivatives. BE will pursue the adaption of the\norganism to a commercial fermentation environment, and will develop process technology for the\nrecovery and purification of the product to meet polymer grade purity specifications. BE forecasts\na four year development program from laboratory research through pilot plant process development to\nestablish commercial facilities.\n\nDEVELOPMENT PROGRAM:\n\nYEAR 1. (2007-2008)\n\nA.\n\nBE will focus on the adaption of the organism to commercial sugar sources, and\non the adaption of the organism to operating conditions of pH, temperature and titer\nfor optimum cost performance. BE will also work on process technology for the recovery\nand purification of the product.\n\nYEAR 2. (2008-2009)\n\nA.\n\nWork will continue as needed to complete Year 1 objectives.\n\nB.\n\nBE will focus on pilot plant development and design for the production of one\nthousand (1,000) Kilograms of succinic acid for market development. It is expected\nthat several Process options for recovery and purification will have to be evaluated to\nspecify a commercially viable process.\n\nYear 3. (2009-2010)\n\nA.\n\nBE will undertake the final design and construction and operation of a pilot\nplant for production of the market development quantities of succinic acid.\n\nB.\n\nBE will start product evaluation programs with key customers.\n\nYear 4. (2010-2011)\n\nBE will undertake the design, and construction of commercial facilities for\nproduction of succinic acid.\n\n***\n\nConfidential Treatment Requested\n\n22 of 26 \n\nAppendix B \u2014 Development Report\n\nWhen appropriate, indicate estimated start date and finish date for activities.\n\nI.\n\nDate Development Plan Initiated and Time Period Covered by this Report\n\nII.\n\nDevelopment Report (4-8 paragraphs).\n\nA.\n\nActivities completed since last report including the object and parameters of\nthe development, when initiated, when completed and the results.\n\nB.\n\nActivities current under investigations, i.e., ongoing activities including\nobject and parameters of such activities, when initiated, and projected date of\ncompletion.\n\nIII.\n\nFuture Development Activities (4-8 paragraphs).\n\nA.\n\nActivities to be undertaken before next report including, but not limited to,\nthe type and object of any studies conducted and their projected starting and\ncompletion dates.\n\nB.\n\nEstimated total development time remaining before a project will be\ncommercialized.\n\nIV.\n\nChanges to Initial Development Plan (2-4 paragraphs).\n\nA.\n\nReasons for change.\n\nB.\n\nVariables that may cause additional changes.\n\nV.\n\nItems to be Provided if Applicable:\n\nA.\n\nInformation relating to Licensed Products that has become publicly available,\ne.g., published articles, competing products, patents, etc.\n\nB.\n\nDevelopment work being performed by third parties, other than Licensee, to\ninclude name of third party, reasons for use of third party, planned future uses of\nthird parties including reasons why and type of work.\n\nC.\n\nUpdate of competitive information trends in industry, government compliance (if\napplicable) and market plan.\n\nD.\n\nInformation and copies of relevant materials evidencing the status of any\npatent applications or other protection relating to Licensed Products or the Licensed\nPatents.\n\nPLEASE SEND DEVELOPMENT REPORTS TO:\n\nUniversity of Florida Research Foundation, Inc.\n\nAttn: Director\n\n***\n\nConfidential Treatment Requested\n\n23 of 26\n\n308 Walker Hall\n\nP.O. Box 115500\n\nGainesville, FL 32611-5500\n\nFacsimile: 352-392-6600\n\n***\n\nConfidential Treatment Requested\n\n24 of 26\n\nAppendix C \u2014 UFRF Royalty Report\n\nLicensee: \n\nAgreement No: \n\nInventor: \n\nP#: \n\nPeriod Covered: From:\n\nThrough: \n\nPrepared By \n\nDate: \n\nApproved By: \n\nDate: \n\nIf license covers several major product lines, please prepare a separate report\n\nfor each line. Then combine all product lines into a summary report.\n\nReport Type:\n\no\n\nSingle Product Line Report:\n\no\n\nMultiproduct Summary Report. Page 1 of ________ Pages\n\no\n\nProduct Line Detail. Line:______ Tradename:______ Page:_____\n\nReport Currency:\n\no\n\nU.S. Dollars o Other\n\nUnit\n\nGross\n\n* Less:\n\nNet\n\nRoyalty\n\nPeriod Royalty Amount\n\nCountry\n\nSales\n\n$$ Sales\n\nAllowances\n\n$$ Sales\n\nRate\n\nThis Year\n\nLast Year\n\nU.S.A.\n\nCanada\n\nEurope\n\nJapan\n\nOther:\n\nTOTAL:\n\nTotal Royalty: Conversion Rate: Royalty in U.S. Dollars: $ \n\nThe following royalty forecast in non-binding and for UFRF\u2019s internal planning purposes only:\n\nRoyalty Forecast Under This Agreement: Next Quarter:_____ Q2:_____ Q3:_____ Q4:_____\n\n*On a separate page, please indicate the reasons for returns or other adjustments if significant.\n\nAlso note any unusual occurrences that affected royalty amounts during this period.\n\nTo assist UFRF\u2019s forecasting, please comment on any significant expected trends in sales volume.\n\n***\n\nConfidential Treatment Requested\n\n25 of 26\n\nAppendix D \u2014 Milestones\n\nSuccinic Acid:\n\nIn addition to the research milestones described in Appendix A, the following milestones shall be\ncompleted by the Licensee.",
+   "start_char": 46206
+  },
+  {
+   "clause_id": "C020:s1",
+   "label": "s1",
+   "heading": "1 Licensee has already provided UFRF a preliminary business plan, dated April, 200",
+   "text": "1. Licensee has already provided UFRF a preliminary business plan, dated April, 2005. By August\n1, 2008, Licensee will provide UFRF a detailed document covering Licensee\u2019s plans as to\nprojected product development, markets and sales forecasts, manufacturing and operations, and\nfinancial forecasts for succinic acid and/or related derivatives until at least $[...***...]\nin revenues are achieved (\u201cBusiness Plan\u201d). UFRF will treat this Business Plan as\nconfidential information and to protect it as UFRF would its own confidential information.",
+   "start_char": 53011
+  },
+  {
+   "clause_id": "C020:s2",
+   "label": "s2",
+   "heading": "2 By December 31st, 2008 Licensee shall complete the demonstration of polymer grad",
+   "text": "2. By December 31st, 2008 Licensee shall complete the demonstration of polymer grade succinic\nacid produced in laboratory fermentation and recovery units.",
+   "start_char": 53556
+  },
+  {
+   "clause_id": "C020:s5",
+   "label": "s5",
+   "heading": "5 Licensee or a sublicense will achieve sales of 10 kilograms quantity of succinic",
+   "text": "5. Licensee or a sublicense will achieve sales of 10 kilograms quantity of succinic acid and/or\nderivatives during each six month period after the initial sales date.\n\nMalic Acid:",
+   "start_char": 53965
+  },
+  {
+   "clause_id": "C020:s1~2",
+   "label": "s1~2",
+   "heading": "1 By August 2, 2010, Licensee will provide UFRF a document covering Licensee\u2019s pla",
+   "text": "1. By August 2, 2010, Licensee will provide UFRF a document covering Licensee\u2019s plans for\nprojected product development, markets and sales forecasts, manufacturing and operations, and\nfinancial forecasts for malic acid and/or related derivatives until at least $[...***...] in\nrevenues are achieved (\u201cBusiness Plan\u201d). UFRF will treat this Business Plan as confidential\ninformation and to protect it as UFRF would its own confidential information. For greater\nclarity this Business Plan shall be a different document than the market assessment document\ndescribed in section 4.3.2 above.",
+   "start_char": 54146
+  },
+  {
+   "clause_id": "C020:s3",
+   "label": "s3",
+   "heading": "3 Licensee or a sublicense will achieve sales of 10 kilograms quantity of malic ac",
+   "text": "3. Licensee or a sublicense will achieve sales of 10 kilograms quantity of malic acid and/or\nderivatives during each six month period after the initial sales date.\n\n***\n\nConfidential Treatment Requested\n\n26 of 26\n\nFIRST AMENDMENT TO LICENSE AGREEMENT No. A6126\n\n This Agreement, effective April 26, 2010, is between the University of Florida Research\nFoundation, Inc., a not-for-profit corporation duly organized and existing under the laws of the\nState of Florida and having its principal office at 223 Grinter Hall, Gainesville, Florida 32611\nU.S.A. (hereinafter referred to as \u201cUFRF\u2019), and Myriant Technologies LLC, a company duly recognized\nunder the laws of the State of Delaware, and having its principle office at 2 Batterymarch Park,\nSuite 301, Quincy, MA 02169 (hereinafter referred to as \u201cAssignee\u201d).\n\n WHEREAS, UFRF and BioEnergy International LLC, a company duly organized under the laws of the\nState of Delaware, and having its principle office at 2 Batterymarch Park, Suite 301, Quincy, MA\n02169 (hereinafter referred to as \u201cLicensee\u201d) entered into a license agreement No. A6126 effective\nNovember 30, 2007, (hereinafter \u201cLicense Agreement\u201d);\n\n WHEREAS, UFRF and Licensee consented to the assignment of the License Agreement from Licensee\nto Assignee on July 10, 2009;\n\n WHEREAS, UFRF and Assignee (collectively \u201cthe Parties\u201d) now wish to amend certain terms of the\nLicense Agreement;\n\n NOW THEREFORE, in consideration of the mutual covenants and agreement set forth below, the\nParties hereby amend the License Agreement as follows:",
+   "start_char": 54833
+  },
+  {
+   "clause_id": "C020:s1.1.1",
+   "label": "s1.1.1",
+   "heading": "1.1.1 The International Patent Application Number",
+   "text": "1.1.1 The International Patent Application Number\nPCT/US2008/057439 entitled \u201cMaterials and methods for efficient\nsuccinate and malate production\u201d filed on March 19, 2008, published\nunder Patent Cooperation Treaty by World Intellectual Property\nOrganization on September 25, 2008 and assigned an International\nPublication Number WO 2008/115958 claiming priority to the United\nStates Provisional Patent Application filed on March 20, 2007 with the\nSerial Number 60/895,806 and all United States and foreign patents and\npatent applications based on this International Patent Application\nincluding but not limited to the US Utility patent application with the\nSerial Number US 12/529,826, Australian Patent Application with Serial\nNumber 2008228948, Brazilian Patent Application with Serial Number\nP10809400-4, Canadian Patent Application with Serial Number 2688938,\nChinese Patent Application with Serial Number 200880008975.10, EPO\nPatent Application with Serial Number 8799619.5, Indian Patent\nApplication with Serial Number 5482/DELNP/2009, Japanese Patent\nApplication with Serial Number 2009-554701, Korean Patent Application\nwith Serial\n\n***\n\nConfidential Treatment Requested\n\nNumber 10-2009-7021920, Mexican Patent Application with Serial Number\nMX/A/2009/010154, Malaysian Patent Application with Serial Number PI\n20093756, and Thailand Patent Application with Serial Number\n801001350.",
+   "start_char": 56606
+  },
+  {
+   "clause_id": "C020:s1.1.2~2",
+   "label": "s1.1.2~2",
+   "heading": "1.1.2 The United States Provisional Patent",
+   "text": "1.1.2 The United States Provisional Patent\napplication entitled \u201cEngineering the pathway for succinate production\u201d\nfiled in the United States Patent Office on April 2, 2009 and assigned\nRegistration Number/Serial Number 61/166,093 and all United States and\nforeign patents and patent applications based on this United States\nProvisional Patent Application including but not limited to PCT\napplication with Serial Number PCT/US2010/29728 filed on April 2, 2010.",
+   "start_char": 57998
+  },
+  {
+   "clause_id": "C020:s1.1.3",
+   "label": "s1.1.3",
+   "heading": "1.1.3 United States and foreign patents issued from",
+   "text": "1.1.3 United States and foreign patents issued from\nthe applications listed in 1.1.1 and 1.1.2 above and from divisional\nand continuation applications, to the extend the claims are directed to\nsubject matter specifically described in the applications listed in\n1.1.1 and 1.1.2 above and are dominated by the claims of those patent\napplications and patents issuing thereon or reissued thereof, and any\nand all foreign patents and patent applications corresponding thereto,\nall to the extend owned or controlled by UFRF with the proviso that the\nscope of these applications are consistent with the spirit of the\nLicense Agreement.",
+   "start_char": 58460
+  },
+  {
+   "clause_id": "C020:s2.1.1~2",
+   "label": "s2.1.1~2",
+   "heading": "2.1.1 License under Licensed Patents",
+   "text": "2.1.1 License under Licensed Patents\n\nUFRF hereby grants to Licensee an exclusive license, limited to the\nLicensed Field and the Licensed Territory, under the Licensed Patents\nto make, have made, use and sell Licensed Products and/or Licensed\nProcesses. This grant of exclusive license shall allow the making,\nusing and selling of Licensed Products and/or Licensed processes by\ntolling facilities owned and operated by third parties under a\nwritten agreement with the Licensee or Sub licensee. UFRF reserves\nto itself and the University of Florida the right to make and use\nLicensed product and/or Licensed Processes solely for their internal\nresearch, clinical and educational purposes. In addition, UFRF\nreserves itself, as well as to the University of\n\n***\n\nConfidential Treatment Requested\n\nFlorida and to all non-profit research institutions, the right to use\nmaterials that might be covered under Licensed Patents solely for\ntheir internal research, educational, and clinical purposes and to\nmeet all applicable governmental requirements governing the ability\nto transfer materials.",
+   "start_char": 59470
+  },
+  {
+   "clause_id": "C020:s4.2.2",
+   "label": "s4.2.2",
+   "heading": "4.2.2 Royalty Stacking",
+   "text": "4.2.2 Royalty Stacking. If licensee\nrequires the in-licensing of additional technology from a third party\nto make and sell Licensed Products or Licensed Processes in any year of\nthis Agreement, UFRF agrees to a reduction in royalty payments by the\namount of royalties actually paid by Licensee to third parties in that\nyear subject to the following conditions.\n\n(a)\n\nUFRF shall be notified in writing\n30 days in advance of any required in-licensing Agreement and\nLicensee shall provide a copy of such in-license agreement.\n\n(b)\n\nLicensee actually pays royalties\nto a third party licensor before the actual reduction in\nroyalties paid to UFRF is applied.\n\n(c)\n\nThe royalty reduction will only\napply to third party technology that is in-licensed and\nintegrated into a Licensed product or Licensed Process that is\nsold to a customer. The Royalties on Licensed Products or\nLicensed Processes that do not require the third party\ntechnology shall not be reduced.\n\n(d)\n\nNotwithstanding the royalty\nreductions allowed by this Subsection 4.2.2, the royalty paid to\nUFRF on Licensed Products or Licensed processes will never be\nless [...***...] of Net Sales, even if the actual amount of\nroyalties paid to the third party would mathematically reduce\nthe royalty below [...***...].\n\n(e)\n\nRoyalty reductions apply on a\nyear-to-year basis and do not carry over from one year to the\nnext.",
+   "start_char": 60644
+  },
+  {
+   "clause_id": "C020:s5~2",
+   "label": "s5~2",
+   "heading": "5 The provisions of Section 4",
+   "text": "5. The provisions of Section 4.3.2 of the License Agreement is amended as follows:\n\nIn the Third Column \u2014 Fourth Row of the Table entitled \u201cFor Succinic Acid\nApplications:\u201d on Page 6 of the License Agreement, the date \u201cDecember 31, 2009\u201d is\nreplaced with the sentence \u201cTo be paid upon the issuance of a patent by the United\nStates Patent and Trademark Office.\u201d\n\n***\n\nConfidential Treatment Requested",
+   "start_char": 62020
+  },
+  {
+   "clause_id": "C020:s6",
+   "label": "s6",
+   "heading": "6 The provisions of Section 8",
+   "text": "6. The provisions of Section 8.3 (\u201cLicensed Patents\u201d) of the License Agreement is\nreplaced in its entirety with the following:",
+   "start_char": 62421
+  },
+  {
+   "clause_id": "C020:s8.3~2",
+   "label": "s8.3~2",
+   "heading": "8.3 UFRF shall diligently strive to make a decision on whether UFRF",
+   "text": "8.3 UFRF shall diligently strive to make a decision on whether UFRF\nwill bring an infringement action against the alleged infringer within thirty\n(30) days of being notified of any alleged infringement. If within seventy\nfive (75) after having been notified of any alleged infringement, UFRF shall\nhave been unsuccessful in persuading the alleged infringer to desist and shall\nnot have brought an infringement action against the alleged infringer, or if\nUFRF shall notify Licensee at any time prior thereto of its intention not to\nbring suit against the alleged infringer, then, and in those events only,\nLicensee shall have the right, but shall not be obligated, to prosecute at its\nown expense any infringement of the Licensed Patents, and Licensee may, for\nsuch purposes, use the name of UFRF as party plaintiff. No settlement, consent\njudgment or other voluntary final disposition of the suit may be entered into\nwithout the consent of UFRF, which consent shall not be unreasonably withheld.\nLicensee shall indemnify UFRF against any order for costs that may be made\nagainst UFRF in such proceedings.",
+   "start_char": 62549
+  },
+  {
+   "clause_id": "C020:s7",
+   "label": "s7",
+   "heading": "7 The provisions of Section 8",
+   "text": "7. The provisions of Section 8.4 of the License Agreement is replaced in its\nentirety with the following:",
+   "start_char": 63655
+  },
+  {
+   "clause_id": "C020:s8.4~2",
+   "label": "s8.4~2",
+   "heading": "8.4 In the event that Licensee shall undertake the enforcement by",
+   "text": "8.4 In the event that Licensee shall undertake the enforcement by\nlitigation and/or defense of the Licensed Patents by litigation, any recovery\nof damages by Licensee for any such suit shall be applied first in satisfaction\nof any reimbursed expenses and legal fees of Licensee relating to the suit, and\nnext toward reimbursement of UFRF for any legal fees, and unreimbursed\nexpenses. The balance remaining from any such recovery shall be divided in the\nratio of [...***...]% to Licensee and [...***...]% to UFRF. In the event that\nUFRF shall undertake the enforcement by litigation and/or defense of the\nLicensed Patents by litigation, any recovery of damages by UFRF for any such\nsuit shall be applied first in satisfaction of any reimbursed expenses and\nlegal fees of UFRF relating to the suit, and next toward reimbursement of\nLicensee for any legal fees, and unreimbursed expenses. The balance remaining\nfrom any such recovery shall be divided in the ratio of [...***...]% to UFRF\nand [...***...]% to Licensee.",
+   "start_char": 63762
+  },
+  {
+   "clause_id": "C020:s8",
+   "label": "s8",
+   "heading": "8 The provisions of Section 10 of the License Agreement is replaced in its",
+   "text": "8. The provisions of Section 10 of the License Agreement is replaced in its\nentirety with the following:",
+   "start_char": 64779
+  },
+  {
+   "clause_id": "C020:s10",
+   "label": "s10",
+   "heading": "10 Assignability",
+   "text": "10. Assignability\n\nThis Agreement may not be transferred or assigned by Licensee except with\nthe prior written consent of UFRF and UFRF will not withhold such a written\nconsent unreasonably.\n\n***\n\nConfidential Treatment Requested",
+   "start_char": 64885
+  },
+  {
+   "clause_id": "C020:s9",
+   "label": "s9",
+   "heading": "9 All other provisions of the License Agreement shall remain in full force and",
+   "text": "9. All other provisions of the License Agreement shall remain in full force and\neffect and unmodified by this amendment.",
+   "start_char": 65116
+  },
+  {
+   "clause_id": "C020:s11",
+   "label": "s11",
+   "heading": "11 Governing Law",
+   "text": "11. Governing Law: The First Amendment to License Agreement No. A6126 shall be\ngoverned by and construed in accordance with the laws of the State of Florida.\n\n IN WITNESS WHEREOF, the PARTIES hereto have duly executed this First Amendment to the License\nAgreement on the dates indicated below.\n\nUNIVERSITY OF FLORIDA RESEARCH FOUNDATION, INC.\n\nBy:\n\n/s/ David L. Day\n\nDate: April 29, 2010 \n\nDavid L. Day\n\nDirector, Office of Technology Licensing\n\nMYRIANT TECHNOLOGIES LLC\n\nBy:\n\n/s/ Stephen J. Gatto\n\nDate: April 29, 2010 \n\nStephen J. Gatto\n\nChief Executive Officer\n\n***\n\nConfidential Treatment Requested\n\nSECOND AMENDMENT TO LICENSE AGREEMENT\n\nNo. A6126\n\n This Agreement, effective September 15, 2010, is between the University of Florida Research\nFoundation, Inc., a not-for-profit corporation duly organized and existing under the laws of the\nState of Florida and having its principal office at 223 Grinter Hall, Gainesville, Florida 32611\nU.S.A. (hereinafter referred to as \u201cUFRF\u201d), and Myriant Technologies LLC, a company duly recognized\nunder the laws of the State of Delaware, and having its principle office at 2 Batterymarch Park,\nSuite 301, Quincy, MA 02169 (hereinafter referred to as \u201cAssignee\u201d).\n\n WHEREAS, UFRF and BioEnergy International LLC, a company duly organized under the laws of the\nState of Delaware, and having its principle office at 2 Batterymarch Park, Suite 301, Quincy, MA\n02169 (hereinafter referred to as \u201cLicensee\u201d) entered into a license agreement No. A6126 effective\nNovember 30, 2007, (hereinafter \u201cLicense Agreement\u201d);\n\n WHEREAS, UFRF and Licensee amended the License Agreement by a First Amendment on April 26,\n2010;\n\n WHEREAS, UFRF and Licensee consented to the assignment of the License Agreement from Licensee\nto Assignee on July 10, 2009;\n\n WHEREAS, UFRF and Assignee (collectively \u201cthe Parties\u201d) now wish to amend certain terms of the\nLicense Agreement;\n\n NOW THEREFORE, in consideration of the mutual covenants and agreement set forth below, the\nParties hereby amend the License Agreement as follows:",
+   "start_char": 65368
+  },
+  {
+   "clause_id": "C020:s1.1.1~2",
+   "label": "s1.1.1~2",
+   "heading": "1.1.1 The International Patent Application Number",
+   "text": "1.1.1 The International Patent Application Number\nPCT/US2008/057439 entitled \u201cMaterials and methods for efficient\nsuccinate and malate production\u201d filed on March 19, 2008, published\nunder Patent Cooperation Treaty by World Intellectual Property\nOrganization on September 25, 2008 and assigned an International\nPublication Number WO 2008/115958 claiming priority to the United\nStates Provisional Patent Application filed on March 20, 2007 with the\nSerial Number 60/895,806 and all United States and foreign patents and\npatent applications based on this International Patent Application\nincluding but not limited to the US Utility patent application with the\nSerial Number US 12/529,826, Australian Patent Application with Serial\nNumber 2008228948, Brazilian Patent Application with Serial Number\nP10809400-4, Canadian Patent Application with Serial Number 2688938,\nChinese Patent Application with Serial Number\n\n***\n\nConfidential Treatment Requested\n\n200880008975.10, EPO Patent Application with Serial Number 8799619.5,\nIndian Patent Application with Serial Number 5482/DELNP/2009,\nJapanese Patent Application with Serial Number 2009-554701, Korean\nPatent Application with Serial Number 10-2009- 7021920, Mexican\nPatent Application with Serial Number MX/A/2009/010154, Malaysian\nPatent Application with Serial Number PI 20093756, and Thailand\nPatent Application with Serial Number 801001350.",
+   "start_char": 67636
+  },
+  {
+   "clause_id": "C020:s1.1.2~3",
+   "label": "s1.1.2~3",
+   "heading": "1.1.2 The United States Provisional Patent",
+   "text": "1.1.2 The United States Provisional Patent\napplication entitled \u201cEngineering the pathway for succinate production\u201d\nfiled in the United States Patent Office on April 2, 2009 and assigned\nRegistration Number/Serial Number 61/166,093 and all United States and\nforeign patents and patent applications based on this United States\nProvisional Patent Application including but not limited to PCT\napplication with Serial Number PCT/US2010/29728 filed on April 2, 2010.\n\nThe United States Provisional Patent application entitled \u201cL-Malate\nproduction by metabolically engineered Escherichia coif\u2019 filed in the\nUnited States Patent Office on September 1, 2010, and assigned\nRegistration Number/Serial Number 61/379,077 and all United States\nand foreign patents and patent applications based on this United\nStates Provisional Patent Application.",
+   "start_char": 69029
+  },
+  {
+   "clause_id": "C020:s1.1.3~2",
+   "label": "s1.1.3~2",
+   "heading": "1.1.3 United States and foreign patents issued from",
+   "text": "1.1.3 United States and foreign patents issued from\nthe applications listed in 1.1.1 and 1.1.2 above and from divisional\nand continuation applications, to the extend the claims are directed to\nsubject matter specifically described in the applications listed in\n1.1.1 and 1.1.2 above and are dominated by the claims of those patent\napplications and patents issuing thereon or reissued thereof, and any\nand all foreign patents and patent applications corresponding thereto,\nall to the extend owned or controlled by UFRF with the proviso that the\nscope of these applications are consistent with the spirit of the\nLicense Agreement.",
+   "start_char": 69864
+  },
+  {
+   "clause_id": "C020:s4",
+   "label": "s4",
+   "heading": "4 Governing Law",
+   "text": "4. Governing Law: The Second Amendment to License Agreement No. A6126 shall be\ngoverned by and construed in accordance with the laws of the State of Florida.\n\n***\n\nConfidential Treatment Requested\n\n IN WITNESS WHEREOF, the PARTIES hereto have duly executed this Second Amendment to the License\nAgreement on the dates indicated below.\n\nUNIVERSITY OF FLORIDA RESEARCH FOUNDATION, INC.\n\nBy:\n\n/s/ David L. Day\n\nDate: October 4, 2010 \n\nDavid L. Day\n\nDirector, Office of Technology Licensing\n\nMYRIANT TECHNOLOGIES LLC\n\nBy:\n\n/s/ Stephen J. Gatto\n\nDate: September 15, 2010 \n\nStephen J. Gatto\n\nChief Executive Officer\n\n***\n\nConfidential Treatment Requested\n\nTHIRD AMENDMENT TO LICENSE AGREEMENT\n\nNo. A6126\n\nThis Agreement, effective May 20, 2011 (the \u201cEffective Date\u201d), is between the University of Florida\nResearch Foundation, Inc., a not-for-profit corporation duly organized and existing under the laws\nof the State of Florida and having its principal office at 223 Grinter Hall, Gainesville, Florida\n32611 U.S.A. (hereinafter referred to as \u201cUFRF\u201d) and Myriant Technologies Inc, a company duly\nrecognized under the laws of the State of Delaware, and having its principle office at 2\nBatterymarch Park, Suite 301, Quincy, MA 02169 (hereinafter referred to as \u201cAssignee\u201d). UFRF and\nAssignee are individually referred as Party and collectively as Parties.\n\n WHEREAS, UFRF and BioEnergy International LLC, a company duly organized under the laws of the\nState of Delaware, and having its principle office at 2 Batterymarch Park, Suite 301, Quincy, MA\n02169 (hereinafter referred to as \u201cLicensee\u201d) entered into a license agreement No. A6126 effective\nNovember 30, 2007, (hereinafter \u201cLicense Agreement\u201d);\n\n WHEREAS, UFRF consented to the assignment of the License Agreement from Licensee to Assignee\non July 10, 2009;\n\n WHEREAS, UFRF and Assignee amended the License Agreement by a First Amendment on April 26,\n2010;\n\n WHEREAS, UFRF and Assignee amended the License Agreement by a Second Amendment on September\n15, 2010;\n\n WHEREAS, UFRF and Assignee (collectively \u201cthe Parties\u201d) now wish to amend certain terms of the\nLicense Agreement such that certain items in the First Amendment and the entire Second Amendments\nare replaced by this Third Amendment;\n\n NOW THEREFORE, in consideration of the mutual covenants and agreement set forth below, the\nParties hereby amend the License Agreement as follows:",
+   "start_char": 70746
+  },
+  {
+   "clause_id": "C020:s1.1.1~3",
+   "label": "s1.1.1~3",
+   "heading": "1.1.1 The International Patent Application Number PCT/US2008/057439",
+   "text": "1.1.1 The International Patent Application Number PCT/US2008/057439\nentitled \u201cMaterials and methods for efficient succinate and malate production\u201d\nfiled on March 19, 2008, published under Patent Cooperation Treaty by World\nIntellectual Property Organization on September 25, 2008 and assigned an\nInternational Publication Number WO 2008/115958\n\n***\n\nConfidential Treatment Requested\n\nclaiming priority to the United States Provisional Patent Application filed\non March 20, 2007 with the Serial Number 60/895,806 and all United States\nand foreign patents and patent applications based on this International\nPatent Application including but not limited to the US Utility patent\napplication with the Serial Number US 12/529,826, Australian Patent\nApplication with Serial Number 2008228948, Brazilian Patent Application with\nSerial Number P10809400-4, Canadian Patent Application with Serial Number\n2688938, Chinese Patent Application with Serial Number 200880008975.10, EPO\nPatent Application with Serial Number 8799619.5, Indian Patent Application\nwith Serial Number 5482/DELNP/2009, Japanese Patent Application with Serial\nNumber 2009-554701, Korean Patent Application with Serial Number\n10-2009-7021920, Mexican Patent Application with Serial Number\nMX/A/2009/010154, Malaysian Patent Application with Serial Number PI\n20093756, and Thailand Patent Application with Serial Number 801001350.",
+   "start_char": 73345
+  },
+  {
+   "clause_id": "C020:s1.1.2~4",
+   "label": "s1.1.2~4",
+   "heading": "1.1.2 The United States Provisional Patent application entitled",
+   "text": "1.1.2 The United States Provisional Patent application entitled\n\u201cEngineering the pathway for succinate production\u201d filed in the United States\nPatent Office on April 2, 2009 and assigned Registration Number/Serial Number\n61/166,093 and all United States and foreign patents and patent applications\nbased on this United States Provisional Patent Application including but not\nlimited to PCT application with Serial Number PCT/US2010/29728 filed on April\n2, 2010.",
+   "start_char": 74737
+  },
+  {
+   "clause_id": "C020:s1.1.3~3",
+   "label": "s1.1.3~3",
+   "heading": "1.1.3 United States and foreign patents issued from the applications",
+   "text": "1.1.3 United States and foreign patents issued from the applications\nlisted in 1.1.1 and 1.1.2 above and from divisional and continuation\napplications, to the extend the claims are directed to subject matter\nspecifically described in the applications listed in 1.1.1 and 1.1.2 above and\nare dominated by the claims of those patent applications and patents issuing\nthereon or reissued thereof, and any and all foreign patents and patent\napplications corresponding thereto, all to the extent owned or controlled by\nUFRF.",
+   "start_char": 75199
+  },
+  {
+   "clause_id": "C020:s1.3~2",
+   "label": "s1.3~2",
+   "heading": "1.3 \u201cNet Sales\u201d shall mean the amount invoiced on sales of Licensed",
+   "text": "1.3 \u201cNet Sales\u201d shall mean the amount invoiced on sales of Licensed\nProduct and/or Licensed Processes by Licensee or Sublicensee after deducting,\nif not already deducted in the amount invoiced;\n\n\u2022\n\nTrade and/or quantity discounts\n\n\u2022\n\nCredits on returns and allowances\n\n***\n\nConfidential Treatment Requested\n\n\u2022\n\nOutbound transportation costs paid\n\n\u201cNet Sales\u201d shall not include the transfer of reasonable quantities of a\nLicensed Product to an Affiliate or Third Party for promotional purposes\nwithout charge. For the purpose of calculations of royalty payment, the Net\nSales is not determined on the basis of output from the individual plants\nbut it is based on the aggregated annual production of Licensed Product from\nall the manufacturing plants owned and, or operated either by Licensee or\nSublicensee(s) throughout the world during that year.",
+   "start_char": 75822
+  },
+  {
+   "clause_id": "C020:s1.5~2",
+   "label": "s1.5~2",
+   "heading": "1.5 The term \u201cSublicensee\u201d shall mean any Affiliate or Third Party",
+   "text": "1.5. The term \u201cSublicensee\u201d shall mean any Affiliate or Third Party\nto whom Licensee confers the right to make, use or sell Licensed Product and/or\nLicensed Processes.",
+   "start_char": 76776
+  },
+  {
+   "clause_id": "C020:s1.8",
+   "label": "s1.8",
+   "heading": "1.8 \u201cLicensed Field\u201d shall mean the practice of the Licensed",
+   "text": "1.8 \u201cLicensed Field\u201d shall mean the practice of the Licensed\nProcesses for the production of succinic acid and all of its derivatives\nthereof and the use of succinic acid and its derivatives for all purposes.",
+   "start_char": 77053
+  },
+  {
+   "clause_id": "C020:s1.10",
+   "label": "s1.10",
+   "heading": "1.10 \u201cThird Party\u201d shall mean any person or entity other than a",
+   "text": "1.10 \u201cThird Party\u201d shall mean any person or entity other than a\nParty to this Agreement or an Affiliate of a Party to this Agreement.",
+   "start_char": 77345
+  },
+  {
+   "clause_id": "C020:s6~2",
+   "label": "s6~2",
+   "heading": "6 Section 2",
+   "text": "6. Section 2.1.1 (\u201cLicensed Under Licensed Patents\u2019\u201d) of the License Agreement is replaced in\nits entirety with the following:",
+   "start_char": 77480
+  },
+  {
+   "clause_id": "C020:s2.1.1~3",
+   "label": "s2.1.1~3",
+   "heading": "2.1.1 License Under Licensed Patents",
+   "text": "2.1.1 License Under Licensed Patents. UFRF hereby grants to\nLicensee an exclusive license, limited to the Licensed Field and the Licensed\nTerritory, under the Licensed Patents, to make, have made, use and sell\nLicensed Products and/or to practice Licensed Processes. This grant of\nexclusive license shall allow the making, using and selling of Licensed\nProducts and/or the practice of Licensed Processes by tolling facilities owned\nand operated by third parties under a written agreement with the Licensee or\nSublicensee. UFRF reserves to itself and the University of Florida the\n\n***\n\nConfidential Treatment Requested\n\nright to make and use Licensed Products and/or Licensed Processes solely for\ntheir internal research, clinical, and educational purposes. In addition,\nUFRF reserves to itself, as well as to the University of Florida and to all\nnon-profit research institutions (which other non-profit research\ninstitutions shall have no right to grant further sublicenses), the right to\nuse materials that might be covered under Licensed Patents solely for their\ninternal research, educational, and clinical purposes and to meet all\napplicable governmental requirements governing the ability to transfer\nmaterials.",
+   "start_char": 77608
+  },
+  {
+   "clause_id": "C020:s2.2.1~2",
+   "label": "s2.2.1~2",
+   "heading": "2.2.1 Licensee may grant written Sublicenses to Affiliates on prior notice to UFRF",
+   "text": "2.2.1. Licensee may grant written Sublicenses to Affiliates on prior notice to UFRF.\nLicensee may grant written Sublicenses to Third Parties subject to UFRF prior\nreview and consent which review and consent shall not be unreasonably withheld\nor delayed. Any agreement granting a Sublicense shall state that the\nSublicense is subject to the termination provisions as defined in Section 9.8\nof this Agreement. Licensee shall have the same responsibility for the\nactivities of any Sublicensee as if the activities were directly those of\nLicensee.",
+   "start_char": 78918
+  },
+  {
+   "clause_id": "C020:s2.2.2~2",
+   "label": "s2.2.2~2",
+   "heading": "2.2.2 In respect to Sublicenses granted by Licensee under Section",
+   "text": "2.2.2 In respect to Sublicenses granted by Licensee under Section\n2.2.1, Licensee shall pay a royalty on Net Sales according to Section 4.2.1 In\naddition, Licensee shall pay UFRF (subject to Permitted Deductions provided\nthat fair and commercially reasonable sublicense fees are paid to UFRF in\nconjunction with such transaction) [...***...] of any fees received by Licensee\nfrom any Sublicensee up to $[...***...]; [...***...] of any fees between\n$[...***...] and $[...***...]; and [...***...] of fees above $[...***...].\nLicensee shall not receive from Sublicensee anything of value in lieu of cash\npayments in consideration for any Sublicense under this Agreement without the\nexpress prior written permission of UFRF.",
+   "start_char": 79554
+  },
+  {
+   "clause_id": "C020:s2.2.3~2",
+   "label": "s2.2.3~2",
+   "heading": "2.2.3 \u201cPermitted Deductions\u201d means",
+   "text": "2.2.3 \u201cPermitted Deductions\u201d means: (i) funds received as\nconsideration for equity purchases of Licensee\u2019s securities by a Sublicensee at\nthe fair market value of such equities, (ii) payments received by Licensee\u2019s\nfrom any Sublicensee for purposes of paying Licensee for any future research\nrequested by the Sublicensee, for development, testing, or engineering\n\n***\n\nConfidential Treatment Requested\n\nservices actually undertaken by or for Licensee related to any Licensed\nProduct or Licensed Process. For greater clarity, payment by a Sublicensee\nfor future research expenses incurred by or for Licensee after the Effective\nDate for research which has not been requested by Sublicensee and has been\nconducted by Licensee as Licensee diligent pursuit of the Licensed Patents\nshall not be considered a Permitted Deduction.",
+   "start_char": 80367
+  },
+  {
+   "clause_id": "C020:s3.1.3~2",
+   "label": "s3.1.3~2",
+   "heading": "3.1.3 Licensee agrees that the first commercial sale of one or more",
+   "text": "3.1.3 Licensee agrees that the first commercial sale of one or more\nLicensed Product shall occur on or before June 2014 or UFRF shall have the\nright to terminate the Agreement pursuant to Section 9.4 hereto. In addition,\nLicensee will meet the milestones shown in Appendix D or UFRF shall have the\nright to terminate the Agreement pursuant to Section 9.4. Licensee will notify\nUFRF in writing as each milestone is met.",
+   "start_char": 81284
+  },
+  {
+   "clause_id": "C020:s4.2.1~2",
+   "label": "s4.2.1~2",
+   "heading": "4.2.1 Royalty on Licensed Patents",
+   "text": "4.2.1 Royalty on Licensed Patents. In addition to other\npayments required by this Agreement, Licensee agrees to pay to UFRF as earned\nroyalties a royalty calculated as a percentage of Net Sales of Licensed\nProducts which, if not for this Agreement, would infringe Licensed Patents, in\naccordance with the terms and conditions of this Agreement. The royalty is\ndeemed earned as of the earlier of the date the Licensed Product and or\nLicensed Process is actually sold and paid (or the date an invoice is sent by\nLicensee or its Sublicensee(s), or the date a Licensed Product and/or Licensed\nProcess is transferred to a Third Party for any promotional reasons. For each\ncalendar year or partial calendar year during the term of this Agreement,\nLicensee shall pay royalties at the following rates: [...***...] of aggregate\nNet Sales for the first [...***...] of Licensed Product; [...***...] of\naggregate Net Sales between [...***...] and [...***...] of Licensed Product,\nand [...***...] of aggregate Net Sales over [...***...] of Licensed Product.",
+   "start_char": 81828
+  },
+  {
+   "clause_id": "C020:s12",
+   "label": "s12",
+   "heading": "12 Section 4",
+   "text": "12. Section 4.2.2 (Royalty Stacking) that was added in the First Amendment is hereby eliminated\nin this Third Amendment.",
+   "start_char": 82874
+  },
+  {
+   "clause_id": "C020:s13~2",
+   "label": "s13~2",
+   "heading": "13 Section 4",
+   "text": "13. Section 4.3.2 of the License Agreement, as subsequently amended in the First Amendment, is\nreplaced in its entirety with the following:\n\n***\n\nConfidential Treatment Requested",
+   "start_char": 82996
+  },
+  {
+   "clause_id": "C020:s4.3.2~2",
+   "label": "s4.3.2~2",
+   "heading": "4.3.2 In addition to all other payments required under this",
+   "text": "4.3.2 In addition to all other payments required under this\nAgreement, Licensee agrees to pay UFRF Milestone payments, as follows:\n\nEvent\n\nPayment\n\nDate\n\nPilot scale production of the Licensed\nProduct (production of an aggregate) 1,000\nKilos of polymer grade Succinic Acid)\n\n$\n10,000\n\nJune 30, 2010\n\nUpon the issuance of the primary US\nlicensed patent (US Application #\n12/529,826)\n\n$\n9,000\n\nCustomers commit to purchase an aggregate\n500 metric tons of polymer grade succinic\nacid\n\n$\n30,000\n\nDecember 31, 2013",
+   "start_char": 83176
+  },
+  {
+   "clause_id": "C020:s14",
+   "label": "s14",
+   "heading": "14 Section 10 (\u201cAssignability\u201d) of the License Agreement and as revised in the Firs",
+   "text": "14. Section 10 (\u201cAssignability\u201d) of the License Agreement and as revised in the First Amendment\nis replaced in its entirety with the following:",
+   "start_char": 83687
+  },
+  {
+   "clause_id": "C020:s10~2",
+   "label": "s10~2",
+   "heading": "10 Assignability",
+   "text": "10. Assignability\n\nThis Agreement may be transferred or assigned by Licensee to an Affiliate of\nLicensee on prior notice to UFRF; provided, however, that Licensee shall remain\nliable to UFRF for the performance by such Affiliates of its obligations hereunder.\nLicensee will provide to UFRF a copy of any documents that assign its rights and\nobligations to an Affiliate or another entity. The agreement may not be transferred\nor assigned to a Third Party by Licensee except with the prior written consent of\nUFRF and UFRF will not withhold such a written consent unreasonably.",
+   "start_char": 83832
+  },
+  {
+   "clause_id": "C020:s16",
+   "label": "s16",
+   "heading": "16 All other provisions of the License Agreement shall remain in full force and eff",
+   "text": "16. All other provisions of the License Agreement shall remain in full force and effect and\nunmodified by this amendment.",
+   "start_char": 84715
+  },
+  {
+   "clause_id": "C020:s17",
+   "label": "s17",
+   "heading": "17 The amendment shall be executed in duplicate and shall be referred to as the Thi",
+   "text": "17. The amendment shall be executed in duplicate and shall be referred to as the Third Amendment\nto License Agreement No. A6126.",
+   "start_char": 84838
+  },
+  {
+   "clause_id": "C020:s18",
+   "label": "s18",
+   "heading": "18 Governing Law",
+   "text": "18. Governing Law: The Third Amendment to License Agreement No. A6126 shall be governed by and\nconstrued in accordance with the laws of the State of Florida.\n\nIN WITNESS WHEREOF, the PARTIES hereto have duly executed this Third Amendment to the License\nAgreement on the dates indicated below.\n\nUNIVERSITY OF FLORIDA RESEARCH FOUNDATION, INC.\n\nBy\n\n/s/ David L. Day\n\nDATE: May 18, 2011 \n\nDavid L. Day\n\nDirector, Office of Technology Licensing\n\nMYRIANT TECHNOLOGIES INC.\n\nBy\n\n/s/ Stephen J. Gatto\n\nDATE: May 20, 2011 \n\nStephen J. Gatto\n\nChief Executive Officer\n\n***\n\nConfidential Treatment Requested",
+   "start_char": 84968
+  }
+ ]
+}

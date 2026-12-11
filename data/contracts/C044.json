@@ -1,0 +1,242 @@
+{
+ "contract_id": "C044",
+ "meta": {
+  "contract_id": "C044",
+  "contract_type": "services",
+  "company": "DUN & BRADSTREET CORP/NW",
+  "cik": "1115222",
+  "accession": "0001115222-17-000007",
+  "filename": "a201610-kxexhibit104.htm",
+  "exhibit": "EX-10.4",
+  "form": "10-K",
+  "filed": "2017-02-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/1115222/000111522217000007/a201610-kxexhibit104.htm",
+  "chars": "15357"
+ },
+ "clauses": [
+  {
+   "clause_id": "C044:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.4\nSTATEMENT OF WORK NUMBER 9 UNDER FIRST AMENDED AND RESTATED GMSA\n\nExhibit\n\nExhibit 10.4\n\n\u201c***\u201d = CONFIDENTIAL PORTIONS OF THIS DOCUMENT HAVE BEEN OMITTED AND HAVE BEEN SEPARATELY FILED WITH THE SECURITIES AND EXCHANGE COMMISSION PURSUANT TO AN APPLICATION FOR CONFIDENTIAL TREATMENT UNDER RULE 24B-2 UNDER THE SECURITIES EXCHANGE ACT OF 1934, AS AMENDED. \n\nSTATEMENT OF WORK NUMBER 9\nunder\n\nFIRST AMENDED AND RESTATED\nGLOBAL MASTER SERVICES AGREEMENT\nby and between\nDUN & BRADSTREET, INC.\nand\nENSONO, LP\n\nJanuary 1, 2017\n1. BACKGROUND\n1.1 Contractual Background\n1.2 Goals and Objectives of this SOW\n1.3 Construction\n2. GENERAL\n2.1 Coordination of Documents\n2.2 Use of Defined Terms\n3. SERVICES\n3.1 General\n3.2 Location of Services\n3.3 Service Levels\n3.4 Service Level Credits\n3.5 Disaster Recovery\n3.6 Procedures Manual\n4. TERM AND TERMINATION\n4.1 Term of SOW\n4.2 Termination\n5. CHARGES\n6. ADDITIONAL PROVISIONS\n6.1 Clarification Regarding Software\n7. MISCELLANEOUS\n7.1 Entire Agreement; Amendment\n7.2 Notices Provision",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C044:s8",
+   "label": "s8",
+   "heading": "8 TERMS OF THIS SOW THAT TAKE PRECEDENCE OVER THE TERMS OF THE AGREEMENT",
+   "text": "8. TERMS OF THIS SOW THAT TAKE PRECEDENCE OVER THE TERMS OF THE AGREEMENT\n\n-i-\n\nLIST OF SCHEDULES/EXHIBITS TO THIS SOW\nSchedule A\nServices\nExhibit A-1\nTransition Plan\nExhibit A-2\n[Intentionally Omitted]",
+   "start_char": 1052
+  },
+  {
+   "clause_id": "C044:exA-3",
+   "label": "exA-3",
+   "heading": "Exhibit A-3",
+   "text": "Exhibit A-3\nTermination/Expiration Assistance\nExhibit A-4\n[Intentionally Omitted]",
+   "start_char": 1259
+  },
+  {
+   "clause_id": "C044:exA-5",
+   "label": "exA-5",
+   "heading": "Exhibit A-5",
+   "text": "Exhibit A-5\nFinancial Responsibility Matrix\nExhibit A-6\nD&B Location Matrix\nExhibit A-7\n[Intentionally Omitted]\nExhibit A-8\nReports",
+   "start_char": 1343
+  },
+  {
+   "clause_id": "C044:exA-9",
+   "label": "exA-9",
+   "heading": "Exhibit A-9",
+   "text": "Exhibit A-9\nManaged Public Cloud Services\nSchedule B\nService Levels\nExhibit B-1\nService Levels",
+   "start_char": 1479
+  },
+  {
+   "clause_id": "C044:exB-2",
+   "label": "exB-2",
+   "heading": "Exhibit B-2",
+   "text": "Exhibit B-2\nPoint of Customer Entry Service Levels",
+   "start_char": 1577
+  },
+  {
+   "clause_id": "C044:exB-3",
+   "label": "exB-3",
+   "heading": "Exhibit B-3",
+   "text": "Exhibit B-3\nMainframe Subsystem Service Levels\nExhibit B-4\nCritical Processing Jobs\nExhibit B-5\nBatch and Fulfillment Jobs",
+   "start_char": 1629
+  },
+  {
+   "clause_id": "C044:exB-6",
+   "label": "exB-6",
+   "heading": "Exhibit B-6",
+   "text": "Exhibit B-6\nService Request Categorization\nSchedule C\nCharges",
+   "start_char": 1755
+  },
+  {
+   "clause_id": "C044:exC-1",
+   "label": "exC-1",
+   "heading": "Exhibit C-1",
+   "text": "Exhibit C-1\nResource Categories and Resource Units\nExhibit C-2\nResource Unit Rates\nExhibit C-3\nFixed Fee Services\nExhibit C-4\nT&M Rates\nExhibit C-5\nForm of Ensono Invoice\nExhibit C-6\nPass-Through Expenses\nExhibit C-7\n[Intentionally Omitted]",
+   "start_char": 1819
+  },
+  {
+   "clause_id": "C044:exC-8",
+   "label": "exC-8",
+   "heading": "Exhibit C-8",
+   "text": "Exhibit C-8\nStandard Service Configurations\nSchedule D\nList of Key Ensono Positions\nSchedule E\nSubcontractors",
+   "start_char": 2067
+  },
+  {
+   "clause_id": "C044:exF",
+   "label": "exF",
+   "heading": "Schedule F",
+   "text": "Schedule F\nBatch Systems Subjection to 2 Day Rule in Section 10.2\nSchedule G-1\nD&B Competitors\nSchedule G-2\nEnsono Competitors\nSchedule H\nList of Software",
+   "start_char": 2180
+  },
+  {
+   "clause_id": "C044:exI",
+   "label": "exI",
+   "heading": "Schedule I",
+   "text": "Schedule I\nD&B Security & Data Protection Standards\nSchedule J\nAuditor NDA",
+   "start_char": 2339
+  },
+  {
+   "clause_id": "C044:exK",
+   "label": "exK",
+   "heading": "Schedule K",
+   "text": "Schedule K\nEnsono Employment/Background Screening\nSchedule L\nForm of SOW\nSchedule M\nAWS Terms\nSchedule N\nFinancial Thresholds\nSchedule O\nTransfer Regulations\nSchedule P\n***\nSchedule Q\nEnsono Use of D&B Facilities\nSchedule S\nCertificate of Insurance\nSchedule T\n12 Month Rule Charges",
+   "start_char": 2416
+  },
+  {
+   "clause_id": "C044:exU",
+   "label": "exU",
+   "heading": "Schedule U",
+   "text": "Schedule U\nData Transfer Agreement\n\n-ii-\n\nSTATEMENT OF WORK #9\n\nSTATEMENT OF WORK #9 (this \u201cSOW\u201d or \u201cSOW #9\u201d) is made and effective as of January 1, 2017 (the \u201cSOW Effective Date\u201d), by and between DUN & BRADSTREET, INC., a Delaware corporation (\u201cD&B\u201d), and ENSONO, LP, a Delaware limited partnership (\u201cEnsono\u201d).\n1. BACKGROUND",
+   "start_char": 2707
+  },
+  {
+   "clause_id": "C044:exU.s1.1",
+   "label": "exU.s1.1",
+   "heading": "Schedule U > 1.1 Contractual Background",
+   "text": "1.1Contractual Background\n(a)D&B and Acxiom Corporation (\u201cAcxiom\u201d) entered into an Information Technology Outsourcing Services Agreement made and executed as of July 27, 2006, which was amended, restated, and renamed by the Global Master Services Agreement, dated as of June 2, 2008, that was assigned by Acxiom to Ensono on July 21, 2015. Simultaneously with the execution and delivery of this SOW #9 D&B and Ensono have amended and restated the Global Master Services Agreement (entitling it the \u201cFirst Amended and Restated Global Master Services Agreement\u201d, as so amended and restated, and as it may be further amended and/or restated from time to time, the \u201cAgreement\u201d).\n(b)The Agreement contemplates that the parties and their respective Affiliates may enter into statements of work that are governed by and subject to the Agreement. This is Statement of Work #9 under the Agreement. There are no other existing SOWs under the Agreement, this SOW is labeled No. 9 solely for consistency in the parties\u2019 working relationship.",
+   "start_char": 3036
+  },
+  {
+   "clause_id": "C044:exU.s1.2",
+   "label": "exU.s1.2",
+   "heading": "Schedule U > 1.2 Goals and Objectives of this SOW",
+   "text": "1.2Goals and Objectives of this SOW\nD&B and Ensono agree upon the following background, goals and objectives for this SOW: \n(a)D&B operates in a wide range of businesses across a wide geographic area. Uninterrupted high quality IT infrastructure services are mission critical to D&B\u2019s business. Without them D&B is unable to sell its products. D&B requires a supplier that understands D&B\u2019s business, has world class facilities, is willing to make initial and ongoing investment in transformation and technology evolution during the SOW Term (as defined in Section 4.10 of this SOW), and delivers Services with a quality of execution consistent with their criticality to D&B\u2019s business. \n(b)The parties desire to restructure certain portions of the economics of the transaction, eliminating the Annual Services Charge/ARC/RRC methodology and replacing it with a price times quantity relationship with stipulated annual minimums.\n(c)D&B seeks a flexible relationship that allows D&B to:\n(i)take advantage of evolving technologies;\n\nConfidential -1-\n\n(ii)receive services for businesses that D&B may acquire or divest in the future; and/or \n(iii)change platforms or methods of service delivery, or move operations outside the United States, if beneficial to D&B\u2019s business needs or strategy. \n(d)D&B requires a supplier that is responsive to changes, requests, and incidents in the environment; has personnel available and approachable for strategy, help, advice and discussion as desired by D&B; and facilitates cooperation, teamwork and clear governance structure between the parties and their personnel, all as defined within the scope of Services defined by the Agreement, this SOW, and Schedule A.",
+   "start_char": 4066
+  },
+  {
+   "clause_id": "C044:exU.s1.3",
+   "label": "exU.s1.3",
+   "heading": "Schedule U > 1.3 Construction",
+   "text": "1.3Construction\nThe foregoing goals and objectives shall be governed by the provisions of Section 1.3 of the Agreement.\n2. GENERAL",
+   "start_char": 5768
+  },
+  {
+   "clause_id": "C044:exU.s2.1",
+   "label": "exU.s2.1",
+   "heading": "Schedule U > 2.1 Coordination of Documents",
+   "text": "2.1Coordination of Documents\n(a)This SOW shall be subject to the terms of the Agreement. The terms of the Agreement are hereby incorporated into this SOW by reference, subject to Section 2.1(b) of this SOW.\n(b)The provisions of this SOW shall be construed wherever possible to avoid conflict with the Agreement. Section 3.5(e) of the Agreement shall govern conflicts between the Agreement and this SOW. Any inconsistencies among this SOW, the Schedules, and the Exhibits shall be resolved in favor of the SOW, then the Schedules, then the Exhibits.",
+   "start_char": 5901
+  },
+  {
+   "clause_id": "C044:exU.s2.2",
+   "label": "exU.s2.2",
+   "heading": "Schedule U > 2.2 Use of Defined Terms",
+   "text": "2.2Use of Defined Terms\n(a)Terms used in this SOW with initial capitalization and not otherwise defined herein shall have the meaning provided in the Agreement. \n(b)As used in this SOW, the following terms will have the meaning set forth below:\n(i)\u201cD&B Service Locations\u201d shall mean the locations at which the parties agree that the Services are to be delivered to D&B, typically D&B offices.\n(c)References to Schedules and Exhibits in this SOW shall be deemed to be references to the Schedules and Exhibits attached to this SOW, except where another document is specifically referenced.\n\nConfidential -2-\n3. SERVICES",
+   "start_char": 6450
+  },
+  {
+   "clause_id": "C044:exU.s3.3",
+   "label": "exU.s3.3",
+   "heading": "Schedule U > 3.3 General",
+   "text": "3.3General\nEnsono shall provide to D&B the services described in this SOW, including Schedule A (including its Exhibits) to this SOW (which, collectively, shall be deemed to be \u201cServices\u201d under the Agreement).",
+   "start_char": 7070
+  },
+  {
+   "clause_id": "C044:exU.s3.2",
+   "label": "exU.s3.2",
+   "heading": "Schedule U > 3.2 Location of Services",
+   "text": "3.2Location of Services\nThe Services will be provided globally, as required to meet D&B\u2019s needs. The list of D&B Locations at which the Services are initially to be provided is provided in Exhibit A-6. Such Exhibit may be modified through the Change Control Procedure, provided that if D&B requests that Ensono provide Services (1) in or from a new D&B Location or (2) in or from an existing D&B Location that are materially different from the Services previously provided at such D&B Location, then upon D&B\u2019s authorization, Ensono shall provide any one-time transition and set-up functions required to implement such Services as a Project, except to the extent such one-time transition and set-up functions are covered by other applicable unit rates provided in Schedule C to this SOW. The scope and pricing for the Project will be negotiated and documented in accordance with the terms in Schedule A to the Agreement and Schedule C to this SOW.",
+   "start_char": 7280
+  },
+  {
+   "clause_id": "C044:exU.s3.3~2",
+   "label": "exU.s3.3~2",
+   "heading": "Schedule U > 3.3 Service Levels",
+   "text": "3.3Service Levels.\nSchedule B to this SOW describes the Service Levels and Critical Service Levels (and their accompanying metrics) that apply to Ensono\u2019s performance of the Services provided under this SOW.",
+   "start_char": 8228
+  },
+  {
+   "clause_id": "C044:exU.s3.4",
+   "label": "exU.s3.4",
+   "heading": "Schedule U > 3.4 Service Level Credits",
+   "text": "3.4Service Level Credits. \n(a)Service Level Credits shall be calculated under SOW #9 in accordance with the terms of SOW #9 based on Ensono\u2019s and its Affiliates\u2019 aggregate performance under SOW #9 and SOW No. I-9. \n(b)If it is determined under SOW #9 that a Service Level Credit is payable based in part on non-compliant performance of Services by Ensono UK to DBIS under SOW No. I-9, then Ensono UK and Ensono will provide their respective portion of the Service Level Credit to DBIS and D&B, as applicable, based on the percentage of monthly fees paid by DBIS and D&B, respectively or as otherwise directed by DBIS and D&B. For example, if the D&B and DBIS Charges under SOW #9 and SOW No. I-9 are $1,000 and $500, respectively, in a month and a Service Level Credit of $150 is payable in the month, Ensono would issue a $100 credit to D&B and Ensono UK would issue a credit of $50 to DBIS, unless D&B and DBIS direct Ensono and Ensono UK to allocate the credits differently. DBIS and D&B may elect whether or not to receive the Service Level Credit as provided in Section 10.2(b) of the Agreement. \n(c)Ensono proposals for any New Services that would be ongoing during the Term (and Change Orders or SOWs implementing such new Services) shall \n\nConfidential -3-\n\nnot include assumptions or conditions excepting the proposed charges (which would become Charges pursuant to an SOW) for such proposed New Services from any ultimate At Risk Charges.\n(d)SOW No. I-9 requires Ensono to invoice DBIS for Charges in Euros. If a Service Level Credit is payable under SOW #9 in a month, in order to determine the aggregate At-Risk Charges for such month, D&B will convert the Charges invoiced to DBIS in such month from Euros to USD using the exchange rate provided in the Wall Street Journal on the first day of such month. These converted Charges will then be added to the Charges under SOW #9 to determine the At-Risk Amount to be used to calculate the Service Level Credit.\n(e)For example, assume the following in a month: (i) Charges under SOW #9 are $***; (ii) Charges under SOW No. I-9 are *** Euros; (iii) the FX rate is 1.2 USD:1.0 Euros on the first day of the month; and (iv) Ensono fails to meet a Critical Service Level for which D&B has allocated *** percentage points. In this example:\n(A) The At-Risk Charges for the month would be $***, calculated as follows: ***.\n(B) The Amount at Risk for the month would be $***, calculated as follows: $*** * ***. \n(C) The Service Level Credit payable would be $***, calculated as follows: $*** percentage points allocated.\n(D) Ensono UK would convert the Service Level Credit payable under SOW No. I-9 to Euros using the same FX rate applied to the Charges under SOW No. I-9 to determine the At-Risk Charges.\u201d",
+   "start_char": 8437
+  },
+  {
+   "clause_id": "C044:exU.s3.5",
+   "label": "exU.s3.5",
+   "heading": "Schedule U > 3.5 Disaster Recovery",
+   "text": "3.5Disaster Recovery\nSchedule A (including Exhibit A-4) to this SOW describes the Services to be provided by Ensono in supporting D&B in ameliorating the effects of a Disaster that causes a total or partial loss of the Services to be provided pursuant to this SOW, within an agreed level and within target timeliness.",
+   "start_char": 11196
+  },
+  {
+   "clause_id": "C044:exU.s3.6",
+   "label": "exU.s3.6",
+   "heading": "Schedule U > 3.6 Procedures Manual",
+   "text": "3.6Procedures Manual\nIn accordance with Section 11.3 of the Agreement, the parties shall prepare a Procedures Manual for the Services to be provided pursuant to this SOW #9.\n4. TERM AND TERMINATION",
+   "start_char": 11515
+  },
+  {
+   "clause_id": "C044:exU.s4.1",
+   "label": "exU.s4.1",
+   "heading": "Schedule U > 4.1 Term of SOW",
+   "text": "4.1Term of SOW\nThe term (the \u201cSOW Term\u201d) of this SOW shall be the same as the Term of the Agreement.\n\nConfidential -4-",
+   "start_char": 11716
+  },
+  {
+   "clause_id": "C044:exU.s4.2",
+   "label": "exU.s4.2",
+   "heading": "Schedule U > 4.2 Termination",
+   "text": "4.2Termination\nTermination of this SOW is governed by Sections 23.1 through 23.13 of the Agreement. If a breach of this SOW by Ensono is material in the context of the Agreement as a whole then D&B may exercise the rights provided in Section 23.1 of the Agreement (Agreement Termination for Cause).",
+   "start_char": 11836
+  },
+  {
+   "clause_id": "C044:exU.s5",
+   "label": "exU.s5",
+   "heading": "Schedule U > 5 CHARGES",
+   "text": "5. CHARGES\n\nSchedule C to this SOW describes the charges for Services to be provided pursuant to this SOW, other payments between the parties and the respective charging methodology (including payments for travel-related and other incidental expenses, and Pass-Through Expenses).\n6. ADDITIONAL PROVISIONS",
+   "start_char": 12137
+  },
+  {
+   "clause_id": "C044:exU.s6.1",
+   "label": "exU.s6.1",
+   "heading": "Schedule U > 6.1 Clarification Regarding Software",
+   "text": "6.1Clarification Regarding Software\nIf D&B requests Services that are New Services (as defined in Section 14.11 of the Agreement), the following shall apply in determining the Charges for such New Services: \n(a)To the extent the New Services result in additional Resource Units, the Charges in Schedule C shall apply to those additional Resource Units and financial responsibility for Software relating to such additional Resource Units shall be as provided in Exhibit A-5.\n(b)To the extent the New Services require Software for New Services that are not covered by the Charges in Schedule C, the parties will assign the financial responsibility for such item of Software when determining the Charges and other applicable terms for such New Services.\n7. MISCELLANEOUS",
+   "start_char": 12445
+  },
+  {
+   "clause_id": "C044:exU.s7.1",
+   "label": "exU.s7.1",
+   "heading": "Schedule U > 7.1 Entire Agreement; Amendment",
+   "text": "7.1Entire Agreement; Amendment\nSubject to Sections 2.1(a), 2.1(b), and 8 of this SOW, this SOW (including its Schedules and Attachments), constitutes the full and entire understanding and agreement between D&B and Ensono with regard to the subject matter hereof and supersedes all prior or contemporaneous proposals, understandings, representations, conditions, and agreements, and all other communications, oral or written, between D&B and Ensono relating to such subject matter. Neither the course of dealings between the parties nor trade practices shall act to modify, vary, supplant, explain, or amend this SOW. No change, waiver, or discharge hereof shall be valid, and no other terms or conditions shall be incorporated herein or be binding upon either party, unless expressly agreed to in writing by the duly authorized representatives of the parties.\n\nConfidential -5-",
+   "start_char": 13215
+  },
+  {
+   "clause_id": "C044:exU.s7.2",
+   "label": "exU.s7.2",
+   "heading": "Schedule U > 7.2 Notices Provisions",
+   "text": "7.2Notices Provisions\nAll notices under this SOW shall be delivered in the manner specified in Section 26.4 of the Agreement.",
+   "start_char": 14094
+  },
+  {
+   "clause_id": "C044:exU.s8",
+   "label": "exU.s8",
+   "heading": "Schedule U > 8 TERMS OF THIS SOW THAT TAKE PRECEDENCE OVER THE TERMS OF THE AGREEMENT",
+   "text": "8. TERMS OF THIS SOW THAT TAKE PRECEDENCE OVER THE TERMS OF THE AGREEMENT\n\nIn accordance with Section 3.5(e)(i) of the Agreement, to the extent any provision of this SOW (or any Schedule or Exhibit to this SOW) specifically modifies and conflicts with any provision of the Agreement, then the provision of this SOW (or any Schedule or Exhibit to this SOW) shall be, and hereby is, expressly ratified by the parties in this Section 8 and shall prevail over the conflicting term in the Agreement. \n[Remainder of this page intentionally left blank.]\n\nConfidential -6-\n\nIN WITNESS WHEREOF, the parties have each caused this SOW #9 to be signed and delivered by its duly authorized representative, effective as of the SOW Effective Date.\n\nENSONO, LP\n\nDUN & BRADSTREET, INC.\n\nBy:\n/s/ PETER BASIL\n\nBy:\n/s/ CURTIS BROWN\n\nPeter Basil\n\nCurtis Brown\n\nChief Legal Officer\n\nChief Content and Technology Officer\n\nApproved, pursuant to the provisions of Section 3.5(e) of the Agreement.\n\nD&B Global Sourcing & Procurement\n\nBy:\n/s/ KEVIN GIBLIN\n\nKevin Giblin\n\nConfidential -7-",
+   "start_char": 14221
+  }
+ ]
+}

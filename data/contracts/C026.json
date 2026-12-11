@@ -1,0 +1,522 @@
+{
+ "contract_id": "C026",
+ "meta": {
+  "contract_id": "C026",
+  "contract_type": "supply",
+  "company": "JAZZ SEMICONDUCTOR INC",
+  "cik": "1200720",
+  "accession": "0001047469-06-008719",
+  "filename": "a2171318zex-10_34.htm",
+  "exhibit": "EX-10.34",
+  "form": "S-1",
+  "filed": "2006-06-22",
+  "url": "https://www.sec.gov/Archives/edgar/data/1200720/000104746906008719/a2171318zex-10_34.htm",
+  "chars": "52487"
+ },
+ "clauses": [
+  {
+   "clause_id": "C026:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.34\nEXHIBIT 10.34\n\nExhibit 10.34\n\nCONFIDENTIAL\n\nWAFER\nSUPPLY AGREEMENT\n\nbetween:\n\nNewport Fab, LLC\n\na Delaware limited liability\ncompany\n\nd/b/a Jazz Semiconductor\n\nand\n\nRF\nMicro Devices, Inc.\n\na North\nCarolina corporation.\n\nDated as of October 15,\n2002\n\nConfidential treatment is being requested for portions of this\ndocument. This copy of the document\nfiled as an exhibit omits the confidential information subject to the\nconfidentiality request. Omissions are\ndesignated by the symbol [...***...]. A\ncomplete version of this document has been filed separately with the Securities\nand Exchange Commission.\n\nTABLE\nOF CONTENTS\n1. Definitions\n1.1 \u201cBasic Price\u201d\n1.2 \u201cCapacity\u201d\n1.3 \u201cEngineering\n Wafers\u201d\n1.4 \u201cForecast\u201d\n1.5 \u201cHot Lot\u201d and \u201cSuper Hot Lot\u201d\n1.6 \u201cLead-time\u201d\n1.7 \u201cLot\u201d\n1.8 \u201cNewport Beach Fab\u201d\n1.9 \u201cNRE Services\u201d\n1.10 \u201cParty\u201d\n1.11 \u201cPhotomasks\u201d\n1.12 \u201cProduction Wafers\u201d\n1.13 \u201cPurchase Order\u201d\n1.14 \u201cRisk Materials\u201d\n1.15 \u201cWafers\u201d\n1.16 \u201cWafer Acceptance Criteria\u201d\n1.17 \u201cWafer Warranty Period\u201d\n2. Purchase and Supply Obligations",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C026:s2.1",
+   "label": "s2.1",
+   "heading": "2.1 Establishment of Capacity and Volume Commitments",
+   "text": "2.1 Establishment of Capacity and Volume Commitments\n3. Wafer Purchases\n3.1 Scope\n3.2 Purchase Orders; Delivery Schedule\n3.3 Acceptance and Acknowledgement\n3.4 Materials\n3.5 Risk Materials\n3.6 NRE Services\n3.7 No Waiver or Release\n4. Wafer Delivery and Logistics\n5. Pricing; Credits; and Payments\n5.1 Invoicing and Payment\n5.2 Wafer Credits\n5.3 Costs\n5.4 Taxes\n6. Tracking; Reporting; and Audits\n6.1 Wafer Tracking\n6.2 Reporting Requirements\n7. Warranty and Disclaimer\n7.1 Wafer Warranty\n7.2 Disclaimers\n8. Indemnification\n8.1 RFMD\n Indemnification Obligations\n8.2 JAZZ Indemnification Obligations\n8.3 Conditions\n8.4 Sole and Exclusive Remedy\n9. Confidentiality\n10. Limitations of Liability\n10.1 DISCLAIMER\n10.2 BASIS OF BARGAIN\n11. Term; Termination\n11.1 Term\n11.2 Termination\n11.3 Survival\n12. General\n12.1 Agency",
+   "start_char": 1073
+  },
+  {
+   "clause_id": "C026:s12.2",
+   "label": "s12.2",
+   "heading": "12.2 Governing Law; Venue and Jurisdiction",
+   "text": "12.2 Governing Law; Venue and Jurisdiction\n12.3 Dispute Resolution\n12.4 Third-Party Beneficiaries\n12.5 Compliance with Law\n\n\nii\n12.6 Force Majeure\n12.7 Amendment; Later Agreement\n12.8 Notices\n12.9 Assignment\n12.10 Waiver\n12.11 Severability\n12.12 Counterparts and Facsimile\n12.13 Rules of Construction",
+   "start_char": 1961
+  },
+  {
+   "clause_id": "C026:s12.14",
+   "label": "s12.14",
+   "heading": "12.14 Entire Agreement",
+   "text": "12.14 Entire Agreement\n\n\niii\n\nLIST\nOF EXHIBITS",
+   "start_char": 2285
+  },
+  {
+   "clause_id": "C026:exD",
+   "label": "exD",
+   "heading": "Exhibit D",
+   "text": "EXHIBIT D\n\nMAP SAMPLE SIZE\n\niv\n\nWAFER\nSUPPLY AGREEMENT\n\nTHIS WAFER SUPPLY AGREEMENT\n(this \u201cSupply Agreement\u201d) is\nentered into as of October 15, 2002 (the \u201cEffective\nDate\u201d) by and between NEWPORT FAB, LLC,\na Delaware limited liability company d/b/a Jazz Semiconductor (\u201cJAZZ\u201d) and RF MICRO DEVICES, INC., a North Carolina\ncorporation (\u201cRFMD\u201d).\n\nRECITALS\n\nRFMD desires, on the terms and\nconditions of this Supply Agreement, to purchase from JAZZ semiconductor wafers\nand related foundry manufacturing services.\n\nJAZZ is willing to supply such wafers and\nservices to RFMD\non the terms and conditions set forth in this Supply Agreement.\n\nNOW, THEREFORE, in\nconsideration of the mutual covenants and agreements contained in this Supply\nAgreement, the Parties agree as follows:\n\nAGREEMENT",
+   "start_char": 2411
+  },
+  {
+   "clause_id": "C026:exD.s1.1",
+   "label": "exD.s1.1",
+   "heading": "Exhibit D > 1.1 \u201cBasic",
+   "text": "1.1 \u201cBasic\nPrice\u201d is defined in Exhibit A (Pricing).",
+   "start_char": 3316
+  },
+  {
+   "clause_id": "C026:exD.s1.2",
+   "label": "exD.s1.2",
+   "heading": "Exhibit D > 1.2 \u201cCapacity\u201d means, as of any date for any period, the average number",
+   "text": "1.2 \u201cCapacity\u201d means, as of any date for any period, the average number\nof wafer starts per day capable of being completed at the Newport Beach Fab\nduring such period, based on available equipment, tools, and personnel,\nwithout additional capital spending, equipment purchases, or hiring of\npersonnel.",
+   "start_char": 3370
+  },
+  {
+   "clause_id": "C026:exD.s1.3",
+   "label": "exD.s1.3",
+   "heading": "Exhibit D > 1.3 \u201cEngineering Wafers\u201d means Wafers, manufactured by",
+   "text": "1.3 \u201cEngineering Wafers\u201d means Wafers, manufactured by\nJAZZ solely for qualification or testing, and which are either (1) initial\nlot run for a new mask set or mask set revision, (2) any lot run by RFMD\nwith less than 25 wafers, or (3) any lot that is split or placed on hold\nby RFMD.",
+   "start_char": 3673
+  },
+  {
+   "clause_id": "C026:exD.s1.4",
+   "label": "exD.s1.4",
+   "heading": "Exhibit D > 1.4 \u201cForecast\u201d",
+   "text": "1.4 \u201cForecast\u201d\nis defined in Section 2.1(a).",
+   "start_char": 3959
+  },
+  {
+   "clause_id": "C026:exD.s1.5",
+   "label": "exD.s1.5",
+   "heading": "Exhibit D > 1.5 \u201cHot Lot\u201d and \u201cSuper Hot",
+   "text": "1.5 \u201cHot Lot\u201d and \u201cSuper Hot\nLot\u201d mean Lots that are processed so as to meet certain accelerated\nLead-times specified in writing to RFMD from time to time.",
+   "start_char": 4005
+  },
+  {
+   "clause_id": "C026:exD.s1.6",
+   "label": "exD.s1.6",
+   "heading": "Exhibit D > 1.6 \u201cLead-time\u201d",
+   "text": "1.6 \u201cLead-time\u201d\nmeans the estimated amount of time required from submission of a Purchase\nOrder to delivery, as specified in Exhibit A to this Supply Agreement.",
+   "start_char": 4162
+  },
+  {
+   "clause_id": "C026:exD.s1.7",
+   "label": "exD.s1.7",
+   "heading": "Exhibit D > 1.7 \u201cLot\u201d means a single lot of Wafers",
+   "text": "1.7 \u201cLot\u201d means a single lot of Wafers\nthat are processed together. Each Lot of\nProduction Wafers or Risk Materials shall consist of twenty-five (25)\nWafers. Each Lot of Engineering Wafers\nshall consist of no less than ten (10) but less than twenty-five (25)\nWafers.",
+   "start_char": 4324
+  },
+  {
+   "clause_id": "C026:exD.s1.8",
+   "label": "exD.s1.8",
+   "heading": "Exhibit D > 1.8 \u201cNewport Beach Fab\u201d means the",
+   "text": "1.8 \u201cNewport Beach Fab\u201d means the\nfacility and associated assets used by JAZZ to provide specialty process\nfoundry services and to manufacture semiconductor wafers, located in Newport\nBeach, California.",
+   "start_char": 4592
+  },
+  {
+   "clause_id": "C026:exD.s1.9",
+   "label": "exD.s1.9",
+   "heading": "Exhibit D > 1.9 \u201cNRE",
+   "text": "1.9 \u201cNRE\nServices\u201d means non-recurring\nengineering services.",
+   "start_char": 4796
+  },
+  {
+   "clause_id": "C026:exD.s1.10",
+   "label": "exD.s1.10",
+   "heading": "Exhibit D > 1.10 \u201cParty\u201d means either RFMD or JAZZ, as the",
+   "text": "1.10 \u201cParty\u201d means either RFMD or JAZZ, as the\ncontext requires, and \u201cParties\u201d means RFMD\nand JAZZ collectively.",
+   "start_char": 4858
+  },
+  {
+   "clause_id": "C026:exD.s1.11",
+   "label": "exD.s1.11",
+   "heading": "Exhibit D > 1.11 \u201cPhotomasks\u201d means precision photographic quartz or glass plates",
+   "text": "1.11 \u201cPhotomasks\u201d means precision photographic quartz or glass plates\ncontaining microscopic images of integrated circuits, for use as master images\nto transfer circuit patterns onto semiconductor wafers during the fabrication\nof integrated circuits and other semiconductor products.",
+   "start_char": 4972
+  },
+  {
+   "clause_id": "C026:exD.s1.12",
+   "label": "exD.s1.12",
+   "heading": "Exhibit D > 1.12 \u201cProduction Wafers\u201d means all Wafers other than",
+   "text": "1.12 \u201cProduction Wafers\u201d means all Wafers other than\nEngineering Wafers, manufactured by JAZZ.",
+   "start_char": 5257
+  },
+  {
+   "clause_id": "C026:exD.s1.13",
+   "label": "exD.s1.13",
+   "heading": "Exhibit D > 1.13 \u201cPurchase Order\u201d means a written blanket order",
+   "text": "1.13 \u201cPurchase Order\u201d means a written blanket order\nfor the purchase of a specified quantity of Wafers by process and product\nsubmitted by RFMD to Jazz.",
+   "start_char": 5353
+  },
+  {
+   "clause_id": "C026:exD.s1.14",
+   "label": "exD.s1.14",
+   "heading": "Exhibit D > 1.14 \u201cRisk Materials\u201d means Wafers specifically",
+   "text": "1.14 \u201cRisk Materials\u201d means Wafers specifically\nidentified by RFMD in a Purchase Order as \u201cRisk Materials\u201d\nthat are to be manufactured by JAZZ, but for which compliance with the Wafer\nAcceptance Criteria is specifically waived. \n\u201cRisk Materials\u201d may include Wafers manufactured with authorized\ncompliance exceptions relating to, for example, unverified process changes, no\nsupporting qualification data, and known design rule violations.",
+   "start_char": 5507
+  },
+  {
+   "clause_id": "C026:exD.s1.15",
+   "label": "exD.s1.15",
+   "heading": "Exhibit D > 1.15 \u201cWafers\u201d means",
+   "text": "1.15 \u201cWafers\u201d means\nsemiconductor wafers to be processed and prepared for shipping by JAZZ at the\nNewport Beach Fab, including Engineering Wafers, Production Wafers, and Risk\nMaterials.",
+   "start_char": 5946
+  },
+  {
+   "clause_id": "C026:exD.s1.16",
+   "label": "exD.s1.16",
+   "heading": "Exhibit D > 1.16 \u201cWafer",
+   "text": "1.16 \u201cWafer\nAcceptance Criteria\u201d means the parametric wafer measurements set forth in\nJAZZ\u2019s procedures as specified in JAZZ\u2019s document #19091A01 entitled \u201cWafer\nAcceptance Criteria,\u201d set forth in Exhibit D.",
+   "start_char": 6133
+  },
+  {
+   "clause_id": "C026:exD.s1.17",
+   "label": "exD.s1.17",
+   "heading": "Exhibit D > 1.17 \u201cWafer",
+   "text": "1.17 \u201cWafer\nWarranty Period\u201d is defined in Section 7.1.\n2. PURCHASE AND\nSUPPLY OBLIGATIONS.",
+   "start_char": 6342
+  },
+  {
+   "clause_id": "C026:exD.s2.1",
+   "label": "exD.s2.1",
+   "heading": "Exhibit D > 2.1 Establishment of Capacity and Volume",
+   "text": "2.1 Establishment of Capacity and Volume\nCommitments\n\n(a) Forecast. Within [\u2026***\u2026] prior to the [\u2026***\u2026] during\nthe term of this Supply Agreement, RFMD shall submit in writing or\nelectronically to JAZZ a rolling [\u2026***\u2026]\nforecast setting forth the number of Wafers for which the Company shall\ncommence a specified fabrication process (SiGe or CMOS) during each month of\nthe forecast (a \u201cForecast\u201d).\n\n(b) RFMD Volume Commitments. \nRFMD\nshall purchase, at the Contract Price, 100% of the Wafers for which JAZZ is\nrequired to commence the SiGe or CMOS fabrication process as specified by RFMD\nfor the [\u2026***\u2026]\nmonth of\nthe Forecast and for the [\u2026***\u2026] of the\ninitial Forecast (a \u201cGuaranteed\nMonth\u201d). \nThe number of Wafers set forth in a Forecast with respect to a\nGuaranteed Month that RFMD is obligated to purchase pursuant to this section shall\nbe referred to herein as the \u201cWafer\nVolume Commitment.\u201d \nRFMD may decrease, by the percentages set forth in the following table,\nthe number of Wafers for any month (other than for a Guaranteed Month) of the\nthen current Forecast in the next subsequent Forecast, but in no event shall\nJAZZ be obligated to supply Wafers for any calendar year in excess of its\ncapacity commitment set forth in Section 2.1(c) of this\nAgreement: \n\n\nMonth of the\n\n current\n\n Forecast\n\nPercentage Change\n\n permitted in the next\n\n subsequent Forecast\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n%\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n%\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n%\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n%\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n%\n\nJAZZ and RFMD acknowledge that the number of\nWafers in a Forecast shall be the number for a certain fabrication process\n(i.e., SiGe or CMOS), and nothing herein shall restrict changes to the mix of\nWafers within a certain fabrication process by RFMD in subsequent Forecasts,\nprovided the total number of Wafers for a certain fabrication process shall be\nsubject to the limitations set forth above.\n\n(c) JAZZ Capacity\nCommitments. JAZZ, shall accept each Purchase Order, which\nis consistent with the Forecast, and fulfill all the amounts in RFMD\u2019s\nthen-current Forecasts up to the baseline amount for each year of the term of\nthis Supply Agreement referenced in Exhibit B (the \u201cBaseline Commitment\u201d). If the amount forecasted in any calendar year\nexceeds the Baseline Commitment (the amount of such excess being referred to\nherein as the \u201cExcess\nDemand\u201d), provided such Excess Demand does not exceed [\u2026***\u2026] the Baseline Commitment then\nJAZZ shall use its commercially best efforts to satisfy the Excess Demand, and\nJAZZ shall not fulfill the demands of any other customers of JAZZ in excess of\nJAZZ\u2019s minimum commitment to such other customers unless and until JAZZ has\nfully satisfied the Excess Demand. \nRegardless of Baseline or subsequent forecast, Jazz shall at all times\nagree, upon [\u2026***\u2026] advance\nnotice by RFMD, to start [\u2026***\u2026] per\nday during the term of this Agreement.\n\n(d) Preferred Vendor\nStatus. RFMD shall give JAZZ the first right of\nrefusal to supply all RFMD silicon demand, provided JAZZ is competitive in\npricing, technology, quality and delivery, and further provided no material\nbreach as reasonably determined in good faith by RFMD, by Jazz or other Jazz\nboard members, of the Confidentiality Agreement or confidentiality provisions\nof the Company Second Amended and Restated Stockholder Agreement signed\ncontemporaneously herewith occur.\n\n(e) Lead-Times. \nJazz shall not revise any Lead-time without providing RFMD with [\u2026***\u2026] advanced written notice, and\nin no event shall any Lead-time exceed [\u2026***\u2026]\nof the then current industry average for like processes.\n3. WAFER PURCHASES.",
+   "start_char": 6436
+  },
+  {
+   "clause_id": "C026:exD.s3.1",
+   "label": "exD.s3.1",
+   "heading": "Exhibit D > 3.1 Scope",
+   "text": "3.1 Scope.\nUpon receipt of a Purchase Order from RFMD (as described in Section 3.2(a) (Purchase\nOrders)), JAZZ shall produce the Wafers covered by such Purchase Order release\nas described therein Section 3.3..",
+   "start_char": 10018
+  },
+  {
+   "clause_id": "C026:exD.s3.2",
+   "label": "exD.s3.2",
+   "heading": "Exhibit D > 3.2 Purchase",
+   "text": "3.2 Purchase\nOrders; Delivery Schedule.\n\n(a) Purchase Order. Simultaneously with\nproviding each Forecast to JAZZ required by Section 2.1 (a), FRMD shall\nsubmit to JAZZ a non-cancelable Purchase Order for the number of Wafers for\nwhich the fabrication process is to be commenced during the [\u2026***\u2026] month of\nsuch Forecast, except\n\n\nthat the\ninitial Forecast shall be accompanied by a noncancelable Purchase Order for the\nnumber of Wafers for which the fabrication process is to be commenced during\nthe [\u2026***\u2026] months of such Forecast.\n\n(b) Delivery Schedule. \nJAZZ will acknowledge each Purchase Order with an acknowledgement (a \u201cPurchase Order\nAcknowledgment\u201d), which shall include a schedule by\nWafer part number and quantity, within [\u2026***\u2026]\nof the date of such Purchase Order.",
+   "start_char": 10229
+  },
+  {
+   "clause_id": "C026:exD.s3.3",
+   "label": "exD.s3.3",
+   "heading": "Exhibit D > 3.3 Acceptance",
+   "text": "3.3 Acceptance\nand Acknowledgement. Each Purchase\nOrder submitted shall be accepted by JAZZ up to the Wafer Volume Commitment\ndefined in Section 2.1 and shall be acknowledged by JAZZ within [\u2026***\u2026] days of receipt. Subject to the terms of this Supply\nAgreement, once JAZZ accepts a Purchase Order, it will be obligated to produce\nand deliver the Wafers in the volumes specified in the Purchase Order and RFMD\nwill be obligated to purchase such Wafers in the volumes specified in the\nPurchase Order. Unless otherwise agreed\nto in writing by the Parties, Production Wafers shall be ordered by RFMD and\ndelivered by JAZZ in Lots of twenty-five (25) Wafers and Engineering Wafers\nshall be ordered by FRMD and delivered by JAZZ in Lots of ten (10) to no\nmore than twenty-five (25) Wafers. \nSubject to available Capacity, RFMD may request that specified Lots be\nprocessed on an expedited basis, in which case JAZZ shall use commercially\nreasonable efforts to process such Lots on such expedited basis; provided that JAZZ shall have no liability\nfor failure to actually provide expedited processing. The cost of Wafers delivered on an expedited\nbasis shall be:\n\nEngineering\n Lots and\n\n Hot Lots\n\n[\u2026***\u2026] multiplied by the\n Contract Price (or other price applicable to such Lots for unexpedited\n processing)\n\nSuper-Hot\n Lots\n\n[\u2026***\u2026] multiplied by the\n Contract Price (or other price applicable to such Lots for unexpedited\n processing)\n\nJazz agrees that subject to available\ncapacity loading, Jazz will make commercially reasonable efforts to provide\nRFMD with accelerated production lot processing at cycle times which are less\nthat the stated Lead-times, but at cycle times greater that Hot Lots. Such commitments will apply to an agreed upon\nnumber of Wafer lots prioritized in conjunction with RFMD and at a mutually\nagreed upon charge less than the standard Hot Lot processing premium.",
+   "start_char": 11008
+  },
+  {
+   "clause_id": "C026:exD.s3.4",
+   "label": "exD.s3.4",
+   "heading": "Exhibit D > 3.4 Materials",
+   "text": "3.4 Materials.\n JAZZ shall be responsible for\nprocuring all materials required to manufacture the quantity of Wafers ordered\nby RFMD. Upon JAZZ\u2019s receipt of the GDS Files from\nRFMD, JAZZ shall obtain and furnish all Photomasks, which shall be at RFMD\u2019s\nexpense. Jazz shall invoice RFMD for\nsuch Photomasks at the start Wafer production. \nJAZZ shall be responsible for repair or replacement of any of RFMD\u2019s\nPhotomasks damaged while in JAZZ\u2019s possession, unless such damage was due to\nany act or omission of RFMD.",
+   "start_char": 12893
+  },
+  {
+   "clause_id": "C026:exD.s3.5",
+   "label": "exD.s3.5",
+   "heading": "Exhibit D > 3.5 Risk",
+   "text": "3.5 Risk\nMaterials. At RFMD\u2019s\nrequest and subject to Section 2.1.(b) (RFMD Volume\nCommitments) and to any applicable Purchase Order, JAZZ shall process and\nprovide Risk Materials to RFMD. \nEach Purchase Order for Risk Materials submitted by RFMD shall include a\nwritten statement setting forth the risk factors or any special circumstances\nrelated to the Risk Materials and specifying the quantity of Risk Materials to\nbe provided. JAZZ\u2019s acknowledgement of a\nPurchase Order for Risk Materials shall be deemed an acknowledgement by RFMD of\nsuch risks or circumstances.",
+   "start_char": 13407
+  },
+  {
+   "clause_id": "C026:exD.s3.6",
+   "label": "exD.s3.6",
+   "heading": "Exhibit D > 3.6 NRE",
+   "text": "3.6 NRE\nServices At RFMD\u2019s request, the Parties shall negotiate\nregarding provision by JAZZ of NRE Services to RFMD related to development of\nnew Wafers. All NRE Services provided\npursuant to this Supply Agreement shall be in accordance with the Research and\nDevelopment Agreement entered into between the parties concurrently\nherewith. The Parties shall negotiate in\ngood faith the terms and conditions and any applicable pricing for such NRE\nServices.",
+   "start_char": 13977
+  },
+  {
+   "clause_id": "C026:exD.s3.7",
+   "label": "exD.s3.7",
+   "heading": "Exhibit D > 3.7 No",
+   "text": "3.7 No\nWaiver or Release No failure by JAZZ to accept any modification in the\nvolume, delivery date, or other term with respect to any Forecast, Wafer Volume\nCommitment or Purchase Order proposed by RFMD, provided that JAZZ has the\ndiscretion under the terms hereof to accept or reject such proposed\nmodification, shall act as a waiver or release of, or otherwise relieve RFMD\nfrom, RFMD\u2019s obligations hereunder to satisfy the Waiver Volume Commitment for\neach month during the term hereof.",
+   "start_char": 14433
+  },
+  {
+   "clause_id": "C026:exD.s4",
+   "label": "exD.s4",
+   "heading": "Exhibit D > 4 WAFER DELIVERY",
+   "text": "4. WAFER DELIVERY\nAND LOGISTICS.\n\nAll Wafers delivered to RFMD\nshall be delivered F.O.B. the Newport Beach Fab. Title and risk of loss shall pass from JAZZ\nto RFMD\nupon delivery, which shall be deemed made upon transfer by JAZZ of possession\nto the shipping carrier or to storage if not shipped immediately. RFMD shall be\nresponsible for all freight, handling and insurance charges subsequent to such\ndelivery. Except in accordance with the\napplicable delivery terms set forth in this Supply Agreement, JAZZ shall not\nhave any liability in connection with shipment, nor shall the shipping carrier\nbe deemed to be an agent of JAZZ.\n5. PRICING;\nCREDITS; AND PAYMENTS.",
+   "start_char": 14925
+  },
+  {
+   "clause_id": "C026:exD.s5.1",
+   "label": "exD.s5.1",
+   "heading": "Exhibit D > 5.1 Invoicing",
+   "text": "5.1 Invoicing\nand Payment.\n\n(a) Shipped Wafers. \nJAZZ will invoice RFMD for Wafers delivered hereunder upon\nshipment of each Lot, at the applicable Basic Wafer price. The Contract Price shall mean the price\ncalculated pursuant to the Basic Price applicable to such Wafers in effect on\nthe date of the invoice, less any applicable Wafer Credits (as defined in Section 5.2\n(Wafer Credits) below). RFMD shall pay\nany amounts due on such invoices within forty (40) days of receipt\nthereof. Notwithstanding any other\nprovision hereof, neither Party may offset any amounts owed by such Party to\nthe other Party against any amounts from such other Party, without such other\nParty\u2019s express written agreement to such offset in each case.\n\n(b) Shortfalls. \nThe amounts of the Wafer Volume Commitment not purchased by RFMD (\u201cShortfalls\u201d), if any,\nwill be reconciled and invoiced at the end of each month, subject to the\nallowances provided for in Section 2.1.(b) attributable to\nthat month, and amounts due in respect thereof, after applying the Wafer Credits,\nshall be paid by RFMD within forty (40) days thereafter RFMD\u2019s payment of the\nforegoing amounts in respect to Shortfalls shall be JAZZ\u2019s sole and exclusive\nremedy, and RFMD\u2019s entire liability, for RFMD\u2019s failure to meet any Forecast\nhereunder or to release or purchase any Wafers ordered in Purchase Orders.",
+   "start_char": 15593
+  },
+  {
+   "clause_id": "C026:exD.s5.2",
+   "label": "exD.s5.2",
+   "heading": "Exhibit D > 5.2 Wafer",
+   "text": "5.2 Wafer\nCredits. (a) JAZZ will provide\nto RFMD\ncredits for the purchase of Wafers from JAZZ, in the amount of Twenty Million\nU.S. Dollars (U.S. $20,000,000). Such Wafer Credits shall\napply only to the Basic Price (as described in Exhibit A) of Wafers\npurchased by RFMD. The\namount of the Wafer Credit shall be applied to each and every Wafer purchased\nby RFMD by the reduction in the Basic Price per wafer invoiced by: sixteen percent (16%) through December 2003, thirteen percent (13%) through December 2004, twelve percent (12%) through December 2005, ten percent (10%) through December 2006, and five percent (5%) in all subsequent years until the total\namount of Wafer Credits has been satisfied. \nWithin 10 days after the close of the Jazz accounting month, Jazz will\nprovide to RFMD payment for the wafer credits earned during such accounting\nperiod. The summary provided will\nreference invoice number, credit earned and date of invoice.\n\n(b) Upon the receipt of full payment of\nthe Promissory Note of RFMD in the principal amount of $30 million held by Jazz\ndated October 15, 2002 (the \u201cRFMD Note\u201d), the amount of the Wafer Credits\nshall be increased to a total of Forty Million\nU.S. Dollars (U.S. $40,000,000) to be\napplied in accordance with Section 5.2 (a) above.\n\n\n(c) If the RFMD Note is not paid in full\nin cash by October 15, 2003, in addition to any other remedy available to\nJazz, the unused Wafer Credit remaining as of October 15, 2003 shall be\nforfeited as of that date.",
+   "start_char": 16953
+  },
+  {
+   "clause_id": "C026:exD.s5.3",
+   "label": "exD.s5.3",
+   "heading": "Exhibit D > 5.3 Costs",
+   "text": "5.3 Costs.\n Except as otherwise provided herein\nor agreed to in writing by the Parties, each Party will be solely responsible\nfor the costs and expenses it incurs in performing its obligations under this\nSupply Agreement.",
+   "start_char": 18446
+  },
+  {
+   "clause_id": "C026:exD.s5.4",
+   "label": "exD.s5.4",
+   "heading": "Exhibit D > 5.4 Taxes",
+   "text": "5.4 Taxes.\n RFMD will be\nresponsible for payment of any local, state or federal sales, use and excise or\nsimilar taxes or related government charges (\u201cTaxes\u201d)\nimposed on or arising from RFMD\u2019s purchase of Wafers under this Supply\nAgreement, excluding any Taxes on the net income or net worth of JAZZ. All Wafer prices are exclusive of federal,\nstate or local sales, use, excise, or similar taxes applicable to Wafers or\nmask sets or the fabrication, processing, engineering, or sale thereof. Any such tax(es) shall be separately itemized\non JAZZ\u2019s invoice(s) and paid by RFMD, or, in lieu thereof, RFMD shall furnish\nJAZZ a properly executed tax exemption certificate prior to shipment.\n6. TRACKING;\nREPORTING; AND AUDITS.",
+   "start_char": 18669
+  },
+  {
+   "clause_id": "C026:exD.s6.1",
+   "label": "exD.s6.1",
+   "heading": "Exhibit D > 6.1 Wafer",
+   "text": "6.1 Wafer\nTracking. All Wafers manufactured\nand delivered by JAZZ to RFMD shall have backward and forward trace\nability sufficient to enable JAZZ to identify (i) the processes and\nmaterials used in the manufacture of such Wafers; (ii) the batches or lots\nof such materials; and (iii) other Wafers in the same or sequential\nlots. Such information shall be provided\nto RFMD,\nupon RFMD\u2019s\nreasonable request.",
+   "start_char": 19394
+  },
+  {
+   "clause_id": "C026:exD.s6.2",
+   "label": "exD.s6.2",
+   "heading": "Exhibit D > 6.2 Reporting",
+   "text": "6.2 Reporting\nRequirements. JAZZ shall provide RFMD\nwith the reports specified in Exhibit C (Reports) or otherwise as\nmutually agreed to in writing by the Parties.\n7. WARRANTY AND\nDISCLAIMER.",
+   "start_char": 19800
+  },
+  {
+   "clause_id": "C026:exD.s7.1",
+   "label": "exD.s7.1",
+   "heading": "Exhibit D > 7.1 Wafer",
+   "text": "7.1 Wafer\nWarranty. For a period of [\u2026***\u2026] from the date of delivery (the\n\u201cWafer\nWarranty Period\u201d), JAZZ warrants that the Wafers, other\nthan Risk Materials, delivered hereunder will conform to and be manufactured in\naccordance with the Wafer Acceptance Criteria, and will be free from defects in\nmaterial, manufacturing and workmanship. \nIf, during the Wafer Warranty Period, a breach of this warranty is\ndiscovered in any Wafers, then JAZZ shall work with RFMD to determine the cause\nof such defect and appropriate corrective measures, and, at RFMD\u2019s option, (i) promptly\nbegin production to replace the defective Wafers, or (ii) provide RFMD\nwith a credit equal to the purchase price of such Wafers to be applied towards\nfuture purchases of Wafers by RFMD. For\nthe avoidance of doubt, a breach of the foregoing warranty will not give rise\nto any termination provision under Section 11 (Term; Termination)\nprovided that JAZZ provides the foregoing express and exclusive remedy for any\nbreach of this warranty.",
+   "start_char": 19994
+  },
+  {
+   "clause_id": "C026:exD.s7.2",
+   "label": "exD.s7.2",
+   "heading": "Exhibit D > 7.2 Disclaimers",
+   "text": "7.2 Disclaimers.\n EXCEPT FOR THE EXPRESS WARRANTIES\nSET FORTH IN THIS SUPPLY AGREEMENT, NEITHER PARTY MAKES ANY REPRESENTATIONS OR\nWARRANTIES, EXPRESS OR IMPLIED OR OTHERWISE, IN CONNECTION WITH THIS SUPPLY\nAGREEMENT OR ANY WAFERS OR SERVICES PROVIDED UNDER THIS SUPPLY AGREEMENT, AND\nEACH PARTY SPECIFICALLY DISCLAIMS THE IMPLIED WARRANTIES AND CONDITIONS OF\nMERCHANTABILITY, FITNESS FOR PARTICULAR PURPOSE AND NONINFRINGEMENT.\n8. INDEMNIFICATION.",
+   "start_char": 21008
+  },
+  {
+   "clause_id": "C026:exD.s8.1",
+   "label": "exD.s8.1",
+   "heading": "Exhibit D > 8.1 RFMD Indemnification Obligations",
+   "text": "8.1 RFMD Indemnification Obligations. RFMD agrees to\nindemnify, hold harmless and defend at its own expense any liability or cost\nassociated with any claim, suit, or action (collectively, \u201cClaims\u201d)\nasserted or brought against JAZZ, its Affiliates and its subsidiaries, and\ntheir respective officers,\n\n\ndirectors, employees, agents, and\nrepresentatives by a third party to the extent that such Claim alleges that RFMD\u2019s\nspecifications or designs used in the production of Wafers infringe on any\npatent, copyright, or any other intellectual property right (a \u201cRFMD Infringement\nClaim\u201d). RFMD\nwill pay such damages awarded against JAZZ by a court of competent\njurisdiction, or agreed to in a monetary settlement of any such Claim by RFMD,\nto the extent that such damages are directly attributable to a RFMD\nInfringement Claim. RFMD\u2019s\nindemnification obligation will not apply to RFMD Infringement\nClaims to the extent they result from or are attributable to (a) any\nmodifications, combinations, or improvements made to the design or\nspecification as furnished to JAZZ by RFMD that are not\nagreed to by RFMD; or (b) use of the design or\nspecification by JAZZ for any purpose other than providing Wafers to RFMD.",
+   "start_char": 21459
+  },
+  {
+   "clause_id": "C026:exD.s8.2",
+   "label": "exD.s8.2",
+   "heading": "Exhibit D > 8.2 JAZZ",
+   "text": "8.2 JAZZ\nIndemnification Obligations. JAZZ\nagrees to indemnify, hold harmless and defend at its own expense any liability\nor cost associated with any Claim asserted or brought against RFMD,\nits Affiliates and it subsidiaries, and their respective officers, directors,\nemployees, agents, and representatives by a third party to the extent that such\nClaim alleges that JAZZ\u2019s use of technology, equipment, processes, or methods\nto manufacture the Wafers or provide the Probe Services infringes upon any\npatent, copyright, or any other intellectual property right, other than any\nsuch Claim that is a RFMD Infringement Claim (a \u201cJAZZ\nInfringement Claim\u201d). \nJAZZ will pay such damages awarded against RFMD\nby a court of competent jurisdiction, or agreed to in a monetary settlement of\nany such Claim by JAZZ, to the extent that such damages are directly\nattributable to a JAZZ Infringement Claim. \nJAZZ\u2019s indemnification obligation hereunder will not apply to JAZZ\nInfringement Claims alleging infringement by any technology, equipment,\nprocesses, or methods that were provided by RFMD to JAZZ. For the avoidance of doubt, if JAZZ modifies,\nimproves, or combines any such technology equipment, processes, or methods, the\nforegoing indemnification obligation will apply to the extent that JAZZ\nInfringement Claims are directed at the modifications, improvements, or\ncombinations, except for modifications, improvements, or combinations performed\nat the direction of RFMD or its Affiliates.",
+   "start_char": 22668
+  },
+  {
+   "clause_id": "C026:exD.s8.3",
+   "label": "exD.s8.3",
+   "heading": "Exhibit D > 8.3 Conditions",
+   "text": "8.3 Conditions.\n The obligations of the indemnifying\nParty (the \u201cIndemnifying Party\u201d) under Section 8.1\n(RFMD Indemnification Obligations) or Section 8.2 (JAZZ\nIndemnification Obligations) with respect to a RFMD Infringement\nClaim or JAZZ Infringement Claim (as applicable) (an \u201cInfringement\nClaim\u201d) are subject to the following conditions: (a) the\nindemnified Party (the \u201cIndemnified Party\u201d)\nmust promptly notify the Indemnifying Party in writing of such Infringement\nClaim; (b) the Indemnifying Party must have sole control of the defense\nand settlement of the Infringement Claim; and (c) the Indemnified Party\nmust fully cooperate with and provide reasonable assistance to the Indemnifying\nParty in the defense and settlement of such Infringement Claim (which includes\nfurnishing to the Indemnifying Party all evidence in the possession of the\nIndemnified Party that is relevant to such Infringement Claim). The Indemnifying Party will not accept a\nsettlement or stipulated judgment of any RFMD Infringement\nClaim or JAZZ Infringement Claim (as applicable) without the prior written\nconsent of the Indemnified Party, which consent will not be unreasonably\nwithheld. The Indemnifying Party will\nhave no liability under this Section 8 (Indemnification) for any\ncosts, losses, liabilities, or damages resulting from the willful acts of the\nIndemnified Party or any settlement or compromise incurred or made by the\nIndemnified Party without the Indemnifying Party\u2019s prior written consent. The Indemnified Party will have the right to\nparticipate, at its own expense, in the defense or settlement of the\nInfringement Claim.",
+   "start_char": 24154
+  },
+  {
+   "clause_id": "C026:exD.s8.4",
+   "label": "exD.s8.4",
+   "heading": "Exhibit D > 8.4 Sole",
+   "text": "8.4 Sole\nand Exclusive Remedy. This Section 8\n(Indemnification) states the Indemnifying Party\u2019s entire liability and the\nIndemnified Party\u2019s sole remedy with respect to the infringement, violation, or\nmisappropriation of any intellectual property rights of any third party arising\nfrom or relating to this Supply Agreement, subject to Section 10.1. Each Party\u2019s obligations under this Section 8\n(Indemnification) are subject to the limitations of liability set forth in Section 10\n(Limitations of Liability).",
+   "start_char": 25777
+  },
+  {
+   "clause_id": "C026:exD.s9",
+   "label": "exD.s9",
+   "heading": "Exhibit D > 9 CONFIDENTIALITY",
+   "text": "9. CONFIDENTIALITY.\n\nThe Parties acknowledge that any nonpublic\ninformation disclosed or provided by one Party to another Party in connection\nwith this Agreement will be subject to the Confidentiality Agreement between\nthe Parties dated ,\n2002. The terms and conditions of this\nSupply Agreement (including the pricing information contained herein) will be\nconsidered to be the Confidential Information (as defined in the\nConfidentiality Agreement) of both parties.\n10. LIMITATIONS OF\nLIABILITY.",
+   "start_char": 26288
+  },
+  {
+   "clause_id": "C026:exD.s10.1",
+   "label": "exD.s10.1",
+   "heading": "Exhibit D > 10.1 DISCLAIMER",
+   "text": "10.1 DISCLAIMER.\n EXCEPT FOR INTENTIONAL, RECKLESS OR\nGROSSLY NEGLIGENT BREACHES OF THIS AGREEMENT, IN NO EVENT WILL EITHER PARTY BE\nLIABLE TO THE OTHER PARTY FOR LOST PROFITS OR FOR ANY INDIRECT, INCIDENTAL,\nCONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES ARISING FROM THE SUBJECT MATTER OF\nTHIS SUPPLY AGREEMENT, REGARDLESS OF THE TYPE OF CLAIM AND EVEN IF THAT PARTY\nHAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. FURTHER, IN NO EVENT WILL JAZZ\u2019S AGGREGATE LIABILITY\n(INCLUDING ATTORNEY\u2019S FEES) TO RFMD HEREUNDER EXCEED THE TOTAL VALUE OF PAYMENTS\nMADE BY RFMD TO JAZZ FOR WAFERS UNDER THIS AGREEMENT, EXCEPT THAT THIS LIMITATION\nSHALL NOT APPLY TO ANY INTENTIONAL, RECKLESS OR GROSSLY NEGLIGENT BREACH BY\nJAZZ OF SECTION 9 OF THIS AGREEMENT.",
+   "start_char": 26785
+  },
+  {
+   "clause_id": "C026:exD.s10.2",
+   "label": "exD.s10.2",
+   "heading": "Exhibit D > 10.2 BASIS",
+   "text": "10.2 BASIS\nOF BARGAIN. EACH PARTY ACKNOWLEDGES\nTHAT THE MUTUAL LIMITATIONS OF LIABILITY CONTAINED IN THIS SECTION 10\n(LIMITATIONS OF LIABILITY) REFLECT THE ALLOCATION OF RISK SET FORTH IN THIS\nSUPPLY AGREEMENT AND THAT EACH PARTY WOULD NOT ENTER INTO THIS SUPPLY AGREEMENT\nWITHOUT THESE LIMITATIONS OF LIABILITY.\n11. TERM;\nTERMINATION.",
+   "start_char": 27535
+  },
+  {
+   "clause_id": "C026:exD.s11.1",
+   "label": "exD.s11.1",
+   "heading": "Exhibit D > 11.1 Term",
+   "text": "11.1 Term\nThis Supply Agreement will take effect on the Effective Date and will\nremain in effect for a period of five (5) years from the Effective Date\n(the \u201cInitial Term\u201d), unless earlier\nterminated in accordance with this Section 11 (Term;\nTermination). Following the Initial\nTerm, this Supply Agreement may be renewed for additional one-year renewal\nterms (each a \u201cRenewal Term\u201d), upon mutual\nagreement of the Parties.",
+   "start_char": 27873
+  },
+  {
+   "clause_id": "C026:exD.s11.2",
+   "label": "exD.s11.2",
+   "heading": "Exhibit D > 11.2 Termination",
+   "text": "11.2 Termination.\n This Supply Agreement may be\nterminated at any time as follows:\n\n(a) by written agreement of the Parties;\n\n(b) by either Party, at its discretion\nupon written notice to the other Party, if the other Party materially breaches\nany provision of this Supply Agreement and such breach is not cured within\nsixty (60) days after written notice of such breach is furnished by the\nnon-breaching Party;\n\n(c) by either Party, at its discretion,\nif (i) the other Party becomes insolvent, admits in writing its inability\nto pay its debts as they become due, or files or has filed against it any\nproceeding in bankruptcy or for reorganization under any federal bankruptcy law\nor similar state law, or has any receiver appointed for all or a substantial\npart of such Party\u2019s assets or business, or makes any assignment for the\nbenefit of its creditors, or enters into any other proceeding for debt relief,\nand such proceeding is not dismissed within sixty (60) days of filing or (ii) the\nother Party dissolves, liquidates, or institutes any proceedings for the\nliquidation or winding up of its business.",
+   "start_char": 28296
+  },
+  {
+   "clause_id": "C026:exD.s1",
+   "label": "exD.s1",
+   "heading": "Exhibit D > 1 (Definitions), 5",
+   "text": "1 (Definitions), 5.2 (Wafer Credits), 7 (Warranty and\nDisclaimer), 8 (Indemnification), 9 (Confidentiality), 10\n(Limitations of Liability),",
+   "start_char": 29463
+  },
+  {
+   "clause_id": "C026:exD.s11.3",
+   "label": "exD.s11.3",
+   "heading": "Exhibit D > 11.3 (Survival),",
+   "text": "11.3 (Survival),\nand 12 (General) will survive termination or expiration of this Supply\nAgreement for any reason.\n12. GENERAL.",
+   "start_char": 29605
+  },
+  {
+   "clause_id": "C026:exD.s12.1",
+   "label": "exD.s12.1",
+   "heading": "Exhibit D > 12.1 Agency",
+   "text": "12.1 Agency.\n Under this Supply Agreement (i) each\nParty will be deemed to be an independent contractor and not an agent, joint\nventurer, or representative of the other Party; (ii) neither Party may\ncreate any obligations or responsibilities on behalf of or in the name of the\nother Party; and (iii) neither Party will hold itself out to be a partner,\nemployee, franchisee, representative, servant, or agent of the other Party.",
+   "start_char": 29734
+  },
+  {
+   "clause_id": "C026:exD.s12.2",
+   "label": "exD.s12.2",
+   "heading": "Exhibit D > 12.2 Governing",
+   "text": "12.2 Governing\nLaw; Venue and Jurisdiction. This\nSupply Agreement will be governed by, subject to, and construed in accordance\nwith the internal laws of the State of Delaware, as such laws apply to\ncontracts between Delaware residents performed entirely within Delaware. The Parties agree that the United Nations\nConvention on Contracts for the International Sale of Goods will not apply to\nthis Supply Agreement.",
+   "start_char": 30163
+  },
+  {
+   "clause_id": "C026:exD.s12.3",
+   "label": "exD.s12.3",
+   "heading": "Exhibit D > 12.3 Dispute",
+   "text": "12.3 Dispute\nResolution. The Parties will act in\ngood faith and use commercially reasonable efforts to promptly resolve any\nclaim, dispute, controversy or disagreement arising out of or relating to or in\nconnection with this Supply Agreement or the breach, termination or validity\nhereof (each a \u201cDispute\u201d) between the\nParties under or related to this Supply Agreement or any of the transactions\ncontemplated hereby.\n\n(a) Upon the written request (a \u201cRequest\u201d) of a Party, the other\nParty shall commence good faith negotiations with the goal of resolving the\nDispute on a mutually satisfactory basis. \nIf the Dispute has not been resolved to the satisfaction of the Parties\nwithin fifteen (15) days after the date on which the Request is delivered, the\nDispute shall immediately be referred to senior officers of each Party. The senior officers of each Party (e.g., chief executive officer) shall meet immediately, and\nin no case later than thirty (30) days after the date on which the Request is\ndelivered, for a minimum of two (2) Business Days with a mutually selected\nmediator and attempt in good faith to negotiate a resolution of the\nDispute. If the Parties are unable to\nresolve the Dispute within thirty-five (35) days after the date on which the\nRequest is delivered, then any relevant Party may submit the Dispute to\narbitration as the exclusive means of resolving it in accordance with the\nprocedures set forth in this Section 12.3.\n\n(b) Except as otherwise specified in\nthis Section 12.3, any Dispute not resolved through the procedure\nset forth above shall be finally settled by arbitration in accordance with the\nInternational Rules and Procedures of the American Arbitration Association\n(the \u201cArbitration Rules\u201d), which are\ndeemed to be incorporated by reference herein except as otherwise modified\nherein.\n\n(c) The arbitration situs shall be\nWilmington, Delaware, and the laws of the State of Delaware shall be applied.\n\n(d) In the event of arbitration, there\nshall be one arbitrator who shall be jointly nominated by such parties. If the\nParties fail to so nominate the arbitrators within thirty (30) days from the\ndate when the Dispute is submitted to arbitration pursuant to this Section 13.3,\nat the request of any Party, the arbitrator(s) shall be appointed in accordance\nwith the Arbitration Rules.\n\n(e) The arbitration hearing shall\ncommence no later than ninety (90) days following the appointment of the sole\narbitrator, as the case may be, and the final award shall be rendered no later\nthan thirty (30) days following the close of the hearing.\n\n\n(f) Consistent with the expedited nature\nof arbitration, each Party will, upon the written request of the other Party,\nprovide the other with copies of documents relevant to the issue raised by any\nclaim or counterclaim. Other discovery\nmay be ordered by the arbitrator to the extent the arbitrator deems additional\ndiscovery relevant and appropriate, and any dispute regarding discovery,\nrelevance or scope thereof, shall be determined by the arbitrator, which\ndetermination shall be conclusive.\n\n(g) By agreeing to arbitration, the\nParties do not intend to deprive any court of its jurisdiction to issue a\npre-arbitral injunction, pre-arbitral attachment, injunctive or other equitable\nrelief or an order in aid of arbitration proceedings and the enforcement of any\naward. Without prejudice to such\nprovisional remedies in aid of arbitration as may be available under the\njurisdiction of a national court, the arbitral tribunal shall have full\nauthority to grant provisional remedies and to award damages for the failure of\nany party to respect the arbitral tribunal\u2019s orders to that effect.\n\n(h) The award shall be final and binding\nupon the Parties, and shall be the sole and exclusive remedy between the\nParties regarding any claims, counterclaims, issues, or accounting presented to\nthe arbitral tribunal in connection with the Dispute. Judgment upon any award may be entered in any\ncourt having competent jurisdiction thereof.\n\n(i) The costs of the arbitration shall\nbe borne as determined in accordance with the Arbitration Rules; provided, however, that to the extent a Party is\nnon-prevailing or unsuccessful on a claim in an arbitration proceeding under\nthis Section 12.3 as determined by the arbitrator, that Party shall\npay the prevailing or successful Party\u2019s costs and expenses incurred in\nconnection with the arbitration of that Dispute, including attorneys\u2019 fees and\narbitration expenses, whether or not such Dispute is prosecuted to award or\njudgment.\n\n(j) Subject to the receipt of any\napplicable governmental approval, any monetary award shall be made and promptly\npayable in U.S. dollars, if due in U.S. dollars, free of any deduction or\noffset, and the arbitral tribunal shall be authorized in its discretion to grant\npre-award and post-award interest at commercial rates. The arbitral tribunal shall have the\nauthority to award any remedy or relief proposed by the claimants or\nrespondents pursuant to this Supply Agreement, including without limitation, a\ndeclaratory judgment, specific performance of any obligation created under this\nSupply Agreement or the issuance of an injunction.",
+   "start_char": 30578
+  },
+  {
+   "clause_id": "C026:exD.s12.4",
+   "label": "exD.s12.4",
+   "heading": "Exhibit D > 12.4 Third-Party",
+   "text": "12.4 Third-Party\nBeneficiaries. There are no\nthird-party beneficiaries of this Supply Agreement. Except for the pricing established under this\nSupply Agreement, and any rights of RFMD\u2019s Affiliates\nset forth herein to purchase Wafers from JAZZ subject to such pricing, no\nprovision of this Supply Agreement, express or implied, is intended or will be\nconstrued to confer upon or give to any customer or other person other than the\nParties any rights, remedies, or other benefits under or by reason of this\nSupply Agreement.",
+   "start_char": 35763
+  },
+  {
+   "clause_id": "C026:exD.s12.5",
+   "label": "exD.s12.5",
+   "heading": "Exhibit D > 12.5 Compliance",
+   "text": "12.5 Compliance\nwith Law. The Parties will at all\ntimes comply with all applicable foreign, U.S., state, and local laws, rules and\nregulations relating to the execution, delivery and performance of this Supply\nAgreement. Each Party agrees that it\nwill not export or reexport, resell, ship, or divert or cause to be exported or\nreexported, resold, shipped, or diverted directly or indirectly any software,\ndocumentation, or technical data incorporating any software to any country for\nwhich the government (or any agency thereof) of the United States, or any\nforeign sovereign government with competent jurisdiction requires an export license\nor other governmental approval without first obtaining such license or\napproval.",
+   "start_char": 36287
+  },
+  {
+   "clause_id": "C026:exD.s12.6",
+   "label": "exD.s12.6",
+   "heading": "Exhibit D > 12.6 Force",
+   "text": "12.6 Force\nMajeure. Neither Party shall be liable for failure or delay in performance\nof its obligations under this Supply Agreement to the extent such failure or\ndelay is caused by an act of God, act of a public enemy, war or national\nemergency, rebellion, insurrection, riot, epidemic, quarantine restriction,\n\n\nfire, flood, explosion, storm, earthquake,\ninterruption in the supply of electricity, power, or energy, or other\ncatastrophe, terrorist attack, labor dispute or disruption of such Party\u2019s\nsuppliers, or other event beyond the reasonable control of such Party. If a Party\u2019s performance under this Supply\nAgreement is affected by a force majeure event, such Party shall give prompt\nwritten notice of such event to the other Party and shall at all times use its\nreasonable commercial efforts to mitigate the impact of the force majeure event\non its performance under this Supply Agreement. \nIn the event of a force majeure event as described in this Section that\naffects either or both Parties\u2019 ability to perform under this Supply Agreement,\nthe Parties agree to cooperate in good faith in order to resume the\ntransactions contemplated by this Supply Agreement as soon as commercially\npossible to the extent commercially reasonable.",
+   "start_char": 37011
+  },
+  {
+   "clause_id": "C026:exD.s12.7",
+   "label": "exD.s12.7",
+   "heading": "Exhibit D > 12.7 Amendment;",
+   "text": "12.7 Amendment;\nLater Agreement. This Supply\nAgreement may not be amended, modified, or supplemented by the Parties in any\nmanner, except by an instrument in writing signed by RFMD\nand JAZZ and specifically reciting that it amends this Supply Agreement. No purchase order or acknowledgement will\namend this Supply Agreement, and all purchase orders or acknowledgements shall\nbe subject to the terms and conditions of this Agreement regardless of\nstatements to the contrary contained within the purchase order or\nacknowledgment. All matters designated\nherein as subject to agreement of the Parties must be agreed upon in a writing\nsigned by authorized representatives of both Parties for such agreement to be\neffective.",
+   "start_char": 38256
+  },
+  {
+   "clause_id": "C026:exD.s12.8",
+   "label": "exD.s12.8",
+   "heading": "Exhibit D > 12.8 Notices",
+   "text": "12.8 Notices.\n Any notice, consent, approval, or\nother communication intended to have legal effect to be given under this Supply\nAgreement (other than a purchase order or invoice) must be in writing and will\nbe delivered (as elected by the Party giving such notice): (i) personally;\n(ii) by postage prepaid registered or certified airmail, return receipt\nrequested; (iii) by express courier service; or (iv) by facsimile\nwith a confirmation copy deposited prepaid with an express courier\nservice. Unless otherwise provided\nherein, all notices will be deemed to have been duly given on: (y) the date of\nreceipt (or if delivery is refused, the date of such refusal) if delivered\npersonally, by mail, or by express courier; or (z) one (1) business day\nafter receipt by telecopy if the telecopy was accompanied by the mailing of the\nnotice via courier service. Each Party\nmay change its address for purposes hereof on not less than three (3) days\u2019\nprior notice to the other Party. Notice\nhereunder will be sent to the following addresses (with a copy to the legal\ndepartment):\n\nIf to RFMD, to:\n\nIf to JAZZ, to:\n\nRF Micro Devices, Inc.\n\nNewport Fab, LLC.\n\n7628 Thorndike Road,\n\n4321 Jamboree Road\n\nGreensboro, NC 27409-9421.\n\nNewport Beach, CA 92660\n\nAttn: Chief Financial Officer\n\nAttn: Legal Counsel\n\nTelecopy: (336) 931-7655\n\nTelecopy: (949) 435-8455\n\nWith copy to:\n\nWith copy to:\n\nWomble Carlyle Sandridge & Rice,\n PLLC\n\nThe Carlyle Group\n\n200 West Second Street\n\n101 S. Tryon Street, 25th Floor\n\nWinston-Salem, NC 27101\n\nCharlotte, NC 28280\n\nAttn: Jeffrey C. Howland, Esq.\n\nAttn: Claudius E. Watts, IV\n\nFacsimile: (336) 733-8371\n\nTelecopy: (704) 632-0299",
+   "start_char": 38976
+  },
+  {
+   "clause_id": "C026:exD.s12.9",
+   "label": "exD.s12.9",
+   "heading": "Exhibit D > 12.9 Assignment",
+   "text": "12.9 Assignment.\n Except as otherwise expressly\nprovided in this Supply Agreement, neither Party shall be permitted to assign\nany of its rights or delegate any of its obligations under this Supply\n\n\nAgreement without the prior written consent\nof the other Party; except that (i) JAZZ may, without such consent, assign\nall such rights to any Affiliate controlling JAZZ or to any Person providing\ncash financing to the JAZZ as collateral security for such financing provided\nthat no such assignment shall relieve JAZZ from any of its obligations\nhereunder, (ii) RFMD may, without such consent, assign all such\nrights to any Affiliate controlling RFMD, provided that\nno such assignment shall relieve RFMD from any of its\nobligations hereunder, and (iii) either Party may, without the other Party\u2019s\nconsent, assign all rights to any entity which acquires, directly or\nindirectly, all or any substantial portion of the assets or securities of such\nParty subject to the rights of RFMD under the Second Amended and Restated\nStockholder Agreement, dated as of October 15, 2002, by and among the\nCompany, RFMD and the other parties thereto. \nAny unauthorized assignment or transfer shall be null and void. This Supply Agreement shall be binding upon\nand inure solely to the benefit of each Party and its successors and permitted\nassigns.",
+   "start_char": 40632
+  },
+  {
+   "clause_id": "C026:exD.s12.10",
+   "label": "exD.s12.10",
+   "heading": "Exhibit D > 12.10 Waiver",
+   "text": "12.10 Waiver.\n If a Party fails to insist on\nperformance of any of the terms and conditions, or fails to exercise any of its\nrights or privileges of this Supply Agreement, such failure will not constitute\na waiver of such terms, conditions, rights, or privileges.",
+   "start_char": 41962
+  },
+  {
+   "clause_id": "C026:exD.s12.11",
+   "label": "exD.s12.11",
+   "heading": "Exhibit D > 12.11 Severability",
+   "text": "12.11 Severability.\n If the application of any provision\nor provisions of this Supply Agreement to any particular facts or circumstances\nis held to be invalid or unenforceable by any court of competent jurisdiction,\nthen: (i) the validity and enforceability of such provision or provisions\nas applied to any other particular facts or circumstances and the validity of\nother provisions of this Supply Agreement will not in any way be affected or\nimpaired thereby; and (ii) such provision or provisions will be reformed\nwithout further action by the Parties and only to the extent necessary to make\nsuch provision or provisions valid and enforceable when applied to such\nparticular facts and circumstances.",
+   "start_char": 42227
+  },
+  {
+   "clause_id": "C026:exD.s12.12",
+   "label": "exD.s12.12",
+   "heading": "Exhibit D > 12.12 Counterparts",
+   "text": "12.12 Counterparts\nand Facsimile This Supply Agreement may be executed in any number of\ncounterparts, each of which when so executed and delivered will be deemed an\noriginal, and such counterparts together will constitute one and the same\ninstrument. The Parties intend that each\nParty will receive a duplicate original of the counterpart copy or copies\nexecuted by it. For purposes hereof, a\nfacsimile copy of this Supply Agreement, including the signature pages hereto,\nwill be deemed to be an original.",
+   "start_char": 42933
+  },
+  {
+   "clause_id": "C026:exD.s12.13",
+   "label": "exD.s12.13",
+   "heading": "Exhibit D > 12.13 Rules of",
+   "text": "12.13 Rules of\nConstruction. As used in this Supply\nAgreement, all terms used in the singular will be deemed to include the plural,\nand vice versa, as the context may require. \nThe words \u201chereof,\u201d \u201cherein,\u201d and \u201chereunder\u201d refer to this Supply\nAgreement as a whole, including the attached exhibits, as the same may from\ntime to time be amended or supplemented, and not to any subdivision in this\nSupply Agreement. When used in this\nSupply Agreement, unless otherwise expressly stated, \u201cincluding\u201d means \u201cincluding,\nwithout limitation\u201d and \u201cdiscretion\u201d means sole discretion. Unless otherwise expressly stated, when a\nParty\u2019s approval or consent is required under this Supply Agreement, such Party\nmay grant or withhold its approval or consent in its discretion. References to \u201cSection\u201d or \u201cExhibit\u201d will be\nto the applicable section or exhibit of this Supply Agreement. Descriptive headings are inserted for\nconvenience only and will not be utilized in interpreting the Supply\nAgreement. This Supply Agreement has\nbeen negotiated by the Parties and reviewed by their respective counsel and\nwill be fairly interpreted in accordance with its terms and without any strict\nconstruction in favor of or against either Party.",
+   "start_char": 43440
+  },
+  {
+   "clause_id": "C026:exD.s12.14",
+   "label": "exD.s12.14",
+   "heading": "Exhibit D > 12.14 Entire",
+   "text": "12.14 Entire\nAgreement. As to the subject matter\nhereof: (i) this Supply Agreement, including its exhibits, sets forth the\nentire agreement between RFMD and JAZZ; (ii) no promise, inducement,\nunderstanding, or agreement not expressly contained herein has been made; and (iii) this\nSupply Agreement merges and supersedes any and all previous agreements,\nunderstandings, and negotiations between the Parties concerning the subject\nmatter hereof.\n\n[The remainder of this page is intentionally left blank.]\n\n\nIN WITNESS WHEREOF,\nthe parties have executed this Supply Agreement as of the Effective Date by the\nundersigned duly authorized representatives of each party.\n\nRF MICRO DEVICES, INC.\n\n a North Carolina corporation\n\nNEWPORT FAB, LLC d/b/a JAZZ\n\n SEMICONDUCTOR\n\n a Delaware limited liability company\n\nBy:\n\n\\s\\ Jerry D. Neal\n\nBy:\n\n\\s\\ Scott Silcock\n\nName:\n\nJerry D. Neal\n\nName:\n\nScott Silcock\n\nTitle:\n\nExecutive Vice President of\n Marketing and\n\nTitle:\n\nVice President Operations\n\nStrategic Development",
+   "start_char": 44660
+  },
+  {
+   "clause_id": "C026:exA",
+   "label": "exA",
+   "heading": "Exhibit A",
+   "text": "EXHIBIT A\n- PRICING\n\nWAFER PRICING.\n\nBasic Price. \nFor Wafers purchased by RFMD,\nand as otherwise set forth in this Supply Agreement, the price of the Wafers\nshall be the \u201cBasic Price,\u201d determined as\nset forth below. Each party can request to modify the Basic Price but no more\nfrequently than once every three months. \nThe Basic Price shall only be modified by mutual written consent of both\nparties and the new Basic Price shall become effective upon the next Purchase\nOrder placed by RFMD. The initial Basic\nPrice used for this Agreement is listed below. \nAny changes to the Basic Price shall be established through amendments\nto this Exhibit A, which shall be labled Exhibit A-1, A-2, etc.,\nwhich amendments shall be effective when signed by the parties.\n\nBasic Price\n\nTechnology\n\n Description\n\nWafer\n\n Size\n\nFab Location\n\nCY 2002\n\nCY 2003\n\nCY 2004\n\nCY\n\n 2005-2007\n\nSiGe60-M\n\n8\u201d\n\nNewport\n Beach\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\nSiGe60-QT\n\n8\u201d\n\nNewport\n Beach\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\nSiGe90-M\n\n8\u201d\n\nNewport\n Beach\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\nSiGe90-QTD\n\n8\u201d\n\nNewport\n Beach\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\nCL25Q\n\n8\u201d\n\nNewport\n Beach\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\nCA18Q\n Digital\n\n8\u201d\n\nNewport\n Beach\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\nCR18PW54\n\n8\u201d\n\nNewport\n Beach\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n$\n\n[\u2026***\u2026]\n\n* The Basic Price shall equal\nthe lesser of the stated price in the table or the then current market\nprice. The market price shall be the\naverage global price for substantially equal Wafers, technology, quantity, and\ndelivery. If no global average price is\navailable, the average price of Jazz Customers, exclusive on Conexant and\nConexant affiliates and or spin offs.\n\nWafer Lead Times (Days)\n\nTechnology\n\n Description\n\n# of Mask\n\n Layers\n\nEngineering/Pre\n\n \u2013Production\n\nStandard\n\n Production\n\nHot Lots\n\nSuper Hot\n\n Lots\n\nSiGe60-M\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nSiGe60-QT\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nSiGe90-M\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nSiGe90-QTD\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nCL25Q\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nCA18W\n Digital\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nCR18P\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nLead time includes Order Management, Wafer\nProcessing, and PCM Test only.\n\nMask set generation or mask layer changes will add [\u2026***\u2026] days to the\nabove cycle times.\n\nDated:\n\nRF MICRO DEVICES, INC.\n\nNEWPORT FAB, LLC d/b/a JAZZ SEMICONDUCTOR\n\nA North Carolina corporation\n\nA Delaware limited liability company\n\nBy:\n\nBy:\n\nName:\n\nName:\n\nTitle:\n\nTitle:\n\n[SIGNATURES\nREQUIRED FOR AMENDMENTS TO EXHIBIT A ONLY.]",
+   "start_char": 45666
+  },
+  {
+   "clause_id": "C026:exB",
+   "label": "exB",
+   "heading": "Exhibit B",
+   "text": "EXHIBIT B\n\nWAFER\nFORECAST\n\nNumber of 8\u201d Wafers per year (K)\n\nCY03\n\nCY04\n\nCY05\n\nCY06\n\nCY07\n\nSiGe\n Baseline\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nCMOS\n Baseline\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]",
+   "start_char": 48406
+  },
+  {
+   "clause_id": "C026:exC",
+   "label": "exC",
+   "heading": "Exhibit C",
+   "text": "EXHIBIT C\n\n-REPORTS\n\nJAZZ shall prepare and provide the following\nreports to RFMD. Such reports shall be\ncomparable in form, substance, and content to those reports prepared by the\nNewport Beach Fab for its customers generally as of the Effective Date and\nshall be provided in accordance with the schedule and in the form\nspecified below:",
+   "start_char": 48619
+  },
+  {
+   "clause_id": "C026:exC.s1",
+   "label": "exC.s1",
+   "heading": "Exhibit C > 1 Work",
+   "text": "1. Work\nin process (WIP) reports \u2013 daily; electronic form",
+   "start_char": 48959
+  },
+  {
+   "clause_id": "C026:exC.s2",
+   "label": "exC.s2",
+   "heading": "Exhibit C > 2 E-Test",
+   "text": "2. E-Test\n(WAT/PCM) data \u2013 upon request; electronic form",
+   "start_char": 49018
+  },
+  {
+   "clause_id": "C026:exC.s3",
+   "label": "exC.s3",
+   "heading": "Exhibit C > 3 Customer",
+   "text": "3. Customer\nline item performance (CLIP) \u2013 upon request; electronic or paper form",
+   "start_char": 49076
+  },
+  {
+   "clause_id": "C026:exD~2",
+   "label": "exD~2",
+   "heading": "Exhibit D",
+   "text": "EXHIBIT D\n\nMAP SAMPLE SIZE\n\nThe table below lists the standard map sample\nsize (by process type) for lots manufactured in Newport Beach.\n\nProcess\n\nNo of wafers/lot\n\nNo of sites/wafer\n\nCO8*\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nCO6*\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nCO5*\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nC_35*\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nC_25*\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nBipolar\n (BX25*)\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nBiCMOS\n (BC35*)\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nC*18*\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nAny STR\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nAny E-Lot\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nAny CFS lot\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nSBC35*\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nSBC18*\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]",
+   "start_char": 49159
+  },
+  {
+   "clause_id": "C026:exD.s12.15",
+   "label": "exD.s12.15",
+   "heading": "Exhibit D > 12.15 SiGe50 PCM",
+   "text": "12.15 SiGe50 PCM\nParameters\n\nTEST NAME\n\nDEVICE NAME\n\nTEST UNITS\n\nLOW LIMIT\n\nTARGET\n\nHIGH\n\n LIMIT\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nTEST NAME\n\nDEVICE NAME\n\nTEST UNITS\n\nLOW LIMIT\n\nTARGET\n\nHIGH\n\n LIMIT\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nvi\n\nTEST NAME\n\nDEVICE NAME\n\nTEST UNITS\n\nLOW LIMIT\n\nTARGET\n\nHIGH\n\n LIMIT\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\n[\u2026***\u2026]\n\nvii",
+   "start_char": 49700
+  }
+ ]
+}

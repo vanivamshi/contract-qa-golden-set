@@ -1,0 +1,627 @@
+{
+ "contract_id": "C025",
+ "meta": {
+  "contract_id": "C025",
+  "contract_type": "license",
+  "company": "AMERICAN TECHNOLOGY CORP /DE/  (GNSS)",
+  "cik": "924383",
+  "accession": "0000950168-02-003916",
+  "filename": "dex1019.htm",
+  "exhibit": "EX-10.19",
+  "form": "10-K",
+  "filed": "2002-12-23",
+  "url": "https://www.sec.gov/Archives/edgar/data/924383/000095016802003916/dex1019.htm",
+  "chars": "36432"
+ },
+ "clauses": [
+  {
+   "clause_id": "C025:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.19\nLICENSE AGREEMENT\n\nLicense Agreement\nExhibit 10.19 \n\n *** Confidential portions of this document have been redacted and separately filed with the Commission. \n\n LICENSE AGREEMENT \n\n This\nLicense Agreement (\u201cLicense Agreement\u201d), dated and effective August 24, 2001 (\u201cEffective Date\u201d), by and between: \n\n Harman International Industries, Inc. (\u201cHIII\u201d) a Delaware corporation having its headquarters at 8500 Balboa Blvd., Northridge, CA 91329, U.S.A. \n\n and \n\n American Technology Corporation\n(\u201cATC\u201d), a Delaware corporation, having its principal place of business at 13114 Evening Creek Drive South, San Diego, California 92128 \n\n (collectively \u201cParties\u201d or individually \u201cParty\u201d). \n\n In consideration of the promises and covenants set forth in this License Agreement, the Parties agree as follows:\n1. Background of License Agreement.",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C025:s1.1",
+   "label": "s1.1",
+   "heading": "1.1 Harman is engaged in the",
+   "text": "1.1. Harman is engaged in the\ndesign and manufacture of multimedia and audio systems and components including transducers, loud speakers, and loud speaker systems.",
+   "start_char": 846
+  },
+  {
+   "clause_id": "C025:s1.2",
+   "label": "s1.2",
+   "heading": "1.2 ATC is a research, development and engineering company whose mission is to desig",
+   "text": "1.2. ATC is a research, development and engineering company whose mission is to design, build and market, inter alia, single sided planar magnetic transducers.",
+   "start_char": 1013
+  },
+  {
+   "clause_id": "C025:s1.3",
+   "label": "s1.3",
+   "heading": "1.3 The Parties desire to enter into this License Agreement to allow Harman access t",
+   "text": "1.3. The Parties desire to enter into this License Agreement to allow Harman access to ATC\u2019s planar magnetic transducer technology, patent applications and resulting patents so that Harman can\nmodify, make, have made, use, sell, offer for sale and/or import/export Harman Licensed Products.",
+   "start_char": 1176
+  },
+  {
+   "clause_id": "C025:s2",
+   "label": "s2",
+   "heading": "2 Definitions",
+   "text": "2. Definitions. \n\n As used in this License Agreement, the following\nterms shall have the meanings set forth below:",
+   "start_char": 1470
+  },
+  {
+   "clause_id": "C025:s2.1",
+   "label": "s2.1",
+   "heading": "2.1 \u201cAffiliate\u201d shall mean",
+   "text": "2.1 \u201cAffiliate\u201d shall mean: (i) any corporation or other\nentity that Harman owns, directly or indirectly, at least 50% of the voting shares; and/or (ii) any corporation or other entity where Harman owns, directly or indirectly, at least 50% of the equity.",
+   "start_char": 1588
+  },
+  {
+   "clause_id": "C025:s2.2",
+   "label": "s2.2",
+   "heading": "2.2 \u201cATC Licensed Patents\u201d shall mean the ATC Licensed Patent Applications identifie",
+   "text": "2.2 \u201cATC Licensed Patents\u201d shall mean the ATC Licensed Patent Applications identified in Schedule A and all enabling related\npatents, as well as all divisions, continuations, continuations-in-part, reissues, reexaminations or extensions developed, \n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.\n\n owned or licensed by ATC that relate to planar magnetic transducers, and any patents or pending patent applications obtained or applied for in relation to Improvements.\nATC shall bear the expense of filing for and prosecuting patent applications in the United States and in other countries as it elects to file for patent protection that are listed in Schedule A, and for the payment of any maintenance fees or\nannuities on any ATC Licensed Patent that has issued and is listed on Schedule A. [***]",
+   "start_char": 1847
+  },
+  {
+   "clause_id": "C025:s2.3",
+   "label": "s2.3",
+   "heading": "2.3 \u201cAutomotive Field of Use\u201d shall mean Licensed Products sold in the automotive fi",
+   "text": "2.3 \u201cAutomotive Field of Use\u201d shall mean Licensed Products sold in the automotive field including original equipment manufacturers and after-market sales that are sold under Harman brand names or\nunder no brand name.",
+   "start_char": 2706
+  },
+  {
+   "clause_id": "C025:s2.4",
+   "label": "s2.4",
+   "heading": "2.4 \u201cHarman\u201d shall mean HIII and its Affiliates",
+   "text": "2.4 \u201cHarman\u201d shall mean HIII and its Affiliates.",
+   "start_char": 2926
+  },
+  {
+   "clause_id": "C025:s2.5",
+   "label": "s2.5",
+   "heading": "2.5 \u201cHarman Licensed Products\u201d shall mean Harman\u2019s products described as single ende",
+   "text": "2.5 \u201cHarman Licensed Products\u201d shall mean Harman\u2019s products described as single ended, planar magnetic transducers\nincorporating, or encompassed by at least one Valid Claim.",
+   "start_char": 2978
+  },
+  {
+   "clause_id": "C025:s2.6",
+   "label": "s2.6",
+   "heading": "2.6 \u201cATC Licensed Technology\u201d shall mean",
+   "text": "2.6 \u201cATC Licensed Technology\u201d shall mean\nATC\u2019s Single-ended planar magnetic transducer loudspeaker technology, developed by Graebener and/or ATC, employing high-energy magnets in a single-ended driver configuration.",
+   "start_char": 3155
+  },
+  {
+   "clause_id": "C025:s2.7",
+   "label": "s2.7",
+   "heading": "2.7 \u201cSeparately Acquired Intellectual Property\u201d shall mean intellectual property acq",
+   "text": "2.7 \u201cSeparately Acquired Intellectual Property\u201d shall mean intellectual property acquired by Harman encompassing planar magnetic transducer technology.",
+   "start_char": 3374
+  },
+  {
+   "clause_id": "C025:s2.8",
+   "label": "s2.8",
+   "heading": "2.8 \u201cRoyalty\u201d shall mean the royalty payable by Harman to ATC as provided in Article",
+   "text": "2.8 \u201cRoyalty\u201d shall mean the royalty payable by Harman to ATC as provided in Article 4 for the rights granted under\nthis License Agreement pursuant to Section 3.2.",
+   "start_char": 3529
+  },
+  {
+   "clause_id": "C025:s2.9",
+   "label": "s2.9",
+   "heading": "2.9 \u201cRoyalty Expiration Date\u201d means the date where ATC",
+   "text": "2.9 \u201cRoyalty Expiration Date\u201d means the date where ATC\nno longer has a Valid Claim in any of the ATC Licensed Patents covering any Harman Licensed Product.",
+   "start_char": 3696
+  },
+  {
+   "clause_id": "C025:s2.10",
+   "label": "s2.10",
+   "heading": "2.10 \u201cUnit Royalty Payment\u201d means the amount of Royalty for each Harman Licensed Prod",
+   "text": "2.10 \u201cUnit Royalty Payment\u201d means the amount of Royalty for each Harman Licensed Product shipped by Harman to a third party.",
+   "start_char": 3855
+  },
+  {
+   "clause_id": "C025:s2.11",
+   "label": "s2.11",
+   "heading": "2.11 \u201cValid Claim\u201d shall mean at least one patent claim of a filed, issued, or unexpi",
+   "text": "2.11 \u201cValid Claim\u201d shall mean at least one patent claim of a filed, issued, or unexpired ATC Licensed Patent reading on a Harman Product that has not been: (a) held\ninvalid or unenforceable by a final decision of a court or governmental agency of competent jurisdiction, and the decision is not appealable or was not appealed within the required time; or (b) admitted in writing to be invalid or unenforceable by\nthe patent owner.",
+   "start_char": 3983
+  },
+  {
+   "clause_id": "C025:s3.0",
+   "label": "s3.0",
+   "heading": "3.0 Ownership, License Grant, License Grant for Improvements, and Engineering",
+   "text": "3.0 Ownership, License Grant, License Grant for Improvements, and Engineering\n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 4417
+  },
+  {
+   "clause_id": "C025:s3.1",
+   "label": "s3.1",
+   "heading": "3.1 ATC Licensed Technology",
+   "text": "3.1 ATC Licensed Technology. ATC retains all right, title and interest in and to the ATC Licensed Patents, including the technology described and\nclaimed in the patent and pending applications listed in Schedule A. No transfer of ownership rights in and to the ATC Licensed Patents is made or effected by this License Agreement.",
+   "start_char": 4604
+  },
+  {
+   "clause_id": "C025:s3.2",
+   "label": "s3.2",
+   "heading": "3.2 License Grant to ATC Licensed Technology",
+   "text": "3.2 License Grant to ATC Licensed Technology. ATC grants to Harman a royalty bearing, worldwide, non-exclusive right and license, within the Automotive Field of Use, without the\nright to sublicense, in and to the ATC Licensed Patents and Technology to make, have made (ATC shall not unreasonably withhold authorization for Harman to have Licensed Products made by a third party), use, sell, lease, otherwise distribute,\ndemonstrate, dispose of, offer for sale and/or import/export Harman Licensed Products. ATC shall furnish to Harman all information and documents in its possession relating to the ATC Licensed Patents and Technology and the commercialization and\nexploitation of the ATC Licensed Patents and Technology that are necessary to enable Harman to make, have made, use, sell, lease, otherwise distribute, demonstrate, dispose of, offer for sale and/or import/export Harman Licensed Products and\notherwise fully exploit the rights granted by ATC.",
+   "start_char": 4936
+  },
+  {
+   "clause_id": "C025:s3.3",
+   "label": "s3.3",
+   "heading": "3.3 Jointly Developed Improvements",
+   "text": "3.3 Jointly Developed Improvements. [***]",
+   "start_char": 5897
+  },
+  {
+   "clause_id": "C025:s3.4",
+   "label": "s3.4",
+   "heading": "3.4 Harman shall mark its Harman Licensed Products or accompanying product literatur",
+   "text": "3.4 Harman shall mark its Harman Licensed Products or accompanying product literature with \u201cPatent Pending\u201d and/or\nthe relevant U.S. Patent Number, as practical, when any U.S. patent application on the ATC Licensed Patent issues. \n\n 3.5 [***]",
+   "start_char": 5942
+  },
+  {
+   "clause_id": "C025:s3.6",
+   "label": "s3.6",
+   "heading": "3.6 Harman and ATC shall enter into a separate",
+   "text": "3.6 Harman and ATC shall enter into a separate\nEngineering Services Agreement (Schedule B) pursuant to which Harman shall pay to ATC $10,000 per month and ATC shall provide Harman with certain engineering services and submit a detailed, written monthly report of man hours worked and tasks\ncompleted pursuant to Harman\u2019s direction. Any improvement to planar magnetic technology developed by or for Harman during the period of the Engineering Services Agreement shall be subject to [***].\n4.0 Payments by Harman to ATC.",
+   "start_char": 6188
+  },
+  {
+   "clause_id": "C025:s4.1",
+   "label": "s4.1",
+   "heading": "4.1 Royalty",
+   "text": "4.1 Royalty. In consideration of the rights granted by ATC to Harman pursuant to Section 3.2 under this License Agreement, Harman shall pay the following amounts to ATC.",
+   "start_char": 6713
+  },
+  {
+   "clause_id": "C025:s4.2",
+   "label": "s4.2",
+   "heading": "4.2 Upon signing of this License Agreement, Harman shall pay to ATC [***]",
+   "text": "4.2 Upon signing of this License Agreement, Harman shall pay to ATC [***]. \n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 6886
+  },
+  {
+   "clause_id": "C025:s4.3",
+   "label": "s4.3",
+   "heading": "4.3 Within five days after both Parties have signed this License Agreement, Harman s",
+   "text": "4.3 Within five days after both Parties have signed this License Agreement, Harman shall pay to ATC [***] that shall be considered prepaid\nRoyalties for the first [***] of the Harman Licensed Product that is shipped, less any returns due to warranty issues.",
+   "start_char": 7071
+  },
+  {
+   "clause_id": "C025:s4.4",
+   "label": "s4.4",
+   "heading": "4.4 Within thirty (30) days of the issuance of a freedom to practice opinion by Harm",
+   "text": "4.4 Within thirty (30) days of the issuance of a freedom to practice opinion by Harman\u2019s Intellectual Property Counsel covering the essential commercial embodiment of the planar magnetic transducer design\nto be sold by Harman to its customers, Harman shall pay to ATC [***] as prepaid Royalties covering the next [***] of Harman Licensed Products [***] that is shipped, less any returns due to warranty issues.",
+   "start_char": 7332
+  },
+  {
+   "clause_id": "C025:s4.5",
+   "label": "s4.5",
+   "heading": "4.5 Within thirty (30) days of the execution by Harman of an initial sample warrant",
+   "text": "4.5 Within thirty (30) days of the execution by Harman of an initial sample warrant occurring after completion of a\npre-production approval process pursuant to QS9000 procedures for a commercial embodiment of the planar magnet transducer design of the Harman Licensed Product intended to be supplied to a customer of Harman, but no later than October 31, 2003,\nHarman shall pay to ATC [***] as a prepaid Royalty covering the next [***] units of Harman Licensed Products [***] that are shipped, less any returns due to warranty issues.",
+   "start_char": 7746
+  },
+  {
+   "clause_id": "C025:s4.6",
+   "label": "s4.6",
+   "heading": "4.6 After Harman has shipped [***] units of the Harman Licensed Product, Harman shal",
+   "text": "4.6. After Harman has shipped [***] units of the Harman Licensed Product, Harman shall pay to ATC a running Unit Royalty Payment rate of [***] per unit\nof Harman Licensed Product. [***] \n\n 4.7 [***] \n\n4.8 [***]",
+   "start_char": 8284
+  },
+  {
+   "clause_id": "C025:s4.9",
+   "label": "s4.9",
+   "heading": "4.9 Royalty",
+   "text": "4.9 Royalty\nPayments. [***]. ATC reserves the right to charge interest on Royalty amounts not timely paid, shall be subject to an annualized interest rate based on the London Inter Bank Offered Rate plus [***] basis points during the period of\ndelinquency.",
+   "start_char": 8497
+  },
+  {
+   "clause_id": "C025:s4.10",
+   "label": "s4.10",
+   "heading": "4.10 Royalty Statement",
+   "text": "4.10 Royalty Statement. Concurrently with payment of the Royalty, Harman shall deliver to ATC a\nRoyalty calculation statement. The Royalty statement shall be limited to the quantities of the Harman Licensed Product shipped and the amount due.",
+   "start_char": 8757
+  },
+  {
+   "clause_id": "C025:s4.11",
+   "label": "s4.11",
+   "heading": "4.11 Right to Audit",
+   "text": "4.11 Right to Audit. During the term of this License Agreement and for two (2) years thereafter, Harman shall maintain books and records sufficient to determine the Royalty payments due under this License\nAgreement. At the request of ATC, and no more than once during any calendar year, ATC may request Harman\u2019s independent public accounting firm who regularly audits Harman\u2019s books and records to furnish ATC with an auditor\u2019s certificate\nas to the accuracy of the Royalty payments made under this License Agreement. At the request of ATC, Harman will allow an independent public accounting firm selected by ATC, during regular business hours and in accordance with procedural guidelines\nestablished by Harman, to verify the accuracy of the Royalty payments stated by Harman\u2019s independent public accountants for verification. Harman or ATC, as applicable, shall promptly remit to the other party, the amount of any\n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.\n\ndiscrepancy discovered by such audit. Should the amount owed by Harman to ATC with respect to the period verified as a result of such error or discrepancy exceed [***] of the amount paid\nby Harman to ATC with respect to such period, then Harman shall pay for the cost of the audit.",
+   "start_char": 9003
+  },
+  {
+   "clause_id": "C025:s4.12",
+   "label": "s4.12",
+   "heading": "4.12 Harman shall",
+   "text": "4.12 Harman shall\nbe solely responsible for all taxes required to be paid by it in connection with the sale of Harman Licensed Products. \n\n 5.0 [***] \n\n 5.1 [***] \n\n 5.2 [***]\n6.0 Warranties by ATC.",
+   "start_char": 10312
+  },
+  {
+   "clause_id": "C025:s6.1",
+   "label": "s6.1",
+   "heading": "6.1 ATC REPRESENTS AND WARRANTS THAT THE ATC",
+   "text": "6.1 ATC REPRESENTS AND WARRANTS THAT THE ATC\nLICENSED PATENT APPLICATIONS AND RESULTING PATENTS UNDER THIS LICENSE AGREEMENT, HAVE BEEN DEVELOPED BY, LICENSED BY OR ASSIGNED TO, OR OTHERWISE OWNED BY ATC AND MAY BE APPLICABLE TO THE HARMAN LICENSED PRODUCTS.",
+   "start_char": 10517
+  },
+  {
+   "clause_id": "C025:s6.2",
+   "label": "s6.2",
+   "heading": "6.2 ATC REPRESENTS AND WARRANTS THAT IT HAS OBTAINED THE NECESSARY ASSIGNMENTS, LICE",
+   "text": "6.2 ATC REPRESENTS AND WARRANTS THAT IT HAS OBTAINED THE NECESSARY ASSIGNMENTS, LICENSES, AND PERMISSIONS TO GRANT THE LICENSED RIGHTS TO\nHARMAN FOR ACCESS TO THE ATC LICENSED PATENTS.",
+   "start_char": 10779
+  },
+  {
+   "clause_id": "C025:s6.3",
+   "label": "s6.3",
+   "heading": "6.3 ATC SHALL (1) PROSECUTE VIGOROUSLY ALL PATENT APPLICATIONS",
+   "text": "6.3 ATC SHALL (1) PROSECUTE VIGOROUSLY ALL PATENT APPLICATIONS\nLISTED IN SCHEDULE A, (2) KEEP SCHEDULE A UPDATED AND (3) KEEP HARMAN INFORMED OF ANY ACTION BY PATENT ISSUING AUTHORITIES ON SUCH APPLICATIONS OR RESULTANT PATENTS.",
+   "start_char": 10967
+  },
+  {
+   "clause_id": "C025:s6.4",
+   "label": "s6.4",
+   "heading": "6.4 ATC REPRESENTS AND WARRANTS TO HARMAN THAT ATC HAS THE FULL RIGHT, POWER AND AUT",
+   "text": "6.4 ATC REPRESENTS AND WARRANTS TO HARMAN THAT ATC HAS THE FULL RIGHT, POWER AND AUTHORITY TO ENTER INTO AND PERFORM ITS OBLIGATIONS SET FORTH IN THIS LICENSE AGREEMENT. ATC\nFURTHER REPRESENTS AND WARRANTS THAT AT NO TIME HAS IT FILED, OR CAUSED TO BE FILED, ANY PATENT APPLICATION IN ITS NAME OR IN THE NAME OF OTHERS RELATING TO THE ATC LICENSED PATENTS, EXCEPT AS LISTED IN SCHEDULE A TO THIS LICENSE AGREEMENT.",
+   "start_char": 11199
+  },
+  {
+   "clause_id": "C025:s6.5",
+   "label": "s6.5",
+   "heading": "6.5 EXCEPT AS OTHERWISE SET FORTH ABOVE, THERE ARE NO OTHER WARRANTIES PROVIDED BY A",
+   "text": "6.5 EXCEPT AS OTHERWISE SET FORTH ABOVE, THERE ARE NO OTHER WARRANTIES PROVIDED BY ATC, EXPRESS OR IMPLIED,\nINCLUDING WARRANTIES OF MERCHANTIBILITY OR FITNESS OF USE FOR A PARTICULAR PURPOSE. \n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.\n7.0 Warranties by Harman.",
+   "start_char": 11616
+  },
+  {
+   "clause_id": "C025:s7.1",
+   "label": "s7.1",
+   "heading": "7.1 HARMAN REPRESENTS AND WARRANTS TO ATC THAT HARMAN HAS THE FULL RIGHT, POWER AND",
+   "text": "7.1 HARMAN REPRESENTS AND WARRANTS TO ATC THAT HARMAN HAS THE FULL RIGHT, POWER AND AUTHORITY TO ENTER INTO AND PERFORM THIS LICENSE AGREEMENT.",
+   "start_char": 11947
+  },
+  {
+   "clause_id": "C025:s8.0",
+   "label": "s8.0",
+   "heading": "8.0 Additional Limitations of Liability of the Parties",
+   "text": "8.0 Additional Limitations of Liability of the Parties.",
+   "start_char": 12094
+  },
+  {
+   "clause_id": "C025:s8.1",
+   "label": "s8.1",
+   "heading": "8.1 UNDER NO CIRCUMSTANCES WILL HARMAN, ITS AFFILIATES OR CUSTOMERS, BE LIABLE TO AT",
+   "text": "8.1 UNDER NO CIRCUMSTANCES WILL HARMAN, ITS AFFILIATES OR CUSTOMERS, BE LIABLE TO ATC FOR ANY CONSEQUENTIAL, INDIRECT, SPECIAL, PUNITIVE OR INCIDENTAL DAMAGES OR LOST PROFITS, WHETHER FORESEEABLE OR\nUNFORESEEABLE, BASED ON CLAIMS OF ATC, ITS AFFILIATES OR SUPPLIERS, EVEN IF IT HAS PREVIOUSLY BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES, ARISING OUT OF BREACH OF CONTRACT, MISREPRESENTATION, NEGLIGENCE, STRICT LIABILTY IN TORT OR OTHERWISE. IN\nNO EVENT SHALL THE AGGREGATE LIABILITY OF HARMAN, OR ITS CUSTOMERS EXCEED THE MAXIMUM ROYALTY AMOUNT ACTUALLY PAID BY HARMAN TO ATC PURSUANT TO THIS LICENSE AGREEMENT. DESPITE THIS EXCLUSION AND LIMITATION, THIS SECTION WILL NOT APPLY, ONLY WHEN,\nAND ONLY TO THE EXTENT THAT, APPLICABLE LAW SPECIFICALLY REQUIRES LIABILITY.",
+   "start_char": 12153
+  },
+  {
+   "clause_id": "C025:s8.2",
+   "label": "s8.2",
+   "heading": "8.2 UNDER NO CIRCUMSTANCES WILL ATC",
+   "text": "8.2 UNDER NO CIRCUMSTANCES WILL ATC\nBE LIABLE FOR ANY CONSEQUENTIAL, INDIRECT, SPECIAL, PUNITIVE OR INCIDENTAL DAMAGES OR LOST PROFITS, WHETHER FORESEEABLE OR UNFORESEEABLE, BASED ON CLAIMS OF HARMAN, OR ITS CUSTOMERS (INCLUDING, BUT NOT LIMITED TO, CLAIMS FOR LOSS OF DATA, GOODWILL,\nUSE OF MONEY OR USE OF THE ATC LICENSED PATENTS, STOPPAGE OF OTHER WORK OR IMPAIRMENT OF OTHER ASSETS), EVEN IF IT HAS PREVIOUSLY BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES, ARISING OUT OF BREACH OR FAILURE OF EXPRESS OR IMPLIED WARRANTY,\nBREACH OF CONTRACT, MISREPRESENTATION, NEGLIGENCE, STRICT LIABILITY IN TORT OR OTHERWISE. IN NO EVENT SHALL THE AGGREGATE LIABILITY THAT ATC, ITS AFFILIATES OR SUPPLIERS MAY INCUR IN ANY ACTION OR PROCEEDING, EXCEED THE TOTAL AMOUNT OF ROYALTIES\nACTUALLY PAID TO ATC BY HARMAN. DESPITE THIS EXCLUSION AND LIMITATION, THIS SECTION WILL NOT APPLY, ONLY WHEN, AND ONLY TO THE EXTENT THAT, APPLICABLE LAW SPECIFICALLY REQUIRES LIABILITY.\n9.0 Term and Termination.",
+   "start_char": 12929
+  },
+  {
+   "clause_id": "C025:s9.1",
+   "label": "s9.1",
+   "heading": "9.1 This License Agreement shall continue in full force and effect until terminated",
+   "text": "9.1 This License Agreement shall continue in full force and effect until terminated by either Party as permitted in this License Agreement; provided that no obligation of Harman under the provisions of Article\n3 shall terminate. \n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 13923
+  },
+  {
+   "clause_id": "C025:s9.2",
+   "label": "s9.2",
+   "heading": "9.2 Termination of part of this License Agreement shall not excuse Harman from its o",
+   "text": "9.2 Termination of part of this License Agreement shall not excuse Harman from its obligation to make Royalty payments pursuant to the surviving\npart of this License Agreement. Survival of this License Agreement in part shall not deprive either Party of the right to enforce its rights against the other Party under the surviving part of the License Agreement.",
+   "start_char": 14262
+  },
+  {
+   "clause_id": "C025:s9.3",
+   "label": "s9.3",
+   "heading": "9.3 Harman may terminate this License Agreement at its convenience at any time upon",
+   "text": "9.3 Harman may terminate this License Agreement at its convenience at any time upon providing ATC with at least thirty (30) days advance\nwritten notice of such termination.",
+   "start_char": 14626
+  },
+  {
+   "clause_id": "C025:s9.4",
+   "label": "s9.4",
+   "heading": "9.4 Either Party may terminate this License Agreement for any material breach",
+   "text": "9.4 Either Party may terminate this License Agreement for any material breach\nof this License Agreement by the other Party that is not cured within sixty (60) days after the breaching Party received written notice of such breach.",
+   "start_char": 14802
+  },
+  {
+   "clause_id": "C025:s9.5",
+   "label": "s9.5",
+   "heading": "9.5 Upon the termination of this License Agreement in its entirety, all licenses and",
+   "text": "9.5 Upon the termination of this License Agreement in its entirety, all licenses and rights granted by ATC to Harman shall terminate. Promptly following such termination, Harman shall return to ATC or destroy\nall tangible or retrievable materials containing or constituting confidential information, and any other materials received from ATC in connection with this License Agreement; provided that, if this License Agreement terminates for any reason other\nthan the default of Harman, Harman shall have the right to continue to support its existing customers and shall be entitled to retain such documentation pertaining to the ATC Licensed Patents as it may reasonably require to provide such support.",
+   "start_char": 15035
+  },
+  {
+   "clause_id": "C025:s9.6",
+   "label": "s9.6",
+   "heading": "9.6 Notwithstanding termination of this License Agreement, Harman shall have the rig",
+   "text": "9.6 Notwithstanding termination of this License Agreement, Harman shall have the right to sell, offer for sale\nand/or otherwise dispose of Harman Licensed Products manufactured prior to the effective date of termination. Termination of this License Agreement shall not release Harman from its obligation to make Royalty payments to ATC with respect to\nRoyalties that accrued prior to such termination. It is understood, however, that all obligations of Harman to pay Royalties shall end on the Royalty Expiration Date.",
+   "start_char": 15741
+  },
+  {
+   "clause_id": "C025:s9.7",
+   "label": "s9.7",
+   "heading": "9.7 Harman or its representatives may, upon prior written notice to ATC, inspect any",
+   "text": "9.7 Harman or its representatives may, upon prior written notice to ATC, inspect any agreements or business records of ATC that pertain to or otherwise may potentially concern\nthe rights granted to Harman under License Agreement, during normal working hours, to verify ATC\u2019s compliance with this License Agreement. While conducting these inspections, Harman and its representatives will be entitled to copy any item that\nATC may possess in violation of this License Agreement. All information obtained by Harman or its representatives for this purpose shall be held by Harman and its representatives in confidence and may not be disclosed by them to any person, or used\nfor any purpose other than as described in this Section 9.7.",
+   "start_char": 16263
+  },
+  {
+   "clause_id": "C025:s10.0",
+   "label": "s10.0",
+   "heading": "10.0 Infringement by Third Parties",
+   "text": "10.0 Infringement by Third Parties.\n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 16997
+  },
+  {
+   "clause_id": "C025:s10.1",
+   "label": "s10.1",
+   "heading": "10.1 Each Party shall notify the other Party in writing of suspected or known infring",
+   "text": "10.1 Each Party shall notify the other Party in writing of suspected or known infringement(s), or any misappropriation(s) of the other\nParty\u2019s intellectual property and shall inform the other Party of any evidence of such infringement(s) or misappropriation(s).",
+   "start_char": 17142
+  },
+  {
+   "clause_id": "C025:s10.2",
+   "label": "s10.2",
+   "heading": "10.2 ATC shall be wholly entitled to recovery of damages from third parties resulting",
+   "text": "10.2 ATC shall be wholly entitled to recovery of damages from third parties resulting from any lawsuit brought by ATC to enforce the ATC Licensed Patents.",
+   "start_char": 17407
+  },
+  {
+   "clause_id": "C025:s10.3",
+   "label": "s10.3",
+   "heading": "10.3 Should ATC decide to not pursue a third party for infringement under the ATC Lic",
+   "text": "10.3 Should ATC decide to not pursue a third party for infringement under the ATC Licensed Patents or the Improvement Patents, Harman shall be entitled to pursue such\nthird party and Harman shall be wholly entitled to recovery of damages from any third parties resulting from any lawsuit brought by Harman to enforce ATC\u2019s Licensed Patents or Improvement Patents. Otherwise, the percentage of recovery shall be\nbased on the percentage of contribution to the expenses paid for pursuit of such infringement.\n11.0 Confidentiality.",
+   "start_char": 17565
+  },
+  {
+   "clause_id": "C025:s11.1",
+   "label": "s11.1",
+   "heading": "11.1 Notwithstanding the termination of this",
+   "text": "11.1 Notwithstanding the termination of this\nLicense Agreement, ATC and Harman shall keep in confidence and prevent the use of, or disclosure to any person or persons (excluding consultants, independent contractors or agents outside their respective organizations who have agreed to the\nconfidentiality obligations of this License Agreement), and to any unauthorized person or persons, all data or information or technology marked \u201cConfidential\u201d and exchanged between both Parties. The disclosing Party shall identify and\nreduce to writing any visual or oral disclosure of such confidential information and provide such writing to the other Party within thirty (30) days of such disclosure, along with an appropriate stamp or legend clearly indicating that the\ninformation is of a confidential nature, and such data shall be treated in confidence by the receiving party.",
+   "start_char": 18098
+  },
+  {
+   "clause_id": "C025:s11.2",
+   "label": "s11.2",
+   "heading": "11.2 Notwithstanding Section 11",
+   "text": "11.2 Notwithstanding Section 11.1, confidential information shall not include information that: \n\ni.\n\nis or becomes available to the public without breach of this License Agreement; \n\nii.\n\nis known to the receiving party at the time of the disclosure; \n\niii.\n\nis disclosed by a third party, who, to the reasonable knowledge of the receiving party, is without any restrictions on confidentiality; \n\niv.\n\nis independently developed by the receiving party; \n\nv.\n\nbecomes known to the receiving party from a source other than the disclosing party without breach of this License Agreement; or \n\nvi.\n\nis required by law.",
+   "start_char": 18972
+  },
+  {
+   "clause_id": "C025:s11.3",
+   "label": "s11.3",
+   "heading": "11.3 Neither Harman nor ATC shall be liable for inadvertent, accidental or mistaken u",
+   "text": "11.3 Neither Harman nor ATC shall be liable for inadvertent, accidental or mistaken use or disclosure of information obtained under this License Agreement so long as it has\n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.\n\nundertaken to preserve the confidentiality of the information and in no event less than the precautions it takes to safeguard its own confidential information.",
+   "start_char": 19590
+  },
+  {
+   "clause_id": "C025:s11.4",
+   "label": "s11.4",
+   "heading": "11.4 Each Party understands that the other Party may currently or in the future be de",
+   "text": "11.4 Each Party understands that the other Party may currently or in the future be developing information internally, or receiving\ninformation from third parties that may be similar to disclosed confidential information under this License Agreement. Accordingly, nothing in this License Agreement will be construed as a representation or inference by either Party that it will not\ndevelop products, or have products developed for it, or enter into joint ventures, alliances, licensing or other business arrangements that without violation of this License Agreement compete with products or systems embodying confidential\ninformation under this License Agreement.",
+   "start_char": 20034
+  },
+  {
+   "clause_id": "C025:s11.5",
+   "label": "s11.5",
+   "heading": "11.5 ATC shall issue a press release announcing the execution of this",
+   "text": "11.5 ATC shall issue a press release announcing the execution of this\nLicense Agreement with Harman\u2019s consent as to wording. Harman\u2019s consent shall not be unreasonably withheld and all future press announcements concerning the Agreement must be approved in advance by both parties.\n12.0 Export Restrictions",
+   "start_char": 20700
+  },
+  {
+   "clause_id": "C025:s12.1",
+   "label": "s12.1",
+   "heading": "12.1 The Parties acknowledge that the Harman Licensed Products may be subject to expo",
+   "text": "12.1 The Parties acknowledge that the Harman Licensed Products may be subject to export controls under the U.S. Export Administration Regulations. ATC and Harman shall (1) comply strictly with all legal\nrequirements established under these regulations, (2) cooperate fully with the each other in any official or unofficial audit or inspection that relates to these controls and (3) not export, re-export, divert, transfer or disclose, directly or\nindirectly, any Harman Licensed Products to any of the following countries or to any national or resident of these countries, unless the other Party has obtained prior written authorization of the Party and the United States Commerce Department:\nCuba, Iran, Iraq, Libya, North Korea, Sudan or Syria. Upon notice by the U.S. Government, this list of countries can be modified to conform to changes in the United States Export Administration Regulations.\n13.0 Compliance with Laws",
+   "start_char": 21013
+  },
+  {
+   "clause_id": "C025:s13.1",
+   "label": "s13.1",
+   "heading": "13.1 Local Compliance",
+   "text": "13.1 Local Compliance. Each Party will, at its own expense, obtain and maintain the governmental authorizations, registrations and filings that may be required under any local laws to execute or perform its\nobligations under this License Agreement. Each Party will otherwise comply with all laws, regulations and other legal requirements that apply to this License Agreement, including tax and foreign exchange legislation. Each Party will promptly notify\nthe other Party of any change in these laws, regulations or other legal requirements that may affect the other Party\u2019s performance under this License Agreement.",
+   "start_char": 21945
+  },
+  {
+   "clause_id": "C025:s14.0",
+   "label": "s14.0",
+   "heading": "14.0 General Provisions",
+   "text": "14.0 General Provisions. \n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 22565
+  },
+  {
+   "clause_id": "C025:s14.1",
+   "label": "s14.1",
+   "heading": "14.1 Assignment",
+   "text": "14.1 Assignment. This License Agreement shall be binding upon any successor to ATC in ownership or control of the ATC\nLicensed Patents, and the obligations of ATC regarding this License Agreement, and all rights of the successor to ATC\u2019s rights shall be interpreted under this License Agreement. For the purposes of this License Agreement, a merger,\nreorganization, or sale of substantially all of ATC\u2019s assets shall be deemed as an assignment.",
+   "start_char": 22700
+  },
+  {
+   "clause_id": "C025:s14.2",
+   "label": "s14.2",
+   "heading": "14.2 Notice",
+   "text": "14.2 Notice. Any notice, approval or other communication required or permitted under this License Agreement will be given in the English language and will be sent in writing by overnight\nmail, facsimile, courier or registered mail with postage prepaid, to the address specified below or to any other address that may be designated by either Party by prior notice. Any notice or other communication delivered by overnight mail or\nfacsimile will be deemed to have been received the first business day after it is sent. Any notice or other communication sent by courier will be deemed to have been received on the third business day after its date of posting. Any notice or other\ncommunication sent by registered mail will be deemed to have been received on the 7th business day after its date of posting. \n\n Harman International Industries, Inc.\n\n American Technology Corporation\n\n 8500 Balboa Blvd.\n\n 13114 Evening Creek Drive, S.\n\n Northridge, CA 91329\n\n San Diego, CA 92128\n\n U.S.A.\n\n U.S.A.\n\n Telephone: (818) 895-3433\n\n Telephone: (858) 679-2114\n\n Attention: [***]\n\n Attention: [***]\n\n With a copy to: \n\n [***]\n\n [***]\n\n Harman/Becker Automotive Systems\n\n American Technology Corporation\n\n 39001 West 12 Mile Road\n\n 239 Parfitt Way, S.W., Suite 1-1B\n\n Farmington Hills, MI 48331\n\n Bainbridge Island, WA 98110\n\n Telephone: (248) 994-2100\n\n Telephone: (206) 780-3200",
+   "start_char": 23148
+  },
+  {
+   "clause_id": "C025:s14.3",
+   "label": "s14.3",
+   "heading": "14.3 GOVERNING LAW",
+   "text": "14.3 GOVERNING LAW. THIS LICENSE AGREEMENT\nSHALL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE SUBSTANTIVE LAWS OF THE STATE OF NEW YORK, EXCLUDING ITS CONFLICT OF LAW PRINCIPLES. HARMAN AND ATC AGREE TO EXCLUDE THE UNITED NATIONS CONVENTION ON CONTRACTS FOR THE INTERNATIONAL SALE OF\nGOODS UNDER THIS LICENSE AGREEMENT AND ANY TRANSACTION BETWEEN THE PARTIES THAT MAY BE IMPLEMENTED IN CONNECTION WITH THIS LICENSE AGREEMENT. THE PARTIES AGREE THAT THE SUBJECT MATTER AND PERSONAL JURISDICTION ARE PROPER IN THE COURTS LOCATED IN\nU.S. DISTRICT COURT FOR THE EASTERN DISTRICT OF NEW YORK. \n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 24518
+  },
+  {
+   "clause_id": "C025:s14.4",
+   "label": "s14.4",
+   "heading": "14.4 Illegal Provisions",
+   "text": "14.4 Illegal Provisions. If any provision of this License Agreement in any way contravenes the laws of any country, state\nor jurisdiction where this License Agreement is to be performed, that provision shall be deemed to be deleted from this License Agreement and if any provision of this License Agreement shall be declared by a final adjudication to be illegal or\ncontrary to public policy, it shall not affect the validity of any other terms or provisions of this License Agreement.",
+   "start_char": 25223
+  },
+  {
+   "clause_id": "C025:s14.5",
+   "label": "s14.5",
+   "heading": "14.5 Relationship of the Parties",
+   "text": "14.5 Relationship of the Parties. Each Party is acting as an independent contractor and not as an agent, partner, or joint venturer with the other Party for any purpose. Except as\nprovided in this License Agreement, neither Party shall have any right, power, nor authority to act or to create any obligation, express or implied, on behalf of the other Party. Both Parties agree that no interpretation of any provision of this\nLicense Agreement will be construed against the other Party by reason of such other Party\u2019s role in drafting such provision or section.",
+   "start_char": 25712
+  },
+  {
+   "clause_id": "C025:s14.6",
+   "label": "s14.6",
+   "heading": "14.6 Force Majeure",
+   "text": "14.6 Force Majeure. Neither Party shall be responsible for delays, nor failure of performance resulting from acts beyond the reasonable control of such Party. Such acts shall include, but\nnot be limited to, acts of God, strikes, walkouts, riots, acts of war, epidemics, governmental regulations, earthquakes, or other disasters.",
+   "start_char": 26277
+  },
+  {
+   "clause_id": "C025:s14.7",
+   "label": "s14.7",
+   "heading": "14.7 Survival of Certain Provisions",
+   "text": "14.7 Survival of Certain Provisions. Articles 6, 7, 8, Sections 9.5, 9.6, 9.7, Articles 11 and 12, and Sections 14.3 and 14.7 of this License Agreement shall survive the termination of\nthis License Agreement.",
+   "start_char": 26609
+  },
+  {
+   "clause_id": "C025:s14.8",
+   "label": "s14.8",
+   "heading": "14.8 Headings",
+   "text": "14.8 Headings. The titles and headings of the various sections and\nparagraphs in this License Agreement are intended solely for convenience of reference and are not intended for any other purpose whatsoever, or to explain, modify or place any construction upon any of the provisions of this License Agreement.",
+   "start_char": 26821
+  },
+  {
+   "clause_id": "C025:s14.9",
+   "label": "s14.9",
+   "heading": "14.9 All Amendments in Writing",
+   "text": "14.9 All Amendments in Writing. No provisions in either Party\u2019s correspondence or\nother business forms employed by either Party will supersede the terms and conditions of this License Agreement, and no supplement, modification, or amendment of this License Agreement shall be binding, unless executed in writing by a duly\nauthorized representative of each Party to this License Agreement.",
+   "start_char": 27133
+  },
+  {
+   "clause_id": "C025:s14.10",
+   "label": "s14.10",
+   "heading": "14.10 Entire License",
+   "text": "14.10 Entire License\nAgreement. The Parties have read this License Agreement and agree to be bound by its terms, and further agree that it constitutes the complete and entire License Agreement of the Parties and supersedes any prior agreements,\nincluding all previous communications, oral or written, and all other communications between the Parties relating to the License Agreement, rights conveyed in the License Agreement and to the subject matter of the License Agreement. No\nrepresentations or statements of any kind made by one Party, which are not expressly set forth in this License Agreement, shall be binding on the other Party. \n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 27525
+  },
+  {
+   "clause_id": "C025:s14.11",
+   "label": "s14.11",
+   "heading": "14.11 Relationship of Parties",
+   "text": "14.11 Relationship of Parties. It is agreed that the Agreement does not constitute a partnership, joint venture or agency\nbetween the Parties of this License Agreement, nor shall either of the Parties hold itself out as such, contrary to the terms of this License Agreement by advertising or otherwise, nor shall either of the Parties be bound or become liable because of\nany representation, action or omission of the other. \n\n The Parties have executed two original copies of this\nLicense Agreement as follows: \n\n Harman International Industries, Inc\n\n American Technology Corporation\n\n By:\n\n By:\n\n Its:\n\n [***]\n\n Printed Name \n\n President, Acoustic Technology Division\n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 28275
+  },
+  {
+   "clause_id": "C025:exA",
+   "label": "exA",
+   "heading": "Schedule A",
+   "text": "SCHEDULE A \n\n ATC\nLICENSED PATENTS AND PATENT APPLICATIONS \n\n PATENT NUMBER\n\n TITLE\n\n U.S. Patent No. 4,803,733\n\n ATC Pending Patent Applications\n\n TITLE\n\n [***]\n\n [***]\n\n [***]\n\n ATC Foreign Counterparts\n\n TITLE\n\n [To Be Listed]\n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 29055
+  },
+  {
+   "clause_id": "C025:exB",
+   "label": "exB",
+   "heading": "Schedule B",
+   "text": "SCHEDULE B \n ENGINEERING SERVICES AGREEMENT\n\n CONSULTING AGREEMENT \n\n This Engineering\nServices Agreement is made as of August 24, 2001 (\u201cEngineering Services Agreement Effective Date\u201d), between Harman International Industries, Inc., a Delaware corporation, and American Technology Corporation (\u201cATC\u201d), a Delaware\ncorporation. Harman and ATC agree as follows:",
+   "start_char": 29394
+  },
+  {
+   "clause_id": "C025:exB.s1",
+   "label": "exB.s1",
+   "heading": "Schedule B > 1 Experience",
+   "text": "1. Experience. ATC has unique experience in single ended planar magnetic transducer technology.",
+   "start_char": 29757
+  },
+  {
+   "clause_id": "C025:exB.s2",
+   "label": "exB.s2",
+   "heading": "Schedule B > 2 Engagement",
+   "text": "2. Engagement. Harman engages ATC, and ATC accepts such engagement, to aid, assist and otherwise act as a consultant to Harman in the\nfurther development of single ended planar magnetic transducer technology. ATC shall furnish Harman with the full benefit of its knowledge, skill and experience as to all questions and problems that Harman may present to ATC and shall answer,\nadvise, opine and suggest to such questions and problems to the best of its ability. Harman shall from time to time assign to ATC agreed upon specific tasks in planar magnetic transducer technology. ATC shall investigate and experiment as requested\nor as they shall deem necessary in order to accomplish such tasks. The completion of those tasks pursuant to the agreed upon performance criteria, rather than the amount of hours spent by ATC in providing services to the Harman, shall determine\nwhether ATC is performing adequately under this Agreement. ATC shall submit a written report on the first of each month summarizing the previous month\u2019s activities, hours worked, and progress on the assigned projects. As to the consulting, ATC\nshall report to and take instructions from [***] until otherwise notified by Harman.",
+   "start_char": 29854
+  },
+  {
+   "clause_id": "C025:exB.s3",
+   "label": "exB.s3",
+   "heading": "Schedule B > 3 Term",
+   "text": "3. Term. The term of this Agreement shall commence on the Engineering Services Agreement Effective Date and shall, subject to earlier\ntermination, continue until December 31, 2003 Harman may immediately terminate this Agreement at any time for breach by ATC of any term in this Agreement. Either Party may terminate this Agreement for any reason or for no reason, in each\nParty\u2019s sole discretion, upon at least thirty (30) days prior written notice to the other Party. Neither Party shall have any obligation to the other following termination of this Engineering Services Agreement.",
+   "start_char": 31056
+  },
+  {
+   "clause_id": "C025:exB.s4",
+   "label": "exB.s4",
+   "heading": "Schedule B > 4 Compensation",
+   "text": "4. Compensation. Harman shall pay ATC ten thousand U.S. dollars ($10,000.00) per month within ten (10) days of receiving the monthly\nstatement referred to in Section 2; provided that no payment shall be due prior to the tenth day of the month following the month that engineering services were rendered. Such compensation shall be full consideration for ATC\u2019s services under\nthis Engineering Services Agreement regardless of any additional time that may be devoted by ATC.",
+   "start_char": 31642
+  },
+  {
+   "clause_id": "C025:exB.s5",
+   "label": "exB.s5",
+   "heading": "Schedule B > 5 Expense Reimbursement",
+   "text": "5. Expense Reimbursement. ATC shall be entitled to reimbursement by Harman for any ordinary and necessary expenses incurred by ATC in\nthe performance of ATC\u2019s duties upon submission to Harman of an expense report in accordance with Harman policies and procedures, and providing that receipts and records as necessary to substantiate such expenses. \n\n\n *** Confidential portions of this document have been redacted and separately filed with the Commission.",
+   "start_char": 32117
+  },
+  {
+   "clause_id": "C025:exB.s6",
+   "label": "exB.s6",
+   "heading": "Schedule B > 6 Place of Performance",
+   "text": "6. Place of Performance. Harman shall make available to ATC access to its facilities as are reasonably required by ATC in the\nperformance of their services under this Engineering Services Agreement. If the Parties agree that ATC should perform their services elsewhere, Harman shall not be responsible for rent or other charges in connection with those facilities.",
+   "start_char": 32574
+  },
+  {
+   "clause_id": "C025:exB.s7",
+   "label": "exB.s7",
+   "heading": "Schedule B > 7 Warranties",
+   "text": "7. Warranties. ATC REPRESENTS AND WARRANTS THAT (A) THEIR REPRESENTATIVES ARE FREE TO RENDER CONSULTING SERVICES TO HARMAN, (B) SUCH\nSERVICES DO NOT CONFLICT WITH ANY PRIOR OR PRESENT COMMITMENT OR OBLIGATION OF ATC, AND (C) ATC\u2019S REPRESENTATIVES WILL NOT, AT ANY TIME, USE FOR HARMAN\u2019S BENEFIT OR DISCLOSE TO HARMAN ANY INFORMATION THEY HAVE RECEIVED FROM THIRD PARTIES\nAND THAT THEY ARE STILL LAWFULLY OBLIGATED TO KEEP CONFIDENTIAL.",
+   "start_char": 32940
+  },
+  {
+   "clause_id": "C025:exB.s8",
+   "label": "exB.s8",
+   "heading": "Schedule B > 8 Confidentiality",
+   "text": "8. Confidentiality. ATC may be given access to certain confidential and proprietary information, including trade secrets, of Harman,\nincluding those of subsidiaries and/or affiliates of the Harman. For purposes of this Engineering Services Agreement, the words \u201cConfidential\u201d shall have the definition detailed in Article 11 of the License Agreement.",
+   "start_char": 33378
+  },
+  {
+   "clause_id": "C025:exB.s9",
+   "label": "exB.s9",
+   "heading": "Schedule B > 9 Independent Contractor",
+   "text": "9. Independent Contractor. ATC shall render services under this Engineering Services Agreement as an independent contractor. ATC\nrepresentatives shall, at all times, act and perform as an independent contractor and not as agents or employees of Harman. Nothing in this Agreement shall be deemed to create an employee-employer or agent-principal relationship between ATC,\nincluding representatives of ATC and Harman, nor to authorize ATC or its representatives to act as an agent or legal representative for Harman. ATC acknowledges that its representatives are not authorized to act as Harman legal representative or\notherwise. ATC further acknowledges that its representatives will not be entitled to participate as an employee in or under any employee benefit plan of Harman, nor to receive any other employment rights or benefits available to or enjoyed by\nemployees of the Harman.",
+   "start_char": 33731
+  },
+  {
+   "clause_id": "C025:exB.s10",
+   "label": "exB.s10",
+   "heading": "Schedule B > 10 Assignment",
+   "text": "10. Assignment. This Agreement requires the performance of personal services by ATC and its representatives. ATC shall not assign any\nright, delegate any duty or otherwise transfer any interest hereunder without Harman\u2019s prior written approval, and any attempted such assignment, delegation or transfer without such consent shall be null and void.",
+   "start_char": 34618
+  },
+  {
+   "clause_id": "C025:exB.s11",
+   "label": "exB.s11",
+   "heading": "Schedule B > 11 Notices",
+   "text": "11. Notices. All notices and other communications required or permitted to be given under this Engineering Services Agreement, if in\nwritten form, will be deemed given five business days after deposit by first class U.S. mail, postage prepaid and addressed to the other Party at their respective addresses set forth in the License Agreement.",
+   "start_char": 34968
+  },
+  {
+   "clause_id": "C025:exB.s12",
+   "label": "exB.s12",
+   "heading": "Schedule B > 12 Entire Agreement",
+   "text": "12. Entire Agreement. This Agreement contains the entire agreement between the Parties and all prior and collateral representations or\npromises are merged into this Engineering Services Agreement. No modification, waiver or termination of any provision, nor any future representation, promise or condition in connection with the subject matter of this Engineering Services Agreement\nshall be binding upon the Parties unless made in writing, signed by an authorized representative of ATC and an authorized representative of Harman.",
+   "start_char": 35312
+  },
+  {
+   "clause_id": "C025:exB.s13",
+   "label": "exB.s13",
+   "heading": "Schedule B > 13 Waiver",
+   "text": "13. Waiver. No waiver by either Party of any breach of any covenant or provision of this Engineering Services Agreement shall be\ndeemed to be a waiver of any preceding or succeeding breach of the same or any other covenant or provision.",
+   "start_char": 35845
+  },
+  {
+   "clause_id": "C025:exB.s14",
+   "label": "exB.s14",
+   "heading": "Schedule B > 14 Law",
+   "text": "14. Law. This Agreement shall be construed in accordance with Section 14.3 of the License Agreement.\n\n Harman International Industries, Inc\n\n American Technology Corporation\n\n By:\n\n By:\n\n It \n\n [***]\n\n Printed Name\n\n President, Acoustic Technology Division",
+   "start_char": 36084
+  }
+ ]
+}

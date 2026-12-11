@@ -1,0 +1,35 @@
+<View>
+  <Header value="Read the question, then answer it from the contract alone. Clause ids are in [[double brackets]]."/>
+  <View style="display:flex; gap:16px">
+    <View style="flex:3; max-height:75vh; overflow-y:auto; border:1px solid #ddd; padding:8px">
+      <Text name="contract" value="$contract_text" granularity="word"/>
+    </View>
+    <View style="flex:2">
+      <Header value="$question_id"/>
+      <Text name="question" value="$question"/>
+
+      <Header value="Does the contract answer this?" size="5"/>
+      <Choices name="answerable" toName="question" choice="single" required="true">
+        <Choice value="yes"/>
+        <Choice value="no"/>
+      </Choices>
+
+      <Header value="Category" size="5"/>
+      <Choices name="category" toName="question" choice="single" required="true">
+        <Choice value="easy" hint="One clause states it directly"/>
+        <Choice value="multi_clause" hint="Needs two or more clauses together"/>
+        <Choice value="trick" hint="Question has a false premise or a tempting wrong answer"/>
+        <Choice value="no_answer" hint="The contract does not say"/>
+      </Choices>
+
+      <Header value="Exact answer" size="5"/>
+      <TextArea name="answer" toName="question" rows="4" editable="true" maxSubmissions="1"/>
+
+      <Header value="Key fact only (e.g. 90 days, $450,000, Delaware)" size="5"/>
+      <TextArea name="answer_short" toName="question" rows="1" maxSubmissions="1"/>
+
+      <Header value="Clause ids you relied on, comma-separated (e.g. C012:s7.3, C012:s1.1)" size="5"/>
+      <TextArea name="citations" toName="question" rows="2" maxSubmissions="1"/>
+    </View>
+  </View>
+</View>

@@ -1,0 +1,865 @@
+{
+ "contract_id": "C050",
+ "meta": {
+  "contract_id": "C050",
+  "contract_type": "asset_purchase",
+  "company": "T-3 ENERGY SERVICES INC",
+  "cik": "879884",
+  "accession": "0000950129-01-504724",
+  "filename": "h93136ex10-6.txt",
+  "exhibit": "EX-10.6",
+  "form": "8-K",
+  "filed": "2001-12-31",
+  "url": "https://www.sec.gov/Archives/edgar/data/879884/000095012901504724/h93136ex10-6.txt",
+  "chars": "99519"
+ },
+ "clauses": [
+  {
+   "clause_id": "C050:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "<DOCUMENT>\n<TYPE>EX-10.6\n<SEQUENCE>11\n<FILENAME>h93136ex10-6.txt\n<DESCRIPTION>ASSET PURCHASE AGREEMENT\n<TEXT>\n<PAGE>\n Exhibit 10.6\n\n ASSET PURCHASE AGREEMENT\n\n BETWEEN\n\n LANDRETH METAL FORMING, INC.\n\n INDUSTRIAL HOLDINGS, INC.\n\n AND\n\n LANDRETH FASTENER CORPORATION\n\n DATED AS OF\n\n NOVEMBER 6, 2001\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n\n Table of Contents\n (Continued)\n\n<TABLE>\n<CAPTION>\n Page\n ----\n<S> <C>",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C050:s2.5",
+   "label": "s2.5",
+   "heading": "2.5 Employee Records",
+   "text": "2.5 Employee Records........................................................................................ 3",
+   "start_char": 2003
+  },
+  {
+   "clause_id": "C050:s2.8",
+   "label": "s2.8",
+   "heading": "2.8 Assets Related to Excluded Liabilities",
+   "text": "2.8 Assets Related to Excluded Liabilities.................................................................. 4",
+   "start_char": 2339
+  },
+  {
+   "clause_id": "C050:s6.6",
+   "label": "s6.6",
+   "heading": "6.6 Certificates Regarding Conditions Precedent",
+   "text": "6.6 Certificates Regarding Conditions Precedent............................................................. 9\n</TABLE>\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n i\n\n<PAGE>\n\n<TABLE>\n<CAPTION>\n Page\n ----\n<S> <C>",
+   "start_char": 4503
+  },
+  {
+   "clause_id": "C050:s8",
+   "label": "s8",
+   "heading": "8 CLOSING MATTERS",
+   "text": "8. CLOSING MATTERS................................................................................................... 9",
+   "start_char": 5284
+  },
+  {
+   "clause_id": "C050:s9.16",
+   "label": "s9.16",
+   "heading": "9.16 Intellectual Property",
+   "text": "9.16 Intellectual Property................................................................................... 15",
+   "start_char": 7563
+  },
+  {
+   "clause_id": "C050:s11",
+   "label": "s11",
+   "heading": "11 POST-CLOSING COVENANTS",
+   "text": "11. POST-CLOSING COVENANTS............................................................................................ 17",
+   "start_char": 8485
+  },
+  {
+   "clause_id": "C050:s11.5",
+   "label": "s11.5",
+   "heading": "11.5 Waiver",
+   "text": "11.5 Waiver.................................................................................................. 17\n</TABLE>\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n ii\n\n<PAGE>\n\n<TABLE>\n<CAPTION>\n Page\n ----\n<S> <C>",
+   "start_char": 9063
+  },
+  {
+   "clause_id": "C050:s12",
+   "label": "s12",
+   "heading": "12 INDEMNIFICATION",
+   "text": "12. INDEMNIFICATION................................................................................................... 17",
+   "start_char": 9278
+  },
+  {
+   "clause_id": "C050:s15",
+   "label": "s15",
+   "heading": "15 TERMINATION",
+   "text": "15. TERMINATION....................................................................................................... 20",
+   "start_char": 10445
+  },
+  {
+   "clause_id": "C050:s16",
+   "label": "s16",
+   "heading": "16 MISCELLANEOUS PROVISIONS",
+   "text": "16. MISCELLANEOUS PROVISIONS.......................................................................................... 21",
+   "start_char": 10796
+  },
+  {
+   "clause_id": "C050:s16.9",
+   "label": "s16.9",
+   "heading": "16.9 Certificate of No Tax Due",
+   "text": "16.9 Certificate of No Tax Due............................................................................... 23\n</TABLE>\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n\n iii\n<PAGE>\n\n EXHIBITS AND SCHEDULES\n ----------------------\n\nExhibit A Nonsolicitation Agreement\nExhibit B Transitional Services Agreement\nExhibit C Note\nExhibit D Bill of Sale and Assignment\nExhibit E Assignment and Assumption Agreement\nExhibit F Ardmore Lease Agreement\nExhibit G Security Agreement\nSchedule 1.1 Equipment\nSchedule 1.2 Inventory\nSchedule 1.3 Receivables\nSchedule 1.5 Outstanding Customer Purchase Orders\nSchedule 1.6 Other Assets\nSchedule 1.7 Assumed Contracts\nExhibit 2.7 SOFTECH Leases\nSchedule 3.1(a) Trade Accounts Payable\nSchedule 3.1(b) Other Accrued Payables\nSchedule 3.1(c) Outstanding Supplier Purchase Orders\nSchedule 3.1(g) Other Leases\nSchedule 8.2(a)(iii) Permitted Liens\nSchedule 9.3(a) Existing Agreements\nSchedule 9.3(b) Other Approvals\nSchedule 9.5 Financial Statements\nSchedule 9.7 Conduct of Business\nSchedule 9.10 Contracts and Commitments\nSchedule 9.11 Title to Purchased Assets; Liens\nSchedule 9.15 Brokers\nSchedule 9.16 Intellectual Property\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n\n<PAGE>\n ASSET PURCHASE AGREEMENT\n\n THIS AGREEMENT (the \"Agreement\") is made on November 6,\n2001, between LANDRETH METAL FORMING, INC., a Texas corporation (the \"Seller\"),\nINDUSTRIAL HOLDINGS, INC., a Texas corporation (\"IHI\") (the Seller and IHI\nsometimes collectively referred to herein as the \"Seller Parties\"), and LANDRETH\nFASTENER CORPORATION, a Texas corporation (the \"Buyer\").\n\n BACKGROUND\n\nA. IHI is the owner of all the issued and outstanding capital stock of\n the Seller.\n\nB. The Seller manufactures solid, semi-tubular & shoulder rivets,\n externally threaded-fasteners and other cold-headed special parts in\n diameters from 3/16\" to 1/2\" (the \"Business\"):\n\nC. The Seller is the sole remaining entity in IHI's Engineered Products\n Group division (the \"EPG Division\"). Rex Machinery Movers, Inc. d/b/a\n Ideal Products (\"Ideal Products\"), Philform, Inc. (\"Philform\"), the\n limited partnership OF Acquisition, L.P. d/b/a Orbitform\n (\"Orbitform\") and American Rivet Company, Inc. (\"American Rivet\"),\n which recently sold substantially all of their assets, were formerly\n part of the EPG Division (the Seller, Ideal Products, Philform,\n Orbitform and American Rivet, collectively, the \"EPG Division\n Members\"). As part of the strategic disposition of the assets of the\n EPG Division from IHI's core business, Ideal Products, Philform,\n Orbitform and American Rivet have sold substantially all of their\n assets to purchasers other than the Buyer. However, the acquirers\n thereof, as well as the Buyer, are interested in (i) maintaining the\n customer and manufactured part-base that the EPG Division Members\n have historically enjoyed, without the prospect of the solicitation\n of those customers by each other, and (ii) continuing to utilize\n certain computer hardware, software and services that they are\n currently provided or have access to but that are not included among\n the Purchased Assets. Therefore, as a condition precedent to the\n Closing (as that term is defined below), the Buyer shall succeed to\n Seller's rights and assume Seller's obligations under (i) a customer\n and manufactured part-based Nonsolicitation Agreement attached as\n EXHIBIT A (the \"Nonsolicitation Agreement\") and (ii) a transitional\n services agreement attached as EXHIBIT B (the \"Transitional Services\n Agreement\").\n\nD. IHI acquired all of the capital stock of the Seller from, among\n others, Thomas C. Landreth (\"Landreth\"), the President of the Buyer,\n in 1992. Since that time, Landreth has been involved in the operation\n of the Business in a management capacity as either the President of\n the Seller or as Chief Technology Officer of the EPG Division. The\n parties therefore hereby acknowledge that Landreth is in many cases\n as knowledgeable as the Seller Parties regarding the Business, the\n Purchased Assets (as defined in Section 1 below), and the financial\n statements of the Seller.\n\nE. Buyer desires to purchase, and Seller desires to sell to Buyer, the\n Purchased Assets on the terms and subject to the conditions of this\n Agreement.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n\n<PAGE>\n\n AGREEMENTS\n\n NOW, THEREFORE, consistent with the Background and in consideration\nof the terms and conditions set forth in this Agreement, each of the Seller\nParties and Buyer agree as follows:",
+   "start_char": 11830
+  },
+  {
+   "clause_id": "C050:s1",
+   "label": "s1",
+   "heading": "1 ASSETS PURCHASED",
+   "text": "1. ASSETS PURCHASED. At the Closing, Seller shall sell, assign, convey,\ntransfer, set over, and deliver to Buyer all of the assets, rights, and\ninterests of every conceivable kind or character whatsoever, whether tangible or\nintangible, that on the Closing Date (as that term is defined below) are owned\nby Seller or in which Seller has an interest of any kind, that are used in the\nBusiness, except (a) for the Excluded Assets (as that term is defined in Section\n2 below); and (b) that only Equipment (as that term is defined in Section 1.1\nbelow) physically located on the Seller's premises shall be conveyed to the\nBuyer (the assets being so purchased, the \"Purchased Assets\"). Other than with\nrespect to warranties of title, Seller shall transfer the Purchased Assets to\nBuyer, and Buyer shall accept the Purchased Assets from Seller on an \"AS IS,\nWHERE IS\" basis, with no representations or warranties of any kind or nature,\nincluding without limitation, as to the physical or operational condition of the\nPurchased Assets.\n\n The Purchased Assets include, without limitation:",
+   "start_char": 16303
+  },
+  {
+   "clause_id": "C050:s1.1",
+   "label": "s1.1",
+   "heading": "1.1 EQUIPMENT",
+   "text": "1.1 EQUIPMENT. All machinery, equipment, tools, fixtures,\nworkstations, computers, office equipment, manufacturing and engineering\ndrawings, and tangible personal property owned by Seller, and to the extent not\notherwise constituting equipment as defined above, all other items of tangible\npersonal property, all as physically located on the Premises (including, without\nlimitation, the items listed on SCHEDULE 1.1) (the \"Equipment\").",
+   "start_char": 17385
+  },
+  {
+   "clause_id": "C050:s1.2",
+   "label": "s1.2",
+   "heading": "1.2 INVENTORY",
+   "text": "1.2 INVENTORY. All raw materials inventory, work-in-process\ninventory, and finished goods inventory owned by Seller (including, without\nlimitation, the items listed on SCHEDULE 1.2, except to the extent of changes\nthereto in the Ordinary Course of Business (as that term is defined below) prior\nto the Closing Date) (the \"Inventory\");",
+   "start_char": 17823
+  },
+  {
+   "clause_id": "C050:s1.3",
+   "label": "s1.3",
+   "heading": "1.3 RECEIVABLES",
+   "text": "1.3 RECEIVABLES. All accounts, chattel paper, documents, and\ninstruments (all as defined in the Uniform Commercial Code, as adopted in the\nState of Texas (the \"UCC\")), and any security Seller holds for the payment\nthereof (including, without limitation, the items described on SCHEDULE 1.3),\nexcept to the extent of changes thereto in the Ordinary Course of Business prior\nto the Closing Date) (the \"Receivables\"), and all of Seller's general\nintangibles (as defined in the UCC) (except as they may pertain to Excluded\nLiabilities (as that term is defined below)).",
+   "start_char": 18160
+  },
+  {
+   "clause_id": "C050:s1.4",
+   "label": "s1.4",
+   "heading": "1.4 GOODWILL",
+   "text": "1.4 GOODWILL. The name \"Landreth Engineering,\" \"Landreth Metal\nForming\" or any substantial derivation thereof (the \"Names\"), and any other\nassumed name currently used in the Business, and all telephone numbers, fax\nnumbers, and all Seller's rights and interest in and to inventions, copyrights,\npatents, trademarks, designs, prototypes, trade secrets, know-how, technology,\ntechnical literature, advertising literature, confidential information,\nintangible property, and all goodwill, going concern value and customer lists,\nall financial books and records, and all records pertinent to Seller's\ncustomers, suppliers, advertising, services, and operations of the Seller.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>",
+   "start_char": 18727
+  },
+  {
+   "clause_id": "C050:s1.5",
+   "label": "s1.5",
+   "heading": "1.5 OUTSTANDING CUSTOMER PURCHASE ORDERS",
+   "text": "1.5 OUTSTANDING CUSTOMER PURCHASE ORDERS. The full benefit of any and\nall purchase orders placed with and accepted by Seller on or before the Closing\nDate that have not been completely performed by Seller before the Closing Date,\ncovering the purchase from Seller of products to be supplied by Seller, or\ncovering the rendition by Seller of service on products supplied by Seller\n(including, without limitation, those items listed on SCHEDULE 1.5, except to\nthe extent of changes thereto in the Ordinary Course of Business prior to the\nClosing Date) (\"Outstanding Customer Purchase Orders\").",
+   "start_char": 19448
+  },
+  {
+   "clause_id": "C050:s1.6",
+   "label": "s1.6",
+   "heading": "1.6 OTHER ASSETS",
+   "text": "1.6 OTHER ASSETS. The other assets of the Seller, and other claims\nand rights used in, related to, or pertaining to the Business described in\nSCHEDULE 1.6, except to the extent of changes thereto in the Ordinary Course of\nBusiness prior to the Closing Date (the \"Other Assets\").",
+   "start_char": 20042
+  },
+  {
+   "clause_id": "C050:s1.7",
+   "label": "s1.7",
+   "heading": "1.7 CONTRACTS",
+   "text": "1.7 CONTRACTS. All of the Seller's right, title and interest in and\nto, and claims and rights under, all contracts, leases, and other agreements to\nwhich the Seller is a party on the Closing Date or by which any of the Purchased\nAssets are then bound and which are listed on SCHEDULE 1.7 (the \"Assumed\nContracts\").",
+   "start_char": 20323
+  },
+  {
+   "clause_id": "C050:s1.8",
+   "label": "s1.8",
+   "heading": "1.8 LICENSES AND PERMITS",
+   "text": "1.8 LICENSES AND PERMITS. All of Seller's rights in all permits and\nlicenses necessary for, used in, related to or pertaining to the operation of\nthe Business, but only to the extent the same are transferable.",
+   "start_char": 20640
+  },
+  {
+   "clause_id": "C050:s2.1",
+   "label": "s2.1",
+   "heading": "2.1 CASH AND CASH EQUIVALENTS",
+   "text": "2.1 CASH AND CASH EQUIVALENTS. All of the Seller's cash, temporary\ncash investments and instruments representing the same and all other cash\nequivalents, including checks, automated clearing house deposits or cash\ndelivered to Comerica Bank-Texas (\"Comerica\") on the Closing Date or held by\nComerica on the Closing Date.",
+   "start_char": 20992
+  },
+  {
+   "clause_id": "C050:s2.2",
+   "label": "s2.2",
+   "heading": "2.2 TAX DEPOSITS AND REFUNDS",
+   "text": "2.2 TAX DEPOSITS AND REFUNDS. Any Tax (as that term is defined in\nSection 9.12(a)) deposits or prepaid Taxes, Tax refunds or Tax claim related to\nthe Business or the ownership of the Purchased Assets prior to the Closing Date.",
+   "start_char": 21315
+  },
+  {
+   "clause_id": "C050:s2.3",
+   "label": "s2.3",
+   "heading": "2.3 CORPORATE RECORDS",
+   "text": "2.3 CORPORATE RECORDS. Certificate and Articles of Incorporation and\noriginal minute books and corporate records of the Seller (it being agreed that\na copy of such documents shall be supplied to the Buyer on its request).",
+   "start_char": 21544
+  },
+  {
+   "clause_id": "C050:s2.4",
+   "label": "s2.4",
+   "heading": "2.4 INSURANCE POLICIES",
+   "text": "2.4 INSURANCE POLICIES. All casualty, liability, life or other\ninsurance policies owned or obtained on the Seller's behalf and all claims or\nrights under any such insurance policies.",
+   "start_char": 21768
+  },
+  {
+   "clause_id": "C050:s2.6",
+   "label": "s2.6",
+   "heading": "2.6 EMPLOYEE PLANS",
+   "text": "2.6 EMPLOYEE PLANS. All of Seller's rights in connection with, and\nall assets of, Employee Plans (as that term is defined in Section 9.9(a)).",
+   "start_char": 22058
+  },
+  {
+   "clause_id": "C050:s2.7",
+   "label": "s2.7",
+   "heading": "2.7 COMPUTER EQUIPMENT",
+   "text": "2.7 COMPUTER EQUIPMENT. All hardware and computer equipment leased\nunder the SOFTECH Leases attached as EXHIBIT 2.7 hereto and identified on the\nexhibits thereof as being located at the 7135 Ardmore, Houston, Texas premises,\nall related software access to which is being\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n provided under the Transitional Services Agreement, and the following\n computer equipment located at 7135 Ardmore, Houston, Texas, access to\n which is being provided under the Transitional Services Agreement:\n Compaq Proliant 5500, Windows NT Server that runs the BAAN\n application; Dell Poweredge 6350, Windows Terminal Server that runs\n the Citrix Application; Compaq Proliant 3000, a Windows NT Server\n that is being used as a file server by Seller and IHI; Cisco 3600\n Router that connects Houston to the Frame Relay; and Adtran TSU IQ,\n Network Equipment.",
+   "start_char": 22202
+  },
+  {
+   "clause_id": "C050:s3.1",
+   "label": "s3.1",
+   "heading": "3.1 LIABILITIES ASSUMED",
+   "text": "3.1 LIABILITIES ASSUMED. The Seller Parties agree that Buyer does not\nassume any debts, liabilities or obligations of Seller, whether accrued,\nabsolute, contingent, known, unknown, or otherwise, except for the following\nliabilities as they exist on the Closing Date (the liabilities so assumed, the\n\"Assumed Liabilities\").\n\n (a) TRADE ACCOUNTS PAYABLE. The trade accounts payable of\n Seller incurred in the Ordinary Course of Business with\n respect to the materials or services used in the conduct of\n the Business, as consistently reported by Seller, as\n identified on SCHEDULE 3.1(a), except to the extent of\n changes thereto in the Ordinary Course of Business prior to\n the Closing Date;\n\n (b) OTHER ACCRUED PAYABLES. The other accrued payables that are\n related to the Business, as consistently reported by the\n Seller, as identified in SCHEDULE 3.1(b), except to the\n extent of changes thereto in the Ordinary Course of\n Business prior to the Closing Date;\n\n (c) OUTSTANDING CUSTOMER AND SUPPLIER PURCHASE ORDERS. All of\n Seller's obligations under the Outstanding Customer\n Purchase Orders and Seller's outstanding purchase orders\n with its suppliers that are not yet recorded as trade\n accounts payable, as identified in SCHEDULE 3.1(c), except\n to the extent of changes thereto in the Ordinary Course of\n Business prior to the Closing Date;\n\n (d) ASSUMED CONTRACTS. All of Seller's obligations under the\n Assumed Contracts;\n\n (e) WARRANTY CLAIMS. All warranty claims (whether made before\n or after the Closing Date) for products manufactured by the\n Seller;\n\n (f) SCRANTON ACRES LEASE. All of Seller's obligations under the\n Lease Agreement with Purchase Option, dated October 26,\n 1992, between Seller, as tenant, and Scranton Acres, as\n Landlord (the \"Scranton Acres Lease\"); and\n\n (g) OTHER LEASES. All of Seller's obligations under the other\n leases listed on SCHEDULE 3.1(g).",
+   "start_char": 23201
+  },
+  {
+   "clause_id": "C050:s3.2",
+   "label": "s3.2",
+   "heading": "3.2 EXCLUDED LIABILITIES",
+   "text": "3.2 EXCLUDED LIABILITIES. Buyer does not assume and will have no\nliability for any debt, liability or obligation of the Seller that is not\nexpressly identified and assumed in Section 3.1. Without limiting the generality\nof the foregoing sentence or Section 3.1 above in any way, listed\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\nbelow are certain of the liabilities and obligations that Buyer does not assume\nand for which Buyer will not be liable or responsible in any way (collectively,\nthe \"Excluded Liabilities\"):\n\n (a) TAXES. Any Tax liability of Seller, including, but not\n limited to, any Tax liability: (i) arising as a result of\n Seller's operation of the Business or ownership of the\n Purchased Assets prior to the Closing Date, except for any\n employment, unemployment, withholding taxes or other\n payroll-related taxes of Seller related to accrued payroll\n assumed by Buyer in Section 3.1(b); or (ii) that will arise\n as a result of the sale of the Purchased Assets under this\n Agreement.\n\n (b) COMERICA NOTE. All liabilities and obligations of Seller\n under the Amended and Restated Credit Agreement, dated June\n 17, 1999, with Comerica, Comerica Bank, as agent and\n individually, Hibernia National Bank and National Bank of\n Canada, in the maximum principal amount of $55,000,000;\n\n (c) MGF NOTE. All liabilities and obligations of the Seller\n under that Promissory Note, dated August 3, 2001, in the\n original principal amount of $657,225.86, made payable\n jointly by Seller and American Rivet to the order of MGF\n Industries, LLC (the \"MGF Note\");\n\n (d) OTHER LONG-TERM LIABILITIES. Any other long-term\n liabilities of the Seller not included in the Assumed\n Liabilities;\n\n (e) ACCRUED INTEREST. All accrued interest related to items\n 3.2(b) -(d) above;\n\n (f) INTERCOMPANY PAYABLES. All payables included in the line\n item titled \"Interco rec (payable)\" (i) reflected on the\n balance sheet of the Seller as of August 31, 2001 included\n in SCHEDULE 9.5 hereto, and (ii) recorded in that account\n as contained in the financial records of the Seller after\n that date in the Ordinary Course of Business;\n\n (g) ACCRUED ACQUISITION EXPENSES. Any and all accrued expenses\n recorded by IHI as part of its purchase accounting in\n connection with the acquisition of the Seller;\n\n (h) ACCRUED BUSINESS INSURANCE EXPENSES. All accrued business\n insurance of the Seller (to the extent accrued on a\n consistent basis);\n\n (i) HSO CONSULTING PAYABLE. All liabilities of the Seller under\n the $102,836 trade account payable to HSO Consulting; and\n\n (j) OTHER LEASES. All liabilities under any leases except for\n the Scranton Acres Lease and those leases described\n SCHEDULE 3.1(G).",
+   "start_char": 25092
+  },
+  {
+   "clause_id": "C050:s3.3",
+   "label": "s3.3",
+   "heading": "3.3 EMPLOYEES",
+   "text": "3.3 EMPLOYEES. As of the Closing, the Buyer shall make offers of\nemployment to all of those persons who are Seller's employees immediately before\nthe Closing (except for Carl Schmidt and Greg Newkirk, who shall remain\nemployees of the Seller) at salaries or wage rates, as applicable, comparable to\nthose provided by the Seller before the Closing Date, and shall become the\nemployer of all of such employees who accept such employment offers; provided,\nhowever, that Buyer shall offer to the Employees such employee and fringe\nbenefits as Buyer determines in its sole discretion.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>",
+   "start_char": 27780
+  },
+  {
+   "clause_id": "C050:s4.1",
+   "label": "s4.1",
+   "heading": "4.1 PURCHASE PRICE",
+   "text": "4.1 PURCHASE PRICE. At the Closing, Buyer shall pay to Seller as\nconsideration for the Purchased Assets the amount of $2,250,000 and shall assume\nthe Assumed Liabilities (together, the \"Purchase Price\"), as follows:\n\n (i) $1,900,000 in cash (the \"Cash Purchase Price\") by\n wire transfer in immediately available funds;\n\n (ii) a promissory note in the original principal\n amount of $350,000.00 made payable by Buyer to\n Seller in substantially the form of EXHIBIT C,\n and containing subordination terms reasonably\n satisfactory to Seller and Buyer's senior secured\n lender(s) (the \"Note\"); and\n\n (iii) the balance of the Purchase Price by execution\n and delivery of the Assignment and Assumption\n Agreement.",
+   "start_char": 28450
+  },
+  {
+   "clause_id": "C050:s4.2",
+   "label": "s4.2",
+   "heading": "4.2 ALLOCATION OF PURCHASE PRICE",
+   "text": "4.2 ALLOCATION OF PURCHASE PRICE. The Purchase Price shall be\nallocated among the Purchased Assets (the \"Allocation\") based on Buyer's and\nSeller's good faith and reasonable determination thereof, and in accordance with\nSection 1060 of the Internal Revenue Code of 1986, as amended (the \"Code\") and\nthe regulations promulgated thereunder. Such proposed allocation shall be made\nin writing by Buyer and delivered to Seller within 60 days after the date\nhereof. If the Seller does not agree with such Allocation, the items in dispute\nshall be submitted in writing to Deloitte & Touche, LLP, 333 Clay Street, Suite\n2300, Houston, Texas 77002 (the \"Independent Accountants\"), which firm shall\nrender its advice on such items to the Buyer and Seller. The Buyer and Seller\nshall make the Allocation in accordance with such advice. Buyer and Seller agree\nto prepare and file all Tax returns (including but not limited to such reports\nand information returns as required under section 1060 of the Code, and the\nregulations thereunder and any corresponding or comparable provisions of\napplicable state and local Tax laws) in a manner consistent with the Allocation.\nIn the event the Allocation is disputed by any taxing authority, the party\nhereto receiving notice of such dispute shall promptly notify the other party\nhereto and the parties hereto shall consult and cooperate with each other\nregarding the resolution of the dispute.",
+   "start_char": 29159
+  },
+  {
+   "clause_id": "C050:s4.3",
+   "label": "s4.3",
+   "heading": "4.3 POST-CLOSING ADJUSTMENT OF PURCHASE PRICE",
+   "text": "4.3 POST-CLOSING ADJUSTMENT OF PURCHASE PRICE.\n\n (a) Within 30 calendar days following the Closing Date, the\n Seller Parties shall cause to be prepared and delivered to\n the Buyer a Statement of Net Working Capital (as that term\n is defined in subparagraph (c) below) of the Seller as of\n the Closing Date (such statement, the \"Closing Date\n Statement\"). The Closing Date Statement shall be prepared\n in accordance with generally accepted accounting\n principles, consistently applied (\"GAAP\") and shall set\n forth the information required to calculate Net Working\n Capital. The Buyer shall give the Seller Parties and their\n representatives reasonable access to the books, records and\n personnel of the Business for the purpose of preparing and\n auditing the Closing Date Statement. The Buyer shall have a\n period of 30 calendar days after the delivery to it of the\n Closing Date Statement, and during such time the Buyer\n shall have access to all workpapers and other relevant\n documents, to review the foregoing and to deliver in\n writing to the Seller Parties any\n\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n objections to the Closing Date Statement that the Buyer may\n have. If Buyer does not deliver in writing any objections\n to the Seller Parties within the 30-day period, the Closing\n Date Statement shall be deemed to be accepted and approved\n by the Buyer. If Buyer delivers within the 30-day period\n written objections to the Seller Parties, then the Buyer\n and Seller Parties shall attempt to resolve the matter or\n matters in dispute. The Buyer shall quantify its objections\n to the extent reasonably practicable in all written\n objections delivered to the Seller Parties with respect to\n the Closing Date Statement.\n\n (b) If such disputes cannot be resolved by the Buyer and Seller\n Parties within 20 calendar days after the delivery of the\n objections to the Closing Date Statement, then the specific\n matters in dispute shall be submitted to the Independent\n Accountants, which firm shall render its opinion as to such\n matters. Based on that opinion, the Independent Accountants\n shall then send to the Buyer and to each of the Seller\n Parties a written determination of the matters in dispute\n and a written determination of the Purchase Price as\n adjusted based upon such opinion, whereupon the confirmed\n or revised Closing Date Statement shall be final and\n binding upon the Buyer and each of the Seller Parties,\n absent manifest error. All costs, fees and expenses charged\n or incurred by the Independent Accountants, if any, shall\n be borne equally by (i) the Seller Parties, jointly, and\n (ii) the Buyer.\n\n (c) For purposes hereof, \"Net Working Capital\" means, as of the\n date of the Closing Date Statement and based thereon, an\n amount equal to Seller's Receivables and Inventory minus\n Seller's trade and other current accrued payables\n (excluding accrued vacations) that the Buyer will assume at\n the Closing under Section 3.1(a) and (b). The Inventory\n shall be valued at the Seller's standard cost without\n regard to any reserve for obsolescence or other\n adjustments. The Purchase Price shall be increased by the\n amount by which the Net Working Capital contained in the\n Closing Date Statement is greater than $694,000, and shall\n be decreased by the amount by which the Net Working Capital\n contained in the Closing Date Statement is less than\n $694,000 (whether an increase to or decrease from the\n Purchase Price, the \"Purchase Price Adjustment\"). The\n Purchase Price Adjustment shall be paid by the Seller\n Parties to Buyer, or Buyer to the Seller Parties, as the\n case may be, within 5 days of the determination of the\n Purchase Price Adjustment. If Seller Parties are obligated\n to pay the Purchase Price Adjustment to Buyer and if\n payment is not made within 5 days of the determination of\n the Purchase Price Adjustment, Buyer shall have the option\n (but not the obligation) to set off the Purchase Price\n Adjustment against obligations under the Note.",
+   "start_char": 30586
+  },
+  {
+   "clause_id": "C050:s5.1",
+   "label": "s5.1",
+   "heading": "5.1 CONDUCT OF BUSINESS",
+   "text": "5.1 CONDUCT OF BUSINESS. Seller shall carry on and conduct the\nBusiness only in the Ordinary Course of Business (as defined below) including\nthe collection of its accounts receivable, payment of trade account and\nother-payables, and maintenance of inventory levels, without any change in the\npolicies, practices, and methods that Seller pursued before the date of this\nAgreement. Seller shall use its reasonable commercial efforts to preserve the\nBusiness organization intact; to preserve the relationships with Seller's\ncustomers, suppliers, and others having business dealings\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\nwith Seller. \"Ordinary Course of Business\" means actions of the Seller that are:\n(a) consistent with past practices taken in the course of its usual day-to-day\noperations; (b) not required to be authorized by resolution of the Seller's\nboard of directors; and (c) similar in nature and magnitude to actions\ncustomarily taken, without authorization by the boards of directors in the\nordinary course of usual day-to-day operations of other companies of similar\nsize in the same line of business.",
+   "start_char": 34664
+  },
+  {
+   "clause_id": "C050:s5.2",
+   "label": "s5.2",
+   "heading": "5.2 BUYER'S ACCESS",
+   "text": "5.2 BUYER'S ACCESS. Seller Parties shall permit Buyer and its\nrepresentatives to make a full business, financial, accounting, and legal\ninvestigation of Seller, the Business, the Purchased Assets, and the Assumed\nLiabilities. Seller Parties shall take all reasonable steps necessary to\ncooperate with Buyer in undertaking any investigation which it deems necessary.",
+   "start_char": 35787
+  },
+  {
+   "clause_id": "C050:s5.3",
+   "label": "s5.3",
+   "heading": "5.3 ACCURACY OF REPRESENTATIONS AND WARRANTIES AND SATISFACTION OF",
+   "text": "5.3 ACCURACY OF REPRESENTATIONS AND WARRANTIES AND SATISFACTION OF\nCONDITIONS. Seller Parties will promptly advise Buyer in writing if (a) any of\nSeller Parties' representations or warranties are untrue or incorrect in any\nmaterial respect or (b) Seller Parties become aware of the occurrence of any\nevent or of any state of facts that results in any of the representations and\nwarranties of Seller Parties being untrue or incorrect in any material respect\nas if Seller Parties were then making them. Seller Parties will use their\nreasonable commercial efforts to cause all conditions within their control that\nare set forth in Section 5 to be satisfied as promptly as practicable under the\ncircumstances.",
+   "start_char": 36155
+  },
+  {
+   "clause_id": "C050:s6",
+   "label": "s6",
+   "heading": "6 CONDITIONS PRECEDENT TO BUYER'S OBLIGATIONS",
+   "text": "6. CONDITIONS PRECEDENT TO BUYER'S OBLIGATIONS. Buyer's obligation to\nconsummate the transactions contemplated by this Agreement is subject to the\nfulfillment (or waiver by Buyer) before or at the Closing of each of the\nfollowing conditions:",
+   "start_char": 36863
+  },
+  {
+   "clause_id": "C050:s6.1",
+   "label": "s6.1",
+   "heading": "6.1 ACCURACY OF REPRESENTATIONS AND WARRANTIES",
+   "text": "6.1 ACCURACY OF REPRESENTATIONS AND WARRANTIES.\n\n (a) Except as provided in Section 6.1(b), the representations\n and warranties of Seller Parties contained in this\n Agreement and all related documents shall be true and\n correct at and as of the Closing Date as though such\n representations and warranties were made on that date.\n\n (b) The Seller Parties shall have delivered any necessary\n updates, amendments of and changes to the schedules\n provided for in Section 9 of this Agreement, as are\n necessary for Seller Parties' representations and\n warranties to be true and correct as of the Closing Date\n with each such update, amendment and change having been\n reviewed and approved by the Buyer.",
+   "start_char": 37107
+  },
+  {
+   "clause_id": "C050:s6.2",
+   "label": "s6.2",
+   "heading": "6.2 PERFORMANCE OF COVENANTS",
+   "text": "6.2 PERFORMANCE OF COVENANTS. The Seller Parties shall have in all\nrespects performed and complied with all covenants, agreements, and conditions\nthat this Agreement and all related documents require to be performed or\ncomplied with before or on the Closing Date.",
+   "start_char": 37807
+  },
+  {
+   "clause_id": "C050:s6.3",
+   "label": "s6.3",
+   "heading": "6.3 NO CASUALTY",
+   "text": "6.3 NO CASUALTY. Seller shall not have incurred, or be threatened\nwith, a material liability or casualty not covered by insurance that would\nmaterially impair the value of the Purchased Assets.",
+   "start_char": 38073
+  },
+  {
+   "clause_id": "C050:s6.4",
+   "label": "s6.4",
+   "heading": "6.4 DELIVERY OF CLOSING DOCUMENTS AND ITEMS",
+   "text": "6.4 DELIVERY OF CLOSING DOCUMENTS AND ITEMS. Seller shall have\ndelivered or caused to have been delivered to Buyer the documents and general\ninstruments of transfer enumerated in Section 8.2(a) of this Agreement.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>",
+   "start_char": 38269
+  },
+  {
+   "clause_id": "C050:s6.5",
+   "label": "s6.5",
+   "heading": "6.5 NO LITIGATION",
+   "text": "6.5 NO LITIGATION. No action, suit, proceeding, or investigation\nshall have been instituted before any court or governmental body, or instituted\nby any governmental agency, (a) to restrain or prevent the carrying out of the\ntransactions contemplated by this Agreement, or (b) that might affect Buyer's\nright to own, operate, and control the Purchased Assets after the Closing Date",
+   "start_char": 38531
+  },
+  {
+   "clause_id": "C050:s6.6~2",
+   "label": "s6.6~2",
+   "heading": "6.6 CERTIFICATES REGARDING CONDITIONS PRECEDENT",
+   "text": "6.6 CERTIFICATES REGARDING CONDITIONS PRECEDENT. The Seller Parties\nshall have delivered to Buyer certificates of the Seller Parties certifying that\nas of the Closing Date all of the conditions set forth in this Section 6 have\nbeen satisfied.",
+   "start_char": 38914
+  },
+  {
+   "clause_id": "C050:s7",
+   "label": "s7",
+   "heading": "7 CONDITIONS PRECEDENT TO SELLER PARTIES' OBLIGATIONS",
+   "text": "7. CONDITIONS PRECEDENT TO SELLER PARTIES' OBLIGATIONS. Seller\nParties' obligations to consummate the transactions contemplated by this\nAgreement are subject to the fulfillment of each of the following conditions\nbefore or at the Closing Date:",
+   "start_char": 39159
+  },
+  {
+   "clause_id": "C050:s7.1",
+   "label": "s7.1",
+   "heading": "7.1 ACCURACY OF REPRESENTATIONS AND WARRANTIES",
+   "text": "7.1 ACCURACY OF REPRESENTATIONS AND WARRANTIES. Buyer's\nrepresentations and warranties contained in this Agreement and all related\ndocuments shall be true and correct at and as of the Closing Date as though such\nrepresentations and warranties were made on that date.",
+   "start_char": 39405
+  },
+  {
+   "clause_id": "C050:s7.2",
+   "label": "s7.2",
+   "heading": "7.2 PERFORMANCE OF COVENANTS",
+   "text": "7.2 PERFORMANCE OF COVENANTS. Buyer shall have in all respects\nperformed and complied with its obligations under all the covenants, agreements,\nand conditions that this Agreement and all related documents require.",
+   "start_char": 39674
+  },
+  {
+   "clause_id": "C050:s7.3",
+   "label": "s7.3",
+   "heading": "7.3 DELIVERY OF CLOSING DOCUMENTS AND ITEMS",
+   "text": "7.3 DELIVERY OF CLOSING DOCUMENTS AND ITEMS. Buyer shall have\ndelivered or caused to have been delivered to Seller the Purchase Price and the\ndocuments and general instruments of transfer enumerated in Section 8.2(b) of\nthis Agreement.",
+   "start_char": 39890
+  },
+  {
+   "clause_id": "C050:s7.4",
+   "label": "s7.4",
+   "heading": "7.4 CERTIFICATES REGARDING CONDITIONS PRECEDENT",
+   "text": "7.4 CERTIFICATES REGARDING CONDITIONS PRECEDENT. The Buyer shall have\ndelivered to the Seller Parties a certificate of the Buyer certifying that as of\nthe Closing Date all of the conditions set forth in this Section 7 have been\nsatisfied.",
+   "start_char": 40128
+  },
+  {
+   "clause_id": "C050:s8.1",
+   "label": "s8.1",
+   "heading": "8.1 CLOSING",
+   "text": "8.1 CLOSING. The closing of the transactions contemplated in this\nAgreement (the \"Closing\") shall take place at the offices of Jackson Walker\nL.L.P. at 10:00 a.m. on or before November 15, 2001, or at such other place\nand/or on such other date as the parties may agree on (the \"Closing Date\").",
+   "start_char": 40391
+  },
+  {
+   "clause_id": "C050:s8.2",
+   "label": "s8.2",
+   "heading": "8.2 DELIVERIES AT CLOSING",
+   "text": "8.2 DELIVERIES AT CLOSING.\n\n (a) DELIVERIES BY THE SELLER. At the Closing, the Seller or\n the other indicated parties shall execute and deliver or\n provide to Buyer:\n\n (i) the Bill of Sale and Assignment conveying the Purchased\n Assets, in substantially the form attached as EXHIBIT D;\n\n (ii) the Assignment and Assumption Agreement, in substantially\n the form attached as EXHIBIT E;\n\n (iii) either (y) UCC-3 termination statements as are required to\n terminate and release all liens on the Purchased Assets\n (including without limitation the\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n Liens disclosed on SCHEDULE 9.11), or (z) letters of\n creditors indicating that such Liens shall be released and\n discharged on the Seller's payment of identified amounts\n payable, in each case except for the permitted liens\n (\"Permitted Liens\") listed on SCHEDULE 8.2(A)(III);\n\n (iv) Assignment, Assumption and Landlord Consent assigning\n Seller's leasehold interest in and its obligations under\n the Scranton Acres Lease;\n\n (v) certificates, dated as of a date no earlier than 15 days\n before the Closing Date, duly issued by the appropriate\n governmental authority in the State of Texas, reflecting\n that Seller is in existence and in good standing in such\n state;\n\n (vi) a premises lease with The Rex Group, Inc., as Landlord,\n and the Buyer, as Tenant, with respect to the facility in\n Houston, Texas currently leased by the Seller, in\n substantially the form attached as EXHIBIT F (the \"Ardmore\n Lease Agreement\");\n\n (vii) the Security Agreement granting a lien in favor of the\n Seller on the Purchased Assets that is subordinate to the\n Buyer's primary secured lender, in substantially the form\n attached as EXHIBIT G (the \"Security Agreement\");\n\n (viii) a Termination Agreement with Thomas C. Landreth\n (\"Landreth\") under which the Seller and Landreth agree to\n the termination of that certain Employment Agreement, that\n certain Non-Competition Agreement between them, each dated\n as of October 26, 1992, and any other agreements between\n Landreth and the Seller, and release each other in\n connection therewith (the \"Termination Agreement\"); and\n\n (ix) such other documents, instruments and certificates\n necessary or appropriate in connection with the Seller's\n sale and transfer of the Purchased Assets and transfer and\n assignment of the Assumed Liabilities.\n\n (b) DELIVERIES BY THE BUYER. At the Closing, Buyer shall execute and\n deliver, as applicable, to the Seller:\n\n (i) the Cash Purchase Price and the Note;\n\n (ii) the Assignment and Assumption Agreement;\n\n (iii) the Assignment, Assumption and Landlord Consent with\n respect to the Scranton Acres Lease, under which, among\n other things, the Seller shall be fully released from any\n liability or obligation thereunder;\n\n (iv) the Ardmore Lease Agreement;\n\n (v) the Security Agreement;\n\n (vi) Landreth's written resignation from any and all offices\n and employment positions with Seller;\n\n (vii) the Termination Agreement; and\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n (viii) such other documents, instruments and certificates\n necessary or appropriate in connection with the\n Buyer's purchase of the Purchased Assets and\n assumption of the Assumed Liabilities.",
+   "start_char": 40687
+  },
+  {
+   "clause_id": "C050:s8.3",
+   "label": "s8.3",
+   "heading": "8.3 CERTAIN TAX MATTERS",
+   "text": "8.3 CERTAIN TAX MATTERS.\n\n (a) TRANSFER TAXES. Seller Parties shall be jointly and\n severally liable for and shall pay all federal, state, and\n local sales, use, excise, documentary and similar transfer\n Taxes payable in connection with the consummation of the\n transactions contemplated by this Agreement (\"Transfer\n Taxes\"), and the parties hereto acknowledge and agree that\n the Purchase Price includes and is inclusive of any and all\n such Transfer Taxes.\n\n (b) AD VALOREM TAXES FOR 2001. The Seller Parties shall be\n jointly and severally liable for and shall pay any and all\n ad valorem and similar Taxes imposed on the Purchased\n Assets related to all periods up to and including the\n Closing Date, and the Buyer shall pay all ad valorem taxes\n imposed on the Purchased Assets related to all periods\n after the Closing Date.\n\n (c) SURVIVAL OF COVENANTS. Notwithstanding anything contained\n in this Agreement to the contrary, the covenants contained\n in this Section 8.3 shall survive the Closing without\n limitation and shall not be subject to any of the\n limitations on the Seller Parties' indemnification\n obligations contained in Section 12 of this Agreement.",
+   "start_char": 43919
+  },
+  {
+   "clause_id": "C050:s9",
+   "label": "s9",
+   "heading": "9 SELLER PARTIES' REPRESENTATIONS AND WARRANTIES",
+   "text": "9. SELLER PARTIES' REPRESENTATIONS AND WARRANTIES. Each of the Seller\nParties, jointly and severally, represents and warrants to Buyer that, as of the\ndate hereof (except to the extent any representation or warranty is made as of\nanother date expressly stated, which are in such case made as of such other date\nso stated):",
+   "start_char": 45091
+  },
+  {
+   "clause_id": "C050:s9.1",
+   "label": "s9.1",
+   "heading": "9.1 ORGANIZATION AND STANDING",
+   "text": "9.1 ORGANIZATION AND STANDING. The Seller is a corporation duly\nincorporated, validly existing, and in good standing under the laws of the State\nof Texas. Seller has all requisite power and authority to own its properties and\nconduct the Business as it is now being conducted. Seller is duly qualified and\nin good standing in every jurisdiction in which it is required by the nature of\nits business or the ownership or lease of its properties to so qualify, except\nwhere the failure to so qualify does not or is not reasonably expected to have a\nmaterial adverse effect on the Seller or the Business.",
+   "start_char": 45416
+  },
+  {
+   "clause_id": "C050:s9.2",
+   "label": "s9.2",
+   "heading": "9.2 AUTHORIZATION",
+   "text": "9.2 AUTHORIZATION. Seller has all requisite corporate power and\nauthority, and Seller Parties have all requisite legal capacity (a) to execute,\ndeliver, and perform this Agreement and all other agreements and instruments\nthat will be delivered at the Closing under Section 8.2(a) (all such other\nagreements and instruments, the \"Related Agreements\") to which each is a party\nand (b) to consummate the transactions contemplated under this Agreement and the\nRelated Agreements. Seller has taken all necessary corporate action (including\nthe approval of its board of directors and shareholder), as the case may be, to\napprove the execution, delivery, and performance of this Agreement and the\nRelated Agreements and the consummation of the transactions contemplated in this\nAgreement and in the Related Agreements. Each of the Seller Parties has duly\nexecuted and delivered this Agreement. This Agreement is, and each Related\nAgreement, when executed and delivered by the parties to them will be, the\nlegal, valid, and binding obligation of each Seller Party that is a party to it,\nenforceable against each Seller Party in accordance with this its respective\nterms,\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\nexcept as such enforcement may be limited by bankruptcy, insolvency, moratorium,\nor similar laws relating to the enforcement of creditors' rights and by general\nprinciples of equity (regardless of whether such enforceability is considered in\na proceeding at law or in equity).",
+   "start_char": 46019
+  },
+  {
+   "clause_id": "C050:s9.3",
+   "label": "s9.3",
+   "heading": "9.3 EXISTING AGREEMENTS AND OTHER APPROVALS",
+   "text": "9.3 EXISTING AGREEMENTS AND OTHER APPROVALS.\n\n (a) Except as set forth on SCHEDULE 9.3(A), the execution,\n delivery, and performance of this Agreement and the Related\n Agreements, and the consummation of the transactions\n contemplated by them: (i) do not and will not violate any\n provisions of law applicable to the Seller, the Business or\n the Purchased Assets; (ii) do not and will not conflict\n with, result in the breach or termination of any provision\n of, or constitute a default under (in each case whether\n with or without the giving of notice or the lapse of time\n or both) Seller's Articles of Incorporation or Bylaws, or\n any indenture, mortgage, lease, deed of trust, or other\n instrument, contract, or agreement that is material to the\n Business, or any order, judgment, arbitration award, or\n decree to which the Seller is a party or by which it is\n bound (including, without limitation, the Purchased Assets)\n that is material to the Business; and (iii) do not and will\n not result in the creation of any lien or encumbrance on\n any of the Purchased Assets.\n\n (b) Except as set forth on SCHEDULE 9.3(B), no approval,\n authority, or consent of, or filing by the Seller with, or\n notification to, any federal, state, or local court,\n authority, or governmental or regulatory body or agency or\n any other corporation, partnership, individual, or other\n entity is necessary (i) to authorize the execution and\n delivery of this Agreement or any of the Related Agreements\n by either of the Seller Parties, (ii) to authorize the\n consummation of the transactions contemplated by this\n Agreement or any of the Related Agreements by either of the\n Seller Parties, or (iii) to continue Buyer's use and\n operation of the Purchased Assets after the Closing Date.",
+   "start_char": 47509
+  },
+  {
+   "clause_id": "C050:s9.4",
+   "label": "s9.4",
+   "heading": "9.4 PERMITS AND LICENSES",
+   "text": "9.4 PERMITS AND LICENSES. The Seller has, to its actual knowledge,\nall necessary permits, certificates, licenses, approvals, consents, and other\nauthorizations required to carry on and conduct the Business as presently\nconducted and to own, lease, use, and operate the Purchased Assets at the places\nand in the manner in which the Business is presently conducted, all of which, to\nthe extent transferable, shall be transferred or assigned to Buyer at the\nClosing, without expense to Buyer.",
+   "start_char": 49278
+  },
+  {
+   "clause_id": "C050:s9.5",
+   "label": "s9.5",
+   "heading": "9.5 FINANCIAL STATEMENTS",
+   "text": "9.5 FINANCIAL STATEMENTS. Attached as SCHEDULE 9.5 are copies of the\nSeller's balance sheet as of and statement of operations for the nine-month\nperiod ended September 30, 2001 (the \"Financial Statements\"). The Financial\nStatements have been prepared in accordance with GAAP, subject to normal\nrecurring year-end adjustments and the absence of notes, and fairly present in\nall material respects Seller's financial position as of the dates indicated and\nthe results of its operations for the periods covered thereby. Seller's books\nand records have been maintained on an accrual basis in accordance with GAAP;\nand accurately reflect the basis for the financial condition and the results of\nits operations that are set forth in the Financial Statements.",
+   "start_char": 49770
+  },
+  {
+   "clause_id": "C050:s9.6",
+   "label": "s9.6",
+   "heading": "9.6 NO UNDISCLOSED LIABILITIES",
+   "text": "9.6 NO UNDISCLOSED LIABILITIES. Except as otherwise disclosed in the\nFinancial Statements, Seller has no liabilities or obligations, whether accrued,\nabsolute, contingent, or otherwise, and to Seller's knowledge, there exists no\nfact or circumstance that could give rise to any such liabilities or obligations\nin the future, and which requires disclosure on the Financial Statements in\naccordance with GAAP.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>",
+   "start_char": 50524
+  },
+  {
+   "clause_id": "C050:s9.7",
+   "label": "s9.7",
+   "heading": "9.7 CONDUCT OF BUSINESS",
+   "text": "9.7 CONDUCT OF BUSINESS. Except as otherwise disclosed on attached\nSCHEDULE 9.7, since September 30, 2001, Seller has not:\n\n (a) altered or amended its Articles of Incorporation or Bylaws;\n\n (b) entered into, materially amended, or terminated any\n contract, license, lease, commitment, or permit, except in\n the Ordinary Course of Business;\n\n (c) experienced any labor disturbance;\n\n (d) incurred or become subject to any obligation or liability\n (absolute, accrued, contingent, or otherwise), except (i)\n in the Ordinary Course of Business and (ii) in connection\n with the performance of this Agreement;\n\n (e) paid or satisfied any obligation or liability (absolute,\n accrued, contingent, or otherwise) other than (i)\n liabilities shown or reflected in Seller's balance sheet as\n of September 30, 2001, or (ii) liabilities incurred since\n the date of the Seller's balance sheet as of September 30,\n 2001, in each case only in the Ordinary Course of Business\n and in accordance with the express terms of such obligation\n or liability;\n\n (f) sold, transferred, or agreed to sell or transfer any asset,\n property, or business; cancelled or agreed to cancel any\n debt or claim; or waived any right, except in the Ordinary\n Course of Business;\n\n (g) disposed of or permitted to lapse any Intellectual\n Property;\n\n (h) instituted or settled any litigation, action, or proceeding\n before any court or governmental body relating to the\n Purchased Assets or the Business;\n\n (i) made any change in any method of accounting or any\n accounting practice or suffered any deterioration in\n accounting controls;\n\n (j) entered into any other transaction other than in the\n Ordinary Course of Business; or\n\n (k) agreed or committed to do any of the foregoing.",
+   "start_char": 50982
+  },
+  {
+   "clause_id": "C050:s9.8",
+   "label": "s9.8",
+   "heading": "9.8 EMPLOYEES",
+   "text": "9.8 EMPLOYEES. There is not now, nor has there been at any time\nduring the past five years, any strike, lockout, grievance, claim for unfair\nlabor practices, discrimination claim based on race, religion, age of otherwise,\nother labor dispute, or trouble of any nature pending or threatened against\nSeller or that in any manner affects Seller.",
+   "start_char": 52727
+  },
+  {
+   "clause_id": "C050:s9.9",
+   "label": "s9.9",
+   "heading": "9.9 EMPLOYEE BENEFIT PLANS",
+   "text": "9.9 EMPLOYEE BENEFIT PLANS.\n\n (a) No employee benefit plan, program or arrangement of\n whatever nature, whether or not subject to any provisions\n of the Employee Retirement Income Security Act of 1974, as\n amended (\"ERISA\"), bonus, stock, or other employee pay\n practice, consulting, retainer, employment, retirement,\n welfare, fringe benefit, insurance, incentive, vacation,\n holiday, sickness, leave of absence, or any other plan,\n policy, program, agreement or other arrangement that the\n Seller sponsors, maintains or contributes to with respect\n to Seller's or IHI's current or former employees\n (individually and collectively, \"Employee Plan\"), shall by\n its terms or applicable law,\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n become binding upon or an obligation, liability or\n responsibility of Buyer in any way, financial or otherwise.\n The Seller has not engaged in any action or omission which\n may result in Buyer being a party to, or bound by, any\n Employee Plan. No Employee Plan provides for payment of\n termination, change of control or retiree benefits in any\n manner such that Buyer would become liable to provide such\n benefits.\n\n (b) With respect to any Employee Plan that is subject to the\n continuation requirements of Sections 601-608 of ERISA and\n Section 4980B of the Code, or the continuation requirements\n of any applicable state or local law, the Seller's\n sponsoring, maintaining or contributing to such Employee\n Plans has complied with all such applicable laws and\n regulatory requirements with respect to the Seller's\n current or former employees.\n\n (c) No Employee Plan is either (i) a \"multiemployer plan\" (as\n defined in Section 3(37) of ERISA) or (ii) a defined\n benefit pension plan subject to Title IV of ERISA.\n\n (d) During the five years preceding the Closing Date, (i) no\n under-funded pension plan subject to Section 412 of the\n Code has been transferred out of the Seller and (ii) Seller\n has not participated in or contributed to, nor had an\n obligation to contribute to, any multiemployer plan (as\n defined in ERISA Section 3(37)) and Seller does not have\n any withdrawal liability with respect to any multiemployer\n plan.",
+   "start_char": 53072
+  },
+  {
+   "clause_id": "C050:s9.10",
+   "label": "s9.10",
+   "heading": "9.10 CONTRACTS",
+   "text": "9.10 CONTRACTS. Except for (i) the contracts and commitments listed\non SCHEDULE 9.10 (\"Contracts and Commitments\"), (ii) contracts and commitments\nspecifying payment by the Seller or to the Seller of $25,000 or less over the\nterm of such contract or commitment; or (iii) the Outstanding Customer Purchase\nOrders, the Seller is not a party to nor bound by any agreement or commitment\nthat materially affects the Business, the Purchased Assets, or the Assumed\nLiabilities. All Contracts and Commitments are valid and binding obligations of\nthe Seller in accordance with their respective terms. No material default or\nalleged material default exists on the part of the Seller or, to either Seller\nParty's knowledge, on the part of any other party, under any of the Contracts\nand Commitments. True and complete copies of all Contracts and Commitments have\nbeen delivered to Buyer.",
+   "start_char": 55248
+  },
+  {
+   "clause_id": "C050:s9.11",
+   "label": "s9.11",
+   "heading": "9.11 TITLE TO PURCHASED ASSETS; LIENS.",
+   "text": "9.11 TITLE TO PURCHASED ASSETS; LIENS.\n\n (a) Seller is the owner of and has good title to all of the\n Purchased Assets, free and clear of all liens, claims,\n demands, charges, options, equity interests, leases,\n pledges and security interests (\"Liens\"), except (i) as\n described on SCHEDULE 9.11 and (ii) except for liens for\n personal property taxes that are not yet due and payable.\n When Buyer pays to the applicable creditor, at Seller's\n direction, the amounts identified in the letters that will\n be delivered to Buyer at the Closing pursuant to Section\n 8.2(a)(iii), Seller shall obtain a release of all Liens\n except those described in Items No. 12 and 13 of SCHEDULE\n 9.11 .\n\n (b) SCHEDULE 9.11 lists or describes all property used in the\n conduct of the Business that is owned by or an interest in\n which is claimed by any other person (whether a customer,\n supplier, or other person) and for which Seller is\n responsible, together with copies of all related\n agreements.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>",
+   "start_char": 56127
+  },
+  {
+   "clause_id": "C050:s9.12",
+   "label": "s9.12",
+   "heading": "9.12 TAXES",
+   "text": "9.12 TAXES.\n\n (a) \"Tax\" or \"Taxes\" shall mean any and all of the Seller's\n foreign, federal, state, county, local, and other taxes\n (including, without limitation, income taxes; premium\n taxes; single-business taxes; excise taxes; sales taxes;\n use taxes; value-added taxes; gross receipts taxes;\n franchise taxes; ad valorem taxes; real estate taxes;\n severance taxes; capital levy taxes; transfer taxes; stamp\n taxes; employment, unemployment, and payroll-related taxes;\n withholding taxes; and governmental charges and\n assessments; and all transfer taxes and like charges\n payable on and in connection with Seller's conveyance and\n transfer of the Purchased Assets to Buyer), together with\n interest, additions to tax, and penalties with respect\n thereto.\n\n (b) Seller has filed on a timely basis all Tax returns it is\n required to file under foreign, federal, state, or local\n law, and has paid or established an adequate reserve with\n respect to all Taxes for the periods covered by such\n returns. No agreements have been made by or on behalf of\n Seller for any waiver or for the extension of any statute\n of limitations governing the time of assessment or\n collection of any Taxes. Seller and its officers have not\n received any notice of any pending or threatened audit by\n the IRS or any state or local agency related to its Tax\n returns or Tax liability for any period, and a claim for\n assessment or collection of Taxes has not been asserted\n against Seller. There are no foreign, federal, state, or\n local Tax liens outstanding against any of Seller's assets\n (including, without limitation, the Purchased Assets) or\n the Business.\n\n (c) The Seller's sale of the Purchased Assets to the Buyer\n pursuant to this Agreement will not result in the\n imposition of, or liability of the Buyer for, any Transfer\n Taxes.",
+   "start_char": 57159
+  },
+  {
+   "clause_id": "C050:s9.13",
+   "label": "s9.13",
+   "heading": "9.13 LITIGATION",
+   "text": "9.13 LITIGATION. There are no claims, disputes, actions, suits,\nproceedings, or investigations pending or, to Seller's knowledge, threatened,\nagainst or affecting the Seller, the Business, or the Purchased Assets.",
+   "start_char": 58985
+  },
+  {
+   "clause_id": "C050:s9.14",
+   "label": "s9.14",
+   "heading": "9.14 PRODUCT LIABILITY",
+   "text": "9.14 PRODUCT LIABILITY. There are no known defects or deficiencies\nexisting in any of the products manufactured or sold by the Seller, or in any\nfinished Inventory of the Seller, that could give rise to any liabilities or\nclaims for product liability.",
+   "start_char": 59201
+  },
+  {
+   "clause_id": "C050:s9.15",
+   "label": "s9.15",
+   "heading": "9.15 BROKERS",
+   "text": "9.15 BROKERS. Seller has not engaged, and is not responsible for any\npayment to, any finder, broker, or consultant in connection with the\ntransactions contemplated by this Agreement, except as set forth on SCHEDULE\n9.15. 9.16 INTELLECTUAL PROPERTY. SCHEDULE 9.16 lists all patents,\nprocesses, trademarks, trade names, copyrights, service marks, logos, trade\nsecrets and all applications and registrations therefor that are used in the\nBusiness, and licenses thereof under which the Seller has any right to the use\nor benefit of, or other rights with respect to, any of the foregoing\n(\"Intellectual Property\"). Except as set forth in SCHEDULE 9.16, the Seller is\nthe sole and exclusive owner of the Intellectual Property, free and clear of all\nLiens. To the Seller Parties' knowledge, none of the Seller's Intellectual\nProperty infringes on any other person's intellectual property, and, to the\nSeller Parties' knowledge, no activity of any other person infringes on any of\nthe Intellectual Property. To the Seller Parties' knowledge, the Seller has been\nand is now conducting the Business in a manner that has not been\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\nand is not now in violation of any other person's intellectual property, and\nSeller does not require a license or other proprietary right to so operate the\nBusiness.",
+   "start_char": 59455
+  },
+  {
+   "clause_id": "C050:s9.17",
+   "label": "s9.17",
+   "heading": "9.17 DEFINITION OF KNOWLEDGE",
+   "text": "9.17 DEFINITION OF KNOWLEDGE. When any representation or warranty in\nthis Agreement is qualified to Seller Parties' knowledge, it means the actual\nknowledge of such Seller Party's executive officers, except in the case of the\nSeller, it means the actual knowledge of its executive officers other than\nLandreth.",
+   "start_char": 60790
+  },
+  {
+   "clause_id": "C050:s10",
+   "label": "s10",
+   "heading": "10 BUYER'S REPRESENTATIONS AND WARRANTIES",
+   "text": "10. BUYER'S REPRESENTATIONS AND WARRANTIES. Buyer represents and\nwarrants to each Seller Party that, as of the date hereof (except to the extent\nany representation or warranty is made as of another date, which is in such case\nmade as of such other date):",
+   "start_char": 61103
+  },
+  {
+   "clause_id": "C050:s10.1",
+   "label": "s10.1",
+   "heading": "10.1 ORGANIZATION AND STANDING",
+   "text": "10.1 ORGANIZATION AND STANDING. Buyer is a corporation validly\nexisting under the laws of the State of Texas, and Buyer has all the requisite\ncorporate power and authority to own its properties and to conduct its business\nas it is now being conducted.",
+   "start_char": 61360
+  },
+  {
+   "clause_id": "C050:s10.2",
+   "label": "s10.2",
+   "heading": "10.2 AUTHORIZATION",
+   "text": "10.2 AUTHORIZATION. Buyer has all requisite power and authority (a)\nto execute, deliver and perform this Agreement and the Related Agreements to\nwhich it is or will be a party, and (b) to consummate the transactions\ncontemplated under this Agreement and the Related Agreements. Buyer has taken\nall necessary action (a) to duly approve the execution, delivery, and\nperformance of this Agreement and (b) to consummate any related transactions.\nBuyer has taken all necessary corporate action to approve the execution,\ndelivery and performance of this Agreement and the Related Agreements, and the\nconsummation of the transactions contemplated by this Agreement and the Related\nAgreements. Buyer has duly executed and delivered this Agreement, and this\nAgreement is its legal, valid, and binding obligation, enforceable against Buyer\nin accordance with its terms, except as such enforcement may be limited by\nbankruptcy, insolvency, moratorium, or similar laws relating to the enforcement\nof creditor's rights and by general principles of equity (regardless of whether\nsuch enforceability is considered in a proceeding at law or in equity).",
+   "start_char": 61614
+  },
+  {
+   "clause_id": "C050:s10.3",
+   "label": "s10.3",
+   "heading": "10.3 EXISTING AGREEMENTS AND OTHER APPROVALS",
+   "text": "10.3 EXISTING AGREEMENTS AND OTHER APPROVALS.\n\n (a) The execution, delivery, and performance of this Agreement\n and the consummation of the transactions contemplated by\n them: (i) do not and will not violate any provisions of the\n law applicable to Buyer; (ii) do not and will not conflict\n with, result in the breach or termination of any provision\n of, or constitute a default under (in each case whether\n with or without the giving of notice or the lapse of time,\n or both) Buyer's Articles of Organization, or any\n indenture, mortgage, lease, deed of trust, or other\n instrument, contract, or agreement or any order, judgment,\n arbitration award, or decree to which Buyer is a party or\n by which it or any of its assets and properties are bound;\n and (iii) do not and will not result in the creation of any\n lien or encumbrance on any of the Buyer's properties,\n assets, or business.\n\n (b) No approval, authority, or consent of, or filing by Buyer\n with, or notification to, any federal, state, or local\n court, authority, or governmental or regulatory body or\n agency or any other corporation, partnership, individual,\n or other entity is necessary (i) to authorize Buyer's\n execution and delivery of this Agreement or (ii) to\n authorize Buyer's consummation of the transactions\n contemplated by this Agreement.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>",
+   "start_char": 62753
+  },
+  {
+   "clause_id": "C050:s10.4",
+   "label": "s10.4",
+   "heading": "10.4 BROKERS",
+   "text": "10.4 BROKERS. Buyer has not engaged, and is not responsible for any\npayment to, any finder, broker, or consultant in connection with the\ntransactions contemplated by this Agreement.",
+   "start_char": 64120
+  },
+  {
+   "clause_id": "C050:s10.5",
+   "label": "s10.5",
+   "heading": "10.5 BUYER'S KNOWLEDGE",
+   "text": "10.5 BUYER'S KNOWLEDGE. Landreth has no actual knowledge (and the\nknowledge of other persons, including individuals and corporations or other\nentities, shall not be imputed to Landreth) of any facts or circumstances that\nwould indicate that any of the representations or warranties of Sellers Parties\nare inaccurate or untrue in any material respects as of the date made. For\npurposes of this Agreement, Landreth's knowledge of a fact or circumstance shall\nin all cases be attributed to the Buyer.",
+   "start_char": 64304
+  },
+  {
+   "clause_id": "C050:s11.1",
+   "label": "s11.1",
+   "heading": "11.1 POST-CLOSING RECEIPTS",
+   "text": "11.1 POST-CLOSING RECEIPTS. From and after the Closing Date, Seller\nParties will promptly notify and transfer to Buyer any payments or other\nreceipts they receive with respect to any of the Purchased Assets. Pending any\nsuch transfer, Seller Parties will segregate any such payments from their other\nassets and will clearly mark or designate them as the property of Buyer.",
+   "start_char": 64833
+  },
+  {
+   "clause_id": "C050:s11.2",
+   "label": "s11.2",
+   "heading": "11.2 SELLER NAMES",
+   "text": "11.2 SELLER NAMES. Seller agrees that it will not use the Names\neither directly or indirectly, alone or in combination with one or more other\nwords, in, or in connection with, any business, activities, or operations that\nSeller directly or indirectly carries on or conducts.",
+   "start_char": 65208
+  },
+  {
+   "clause_id": "C050:s11.3",
+   "label": "s11.3",
+   "heading": "11.3 FURTHER ASSURANCES",
+   "text": "11.3 FURTHER ASSURANCES. From time to time after the Closing Date,\neach party hereto will, at any other party's request, execute, acknowledge and\ndeliver to such requesting party such other instruments and take such other\nactions and deliver such other documents as may be reasonably required to carry\nout the intent of this Agreement and the Related Agreements.",
+   "start_char": 65485
+  },
+  {
+   "clause_id": "C050:s11.4",
+   "label": "s11.4",
+   "heading": "11.4 BOOKS AND RECORDS",
+   "text": "11.4 BOOKS AND RECORDS. Insofar as the Seller determines that any\nbooks and records may be needed or useful in connection with federal, state or\nlocal regulatory or tax matters, resolution of third-party disputes or contract\ncompliance issues, or other bona fide business purposes, for a period of seven\nyears after the Closing Date, Buyer will use its best efforts to preserve and\nmake available to the Seller, at the location of such books and records in the\nBuyer's organization, access to and the right to copy such of the books and\nrecords as such Buyer may then have in its possession or to which it may have\naccess upon written request of the Seller during normal business hours. The\nBuyer agrees to make such of its employees and of the books and records as the\nSeller may reasonably request, available at the Buyer's cost to assist in the\npreparation of financial reports and tax returns for the Seller's fiscal year\nending in 2001.",
+   "start_char": 65850
+  },
+  {
+   "clause_id": "C050:s11.5~2",
+   "label": "s11.5~2",
+   "heading": "11.5 WAIVER",
+   "text": "11.5 WAIVER. The Buyer hereby waives, releases, relinquishes and\nacquits each of IHI, T-3 Energy Services, Inc., First Reserve Fund VIII, L.P.,\nand Comerica, as agent and individually, Hibernia National Bank and National\nBank of Canada, and their directors, officers, stockholders, agent, successors,\nfrom and against all claims, counterclaims, demands, suits, rights, actions and\ncauses of action of any nature whatsoever, as a result of or in connection with\nthe sale by IHI or the EPG Division Members (other than Seller) of the assets or\ncapital stock of such EPG Division Members to persons other than the Buyer.",
+   "start_char": 66794
+  },
+  {
+   "clause_id": "C050:s12.1",
+   "label": "s12.1",
+   "heading": "12.1 SURVIVAL OF REPRESENTATIONS AND WARRANTIES",
+   "text": "12.1 SURVIVAL OF REPRESENTATIONS AND WARRANTIES. The parties'\nrepresentations, warranties, post-Closing covenants, agreements and indemnities\n(except (i) those pursuant to the Assignment and Assumption Agreement, which\nshall survive until all Assumed Liabilities have been satisfied, (ii) those of\nthe Seller Parties relating in any way to the Excluded Liabilities, which shall\nsurvive until all of the Excluded Liabilities have been satisfied and (iii)\nthose of the Seller Parties contained in Section 8.3 which shall survive the\nClosing without limitation) shall survive the Closing, the consummation of the\ntransactions under this Agreement and any investigation provided for with\nrespect thereto for a period of one year beginning on the Closing Date. The\nparties' covenants and agreements contained herein to be performed or observed\nat or prior to the Closing shall expire at the Closing, along with all rights\nand remedies for any breach thereof. The date on which an applicable survival\nperiod expires under the first sentence of this Section 12.1 is referred to\nhereafter as the \"Expiration Date.\"",
+   "start_char": 67484
+  },
+  {
+   "clause_id": "C050:s12.2",
+   "label": "s12.2",
+   "heading": "12.2 INDEMNIFICATION BY THE SELLER PARTIES",
+   "text": "12.2 INDEMNIFICATION BY THE SELLER PARTIES.\n\n (a) Subject to Section 12.3(b) below, the Seller Parties,\n jointly and severally, shall defend, indemnify, and hold\n harmless Buyer and its directors, officers, shareholders,\n successors, and assigns (the \"Buyer Indemnitees\") from and\n against any and all costs, losses, claims, suits, actions,\n assessments, diminution in value, liabilities, fines,\n penalties, damages (including in all cases consequential\n and punitive damages) and expenses (including reasonable\n legal fees) (collectively, \"Damages\") in connection with or\n resulting from:\n\n (i) All debts, liabilities, and obligations of Seller\n Parties, whether accrued, absolute, contingent,\n known, unknown, or otherwise, but excluding any\n Assumed Liabilities.\n\n (ii) Any inaccuracy in any representation or breach of\n any warranty of Seller Parties contained in this\n Agreement or any Related Agreement.\n\n (iii) Any failure by Seller Parties to perform or\n observe in full, or to have performed or observed\n in full, any post-Closing covenant, agreement, or\n condition to be performed or observed by the\n Seller Parties under this Agreement or any\n Related Agreement.",
+   "start_char": 68593
+  },
+  {
+   "clause_id": "C050:s12.3",
+   "label": "s12.3",
+   "heading": "12.3 INDEMNIFICATION BY THE BUYER",
+   "text": "12.3 INDEMNIFICATION BY THE BUYER. Subject to Section 12.2(a)(ii)\nabove, the Buyer shall indemnify and hold harmless the Seller Parties and their\ndirectors, officers, shareholder, agents, successors and assigns (the \"Seller\nIndemnitees\") from and against any Damages as they are incurred or suffered by\nany of them and caused by or arising out of:\n\n (a) The Buyer's breach of or default in the performance of any\n covenant or agreement in this Agreement or in any Related\n Agreement; and\n\n (b) The Buyer's breach of any representation or warranty in\n this Agreement.",
+   "start_char": 69769
+  },
+  {
+   "clause_id": "C050:s12.4",
+   "label": "s12.4",
+   "heading": "12.4 PROCEDURE FOR INDEMNIFICATION; THIRD-PARTY CLAIMS.",
+   "text": "12.4 PROCEDURE FOR INDEMNIFICATION; THIRD-PARTY CLAIMS.\n\n (a) Any party claiming indemnification under this Section 12 is\n referred to in this Agreement as an \"Indemnified Person\"\n and any party against whom such claims are\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n asserted under this Section 12 is referred to in this\n Agreement as an \"Indemnifying Person.\"\n\n (b) Within 15 days after receipt of notice of commencement of\n any action by any third party evidenced by service of\n process or other legal pleading, or with reasonable\n promptness after the assertion in writing of any claim by a\n third party, the Indemnified Person shall give the\n Indemnifying Person written notice thereof, together with a\n copy of such claim, process or other legal pleading. The\n failure to so notify the Indemnifying Person within the\n above time frame will not relieve the Indemnifying Person\n of any liability it may have to the Indemnified Person,\n except to the extent the Indemnifying Person demonstrates\n that the defense of such action is unduly prejudiced by the\n Indemnified Person's failure to give such notice, or except\n if such notice is not delivered before the Expiration Date.\n The Indemnifying Person shall have the right to undertake\n and control the defense, settlement, compromise or other\n disposition thereof at its own expense and through a legal\n representative of its own choosing. The Indemnified Person\n and its counsel shall have the right to be present at the\n negotiation, defense and settlement of such action or\n claim, and any settlement or compromise of any such action\n or claim shall be subject to the approval of the\n Indemnified Person, which approval shall not be\n unreasonably withheld.\n\n (c) If the Indemnifying Person, by the earlier to occur of the\n 30th day after receipt of notice of any such claim or, by\n the 10th day immediately preceding the day on which an\n answer or other pleading must be served in order to prevent\n judgment by default in favor of the person asserting such\n claim, has not notified the Indemnified Person of its\n election to defend against such claim, the Indemnified\n Person shall have the right to undertake the defense,\n compromise or settlement of such claim through counsel of\n its choice on behalf of and for the account and risk of the\n Indemnifying Person, at the cost and expense of the\n Indemnifying Person. In such event, the Indemnifying Party\n and its counsel shall have the right to be present at the\n negotiation, defense and settlement of such action or\n claim, and any settlement or compromise of any such action\n or claim shall be subject to the approval of the\n Indemnifying Party, which approval shall not be\n unreasonably withheld.",
+   "start_char": 70338
+  },
+  {
+   "clause_id": "C050:s12.5",
+   "label": "s12.5",
+   "heading": "12.5 PROCEDURE FOR INDEMNIFICATION; OTHER THAN THIRD-PARTY CLAIMS.",
+   "text": "12.5 PROCEDURE FOR INDEMNIFICATION; OTHER THAN THIRD-PARTY CLAIMS.\nAny claim for indemnification for a matter not involving a third-party claim\nshall be asserted by written notice, which specifies in reasonable detail the\nfactual basis of such claim, and delivered to the party or parties from which\nindemnification is sought.",
+   "start_char": 73056
+  },
+  {
+   "clause_id": "C050:s12.6",
+   "label": "s12.6",
+   "heading": "12.6 LIMITATIONS ON LIABILITY",
+   "text": "12.6 LIMITATIONS ON LIABILITY.\n\n (a) No claim for indemnification shall be made hereunder unless\n asserted by a written notice given to the Indemnifying\n Party on or before the Expiration Date.\n\n (b) No claim for indemnification shall be made hereunder with\n respect to any matter (i) unless and until the total amount\n of Damages exceeds $25,000 in the aggregate (\"Minimum\n Damages\"), and then only for the amount by which such\n Damages exceeds Minimum Damages; and (ii) to the extent\n that the total amount of Damages exceeds $1,900,000. The\n Minimum Damages threshold shall not apply to any claim\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n by the Seller Indemnitees related to the Assumed\n Liabilities or to any claim by the Buyer Indemnitees for\n Excluded Liabilities.\n\n (c) The Indemnified Person shall act in good faith and in a\n commercially reasonable manner to mitigate any Damages for\n which it may seek indemnification under this Section 12.\n\n (d) An indemnity payment for claims or Damages otherwise due\n and payable under this Section 12 shall be decreased to the\n extent of any (i) net reduction of tax liability the\n Indemnified Party or any affiliated party thereof actually\n realizes as a result of such indemnifiable loss, and (ii)\n insurance proceeds the Indemnified Party or any affiliated\n party thereof actually collects in connection with the\n indemnifiable loss.\n\n (e) The Seller Parties shall not have any liability under\n Section 12.2, and the Buyer shall not have any liability\n under Section 12.3, unless the notices required under\n Sections 12.4 and 12.5 are delivered on or before the\n Expiration Date.",
+   "start_char": 73385
+  },
+  {
+   "clause_id": "C050:s12.7",
+   "label": "s12.7",
+   "heading": "12.7 REMEDIES",
+   "text": "12.7 REMEDIES. The remedies of the Buyer and the Buyer Indemnitees\nset forth in this Section 12 shall be the exclusive post-Closing remedies\navailable to them with respect to the actual or alleged breach by either Seller\nParty of any provision of this Agreement or the Related Agreements (other than\nthe Nonsolicitation Agreement and the Transitional Services Agreement).",
+   "start_char": 75026
+  },
+  {
+   "clause_id": "C050:s13",
+   "label": "s13",
+   "heading": "13 EXPENSES",
+   "text": "13. EXPENSES. Each of the parties shall pay all of the costs that it incurs\nincident to the preparation, execution, and delivery of this Agreement and the\nperformance of any related obligations, whether or not the transactions\ncontemplated by this Agreement shall be consummated.",
+   "start_char": 75400
+  },
+  {
+   "clause_id": "C050:s14",
+   "label": "s14",
+   "heading": "14 RISK OF LOSS",
+   "text": "14. RISK OF LOSS. The risk of loss of or damage to the Purchased Assets from\nfire or other casualty or cause shall be on Seller at all times up to the\nClosing, and it shall be the responsibility of Seller to repair, or cause to be\nrepaired, and to restore the property to the condition it was before the loss or\ndamage.",
+   "start_char": 75681
+  },
+  {
+   "clause_id": "C050:s15.1",
+   "label": "s15.1",
+   "heading": "15.1 MANNER OF TERMINATION",
+   "text": "15.1 MANNER OF TERMINATION. This Agreement may be terminated at any\ntime before the Closing Date as follows:\n\n (a) By Buyer and Seller Parties in a written instrument signed\n by each of them.\n\n (b) By Buyer or Seller Parties if the Closing does not occur on\n or before November 30, 2001 (the \"Termination Date\").\n\n (c) By Buyer or Seller Parties if there has been a material\n breach of any of the representations or warranties set\n forth in this Agreement on the part of the other, and such\n breach by its nature cannot be cured before the Termination\n Date.\n\n (d) By Buyer or Seller Parties if there has been a material\n breach of any of the covenants or agreements set forth in\n this Agreement on the part of the other, and such breach is\n not cured by the Termination Date.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>",
+   "start_char": 76020
+  },
+  {
+   "clause_id": "C050:s15.2",
+   "label": "s15.2",
+   "heading": "15.2 EFFECT OF TERMINATION",
+   "text": "15.2 EFFECT OF TERMINATION. If terminated as provided in Section\n15.1, this Agreement shall forthwith become void and have no effect, except for\nSection 13, Section 16.7 and Section 16.8, and except that a party shall not be\nrelieved or released from any liabilities or damages arising out of the party's\nbreach of any provision of this Agreement.",
+   "start_char": 76847
+  },
+  {
+   "clause_id": "C050:s16.1",
+   "label": "s16.1",
+   "heading": "16.1 NOTICES",
+   "text": "16.1 NOTICES. All notices, demands, and requests required or\npermitted to be given under the provisions of this Agreement shall be in writing\nand shall be deemed given (a) when personally delivered or sent by facsimile\ntransmission to the party to be given the notice or other communication or (b)\non the business day following the day such notice or other communication is sent\nby overnight courier to the following:\n\n IF TO SELLER PARTIES:\n Robert E. Cone\n Industrial Holdings, Inc.\n 7135 Ardmore\n Houston, Texas 77054\n Telephone: 713-747-1025\n Facsimile: 713-749-9642\n\n With a copy to:\n Jackson Walker L.L.P.\n 1100 Louisiana, Suite 4200\n Houston, Texas 77002\n Attn: Sabrina A. McTopy\n Telephone: 713-752-4200\n Facsimile: 713-752-4221\n\n IF TO BUYER:\n Thomas C. Landreth\n 7135 Ardmore\n Houston, Texas 77054\n Telephone: 713-944-7400\n Facsimile: 713-944-8277\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n\n With a copy to:\n Fulbright & Jaworski, LLP\n 1301 McKinney, Suite 5100\n Houston, Texas 77010\n Attn: Joshua P. Agrons\n Telephone: 713-651-5529\n Facsimile: 713-651-5246\n\n or to such other address or facsimile number that the parties may\n designate in writing.",
+   "start_char": 77228
+  },
+  {
+   "clause_id": "C050:s16.2",
+   "label": "s16.2",
+   "heading": "16.2 ASSIGNMENT",
+   "text": "16.2 ASSIGNMENT. Except as set forth herein, neither Seller Parties\nnor Buyer shall assign this Agreement, or any interest in it, without the prior\nwritten consent of the other.",
+   "start_char": 78395
+  },
+  {
+   "clause_id": "C050:s16.3",
+   "label": "s16.3",
+   "heading": "16.3 PARTIES IN INTEREST",
+   "text": "16.3 PARTIES IN INTEREST. This Agreement shall inure to the benefit\nof, and be binding on, the named parties and their respective successors and\npermitted assigns, but not any other person.",
+   "start_char": 78575
+  },
+  {
+   "clause_id": "C050:s16.4",
+   "label": "s16.4",
+   "heading": "16.4 CHOICE OF LAW",
+   "text": "16.4 CHOICE OF LAW. This Agreement shall be governed by, construed,\nand enforced in accordance with, the laws of the State of Texas.",
+   "start_char": 78767
+  },
+  {
+   "clause_id": "C050:s16.5",
+   "label": "s16.5",
+   "heading": "16.5 COUNTERPARTS",
+   "text": "16.5 COUNTERPARTS. This Agreement may be signed in any number of\ncounterparts with the same effect as if the signature on each counterpart were\non the same instrument.",
+   "start_char": 78902
+  },
+  {
+   "clause_id": "C050:s16.6",
+   "label": "s16.6",
+   "heading": "16.6 ENTIRE AGREEMENT",
+   "text": "16.6 ENTIRE AGREEMENT. This Agreement and all related documents,\nschedules, exhibits, or certificates represent the entire understanding and\nagreement between the parties with respect to the subject matter and supersede\nall prior agreements or negotiations between the parties. This Agreement may be\namended, supplemented, or changed only by an agreement in writing that makes\nspecific reference to this Agreement or the agreement delivered pursuant to it\nand that is signed by the party against whom enforcement of any such amendment,\nsupplement, or modification is sought.",
+   "start_char": 79072
+  },
+  {
+   "clause_id": "C050:s16.7",
+   "label": "s16.7",
+   "heading": "16.7 ARBITRATION",
+   "text": "16.7 ARBITRATION.\n\n (a) Any dispute, controversy, or claim arising out of or\n relating to this Agreement or relating to the breach,\n termination, or invalidity of this Agreement, whether\n arising in contract, tort, or otherwise, shall at the\n request of any party be resolved in binding arbitration.\n Any arbitration shall proceed in accordance with Title 9 of\n the United States Code, as it may be amended or recodified\n from time to time (\"Title 9\"), and the current Commercial\n Arbitration Rules (the \"Arbitration Rules\") of the American\n Arbitration Association (\"AAA\") to the extent that Title 9\n and the Arbitration Rules do not conflict with any\n provision of this Section 16.7.\n\n (b) No provision of or the exercise of any rights under this\n Section 16.7 shall limit the right of any party to seek and\n obtain provisional or ancillary remedies (such as\n injunctive relief, attachment, or the appointment of a\n receiver) from any court having jurisdiction before,\n during, or after the pendency of an arbitration proceeding\n under this Section. The institution and maintenance of any\n such action or proceeding shall not constitute a waiver of\n the right of any party (including the party taking the\n action or instituting the proceeding) to submit a dispute,\n controversy, or claim to arbitration under this Section.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n\n (c) Any award, order, or judgment made pursuant to arbitration\n shall be deemed final and may be entered in any court\n having jurisdiction over the enforcement of the award,\n order, or judgment. Each party agrees to submit to the\n jurisdiction of any court for purposes of the enforcement\n of the award, order, or judgment.\n\n (d) The arbitration shall be held before one neutral,\n disinterested arbitrator knowledgeable in the general\n subject matter of the dispute, controversy, or claim and\n selected by AAA in accordance with the Arbitration Rules,\n except that any arbitration in which the disputed,\n controverted, or claimed amount (as reflected on the demand\n for arbitration, as the same may be amended) exceeds\n $1,000,000.00 shall be held before three arbitrators, one\n arbitrator being selected by Buyer, one by the Seller\n Parties, and the third by the other two from a panel of\n persons identified by AAA who are knowledgeable in the\n general subject matter of the dispute, controversy, or\n claim.\n\n (e) The arbitration shall be held at the office of AAA located\n in Harris County, Texas (as the same may be from time to\n time relocated), or at another place the parties agree on.\n\n (f) In any arbitration proceeding under this Section 16.7,\n subject to the award of the arbitrator(s), each party shall\n pay all its own expenses, an equal share of the fees and\n expenses of the arbitrator, and, if applicable, the fees\n and expenses of its own appointed arbitrator. The\n arbitrator(s) shall have the power to award recovery of\n costs and fees (including reasonable attorney fees,\n administrative and AAA fees, and arbitrators' fees) among\n the parties as the arbitrators determine to be equitable\n under the circumstances.\n\n (g) The interpretation and construction of this Section 16.7,\n including, but not limited to, its validity and\n enforceability, shall be governed by Title 9 of the U.S.\n Code, notwithstanding the choice of law set forth in\n Section 16.4 of this Agreement.",
+   "start_char": 79649
+  },
+  {
+   "clause_id": "C050:s16.8",
+   "label": "s16.8",
+   "heading": "16.8 PUBLIC ANNOUNCEMENTS",
+   "text": "16.8 PUBLIC ANNOUNCEMENTS. The parties agree to advise and confer\nwith each other prior to the issuance of any public reports, statements or press\nreleases pertaining to this Agreement and the transactions contemplated hereby.\nEach party will use its best efforts to maintain in strict confidence the\nexistence and terms of this Agreement and the transactions contemplated hereby.\nUnless otherwise required by law or as set forth above, no party shall make any\npublic announcement or disclosure concerning this Agreement, except as mutually\nagreed. The financial terms of the Agreement are to be kept confidential, except\nto the extent that the disclosure is required under law. Nothing in the\nforegoing is intended to prevent IHI from making any filings required with the\nSecurities and Exchange Commission.",
+   "start_char": 83019
+  },
+  {
+   "clause_id": "C050:s16.9~2",
+   "label": "s16.9~2",
+   "heading": "16.9 CERTIFICATE OF NO TAX DUE",
+   "text": "16.9 CERTIFICATE OF NO TAX DUE. Seller ordered on November 2, 2001, a\nCertificate of No Tax Due (under Section 111.020 of the Texas Tax Code) from the\nComptroller of Public Accounts of the State of Texas with respect to each Tax\nunder Title 2 of the Texas Tax Code with respect to which Seller is or has been\nliable or filed Tax returns (including, but not limited to, Texas franchise\nTaxes and Texas sales and use Taxes). Seller covenants to deliver such\nCertificate of No Tax due to Buyer as promptly as practicable after receipt of\nsuch certificate.\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n\n The parties have executed this Agreement on the date set\nforth on the first page of this Agreement.\n\n SELLER PARTIES:\n\n LANDRETH METAL FORMING, INC.\n\n By: /s/ CHRISTINE A. SMITH\n -------------------------------------\n Christine A. Smith, Vice President\n\n INDUSTRIAL HOLDINGS, INC.\n\n By: /s/ CHRISTINE A. SMITH\n -------------------------------------\n Christine A. Smith\n Executive Vice President\n\n LANDRETH FASTENER CORPORATION\n\n By: /s/ THOMAS C. LANDRETH\n -------------------------------------\n Thomas C. Landreth, President\n\nASSET PURCHASE AGREEMENT EXECUTION COPY\n<PAGE>\n\n FIRST AMENDMENT TO ASSET PURCHASE AGREEMENT\n\n THIS FIRST AMENDMENT TO ASSET PURCHASE AGREEMENT (the \"First\nAmendment\") is dated as of November 15, 2001, between LANDRETH METAL FORMING,\nINC., a Texas corporation (the \"Seller\"), INDUSTRIAL HOLDINGS, INC., a Texas\ncorporation (\"IHI\") (the Seller and IHI sometimes collectively referred to\nherein as the \"Seller Parties\"), and LANDRETH FASTENER CORPORATION, a Texas\ncorporation (the \"Buyer\").\n\n BACKGROUND\n\nA. The Seller Parties and the Buyer have entered into that certain Asset\nPurchase Agreement (the \"Agreement\") dated as of November 6, 2001.\n\nB. The Seller Parties and the Buyer now desire to amend the Agreement as\nherein set forth.\n\n NOW, THEREFORE, consistent with the Background and in consideration of\nthe terms and conditions set forth in this First Amendment and the Agreement,\neach of the Seller Parties and Buyer agree as follows:\n\n AMENDMENTS",
+   "start_char": 83830
+  },
+  {
+   "clause_id": "C050:s1~2",
+   "label": "s1~2",
+   "heading": "1 DEFINITIONS",
+   "text": "1. DEFINITIONS. Capitalized terms used in this First Amendment, to the extent\nnot otherwise defined herein, shall have the meanings as in the Agreement.",
+   "start_char": 85916
+  },
+  {
+   "clause_id": "C050:s8.1~2",
+   "label": "s8.1~2",
+   "heading": "8.1 CLOSING",
+   "text": "8.1 CLOSING. The closing of the transactions contemplated in\n this Agreement (the \"Closing\") shall take place at the offices\n of Jackson Walker L.L.P. at 10:00 a.m. on or before November\n 30, 2001, or at such other place and/or on such other date as\n the parties may agree on (the \"Closing Date\").",
+   "start_char": 86176
+  },
+  {
+   "clause_id": "C050:s3",
+   "label": "s3",
+   "heading": "3 RATIFICATION",
+   "text": "3. RATIFICATION. The terms and provisions set forth in this First Amendment\nshall modify and supersede all inconsistent terms and provisions set forth in\nthe Agreement and except as expressly modified and superseded by this First\nAmendment, the terms and provisions of the Agreement are ratified and confirmed\nand shall continue in full force and effect.",
+   "start_char": 86476
+  },
+  {
+   "clause_id": "C050:s4",
+   "label": "s4",
+   "heading": "4 COUNTERPARTS",
+   "text": "4. COUNTERPARTS. This First Amendment may be signed in any number of\ncounterparts with the same effect as if the signature on each counterpart were\non the same instrument.\n\n [Balance of page intentionally left blank.]\n\n<PAGE>\n\n The parties have executed this First Amendment on the date set forth on\nthe first page of this Agreement.\n\n SELLER PARTIES:\n\n LANDRETH METAL FORMING, INC.\n\n By:\n --------------------------------------\n Name:\n ------------------------------------\n Title:\n -----------------------------------\n\n INDUSTRIAL HOLDINGS, INC.\n\n By:\n --------------------------------------\n Name:\n ------------------------------------\n Title:\n -----------------------------------\n\n BUYER:\n\n LANDRETH FASTENER CORPORATION\n\n By:\n --------------------------------------\n Thomas C. Landreth, President\n\n<PAGE>\n\n SECOND AMENDMENT TO ASSET PURCHASE AGREEMENT\n\n THIS SECOND AMENDMENT TO ASSET PURCHASE AGREEMENT (the \"Second\nAmendment\") is dated as of November 30, 2001, between LANDRETH METAL FORMING,\nINC., a Texas corporation (the \"Seller\"), INDUSTRIAL HOLDINGS, INC., a Texas\ncorporation (\"IHI\") (the Seller and IHI sometimes collectively referred to\nherein as the \"Seller Parties\"), and LANDRETH FASTENER CORPORATION, a Texas\ncorporation (the \"Buyer\").\n\n BACKGROUND\n\nA. The Seller Parties and the Buyer have entered into that certain Asset\nPurchase Agreement (the \"Agreement\") dated as of November 6, 2001, and that\ncertain First Amendment to Asset Purchase Agreement dated as of November 15,\n2001.\n\nB. The Seller Parties and the Buyer now desire to further amend the Agreement as\nherein set forth.\n\n NOW, THEREFORE, in consideration of the terms and conditions set forth\nin this Second Amendment and the Agreement, as amended, each of the Seller\nParties and Buyer agree as follows:\n\n AMENDMENTS",
+   "start_char": 86832
+  },
+  {
+   "clause_id": "C050:s1~3",
+   "label": "s1~3",
+   "heading": "1 DEFINITIONS",
+   "text": "1. DEFINITIONS. Capitalized terms used in this Second Amendment, to the extent\nnot otherwise defined herein, shall have the meanings as in the Agreement.",
+   "start_char": 88630
+  },
+  {
+   "clause_id": "C050:s2",
+   "label": "s2",
+   "heading": "2 AMENDMENT TO SECTION 8",
+   "text": "2. AMENDMENT TO SECTION 8.1. Section 8.1 is hereby amended to read in its\nentirety as follows:\n\n \"8.1 CLOSING. The closing of the transactions contemplated in\n this Agreement (the \"Closing\") shall take place at the offices\n of Jackson Walker L.L.P. at 10:00 a.m. on or before December\n 10, 2001, or at such other place and/or on such other date as\n the parties may agree on (the \"Closing Date\"). For financial\n and accounting purposes (including without limitation\n preparation of the Closing Date Statement pursuant to Section\n 4.3), the Closing shall be deemed to have occurred as of the\n close of business on the Closing Date.\"",
+   "start_char": 88785
+  },
+  {
+   "clause_id": "C050:s3~2",
+   "label": "s3~2",
+   "heading": "3 AMENDMENT TO SECTION 4",
+   "text": "3. AMENDMENT TO SECTION 4.3(c). Section 4.3(c) is hereby amended by adding the\nfollowing provisions after the third sentence:\n\n \"Though ad valorem taxes would not otherwise be taken into\n account in the calculation of Net Working Capital, there shall\n be charged against the Buyer and credited to the Seller an\n amount equal to the ad valorem taxes imposed on the Purchased\n Assets related to all periods after the Closing Date, such\n charge to be calculated by multiplying the number of days\n after the Closing Date remaining in the 2001 tax year ending\n December 31, 2001 by the per diem figure of $379 per day.\"\n\n<PAGE>",
+   "start_char": 89417
+  },
+  {
+   "clause_id": "C050:s4~2",
+   "label": "s4~2",
+   "heading": "4 AMENDMENT TO SECTION 15",
+   "text": "4. AMENDMENT TO SECTION 15.1(b). Section 15.1(b) is hereby amended to read in\nits entirety as follows:\n\n (b) By Buyer or Seller Parties if the Closing does not occur\n on or before December 31, 2001 (the \"Termination Date\").",
+   "start_char": 90041
+  },
+  {
+   "clause_id": "C050:s5",
+   "label": "s5",
+   "heading": "5 RATIFICATION",
+   "text": "5. RATIFICATION. The terms and provisions set forth in this Second Amendment\nshall modify and supersede all inconsistent terms and provisions set forth in\nthe Agreement and except as expressly modified and superseded by this Second\nAmendment, the terms and provisions of the Agreement are ratified and confirmed\nand shall continue in full force and effect.",
+   "start_char": 90266
+  },
+  {
+   "clause_id": "C050:s6~2",
+   "label": "s6~2",
+   "heading": "6 COUNTERPARTS",
+   "text": "6. COUNTERPARTS. This Second Amendment may be signed in any number of\ncounterparts with the same effect as if the signature on each counterpart were\non the same instrument.\n\nThe parties have executed this Second Amendment on the date set forth on the\nfirst page of this Agreement.\n\n SELLER PARTIES:\n\n LANDRETH METAL FORMING, INC.\n\n By:\n --------------------------------------\n Christine A. Smith,\n Vice President\n\n INDUSTRIAL HOLDINGS, INC.\n\n By:\n --------------------------------------\n Christine A. Smith,\n Executive Vice President\n\n BUYER:\n\n LANDRETH FASTENER CORPORATION\n\n By:\n --------------------------------------\n Thomas C. Landreth, President\n\n\n<PAGE>\n\n THIRD AMENDMENT TO ASSET PURCHASE AGREEMENT\n\n THIS THIRD AMENDMENT TO ASSET PURCHASE AGREEMENT (the \"Third\nAmendment\") is dated as of December 10, 2001, between LANDRETH METAL FORMING,\nINC., a Texas corporation (the \"Seller\"), INDUSTRIAL HOLDINGS, INC., a Texas\ncorporation (\"IHI\") (the Seller and IHI sometimes collectively referred to\nherein as the \"Seller Parties\"), and LANDRETH FASTENER CORPORATION, a Texas\ncorporation (the \"Buyer\").\n\nBACKGROUND\n\nA. The Seller Parties and the Buyer have entered into that certain Asset\nPurchase Agreement dated as of November 6, 2001, that certain First Amendment to\nAsset Purchase Agreement dated as of November 15, 2001, and that certain Second\nAmendment to Asset Purchase Agreement dated as of November 30, 2001 (the Asset\nPurchase Agreement, as amended, the \"Agreement\").\n\nB. The Seller Parties and the Buyer now desire to further amend the Agreement as\nherein set forth.\n\n NOW, THEREFORE, in consideration of the terms and conditions set forth\nin this Third Amendment and the Agreement each of the Seller Parties and Buyer\nagree as follows:\n\nAMENDMENTS",
+   "start_char": 90624
+  },
+  {
+   "clause_id": "C050:s1~4",
+   "label": "s1~4",
+   "heading": "1 DEFINITIONS",
+   "text": "1. DEFINITIONS. Capitalized terms used in this Third Amendment, to the extent\nnot otherwise defined herein, shall have the meanings as in the Agreement.",
+   "start_char": 92386
+  },
+  {
+   "clause_id": "C050:s2~2",
+   "label": "s2~2",
+   "heading": "2 AMENDMENT TO SECTION 8",
+   "text": "2. AMENDMENT TO SECTION 8.1. Section 8.1 is hereby amended to read in its\nentirety as follows:\n\n \"8.1 CLOSING. The closing of the transactions contemplated in\n this Agreement (the \"Closing\") shall take place at the offices\n of Jackson Walker L.L.P. at 10:00 a.m. on the later to occur\n of (i) December 12, 2001 or (ii) the date of the consummation\n of the proposed merger between IHI and T-3 Energy Services,\n Inc., or at such other place and/or on such other date as the\n parties may agree on (the \"Closing Date\"). For financial and\n accounting purposes (including without limitation preparation\n of the Closing Date Statement pursuant to Section 4.3), the\n Closing shall be deemed to have occurred as of the close of\n business on the Closing Date.\"",
+   "start_char": 92540
+  },
+  {
+   "clause_id": "C050:s3~3",
+   "label": "s3~3",
+   "heading": "3 RATIFICATION",
+   "text": "3. RATIFICATION. The terms and provisions set forth in this Third Amendment\nshall modify and supersede all inconsistent terms and provisions set forth in\nthe Agreement and except as expressly modified and superseded by this Third\nAmendment, the terms and provisions of the Agreement are ratified and confirmed\nand shall continue in full force and effect.",
+   "start_char": 93292
+  },
+  {
+   "clause_id": "C050:s4~3",
+   "label": "s4~3",
+   "heading": "4 COUNTERPARTS",
+   "text": "4. COUNTERPARTS. This Third Amendment may be signed in any number of\ncounterparts with the same effect as if the signature on each counterpart were\non the same instrument.\n\n<PAGE>\n\nThe parties have executed this Third Amendment on the date set forth on the\nfirst page.\n\n SELLER PARTIES:\n\n LANDRETH METAL FORMING, INC.\n\n By:\n -------------------------------------\n Christine A. Smith,\n Vice President\n\n INDUSTRIAL HOLDINGS, INC.\n\n By:\n -------------------------------------\n Christine A. Smith,\n Executive Vice President\n\n BUYER:\n\n LANDRETH FASTENER CORPORATION\n\n By:\n -------------------------------------\n Thomas C. Landreth, President\n\n\n<PAGE>\n\n FOURTH AMENDMENT TO ASSET PURCHASE AGREEMENT\n\n THIS FOURTH AMENDMENT TO ASSET PURCHASE AGREEMENT (the \"Fourth\nAmendment\") is dated as of December 17, 2001, between LANDRETH METAL FORMING,\nINC., a Texas corporation (the \"Seller\"), INDUSTRIAL HOLDINGS, INC., a Texas\ncorporation (\"IHI\") (the Seller and IHI sometimes collectively referred to\nherein as the \"Seller Parties\"), and LANDRETH FASTENER CORPORATION, a Texas\ncorporation (the \"Buyer\").\n\n BACKGROUND\n\nA. The Seller Parties and the Buyer have entered into that certain Asset\nPurchase Agreement dated as of November 6, 2001, that certain First Amendment to\nAsset Purchase Agreement dated as of November 15, 2001, that certain Second\nAmendment to Asset Purchase Agreement dated as of November 30, 2001, and that\nThird Amendment to Asset Purchase Agreement, dated as of December 10, 2001 (the\nAsset Purchase Agreement, as amended, the \"Agreement\").\n\nB. The Seller Parties and the Buyer now desire to further amend the Agreement as\nherein set forth.\n\n NOW, THEREFORE, in consideration of the terms and conditions set forth\nin this Fourth Amendment and the Agreement each of the Seller Parties and Buyer\nagree as follows:\n\n AMENDMENTS",
+   "start_char": 93648
+  },
+  {
+   "clause_id": "C050:s1~5",
+   "label": "s1~5",
+   "heading": "1 DEFINITIONS",
+   "text": "1. DEFINITIONS. Capitalized terms used in this Fourth Amendment, to the extent\nnot otherwise defined herein, shall have the meanings as in the Agreement.",
+   "start_char": 95482
+  },
+  {
+   "clause_id": "C050:s2~3",
+   "label": "s2~3",
+   "heading": "2 AMENDMENT TO SECTION 4",
+   "text": "2. AMENDMENT TO SECTION 4.1. Section 4.1 is hereby amended to read in its\nentirety as follows:\n\n \"4.1 Purchase Price. On the date hereof, the Closing Date,\n Buyer shall pay to Seller Parties as consideration for the\n Purchased Assets the amount of $2,250,000 and shall assume the\n Assumed Liabilities (together, the \"Purchase Price\"), as\n follows:\n\n (i) $1,180,750 in cash (the \"Cash Purchase Price\") by wire\n transfer in immediately available funds;\n\n (ii) that certain subordinated promissory note, dated as of\n the Closing Date, in the original principal amount of\n $350,000.00, executed by Buyer and made payable to Seller (the\n \"Seller Note\");\n\n (iii) that certain subordinated promissory note, dated as of\n the Closing Date, in the original principal amount of\n $719,250.00, executed by Buyer and made payable to IHI (the\n \"IHI Note\"); and\n\n (iv) the balance of the Purchase Price by execution and\n delivery of the Assignment and Assumption Agreement.\"\n\n<PAGE>",
+   "start_char": 95637
+  },
+  {
+   "clause_id": "C050:s3~4",
+   "label": "s3~4",
+   "heading": "3 AMENDMENT TO SECTION 4",
+   "text": "3. AMENDMENT TO SECTION 4.3(c). Section 4.3(c) is hereby amended by adding the\nfollowing provision at the end of the fourth sentence, which had been added by\nthe Second Amendment to the Agreement:\n\n \"provided, however, that such charge against the Buyer and\n credit to the Seller shall only apply after the Seller has\n paid the ad valorem taxes on the Purchased Assets for the tax\n year ending December 31, 2001.\"",
+   "start_char": 96605
+  },
+  {
+   "clause_id": "C050:s1~6",
+   "label": "s1~6",
+   "heading": "1 Subsection (vii) shall be restated to read in its entirety",
+   "text": "1. Subsection (vii) shall be restated to read in its entirety\n as follows:\n\n \"(vii) that certain Security Agreement, dated as of the\n Closing Date, executed by the Buyer in favor of the Seller\n (the \"Seller Security Agreement\");\"",
+   "start_char": 97098
+  },
+  {
+   "clause_id": "C050:s2~4",
+   "label": "s2~4",
+   "heading": "2 The addition of the following new subsections",
+   "text": "2. The addition of the following new subsections:\n\n \"(x) that certain Security Agreement, dated as of the\n Closing Date, executed by the Buyer in favor of IHI (the\n \"IHI Security Agreement\");\n\n (xi) that certain letter agreement, dated as of the Closing\n Date, between Landreth and IHI; and\n\n (xii) that certain letter agreement, dated as of the\n Closing Date, between Buyer and IHI.\"",
+   "start_char": 97330
+  },
+  {
+   "clause_id": "C050:s3~5",
+   "label": "s3~5",
+   "heading": "3 The addition of the following new subsections",
+   "text": "3. The addition of the following new subsections:\n\n \"(ix) the IHI Security Agreement;\n\n (x) that certain letter agreement, dated as of the Closing\n Date, between Landreth and IHI; and\n\n (xii) that certain letter agreement, dated as of the\n Closing Date, between Buyer and IHI.\"\n\n<PAGE>",
+   "start_char": 98051
+  },
+  {
+   "clause_id": "C050:s6~3",
+   "label": "s6~3",
+   "heading": "6 RATIFICATION",
+   "text": "6. RATIFICATION. The terms and provisions set forth in this Fourth Amendment\nshall modify and supersede all inconsistent terms and provisions set forth in\nthe Agreement and except as expressly modified and superseded by this Fourth\nAmendment, the terms and provisions of the Agreement are ratified and confirmed\nand shall continue in full force and effect.",
+   "start_char": 98339
+  },
+  {
+   "clause_id": "C050:s7~2",
+   "label": "s7~2",
+   "heading": "7 COUNTERPARTS",
+   "text": "7. COUNTERPARTS. This Fourth Amendment may be signed in any number of\ncounterparts with the same effect as if the signature on each counterpart were\non the same instrument.\n\nThe parties have executed this Fourth Amendment on the date set forth on the\nfirst page.\n\n SELLER PARTIES:\n\n LANDRETH METAL FORMING, INC.\n\n By: /s/ CHRISTINE A. SMITH\n -------------------------------------\n Christine A. Smith,\n Vice President\n\n INDUSTRIAL HOLDINGS, INC.\n\n By: /s/ CHRISTINE A. SMITH\n -------------------------------------\n Christine A. Smith,\n Executive Vice President\n\n BUYER:\n\n LANDRETH FASTENER CORPORATION\n\n By: /s/ THOMAS C. LANDRETH\n -------------------------------------\n Thomas C. Landreth, President\n\n\n</TEXT>\n</DOCUMENT>",
+   "start_char": 98697
+  }
+ ]
+}

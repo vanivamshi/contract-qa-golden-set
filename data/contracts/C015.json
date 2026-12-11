@@ -1,0 +1,95 @@
+{
+ "contract_id": "C015",
+ "meta": {
+  "contract_id": "C015",
+  "contract_type": "credit",
+  "company": "DOVER MOTORSPORTS INC",
+  "cik": "1017673",
+  "accession": "0001193125-13-187164",
+  "filename": "d531331dex101.htm",
+  "exhibit": "EX-10.1",
+  "form": "8-K",
+  "filed": "2013-04-30",
+  "url": "https://www.sec.gov/Archives/edgar/data/1017673/000119312513187164/d531331dex101.htm",
+  "chars": "14985"
+ },
+ "clauses": [
+  {
+   "clause_id": "C015:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10.1\nEX-10.1\n\nEX-10.1\n\n Exhibit 10.1 \n LOAN MODIFICATION \n AND REAFFIRMATION AGREEMENT \n\nTHIS LOAN MODIFICATION AND REAFFIRMATION AGREEMENT (this \u201cAgreement\u201d) is dated as of the 29th day of April, 2013, by and among DOVER MOTORSPORTS, INC., a\nDelaware corporation (\u201cDMI\u201d), DOVER INTERNATIONAL SPEEDWAY, INC., a Delaware corporation (\u201cDISI\u201d), and NASHVILLE SPEEDWAY, USA, INC., a Tennessee corporation (\u201cNSUSA\u201d and jointly and\nseverally with DMI and DSI, the \u201cBorrowers\u201d), and RBS CITIZENS, NATIONAL ASSOCIATION, as agent (\u201cAgent\u201d), and as lender (\u201cCitizens\u201d), PNC BANK, NATIONAL ASSOCIATION\n(\u201cPNC\u201d) and WILMINGTON SAVINGS FUND SOCIETY, FSB, (\u201cWSFS\u201d and collectively with Citizens and PNC, the \u201cLenders\u201d). \n WHEREAS, Borrowers, Agent and Lenders are parties to a Credit Agreement dated as of April 12, 2011 (the \u201cCredit Agreement\u201d), which provides for a revolving line of credit to the\nBorrowers in the principal amount of Sixty Five Million Dollars ($65,000,000) for the Borrowers\u2019 working capital needs; \n\nWHEREAS, the parties hereto have agreed, subject to the terms and conditions set forth herein, to amend various provisions in the Credit\nAgreement and to add provisions thereto. \n NOW, THEREFORE, in consideration for the foregoing, and other good and valuable\nconsideration, the receipt and sufficiency of which are hereby acknowledged, the parties hereto, intending to be legally bound and under seal, agree as follows:",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C015:s1",
+   "label": "s1",
+   "heading": "1 Definitions",
+   "text": "Section 1. Definitions. Unless otherwise defined herein, capitalized terms used herein shall have the meanings ascribed to them in the Credit Agreement.",
+   "start_char": 1432
+  },
+  {
+   "clause_id": "C015:s2",
+   "label": "s2",
+   "heading": "2 Amendment to Credit Agreement",
+   "text": "Section 2. Amendment to Credit Agreement. Upon execution of this Agreement, the Credit Agreement shall be amended as follows:\n\n A. The defined term \u201cCapital Expenditures\u201d is hereby added to Section 1.1 in appropriate alphabetical order:\n\n \u201cCapital Expenditures\u201d means, with respect to any Person for any period, any expenditure in respect of the\npurchase or other acquisition of any fixed or capital asset (excluding normal replacements and maintenance which are properly charged to current operations). For purposes of this definition, the purchase price of equipment that is purchased\nsimultaneously with the trade-in of existing equipment or with insurance proceeds shall be included in Capital Expenditures only to the extent of the gross amount by which such purchase price exceeds the credit granted by the seller of such\nequipment for the equipment being traded in at such time or the amount of such insurance proceeds, as the case may be. \n\n B. The defined term \u201cNegative Pledge\u201d is hereby added to Section 1.1 in\nappropriate alphabetical order: \n \u201cNegative Pledge\u201d means a negative pledge agreement, in form and substance\nsatisfactory to the Agent, that prohibits any of the Borrowers from incurring any Liens on any of its property or assets or any interests therein or proceeds thereof now owned or hereafter acquired by any of the Borrowers. \n\nC. The defined term \u201cApplicable Margin\u201d contained in Section 1.1 is hereby deleted in its entirety and replaced with the\nfollowing: \n \u201cApplicable Margin\u201d shall mean, for any day, with respect to (a) any Loans secured by a\nMortgage, (b) any Loans subject to the terms of a Negative Pledge or (c) commitment fees, as the case may be, the applicable percentage set forth below under Column 1, Column 2 or Column 3, respectively, based upon the Leverage Ratio\nas of the relevant date of determination: \n\n Leverage Ratio\n\nColumn 1\n\nColumn 2\n\nColumn 3\n\n Category 1\n\n Greater than or equal to 1.50 to 1\n\n1.75 %\n\n2.00 %\n\n0.15 %\n\n Category 2\n\n Less than 1.50 to 1, but greater than or equal to 0.75 to 1.\n\n1.50 %\n\n1.75 %\n\n0.125\n% \n\n Category 3\n\n Less than 0.75 to 1.\n\n1.25 %\n\n1.50 %\n\n0.10 %\n\n Any adjustments to the Applicable Margin resulting from a change in the Leverage Ratio shall be effective\nas from the first day of the month after the month in which the Agent received the Compliance Certificate indicating such change in the Leverage Ratio (or, in the event that no Compliance Certificate has been delivered prior to the date on which\nsuch Compliance Certificate was required to be delivered pursuant to Section 6.2(c) (Compliance Certificate), the Applicable Margin from such date until the date on which such Compliance Certificate is actually delivered shall be that\napplicable under Category 1). In the event that the actual Leverage Ratio for any Fiscal Quarter is subsequently determined to be lower or greater than that set forth in the Compliance Certificate for such Fiscal Quarter, the Applicable Margin shall\nbe recalculated for the applicable period based upon such actual Leverage Ratio. Any reduction or increase in the amount of interest on the Loans resulting from the operation of the foregoing provision shall be settled between the Borrowers and the\nLenders on the Interest Payment Date immediately following the delivery of a written notice from the Agent or the Borrowers. Notwithstanding the foregoing, (a) until the receipt by the Agent of the Compliance Certificate for the Fiscal Quarter\nending June 30, 2013 and (b) at any time after the occurrence and during the continuance of an Event of Default, the Applicable Margin shall be deemed to be that applicable under Category 1. \n\nD. The defined term \u201cMaturity Date\u201d contained in Section 1.1 is hereby deleted in its entirety and replaced with the\nfollowing: \n \u201cMaturity Date\u201d means July 31, 2017. \n\n E. Subsection 2.5(d) is hereby deleted in its entirety and replaced with the following:\n\n (d) Scheduled Reduction of Commitments. The Borrowers shall reduce the total Commitments (and, if necessary, prepay\nLoans in accordance with Section 2.7 (Optional Prepayments) so that the total Revolving Exposures do not exceed the total Commitments) on each date set forth below to the aggregate amount set forth opposite such date: \n\n Date\n\nTotal Commitments\n\n 04/29/13\n\n$\n50,000,000\n\n 12/31/13\n\n$\n42,500,000\n\n 12/31/14\n\n$\n35,000,000\n\n F. The following is added as a new Section 2.20:",
+   "start_char": 1588
+  },
+  {
+   "clause_id": "C015:s2.20",
+   "label": "s2.20",
+   "heading": "2.20 Negative Pledge",
+   "text": "2.20. Negative Pledge\n So long\nas no Default or Event of Default has occurred and is continuing, the Borrowers may elect to enter into a Negative Pledge with the Lenders in exchange for the Agent\u2019s release of its security interest in the Collateral. Borrowers will deliver\nall items and execute all documents required by the Agent in connection with its acceptance of a Negative Pledge. \n G.\nSection 5.1 is hereby deleted in its entirety and replaced with the following:",
+   "start_char": 6000
+  },
+  {
+   "clause_id": "C015:s5.1",
+   "label": "s5.1",
+   "heading": "5.1 Fixed Charge Coverage Ratio",
+   "text": "5.1. Fixed Charge Coverage Ratio\n The Borrowers will not permit the ratio of (a) Consolidated EBITDA minus Capital Expenditures minus Taxes (including federal, state and local income taxes) paid in cash minus dividends minus stock\nrepurchases to (b) Consolidated Interest Expense to be less than 3.50:1.0, to be tested as of the end of each Fiscal Quarter on a rolling four (4) Fiscal Quarter basis. \n\nH. Section 5.2 is hereby deleted in its entirety and replaced with the following:",
+   "start_char": 6473
+  },
+  {
+   "clause_id": "C015:s5.2",
+   "label": "s5.2",
+   "heading": "5.2 Leverage Ratio",
+   "text": "5.2. Leverage Ratio\n The\nBorrowers will not permit the Leverage Ratio as of the last day of any period set forth below to exceed the ratio set forth opposite such period: \n\n Period\n\nRatio\n\n 06/30/13 and 09/30/13\n\n2.50:1.0\n\n 12/31/13 and thereafter\n\n2.25:1.0\n\n I. Section 7.8(a) is hereby deleted in its entirety and replaced with the following:\n\n (a) No Group Company will declare or make, or agree to pay or make, directly or indirectly, any Restricted Payment, or incur\nany obligation (contingent or otherwise) to do so, except that: \n (i) so long as no Default or Event of Default has occurred and\nis continuing, each Group Company (other than the Company) which is a wholly-owned Subsidiary of a Borrower may declare and pay dividends with respect to its capital stock; and \n (ii) so long as no Default or Event of Default has occurred and is continuing, (1) the Borrowers may repurchase shares of common stock issued to employees in connection with employee incentive plans\nand (2) the Company may repurchase shares of common stock in the open market and/or pay dividends with respect to its common stock. \n J. The following is added as a new Section 5.15:",
+   "start_char": 6959
+  },
+  {
+   "clause_id": "C015:s6.15",
+   "label": "s6.15",
+   "heading": "6.15 IntraLinks Setup Fee",
+   "text": "6.15 IntraLinks Setup Fee.\n Within ten (10) days of Agent\u2019s request after setup of Borrower\u2019s IntraLinks account, Borrowers shall pay to Agent a $5,000 IntraLinks setup fee.",
+   "start_char": 8123
+  },
+  {
+   "clause_id": "C015:s3",
+   "label": "s3",
+   "heading": "3 Conditions Precedent",
+   "text": "Section 3. Conditions Precedent. Section 2 of this Agreement shall become effective upon satisfaction of the following\nconditions precedent, as determined by Agent in its sole discretion: \n A. Execution and delivery to Agent of (i) this\nAgreement and (ii) the Fee Letter between Borrowers and Agent dated the date hereof. \n B. Receipt by Lenders of a $125,000\namendment fee, to be allocated to each Lender in accordance with the terms of the Credit Agreement. \n C. Receipt by Agent of\nthe required principal payment to comply with the scheduled commitment reductions set forth in Section 2.E. hereof. \n D.\nBorrowers payment to Agent of all attorneys\u2019 fees and other expenses incurred by Agent in connection with the preparation and execution of this Agreement and the other documents related thereto.",
+   "start_char": 8299
+  },
+  {
+   "clause_id": "C015:s4",
+   "label": "s4",
+   "heading": "4 Affirmations",
+   "text": "Section 4. Affirmations. Borrowers hereby affirm the assumption, execution and delivery to Agent of each of the Loan Documents\nand collateral documents executed in connection with the Loans, including, without limitation waivers of jury trial and special damages and to notice prior to a confession of judgment, and agrees that all of the foregoing secure the obligations and\nliabilities of Borrowers incurred or to be incurred pursuant to the Credit Agreement and they continue in full force and effect. Borrowers hereby also affirms that \n\nall of the other collateral documents received by Agent in connection with the Credit Agreement are intended to and do in fact secure each of the obligations of Borrowers described in the Credit\nAgreement and secure all advances, indebtedness and liabilities of Borrowers to Agent whether heretofore or hereafter incurred by Borrowers to Agent to the extent set forth in the Credit Agreement, and as such continue in full force and effect and\nare in all respects hereby assumed, affirmed and ratified.",
+   "start_char": 9102
+  },
+  {
+   "clause_id": "C015:s5",
+   "label": "s5",
+   "heading": "5 Agreements, Acknowledgments and Waivers",
+   "text": "Section 5. Agreements, Acknowledgments and Waivers.\nBorrowers acknowledge that the obligations set forth in each of the Loan Documents are valid, binding, and enforceable against Borrowers and are not subject to any defense, counterclaim, recoupment or offset. In addition, Borrowers acknowledge that\n(i) the execution of this Agreement, (ii) the acceptance by Agent of any payments hereunder or thereunder, or (iii) any previous or subsequent delay by Agent in exercising any or all of its rights or remedies under the Loan Documents,\neither separately or in combination, shall not constitute a waiver by Agent of any of the rights of Agent under the Loan Documents and shall not preclude Agent from exercising its rights thereunder or at law if Borrowers fail to perform any of their\nobligations as set forth in the Loan Documents, as the same are amended pursuant to the provisions of this Agreement. Nothing herein shall be deemed a waiver of any of Agent\u2019s rights or remedies with respect to (i) any existing violation\nof any affirmative or negative pledge, covenant or warranty, (ii) any event of default, or (iii) any condition which, with the passage of time or the giving of notice would constitute an event of default, under any of the Loan Documents.",
+   "start_char": 10147
+  },
+  {
+   "clause_id": "C015:s6",
+   "label": "s6",
+   "heading": "6 Miscellaneous",
+   "text": "Section 6. Miscellaneous. The parties to this Agreement further agree as follows: \n\nA. Power and Authority. Borrowers and Agent represent and warrant that each has the full power and authority to enter into and\nperform this Agreement, all of which has been duly authorized by all necessary corporate or limited liability company action, as appropriate, and that this Agreement is valid, binding, and enforceable in accordance with its terms. \n\nB. References to Credit Agreement. Any and all references to the Credit Agreement in any of the other Loan Documents shall be\ndeemed to refer to the Credit Agreement as amended by this Agreement. \n C. Counterparts. This Agreement may be executed\nby the parties hereto in any number of counterparts, each of which when so executed and delivered shall be an original and all of which together shall constitute one Agreement. \n\nD. Rules of Construction. As used herein, unless the context clearly indicates a contrary intent or unless otherwise specifically\nprovided herein, the singular shall include the plural and the plural the singular, and the masculine, feminine or neuter gender shall include the other genders. \n E. Choice of Laws. This Agreement shall be construed and interpreted in accordance with the internal laws of the State of Delaware, without regard for principles of conflicts of laws. \n\n F. Acknowledgments. Each party to this Agreement acknowledges that it has executed\nthis Agreement voluntarily, with a full knowledge and a complete understanding of the terms and effect of this Agreement and that it has been fully advised by competent counsel as to the nature and effect of the applicable terms and provisions\nhereof. \n G. Representations and Warranties. Borrowers represents and warrants that the representations and warranties\nset forth in the Loan Documents remain true and accurate in all material respects as of the date of this Agreement. \n H.\nRemaining Force and Effect. Except as specifically amended hereby, the Credit Agreement and Loan Documents remain in full force and effect in accordance with their original terms and conditions. \n\n{remainder of page intentionally left blank} \n\n Exhibit 10.1 \n IN WITNESS WHEREOF, the undersigned have set their hands and seals or caused these presents to be executed by their proper corporate officers or authorized managers and sealed with their seal the day and\nyear first above written. \n\nDOVER MOTORSPORTS, INC.,\n\na Delaware corporation, as Borrower\n\nBy:\n\n /s/ Thomas G. Wintermantel\n\n(SEAL)\n\nName:\n\nThomas G. Wintermantel\n\nTitle:\n\nTreasurer & Asst. Secretary\n\nDOVER INTERNATIONAL SPEEDWAY, INC.,\n\na Delaware corporation, as Borrower\n\nBy:\n\n /s/ Thomas G. Wintermantel\n\n(SEAL)\n\nName:\n\nThomas G. Wintermantel\n\nTitle:\n\nTreasurer & Asst. Secretary\n\nNASHVILLE SPEEDWAY, USA, INC.,\n\na Tennessee corporation, as Borrower\n\nBy:\n\n /s/ Thomas G. Wintermantel\n\n(SEAL)\n\nName:\n\nThomas G. Wintermantel\n\nTitle:\n\nTreasurer & Asst. Secretary\n\nRBS CITIZENS, N.A., as Agent\n\nBy:\n\n /s/ Edward Winslow\n\n(SEAL)\n\nEdward Winslow\n\nSenior Vice President\n\n {acknowledgments on following page) \n\n Acknowledged and Consented to by: \n\nPNC BANK, NATIONAL ASSOCIATION, as Lender and LC Issuing Bank\n\nBy:\n\n /s/ C. Douglas Sawyer\n\n(SEAL)\n\nName:\n\nC. Douglas Sawyer\n\nTitle:\n\nSenior Vice President\n\nWILMINGTON SAVINGS FUND SOCIETY, FSB, as Lender\n\nBy:\n\n /s/ J. Andrew Walls\n\n(SEAL)\n\nName:\n\nJ. Andrew Walls\n\nTitle:\n\nVice President\n\nRBS CITIZENS, N.A., as Lender and Cash Management Bank\n\nBy:\n\n /s/ Edward Winslow\n\n(SEAL)\n\nEdward Winslow\n\nSenior Vice President",
+   "start_char": 11411
+  }
+ ]
+}

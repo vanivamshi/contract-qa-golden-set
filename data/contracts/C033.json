@@ -1,0 +1,403 @@
+{
+ "contract_id": "C033",
+ "meta": {
+  "contract_id": "C033",
+  "contract_type": "lease",
+  "company": "CLARION TECHNOLOGIES INC/DE/",
+  "cik": "835409",
+  "accession": "0000926044-03-000140",
+  "filename": "clarion10ka_ex10m.htm",
+  "exhibit": "EX-10",
+  "form": "10-K",
+  "filed": "2003-05-02",
+  "url": "https://www.sec.gov/Archives/edgar/data/835409/000092604403000140/clarion10ka_ex10m.htm",
+  "chars": "50042"
+ },
+ "clauses": [
+  {
+   "clause_id": "C033:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "EX-10\n\nEXHIBIT 10(m)\n\nEXHIBIT 10(m)\n\nLEASE AGREEMENT \n\n Made\nas of the 13th day of October, 2000 between COUGAR DEVELOPMENT, LLC, a Michigan\nlimited liability company, of 1730 Three Mile Road, NE, Grand Rapids, Michigan, 49505\n(\u201cLandlord\u201d), and WAMAR PRODUCTS, INC., a Michigan\ncorporation, of 235 Central Avenue, Holland, Michigan (\u201cTenant\u201d) and\nCLARION TECHNOLOGIES, INC., a Michigan corporation, also of 235 Central Avenue,\nHolland, Michigan (as \u201cGuarantor\u201d). \n\n Landlord\nleases to Tenant the Premises at the Rent during the Term for the Permitted Uses and under\nthe terms and conditions of this Lease Agreement (the \u201cLease\u201d) as\nfollows (all capitalized terms not defined in Section 1 are later defined in this Lease):\n1. SUMMARY OF TERMS\nAND DEFINITIONS",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C033:s1.1",
+   "label": "s1.1",
+   "heading": "1.1 Premises",
+   "text": "1.1. Premises. All of the real estate, together with all\n improvements located on and all rights appurtenant to, the real estate commonly\n known as 5041 68th Street, S.E., Caledonia, Michigan, as described on the\n attached Exhibit A.",
+   "start_char": 762
+  },
+  {
+   "clause_id": "C033:s1.2",
+   "label": "s1.2",
+   "heading": "1.2 Term",
+   "text": "1.2. Term. The term of this Lease shall be fifteen (15) years,\n commencing October 13, 2000 (the \u201ceffective date\u201d). Provided that at\n the end of the term of this Lease, Tenant is not default of any term contained\n in it beyond any applicable notice and cure periods have the option to renew its\n tenancy for two additional successive terms of five (5) years each. The rent to\n be paid during such renewal period shall be under the same terms and conditions\n as set forth under paragraph 3 as if the Lease term had continued automatically.\n All other terms, conditions and covenants of the Lease during the renewal period\n will be as stated in the Lease.",
+   "start_char": 998
+  },
+  {
+   "clause_id": "C033:s1.3",
+   "label": "s1.3",
+   "heading": "1.3 Option to Purchase",
+   "text": "1.3. Option to Purchase. Notwithstanding any other provisions of\n this Lease Agreement, and provided that Tenant is not in default of any term\n contained herein beyond any applicable notice and cure periods, at the end of\n the fifth year (the 60th month after the effective date) and through the end of\n the seventh year (the 84th month after the effective date hereof), Landlord\n hereby grants to Tenant an option to purchase the premises upon the following\n terms and conditions: \n\ni.\n\nPurchase\nPrice. If Tenant exercises the option to purchase, the purchase price shall be the\ngreater of the \u201cappraisal price\u201d as defined below, or a 15% increase over the\noriginal purchase price paid by the Landlord for the premises. The \u201cappraisal\nprice\u201d shall be the appraised value of the property, which shall be determined by an\nappraiser selected jointly by the Landlord and the Tenant. If the Landlord and the Tenant\ncannot agreed on an appraiser, then Landlord and Tenant shall each select an appraiser and\nthose two appraisers shall select a third appraiser for the purpose of appraising the\npremises. The average of the three appraisals shall then determine the appraisal price.\nThe selection of the joint appraiser shall be completed within five (5) days after the\nexercise of the purchase option, and if the parties cannot agree, the selection of\nindividual appraisers with the selection of the third appraiser by the individually\nselected appraisers shall be completed within fifteen (15) days of the exercise of the\n\noption. The appraisals shall be completed within thirty (30) days of the exercise of the\noption; provided, however, for good cause shown, this period may be extended an additional\n15 days. Following the completion of the appraisals and determination of the appraisal\nprice, the purchase price shall then be established as the greater of the appraisal price\nor the sum of the original purchase price paid by the Landlord for the property plus an\nadditional 15% of the original purchase price (the sum total of the original purchase\nprice plus 15% of said price which the parties hereby agree is a total of $3,300,000.) If\nduring the time period prior to the exercise of this option to purchase Tenant has paid\nfor the installation of water and sewer utilities pursuant to paragraph 5 hereof, then\nTenant shall be able to deduct such payments from the purchase price as established\nhereby. \n\nii.\n\nExercise of the Option. If Tenant exercises the option to purchase,\n Tenant must give notice, in writing to Landlord, not less than thirty (30) days\n prior to the end of the 84th month of the term of this Lease. Notice shall be\n given as provided for herein. Failure to exercise the option as provided for\n herein will result in the option becoming null and void.",
+   "start_char": 1654
+  },
+  {
+   "clause_id": "C033:s1.4",
+   "label": "s1.4",
+   "heading": "1.4 Rent",
+   "text": "1.4. Rent.\n\ni.\n\nBase Rent. The Lessee shall pay the Lessor $380,004.00 per year as base\n rent for the premises, in equal monthly installments of $31,667.00, staring on\n the commencement date. Monthly installments of rent shall be due and payable in\n advance on the thirteenth day of each calendar month. Rent for any partial month\n of occupancy shall be prorated. Rent shall be paid to the Lessor at the address\n shown above or any other place designated in writing by the Lessor. Rent shall\n increase one (1) percent annually on the anniversary of the effective date of\n this Lease as set forth in paragraph 1.2. \n\nii.\n\nAdditional Rent. The Lessee shall be responsible for the payment of all\n the taxes (in accordance with the provisions of Section 6) and insurance on the\n premises as required by this Lease and all the utility services for the\n premises, including water, sewer, gas, electricity, heat and other services\n delivered to the premises. The Lessee shall pay for all other services delivered\n to the premises. The Lessee shall pay for all other services contracted for by\n the Lessee as soon as an invoice is presented so that no past due accounts arise\n with respect to the premises. In addition, any fees, costs or expenses incurred\n by the Lessor for enforcing the Lessee\u2019s obligations under this Lease,\n including reasonable attorney fees, provided that Lessor shall be the prevailing\n party, shall be additional rent owing under the Lease and shall be immediately\n due and payable by the Lessee. In the event that the Lessor brings an action\n against Lessee and Lessee is the prevailing party, then Lessor shall owe Lessee\n reimbursement of any fees, costs or expenses incurred in defending such action,\n including reasonable attorney fees.",
+   "start_char": 4433
+  },
+  {
+   "clause_id": "C033:s1.5",
+   "label": "s1.5",
+   "heading": "1.5 Utilities",
+   "text": "1.5. Utilities. Tenant is responsible for all utilities to the\n Premises in accordance with Section 5.",
+   "start_char": 6196
+  },
+  {
+   "clause_id": "C033:s1.6",
+   "label": "s1.6",
+   "heading": "1.6 Taxes and Assessments",
+   "text": "1.6. Taxes and Assessments. Tenant is responsible for (or at\n Landlord\u2019s election shall reimburse Landlord for) all taxes and\n installments of assessments on the Premises in accordance with Section 6.",
+   "start_char": 6301
+  },
+  {
+   "clause_id": "C033:s1.7",
+   "label": "s1.7",
+   "heading": "1.7 Maintenance",
+   "text": "1.7. Maintenance. Tenant is responsible for those repairs,\n replacements and maintenance to the Premises in accordance with Section 7.",
+   "start_char": 6504
+  },
+  {
+   "clause_id": "C033:s1.8",
+   "label": "s1.8",
+   "heading": "1.8 Insurance",
+   "text": "1.8. Insurance. Tenant is responsible for all insurance covering\n the Premises in accordance with Section 9.",
+   "start_char": 6641
+  },
+  {
+   "clause_id": "C033:s1.9",
+   "label": "s1.9",
+   "heading": "1.9 Leasehold Improvements",
+   "text": "1.9. Leasehold Improvements. Tenant accepts the Premises\n and all improvements \u201cAS IS.\u201d Landlord is responsible for no\n leasehold improvements.",
+   "start_char": 6752
+  },
+  {
+   "clause_id": "C033:s1.10",
+   "label": "s1.10",
+   "heading": "1.10 Permitted Uses",
+   "text": "1.10. Permitted Uses. Light industrial, warehousing and\n related office purposes, all as permitted under applicable laws.\n2. DELIVERY AND\nACCEPTANCE OF PREMISES",
+   "start_char": 6898
+  },
+  {
+   "clause_id": "C033:s2.1",
+   "label": "s2.1",
+   "heading": "2.1 The Term shall begin on the Commencement Date and end after the Term, subject to",
+   "text": "2.1. The Term shall begin on the Commencement Date and end after the Term, subject to\n earlier termination as provided in this Lease. Landlord is providing Tenant no\n leasehold improvements, except as currently exist in the Premises as to which no\n warranties, expressed or implied, are made, Tenant accepting the Premises\n \u201cAS IS.\u201d",
+   "start_char": 7063
+  },
+  {
+   "clause_id": "C033:s2.2",
+   "label": "s2.2",
+   "heading": "2.2 If the Premises include any personal property and/or equipment, Landlord shall",
+   "text": "2.2. If the Premises include any personal property and/or equipment, Landlord shall\n not be considered the vendor of such and Landlord makes no warranties, expressed\n or implied, including any warranties of marketability or fitness for use (all of\n which are expressly disclaimed) and Tenant accepts all such property and\n equipment \u201cAS IS.\u201d As to any machinery or equipment which is\n part of the Premises, Tenant shall pay all ad valorem personal property taxes\n billed against such during the Term.",
+   "start_char": 7398
+  },
+  {
+   "clause_id": "C033:s3",
+   "label": "s3",
+   "heading": "3 USE AND QUITE",
+   "text": "3. USE AND QUITE\nENJOYMENT OF PREMISES \n\n Tenant\nshall use the Premises during the Term solely for Permitted Uses and for no other purpose\nwithout the prior written consent of Landlord. Tenant shall, at its expense, comply with\nall applicable laws (including those relating to environmental, toxic or regulated\nsubstances or materials) relating to the Premises and/or Tenant\u2019s activities on or\nabout the Premises. Tenant shall not keep or permit to be kept any property on or about\nthe Premises or conduct any activity which exceeds the Premise\u2019s rated capacities or\nis prohibited by any applicable insurance. Landlord agrees that Tenant, while not in\nDefault (as defined in Section 12) under this Lease, shall occupy and enjoy the Premises\nthroughout the Term without hindrance by Landlord or any persons claiming under Landlord\nsubject only to this Lease and any mortgage to which this Lease is subordinate and to\nLandlord\u2019s right to show the Premises (without material interference with\nTenant\u2019s use of the Premises) to prospective purchasers of the Premises and\n\n\nto\nprospective tenants of the Premises. Landlord\u2019s current lender will provide a\nnon-disturbance agreement at closing as a condition of this Lease Agreement. Tenant will\nagree to any reasonable form of subordination requirement of the current lender in return\nfor the non-disturbance agreement.\n4. OBLIGATIONS AND\nMANNER OF PAYMENT",
+   "start_char": 7901
+  },
+  {
+   "clause_id": "C033:s4.1",
+   "label": "s4.1",
+   "heading": "4.1 Tenant shall pay to Landlord total Base Rent equal to the Base Rent times the",
+   "text": "4.1. Tenant shall pay to Landlord total Base Rent equal to the Base Rent times the\n years in the Term. Unless in Default, Tenant shall pay such Base Rent on or\n before the thirteenth day of each calendar month during the Term in the amount\n of the Monthly Installment.",
+   "start_char": 9305
+  },
+  {
+   "clause_id": "C033:s4.2",
+   "label": "s4.2",
+   "heading": "4.2 On each anniversary date of the Commencement Date, the Base Rent shall be",
+   "text": "4.2. On each anniversary date of the Commencement Date, the Base Rent shall be\n increased by an amount equal to one (1%) percent over the prior year\u2019s base\n rent.",
+   "start_char": 9576
+  },
+  {
+   "clause_id": "C033:s4.3",
+   "label": "s4.3",
+   "heading": "4.3 All payments to Landlord shall be delivered to Landlord at the address on the",
+   "text": "4.3. All payments to Landlord shall be delivered to Landlord at the address on the\n first page of this Lease or to such other address as Landlord shall designate in\n writing from time to time. All Payment Obligations constitute independent\n obligations of the Tenant and shall be paid by Tenant without right of deduction\n or offset and shall, unless otherwise elected by Landlord, survive the\n termination of this Lease. Past due rent shall be assessed a late charge of\n seven hundred fifty ($750.00) dollars to offset Landlord\u2019s increased\n administrative expenses, which late charge shall be due and payable on the fifth\n day after which the Payment Obligation was due and remains unpaid. Payment\n Obligations more than five days past due shall be deemed involuntary extensions\n of credit by Landlord to a business entity and shall bear interest at the lesser\n of the prime rate of interest as reported by The Wall Street Journal plus\n two percent (2%) or the highest rate allowed by law (the \u201cInterest\n Rate\u201d).",
+   "start_char": 9741
+  },
+  {
+   "clause_id": "C033:s5",
+   "label": "s5",
+   "heading": "5 UTILITIES",
+   "text": "5. UTILITIES \n\n Tenant\nshall provide all utilities to the Premises, including electricity, gas, water and sewer\nand janitorial services (and waste disposal). Tenant shall have all utilities to the\nPremises metered in its own name and shall pay all charges and deposits for those\nutilities. Tenant shall use utilities and mechanical systems only within the capacity of\nexisting Premises\u2019 systems. Landlord shall not be liable for damages resulting from\nutilities interruptions caused by casualty, accident, labor dispute, the making of\nnecessary repairs or improvements to the Premises or any cause beyond the reasonable\ncontrol of Landlord nor shall any interruptions be deemed an actual or constructive or\npartial eviction nor result in any abatement of the Payment Obligations. Tenant and\nLandlord further specifically acknowledge and agree that Tenant is responsible for future\nsewer and water assessments during the term of the lease (or any extension thereof) and\nshall be required to hook up and pay for the hooking up (in addition to any other\nassessments) to sewer and water improvements when made available during the term of the\nlease (or any extension thereof). If the assessments and fees are payable in installments,\nthen Tenant shall be required to make payments of such installments only during the term\nof the Lease or any extension thereof.",
+   "start_char": 10757
+  },
+  {
+   "clause_id": "C033:s6",
+   "label": "s6",
+   "heading": "6 TAXES",
+   "text": "6. TAXES \n\n Tenant\nshall pay, prior to the imposition of any penalty or interest: (a) all real and personal\nproperty taxes, special assessments and other governmental charges of any kind which\nbecome a lien or payable or both prior to or during the Term and which are levied against\nthe Premises (and any personal property and/or equipment leased with the Premises) or the\nleasehold estate under this Lease; and (b) all taxes, levies and charges in replacement of\nor in addition to the above, which are measured or calculated in whole or in part by, or\nbased upon, the Premises, an interest in the Premises, or the revenue or income generated\nfrom the Premises. However, Tenant shall not be liable for any tax on Landlord\u2019s net\nincome from the Premises and Tenant may elect to pay special assessments in installments,\nin which event Tenant shall be responsible only for those installments falling due during\nthe Term. Upon demand, Tenant shall provide Landlord with evidence acceptable to Landlord\nthat such taxes, assessments and charges have been timely paid. Tenant\u2019s obligations\nhereunder include specifically the obligation to pay any charges and/or assessments\nincluding special Assessments arising from the Caledonia Sewer and water improvement\nproject. Notwithstanding the foregoing requirements of Section 6, Tenant shall not be\nresponsible for any increase in taxes caused by a \u201ctransfer of ownership\u201d as\ndefined under the Michigan General Property Tax Act where such tax increase arising from a\ntransfer of ownership occurs as the result of a sale by the Landlord to a third party\nduring the term of this lease or any extension thereof.\n7. MAINTENANCE,\nREPAIRS AND ALTERATIONS",
+   "start_char": 12118
+  },
+  {
+   "clause_id": "C033:s7.1",
+   "label": "s7.1",
+   "heading": "7.1 Tenant shall maintain and make all repairs, alterations and replacements",
+   "text": "7.1. Tenant shall maintain and make all repairs, alterations and replacements\n (internal and external, including structural) necessary to maintain the Premises\n in good condition and in compliance with all applicable laws, regulations,\n ordinances and codes (all as reasonably determined by Landlord from time to\n time) and shall surrender the Premises when required by this Lease in like\n condition as when taken, reasonable use and wear and fully insured casualties\n excepted. Tenant shall also be responsible for all repairs and replacements to\n the Premises required due to the neglect or willful act of Tenant, its\n employees, agents, contractors or invitees. Landlord may perform any of\n Tenant\u2019s maintenance, repair or replacement responsibilities if, after\n reasonable written notice to Tenant, Tenant has not promptly completed such and\n Tenant shall reimburse Landlord in the amount of 115% of all costs incurred\n within ten (10) days after receipt of Landlord\u2019s invoice. All such invoices\n shall constitute Payment Obligations.",
+   "start_char": 13810
+  },
+  {
+   "clause_id": "C033:s7.2",
+   "label": "s7.2",
+   "heading": "7.2 Tenant shall not make any structural alterations, improvements and additions",
+   "text": "7.2. Tenant shall not make any structural alterations, improvements and additions\n (including signage) of any kind to the Premises in excess of $25,000 per item\n without Landlord\u2019s prior written consent, which shall not be unreasonably\n withheld. All alterations, improvements and additions which are not movable\n trade fixtures shall be the property of Landlord and shall remain upon and be\n surrendered with the Premises, unless Landlord requests removal, in which case\n Tenant shall remove the designated alterations, improvements and additions and\n repair any damages resulting from such removal.",
+   "start_char": 14851
+  },
+  {
+   "clause_id": "C033:s7.3",
+   "label": "s7.3",
+   "heading": "7.3 Tenant shall not use, store, generate, treat, or dispose of any Hazardous",
+   "text": "7.3. Tenant shall not use, store, generate, treat, or dispose of any Hazardous\n Substance (as defined below) on the Premises or in, on or about the Premises, or\n cause, suffer, or permit the same to be done by any person, except in full\n compliance with all Environmental Laws (as defined below). This provision shall\n not apply to migration from off site sources onto the premises.\n \u201cHazardous Substance\u201d means any substance, the\n manufacture, use, treatment, storage, transportation, or disposal of which is\n considered hazardous or is regulated by any law or regulation having as its\n object the protection of public\n\n\nhealth, natural resources, or the environment,\n including, by way of illustration only and not as a limitation, the following:\n the Resource Conservation and Recovery Act; the Comprehensive Environmental\n Response, Compensation and Liability Act; the Toxic Substances Control Act; the\n Federal Water Pollution Control Act; the Michigan Water Resources Commission\n Act; and the Michigan Solid Waste Management Act; as each of such acts shall be\n amended, from time to time (\u201cEnvironmental Laws\u201d). In the event\n that any Hazardous Substance is discovered to exist on or in or have been\n generated, disposed or released from the Premises by Tenant, including any now\n existing, and whether such discovery is made during the Term or at any later\n time, Tenant shall, at its sole cost and expense, take all steps necessary to\n remove and properly dispose of such Hazardous Substance and cleanup or repair\n any resulting contamination or damage in full compliance with all Environmental\n Laws (this provision shall not apply to migration from off site sources onto the\n site). Tenant shall defend, indemnify and hold Landlord harmless from and\n against any liabilities, including judgments, court costs, and actual attorney\n fees claimed or asserted against or sustained by Landlord, and any damages\n suffered by Landlord, including any decrease in value of the Premises, resulting\n from Tenant\u2019s failure to fully comply with the provisions of this Section.\n The obligations of Tenant under this Section shall survive the expiration or\n other termination of this Lease.\n8. DAMAGE BY FIRE OR\nOTHER CASUALTY",
+   "start_char": 15454
+  },
+  {
+   "clause_id": "C033:s8.1",
+   "label": "s8.1",
+   "heading": "8.1 If, during the Term, the Premises are partially or totally destroyed by fire or",
+   "text": "8.1. If, during the Term, the Premises are partially or totally destroyed by fire or\n other casualty so as to become partially or totally untenantable and\n Landlord\u2019s mortgagees allow the use of any resulting insurance proceeds for\n repairs or rebuilding, then Tenant shall immediately commence and expeditiously\n complete all such repairs and rebuilding, restoring the Premises to the value,\n condition and character of the Premises immediately prior to the occurrence of\n the fire or other casualty (with such changes as Landlord shall approve in\n writing). For the purposes of repairing and restoring the Premises (but not to\n repair or restore any of Tenant\u2019s trade fixtures, equipment or personal\n property or any alterations, additions, replacements or improvements made by\n Tenant to the Premises), Tenant shall have available to it the insurance\n proceeds resulting from the fire or other casualty (under typical construction\n lending disbursement criteria) with any excess proceeds to be retained by\n Landlord. There shall be no abatement of Tenant\u2019s Payment Obligations or\n other obligations under this Lease during the reconstruction period. Tenant\n shall have no right for damages for loss of business.",
+   "start_char": 17680
+  },
+  {
+   "clause_id": "C033:s8.2",
+   "label": "s8.2",
+   "heading": "8.2 Notwithstanding Section 8",
+   "text": "8.2. Notwithstanding Section 8.1, if the Premises or the improvements on the Premises\n shall be partially or totally destroyed by fire or other casualty and: (a) the\n full cost of restoring such to the condition prior to such damage is not covered\n by insurance proceeds; (b) such cost shall equal or exceed thirty percent (30%)\n its fair replacement value immediately prior to the damage; or (c) such\n restoration is reasonably estimated by a qualified contractor to take more than\n 180 days, then in each such case Tenant may terminate this Lease within thirty\n (30) days after the damage. Rental shall not abate until such time as Tenant\n shall terminate the Lease Agreement, and all lease payments shall continue until\n said time. If insurance benefits are not available to cover the cost of\n restoring the premises in the manner provided for herein, Landlord shall be\n under no obligation to rebuild and restore said premises.\n9. INSURANCE AND\nSUBROGATION",
+   "start_char": 18897
+  },
+  {
+   "clause_id": "C033:s9.1",
+   "label": "s9.1",
+   "heading": "9.1 Tenant shall, at its expense, maintain during the Term fire and extended",
+   "text": "9.1. Tenant shall, at its expense, maintain during the Term fire and extended\n coverage insurance with an all-risk endorsement for the full insurable\n replacement cost of the Premises (excluding foundations) and otherwise as\n reasonably acceptable to Landlord subject, if Tenant so elects, to a\n \u201cdeductible\u2019 or self insurance in an amount reasonably approved by\n Landlord.",
+   "start_char": 19863
+  },
+  {
+   "clause_id": "C033:s9.2",
+   "label": "s9.2",
+   "heading": "9.2 Tenant shall, at its expense, maintain during the Term a policy or policies of",
+   "text": "9.2. Tenant shall, at its expense, maintain during the Term a policy or policies of\n comprehensive general liability insurance for claims of personal injury or death\n and property damage occurring in, about or as a result of the use of the\n Premises, with such coverage and in such amount as from time to time typically\n obtained by owners of properties such as the Premises (but as of the\n Commencement Date with minimum single limits of coverage for any one occurrence\n of $1,000,000), which insurance may provide for a \u201cdeductible\u201d or self\n insurance in an amount reasonably approved by Landlord. Such insurance shall\n provide it is primary coverage and not excess over or contributory with any\n other insurance coverage.",
+   "start_char": 20239
+  },
+  {
+   "clause_id": "C033:s9.3",
+   "label": "s9.3",
+   "heading": "9.3 All insurance policies required under Sections 9",
+   "text": "9.3. All insurance policies required under Sections 9.1 and 9.2: (a) shall name\n Landlord, Tenant and any of Landlord\u2019s mortgagees as insureds; (b) shall be\n payable to Landlord (or Landlord\u2019s mortgagee as Landlord may direct) as to\n insurance under Section 9.1 and to discharge the liability insured against as to\n insurance under Section 9.2; (c) shall be purchased from companies reasonably\n satisfactory to Landlord; (d) may be maintained under a so-called \u201cblanket\n policy\u201d insuring other parties and other locations so long as the amount of\n required insurance is not diminished; and (e) contain each insurers\u2019\n binding agreement that it will give to Landlord and any of Landlord\u2019s\n mortgagees thirty (30) days\u2019 prior written notice of any alteration,\n termination or cancellation of coverage.",
+   "start_char": 20966
+  },
+  {
+   "clause_id": "C033:s9.4",
+   "label": "s9.4",
+   "heading": "9.4 Tenant waives all claims against Landlord in respect of, and agrees to",
+   "text": "9.4. Tenant waives all claims against Landlord in respect of, and agrees to\n indemnify, defend and hold Landlord harmless from any liability or loss\n (including actual attorneys\u2019 fees) in connection with, damage (actual or\n alleged) to any property (including, without limitation documents, files and\n work product) or injury to or death of any person (actual or alleged) in, upon\n or about the Premises arising at any time and from any cause (excluding the\n negligence of Landlord, its employees, agents or contractors) in, upon or about\n the Premises arising at any time. Any indemnification under this Section shall\n constitute Payment Obligations payable upon demand. Any insurance maintained by\n either party shall contain a clause or endorsement under which the insurer\n waives all rights of subrogation against the other party, its agents or\n employees, with respect to losses payable under the policy.",
+   "start_char": 21768
+  },
+  {
+   "clause_id": "C033:s9.5",
+   "label": "s9.5",
+   "heading": "9.5 Tenant shall, at its expense, maintain during the Term insurance providing",
+   "text": "9.5. Tenant shall, at its expense, maintain during the Term insurance providing\n Landlord in the case this Lease is terminated under Section 8 with payment of\n the Payment Obligations under this Lease for a period of twelve (12) months\n beyond the date Tenant is liable for such. Such insurance shall be made payable\n to Landlord and otherwise comply with Section 9.3(c) and (e).",
+   "start_char": 22680
+  },
+  {
+   "clause_id": "C033:s10",
+   "label": "s10",
+   "heading": "10 EMINENT DOMAIN",
+   "text": "10. EMINENT DOMAIN \n\n If\nall or any part of the Premises is taken under the power of eminent domain by (or conveyed\nin lieu of such exercise to) any public authority, then Tenant\u2019s obligations as to\nthe part so taken as of the date of taking shall terminate. In the case of a partial\ntaking, Tenant may terminate this Lease by notice\n\n\nwithin thirty (30) days after the taking\nif the portion of the Premises taken substantially prevents Tenant\u2019s use of the\nbalance of the Premises for any Permitted Use. In the case of a partial taking where this\nLease is not terminated, all Payment Obligations shall abate based on the rentable square\nfootage taken from the building(s) on the Premises and Landlord shall restore the balance\nof such building(s) to a reasonably tenantable condition. All damages awarded for any\ntaking of all or any part of the Premises shall belong to Landlord, whether as\ncompensation for diminution in value of the leasehold or of Landlord\u2019s fee interest.\nLandlord shall not be entitled to any separate award made to Tenant for removal and\nreinstallation of Tenant\u2019s fixtures, for moving expenses or for loss of business.\nRental shall not abate until such time as Tenant shall terminate the Lease Agreement, and\nall lease payments shall continue until said time. If condemnation proceeds are not\navailable to cover the cost of restoring the premises in the manner provided for herein,\nLandlord shall be under no obligation to rebuild and restore said premises.",
+   "start_char": 23062
+  },
+  {
+   "clause_id": "C033:s11",
+   "label": "s11",
+   "heading": "11 ASSIGNMENT AND",
+   "text": "11. ASSIGNMENT AND\nSUBLETTING \n\n Tenant\nshall not assign this Lease or sublease all or any part of the Premise, without\nLandlord\u2019s prior written consent which will not be unreasonably withheld or delayed;\nprovided that Tenant may freely assign this Lease or sublease all or a part of the\npremises to (1) any affiliated entity or (ii) any buyer of all or substantially all of its\nassets. Any improper assignment or subletting shall be void and at the option of Landlord\nshall terminate this Lease. No such assignment or subletting shall relieve Tenant of any\nof its obligations under this Lease.",
+   "start_char": 24546
+  },
+  {
+   "clause_id": "C033:s12",
+   "label": "s12",
+   "heading": "12 EVENTS OF DEFAULT",
+   "text": "12. EVENTS OF DEFAULT\nAND LANDLORD\u2019S REMEDIES",
+   "start_char": 25143
+  },
+  {
+   "clause_id": "C033:s12.1",
+   "label": "s12.1",
+   "heading": "12.1 The occurrence of any one or more of the following \u201cEvents of",
+   "text": "12.1. The occurrence of any one or more of the following \u201cEvents of\n Default\u201d shall put Tenant in \u201cDefault\u201d under\nthis Lease and be a material breach by Tenant: (a) Tenant shall fail to pay\n any amount to Landlord when due which failure continues for ten (10) days after\n Landlord gives notice to Tenant; (b) Tenant shall fail to perform any other\n covenant or agreement in this Lease, which failure continues for thirty (30)\n days after Landlord gives notice to Tenant (except said 30 day period shall be\n extended so long as Tenant commences to cure said default within the 30 days\n period and is proceeding diligently to completion); or (c) Tenant shall make a\n general assignment for the benefit of creditors; or shall admit in writing its\n inability to pay its debts as they become due; or shall file (or have filed\n against it without dismissal in 30 days) a petition in any proceeding seeking\n any reorganization, arrangement, composition, readjustment, liquidation,\n dissolution or similar relief under any present or future statute, law or\n regulation or seeking appointment of a receiver, trustee, custodian or other\n similar official for it or for all or any substantial part of its property; or\n it shall be adjudicated insolvent or bankrupt; or a receiver, trustee, custodian\n or other similar official shall be appointed for it or for all or any\n substantial part of its property; or it shall have a substantial part of its\n property attached, executed upon or otherwise impressed with a lien in favor of\n one or more creditors and such is not be vacated or discharged within ten (10)\n days.",
+   "start_char": 25191
+  },
+  {
+   "clause_id": "C033:s12.2",
+   "label": "s12.2",
+   "heading": "12.2 Upon the occurrence of any Event of Default, in addition to any other remedies",
+   "text": "12.2. Upon the occurrence of any Event of Default, in addition to any other remedies\n provided by law, Landlord may terminate this Lease, or Landlord may without\n terminating this Lease re-enter the Premises and dispossess Tenant or any other\n occupant of the Premises and remove Tenant\u2019s effects and relet the Premises\n for the account of Tenant for such rent and on such terms as shall be\n satisfactory to Landlord, crediting the actual proceeds (after deducting the\n costs and expenses of reentry, alterations and additions and the expense of\n reletting) to the unpaid amounts due under the Lease during the remainder\n\n\nof the\n Term and Tenant shall remain liable to Landlord for the balance owed. Upon any\n Event of Default, Tenant shall pay to Landlord all expenses incurred in the\n administration or enforcement of this Lease, including, if litigation is\n commenced in the matter, reasonable attorneys\u2019 fees; provided, however,\n that in the event litigation is commenced and Tenant shall become the prevailing\n party, then Landlord shall be obligated to pay Tenant\u2019s reasonable attorney\n fees.",
+   "start_char": 26799
+  },
+  {
+   "clause_id": "C033:s12.3",
+   "label": "s12.3",
+   "heading": "12.3 Upon termination of this Lease as a result of an Event of Default, Landlord",
+   "text": "12.3. Upon termination of this Lease as a result of an Event of Default, Landlord\n shall be entitled to money judgment against Tenant in the amount of the\n aggregate of the following: (a) all unpaid Payment Obligations due on or before\n the date of termination, together with interest at the Interest Rate; (b) the\n excess, if any, of all Payment Obligations over the fair rental value of the\n Premises, which would come due after the date of termination but for the\n termination, reduced to present value using as a discount factor the discount\n rate of the Federal Reserve Bank of Chicago in effect at the time of judgment;\n and (e) any other amount necessary to compensate Landlord for all the detriment\n which was proximately caused or which in the ordinary course of business would\n likely result as a consequence of Tenant\u2019s failure to perform its\n obligations in this Lease.",
+   "start_char": 27901
+  },
+  {
+   "clause_id": "C033:s12.4",
+   "label": "s12.4",
+   "heading": "12.4 No Payment by Tenant or receipt by Landlord of a lesser amount than the total",
+   "text": "12.4. No Payment by Tenant or receipt by Landlord of a lesser amount than the total\n amount then due and payable shall be deemed to be other than on account, nor\n shall such be deemed an accord and satisfaction. Landlord may accept any payment\n without prejudice to any outstanding demand or action for possession, notice of\n default or notice of termination. No payment by Tenant after termination of this\n Lease shall reinstate this Lease or extend the Term or waive or affect any\n notice given or proceedings commenced. Landlord and Tenant waive trial by jury\n in connection with any proceedings for possession of the Premises and in\n connection with any other matters which may be determined in such proceedings.",
+   "start_char": 28785
+  },
+  {
+   "clause_id": "C033:s13",
+   "label": "s13",
+   "heading": "13 HOLDING OVER IN",
+   "text": "13. HOLDING OVER IN\nPOSSESSION \n\n If\nTenant shall retain possession of any part of the Premises beyond the expiration or\ntermination of this Lease, such shall be presumed to be against Landlord\u2019s will\nunless Landlord\u2019s prior written consent shall have been obtained. Such tenancy shall\nbe subject to all provisions of this Lease except that, if Landlord\u2019s prior written\nconsent was not obtained, Tenant shall pay for each day that Tenant holds possession of\nany part of the Premises 150% of the Base Rent for the last month of the term of this\nLease. Landlord\u2019s acceptance of such rent shall not be consent to Tenant\u2019s\npossession. In the event Landlord gives written consent to Tenant to hold over in\npossession, such tenancy shall be month to month and otherwise upon such terms and\nconditions (including rent) as Landlord shall specify in its written consent.",
+   "start_char": 29504
+  },
+  {
+   "clause_id": "C033:s14",
+   "label": "s14",
+   "heading": "14 RIGHTS OF",
+   "text": "14. RIGHTS OF\nLANDLORD\u2019S MORTGAGEES \n\n Landlord\nreserves the right to subject and subordinate this Lease at all times to the lien of any\n\u201cMortgage\u201d (which term shall include a deed of trust or any other\nsecurity device serving a similar function) upon the Premises, provided that no default by\nLandlord under such Mortgage shall affect Tenant\u2019s quiet enjoyment of the Premises so\nlong as Tenant timely performs all of its obligations in this Lease. If Landlord shall\nfurnish to Tenant a form of subordination, attornment and non disturbance agreement which\nis consistent with this Section, Tenant shall promptly execute and deliver such agreement\nto Landlord.\n\n\nIf Landlord or any holder of a Mortgage upon the Premises furnishes to Tenant\nan estoppel letter requesting information regarding the current status of this Lease,\nTenant shall furnish all such information in the form requested within ten (10) days after\nreceipt of such request. If Tenant shall fail to execute and deliver any document as\nrequired by this Section, Landlord is empowered as Tenant\u2019s attorney-in-fact to\nexecute and deliver the same for and in the name of Tenant.\n15. RESERVATION OF\nRIGHTS BY LANDLORD",
+   "start_char": 30368
+  },
+  {
+   "clause_id": "C033:s15.1",
+   "label": "s15.1",
+   "heading": "15.1 Landlord and its agents shall have the right to enter the Premises at all",
+   "text": "15.1. Landlord and its agents shall have the right to enter the Premises at all\n reasonable hours upon at least 24 hours advance notice or at any time in case of\n emergency to inspect or make any repairs, alterations, improvements or additions\n which Landlord may deem necessary or desirable and Landlord shall be allowed to\n take all material into the Premises as may be required for such purpose.",
+   "start_char": 31552
+  },
+  {
+   "clause_id": "C033:s15.2",
+   "label": "s15.2",
+   "heading": "15.2 In the event of any sale or transfer (by operation of law or otherwise) of the",
+   "text": "15.2. In the event of any sale or transfer (by operation of law or otherwise) of the\n Premises, Landlord shall be relieved from all obligations of Landlord under this\n Lease, except for such as shall have arisen during Landlord\u2019s period of\n ownership. If Landlord fails to timely perform any obligation in this Lease and\n as a consequence, Tenant recovers a money judgment against Landlord, such\n judgment shall be satisfied only out of the interest of Landlord in the Premises\n and Landlord shall not be liable for any deficiency. Tenant shall not offset any\n claim or judgment against the Payment Obligations.",
+   "start_char": 31953
+  },
+  {
+   "clause_id": "C033:s15.3",
+   "label": "s15.3",
+   "heading": "15.3 Landlord shall not be responsible or liable to Tenant for any loss or damage",
+   "text": "15.3. Landlord shall not be responsible or liable to Tenant for any loss or damage\n occasioned by or through acts or omissions of persons occupying areas in any\n part of the Premises or for loss or damage resulting from any burst, stopped or\n leaking utility pipe, falling plaster or explosion, nor shall Landlord be\n responsible for loss of or damage to any property of Tenant, its employees,\n invitees or licensees (unless due to the gross negligence or willful misconduct\n of Landlord or its employees) and no such occurrence shall be deemed to be an\n actual or constructive eviction from the Premises or result in any abatement of\n the Payment Obligations.\n16. MISCELLANEOUS",
+   "start_char": 32567
+  },
+  {
+   "clause_id": "C033:s16.1",
+   "label": "s16.1",
+   "heading": "16.1 The Lessee\u2019s Liability",
+   "text": "16.1. The Lessee\u2019s Liability. All the Lessee\u2019s personal\n property, including trade fixtures, on the premises shall be kept at the\n Lessee\u2019s sole risk, and the Lessor shall not be responsible for any loss of\n business or other loss or damage that is occasioned by the acts or omissions of\n persons occupying adjoining premises or any part of the premises adjacent to or\n connected with the premises.",
+   "start_char": 33250
+  },
+  {
+   "clause_id": "C033:s16.2",
+   "label": "s16.2",
+   "heading": "16.2 Indemnity",
+   "text": "16.2 Indemnity. The Lessee agrees to indemnify and defend the Lessor for\nany liability, loss, damage, cost or expense (including attorney fees) based on any claim,\ndemand, suit or action by any party with respect to any personal injury (including death)\nor property damages, from any cause, with respect to the Lessee or the premises, except\nfor liability resulting from the intentional acts or negligence of the Lessor or its\nemployees, agents, invitees, or business visitors.",
+   "start_char": 33651
+  },
+  {
+   "clause_id": "C033:s16.3",
+   "label": "s16.3",
+   "heading": "16.3 Notice",
+   "text": "16.3 Notice. Whenever this Lease provides for notice, such shall be in\nwriting and effective when delivered to a party at the address on page one of this Lease\nor to such other address as designated from time to time by means of notice to the other\nparty. If notice is sent (rather than delivered) by overnight courier or mailed by\ncertified mail, return receipt requested, postage prepaid and properly addressed, it shall\nbe deemed delivered on the following business day.",
+   "start_char": 34131
+  },
+  {
+   "clause_id": "C033:s16.4",
+   "label": "s16.4",
+   "heading": "16.4 Entire Agreement",
+   "text": "16.4 Entire Agreement. This Lease, with the attached Exhibit A,\nconstitutes the entire agreement between Landlord and Tenant with reference to the\nPremises. If any provision of this Lease shall be held invalid or unenforceable, the\nremaining provisions shall not be affected. This Lease may be amended only in writing.\nThis Lease shall be binding upon and shall be to the benefit of Landlord, Tenant and their\nrespective successors and assigns. This Lease does not create a joint venture or\npartnership between Landlord and Tenant. No waiver of performance of any agreement in this\nLease shall be binding against the party alleged to have waived unless the waiver shall be\nin writing. No waiver shall be extended by implication, custom or practice to any\nsituation or circumstance not expressly described and shall not be interpreted as applying\nto any obligations of a recurring nature, unless so stated with particularity.",
+   "start_char": 34608
+  },
+  {
+   "clause_id": "C033:s16.5",
+   "label": "s16.5",
+   "heading": "16.5 Governing Law",
+   "text": "16.5. Governing Law. This Lease shall be governed by and\n construed in accordance with the laws of the State of Michigan.",
+   "start_char": 35535
+  },
+  {
+   "clause_id": "C033:s17",
+   "label": "s17",
+   "heading": "17 GUARANTEE",
+   "text": "17. GUARANTEE \n\n Clarion\nTechnologies, Inc. is executing this Lease Agreement as a guarantor for the performance of\nall obligations and payments required of Wamar Products, Inc. (Tenant) under this Lease\nAgreement. Clarion Technologies, Inc. (Guarantor) does hereby agree to obligate itself as\nGuarantor and surety for all of the obligations, payments and requirements of the Tenant\nhereunder.",
+   "start_char": 35659
+  },
+  {
+   "clause_id": "C033:s18",
+   "label": "s18",
+   "heading": "18 RIGHT OF FIRST",
+   "text": "18. RIGHT OF FIRST\nREFUSAL \n\n In\nthe event that the Landlord shall enter into a bona fide agreement for the purchase and\nsale of the premises during the term of this lease (or any extension thereof), Landlord\nshall provide to Tenant a right of first refusal to purchase the property under the same\nterms and conditions as the bona fide offer accepted by the Landlord. Tenant shall\nindicate whether or not it chooses to exercise this right of first refusal by providing\nnotice to Landlord in writing in the manner provided for in paragraph 16.3 hereof within\nfive (5) business days of the notification by Landlord of the provisions for the sale and\npurchase of the premises to a third party. Failure to provide notice of exercise of the\nright of first refusal within said time period shall complete and forever bar any claim of\nthe Tenant or Guarantor under this provision and such right of first refusal shall be\ndeemed to be null, void and of no further force and effect.",
+   "start_char": 36055
+  },
+  {
+   "clause_id": "C033:s19",
+   "label": "s19",
+   "heading": "19 EXPANSION",
+   "text": "19. EXPANSION \n\n Both\nparties to this lease agree that it may be in their mutual best interests to expand the\nleased facility at a future date. The Landlord and Tenant believe that by modifying\ncertain portions of the property, it may be possible to construct an addition with 20,000\nsquare feet of space contiguous to the existing facility. If the parties agree to expand\nthe facility they will work together to: (a) design any such addition to meet the\noperational needs of the tenant by providing for the appropriate type of space and the\nappropriate infrastructure at the time the addition would be constructed; (b) negotiate\nappropriate lease rates for any such addition to meet the financial needs of the Landlord\nand Tenant; (c) provide\n\n\nappropriate returns for the Landlord\u2019s investment; and, (d)\nmaintain the future marketability of the property. Neither party shall be obligated to the\nexpansion if in their sole discretion the addition is not in the mutual best interests of\nboth the Landlord and the Tenant. The lease agreement for any expansion to this facility\nshall be handled as an amendment to this Lease Agreement. Should the Landlord and Tenant\nnot agree to an expansion of the facility by at least 20,000 square feet by the end of the\nfifth year of the lease term, then Landlord shall have a \u201cput\u201d option to require\nTenant to purchase the leased facility. The aforesaid \u201cput\u201d option shall\ncommence at the end of the 60th month hereof, provided, however, that Landlord shall have\nrequested that Tenant agree to an expansion of the facility by at least 20,000 square\nfeet, and shall continue in effect through the end of the 7th year (the 84th month\nfollowing the effective date hereof) of the lease term. The purchase price shall be the\ngreater of the appraisal price (determined in exactly the same manner as described with\nrespect to Lessee\u2019s option to purchase set forth in paragraph l.3.i) or the sum of\nthe Landlord\u2019s original purchase price plus 15% which the parties agree is the sum of\n$3,350,000. If during the time period prior to the exercise of this put option Tenant has\npaid for the installation of water and sewer utilities pursuant to paragraphs hereof, then\nTenant shall be able to deduct such payments from the purchase price as established\nhereby. \n\n The\nparties have executed and delivered this Lease as of the date on the top of page one. \n\nLandlord:\n\nCOUGAR DEVELOPMENT, LLC\n\nTenant:\n\nWAMAR PRODUCTS, INC.\n\nBy: \n\n/s/ James A. Dykema\n\nJames A. Dykema for Developers, Inc.,\n\nMember\n\nBy:\n\nIts: \n\n/s/ David Selvius\n\nCFO\n\nGuarantor:\n\nCLARION TECHNOLOGIES, INC.\n\nBy:\n\nIts: \n\n/s/ David Selvius\n\nCFO",
+   "start_char": 37030
+  },
+  {
+   "clause_id": "C033:exA",
+   "label": "exA",
+   "heading": "Exhibit A",
+   "text": "EXHIBIT A \n\nPARCEL A \n\nThat part of the East 1/2 of the\nSouthwest 1/4 of Section 6, Town 5 North, Range 10 West, Caledonia Township, Kent County,\nMichigan described as: Commencing at the South 1/4 corner of said Section 6; thence North\n90 degrees 00 minutes West 683.00 feet along the South line of said Section 6 to the Point\nof Beginning; thence North 90 degrees 00 minutes West 355.00 feet; thence North 00 degrees\n00 minutes West 222.00 feet; thence South 90 degrees 00 minutes East 42.00 feet; thence\nNorth 00 degrees 00 minutes West 602.27 feet; thence South 90 degrees 00 minutes East\n313.00 feet; thence South 00 degrees 00 minutes East 824.27 feet to the Point of\nBeginning. Together with and subject to a 20.00 foot wide drainage easement, the\ncenterline of which is described as: Commencing at the South 1/4 corner of said Section 6;\nthence North 90 degrees 00 minutes West 1016.0 feet along the South line of said Section\n6; thence North 00 degrees 00 minutes West 217.0 feet to the Point of Beginning for said\ncenterline; thence North 59 degrees 22 minutes West 160.00 feet; thence North 88 degrees\n39 minutes West 160 feet, more or less, to a point in the centerline of an existing\ndrainage ditch, said point being 302.4 feet, more or less, North of the South line of said\nSection 6 and the point of ending for said centerline. \n\nPARCEL B \n\nThat part of the Southwest 1/4,\nSection 6, Town 5 North, Range 10 West, Caledonia Township, Kent County, Michigan\ndescribed as: Beginning at a point on the South line of said Southwest 1/4 which is North\n89 degrees 56 minutes 52 seconds West 669.92 feet from the South 1/4 corner of Section 6;\nthence North 89 degrees 56 minutes 52 seconds West 13.08 feet along said South line;\nthence North 00 degrees 03 minutes 08 seconds East 824.27 feet; thence South 89 degrees 56\nminutes 52 seconds East 2.00 feet; thence South 00 degrees 03 minutes 08 seconds West\n506.98 feet along the Westerly right of way line of Kon-Krete Drive (86.00 feet wide);\nthence Southerly 211.69 feet along said Westerly line on a 4043.00 foot radius curve to\nthe left, the chord of which bears South 01 degree 26 minutes 52 seconds East 211.67 feet;\nthence South 02 degrees 56 minutes 52 seconds East 105.84 feet along said Westerly line to\nthe place of beginning. \n\nPARCELS A AND B combined are\ndescribed as: \n\nThat part of the East 1/2 of the\nSouthwest 1/4 of Section 6, Town 5 North, Range 10 West, Caledonia Township, Kent County,\nMichigan, described as: Commencing at the South 1/4 corner of said Section 6; thence North\n90 degrees 00 minutes West 669.92 feet along the South line of said Section 6 to the Point\nof Beginning; thence North 90 degrees 00 minutes West 368.08 feet; thence North 00 degrees\n00 minutes West 222.00 feet; thence South 90 degrees 00 minutes East 42.00 feet; thence\nNorth 00 degrees 00 minutes West 602.27 feet; thence South 90 degrees 00 minutes East\n315.00 feet; thence South 00 degrees 00 minutes East 506.98 feet along the Westerly right\nof way line of Kon-Krete Drive (86.0 feet wide); thence Southerly 211.69 feet along said\nWesterly line on a 4043.00 foot radius curve to the left, the chord of which bears South\n01 degree 30 minutes East 211.67 feet; thence South 03 degrees 00 minutes East 105.84 feet\nalong said Westerly line to the Point of Beginning. Together with and subject to a 20.00\nfoot wide drainage easement, the centerline of which is described as: Commencing at the\nSouth 1/4 corner of said Section 6; thence North 90 degrees 00 minutes West 1016.00 feet\nalong the South line of said Section 6; thence North 00 degrees 00 minutes West 217.0 feet\nto the Point of Beginning for said centerline; thence North 59 degrees 22 minutes West\n160.00 feet; thence North 88 degrees 39 minutes West 160 feet, more or less, to a point in\nthe centerline of an existing drainage ditch, said point being 302.4 feet, more or less,\nNorth of the South line of said Section 6, and the point of ending for said centerline. \n\nFIRST AMENDMENT TO\nLEASE AGREEMENT \n\n This\nFirst Amendment to Lease Agreement is made by and between the parties thereto, COUGAR\nDEVELOPMENT COMPANY, LLC, a Michigan limited liability company, of 1730 Three Mile\nRoad, NE, Grand Rapids, Michigan 49505 (\u201cLandlord\u201d) and CLARION\nTECHNOLOGIES, INC., a Michigan corporation, of 235 Central Avenue, Holland, Michigan,\nas tenant (\u201cClarion\u201d), in its capacity as successor to WAMAR PRODUCTS,\nINC., a Michigan corporation (\u201cWamar\u201d) and is made in consideration of the\nfollowing undertakings and agreements of the parties, as follows: \n\nRECITALS \n\n Cougar\nDevelopment Company, LLC, as Landlord, Wamar Products, Inc., as Tenant, and Clarion\nTechnologies, Inc., as Guarantor, entered into a Lease Agreement, which Lease Agreement\nwas effective as of October 13, 2000. \n\n Clarion\nTechnologies, Inc. (formerly \u201cGuarantor\u201d under the aforesaid Lease Agreement) is\nthe successor corporation to Wamar Products, Inc. \n\n Clarion Technologies, Inc. wishes to be substituted for Wamar Products, Inc. as Tenant under the\noriginal Lease Agreement, while agreeing to be bound by all of the term and conditions of such Lease Agreement\nexcept as amended hereby.\n\n Clarion\nhas also sought an adjustment to the Base Rent provided for under the original Lease\nAgreement. \n\n Landlord\nis agreeable to the substitution of Clarion as tenant under the aforesaid Lease Agreement\nand to the adjustment in Base Rent upon the terms and conditions provided for in this\nFirst Amendment to Lease Agreement, and the parties are desirous of placing the amendment\nin writing as hereinafter set forth.",
+   "start_char": 39666
+  },
+  {
+   "clause_id": "C033:exA.s1",
+   "label": "exA.s1",
+   "heading": "Exhibit A > 1 Substitution of Clarion as Tenant",
+   "text": "1. Substitution of Clarion as Tenant. Landlord and Clarion mutually agree\n that Clarion is the successor corporation to Wamar and is, and therefore shall\n become, the primary and only obligor on the Lease. Clarion agrees to be bound by\n all the terms and conditions of the existing Lease Agreement, except as modified\n hereby, and Landlord agrees that Clarion shall, therefore, be substituted as and\n become the primary and only obligor under the Lease Agreement.",
+   "start_char": 45255
+  },
+  {
+   "clause_id": "C033:exA.s2",
+   "label": "exA.s2",
+   "heading": "Exhibit A > 2 Continuation and Reaffirmation of Existing Lease Agreement",
+   "text": "2. Continuation and Reaffirmation of Existing Lease Agreement. Landlord and\n Clarion mutually agree that, except as otherwise modified specifically by this\n Amendment, all other terms and conditions of that certain Lease Agreement\n between these parties dated October 13, 2000 (\u201cLease\u201d), shall\n continue, remain in full force and effect and are hereby reaffirmed by each of\n the parties hereto.",
+   "start_char": 45721
+  },
+  {
+   "clause_id": "C033:exA.s3",
+   "label": "exA.s3",
+   "heading": "Exhibit A > 3 Guaranty",
+   "text": "3. Guaranty. Landlord and Clarion acknowledge that Clarion is the successor\n to Wamar and is, therefore, the primary and only obligor on the Lease. In\n addition, because Clarion has succeeded Wamar as tenant, Clarion\u2019s guaranty\n contained in the Lease is terminated as of the date Clarion succeeded to\n Wamar\u2019s obligations under the Lease.",
+   "start_char": 46118
+  },
+  {
+   "clause_id": "C033:exA.s4",
+   "label": "exA.s4",
+   "heading": "Exhibit A > 4 Amendment",
+   "text": "4. Amendment. Paragraph I.4.i of the Lease Agreement pertaining to Base Rent\n shall be amended to read as follows: \n\ni.\n Base Rent. The Lessee shall pay the Lessor $380,004.00 per year\n as base rent for the premises, in equal monthly installments of $31,667.00\n starting on October 13, 2000, which Base Rent shall be subject to the one (1%)\n percent annual increase provided for in this Lease Agreement. \n\nFor\neach lease year commencing 2002-2003 through the lease year 2004-2005, such Base Rent\nshall be established by calculation of the 1% annual increase to establish the full Base\nRent. Thereafter, for each of such years, the Base Rent, after calculation of the 1%\nincrease, shall be reduced (\u201cLimited Annual Reduction\u201d) by $40,000 per year for\neach such year (Base Rent \u2014 Limited Annual Reduction = Adjusted Base Rent). This\nAdjusted Base Rent shall be payable in equal annual installments and shall be effective\nsolely for the lease years October 13, 2002 \u2014 October 12, 2003; October 13, 2003\nOctober 12, 2004; October 13, 2004 \u2014 October 12, 2005. \n\nBased\nupon the foregoing, Base Rent subject to the Limited Annual Reduction to achieve the\nAdjusted Base Rent shall be calculated as follows: \n\n Base Rental/Monthly Less Annual Base Adjusted Base/Rental\n Lease Year Installments Rental Adjustment Monthly Installments\n--------------------------- ------------------------------- ------------------------- --------------------------------\n10/13/02-10/12/03 $387,642.08/$32,303.51 ($40,000) $347,642.08/$28,970.12\n10/13/03-10/12/04 $391,518.50/$32,626.54 ($40,000) $351,518.50/$29,293.21\n10/10/04-10/12/05 $395,433.69/$32,952.81 ($40,000) $355,433.69/$29,619.47\n10/13/05 $399,388.03/$33,282.35 NONE NOT APPLICABLE\n\nCommencing\nOctober 13, 2005, the Lessee shall pay the Lessor $399,388.03 per year as Base Rent for\nthe Premises, in equal monthly installments of $33,282.35. For the remaining term of this\nLease, such Base Rent shall increase one (1%) percent annually on the anniversary of the\neffective date of this Lease as set forth in paragraph 1.2.",
+   "start_char": 46460
+  },
+  {
+   "clause_id": "C033:exA.s5",
+   "label": "exA.s5",
+   "heading": "Exhibit A > 5 Consideration for Amendment",
+   "text": "5. Consideration for Amendment. Clarion sought the reduction of Base Rent\n provided for herein from Landlord. As consideration therefor, and as an\n inducement to enter into this Amendment, Clarion has agreed that in addition to\n its other obligations under the Lease which shall continue unaffected by this\n Amendment, Clarion will issue to Landlord on April 13, 2003, April 13, 2004 and\n April 13, 2005, respectively, the number of shares of common stock of Clarion\n Technologies, Inc. that has an aggregate value of $20,000. The market value of a\n share shall be equal to the average price of the Clarion common stock as quoted\n in the OTC Pink Sheets for the thirty (30) days preceding the respective\n issuance date. The shares of stock to be issued will not be registered under the\n Securities Act of 1933, as amended (the \u201cAct\u201d), or registered under\n any state securities law and will be \u201crestricted securities\u201d as that\n term is defined in Rule 144 under the Act. The Landlord represents that it is an\n \u201caccredited investor\u201d as defined in Regulation D under the Act. \n\n\nExecuted as of October\n13, 2002. \n\nLANDLORD:\n\nCOUGAR DEVELOPMENT, LLC\n\nCLARION:\n\nCLARION TECHNOLOGIES, INC.\n\nBy: \n\n/s/ James A. Dykema\n\nJames A. Dykema for Developers, Inc.\n\nIts: Member\n\nBy: \n\n/s/ William Beckman\n\nWilliam Beckman\n\nIts: President",
+   "start_char": 48518
+  }
+ ]
+}

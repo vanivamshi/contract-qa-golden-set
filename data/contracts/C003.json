@@ -1,0 +1,200 @@
+{
+ "contract_id": "C003",
+ "meta": {
+  "contract_id": "C003",
+  "contract_type": "employment",
+  "company": "DANKA BUSINESS SYSTEMS PLC",
+  "cik": "894010",
+  "accession": "0000931763-03-001880",
+  "filename": "dex1042.txt",
+  "exhibit": "EX-10.42",
+  "form": "10-K",
+  "filed": "2003-06-10",
+  "url": "https://www.sec.gov/Archives/edgar/data/894010/000093176303001880/dex1042.txt",
+  "chars": "35318"
+ },
+ "clauses": [
+  {
+   "clause_id": "C003:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "<DOCUMENT>\n<TYPE>EX-10.42\n<SEQUENCE>5\n<FILENAME>dex1042.txt\n<DESCRIPTION>CHANGE OF CONTROL AGREEMENT DATED MARCH 28, 2003.\n<TEXT>\n<PAGE>\n\n Exhibit 10.42\n\n EMPLOYMENT AGREEMENT\n\n This Employment Agreement (the \"Employment Agreement\") is made and entered\ninto as of the 28 day of March, 2003, by and among Danka Office Imaging Company\n(\"Danka Office Imaging\"), Danka Business Systems PLC (\"Danka Business Systems\"),\nDanka Holding Company (\"Danka Holding\"), and Michael D. Popielec, an individual\n(\"Executive\"). Danka Office Imaging, Danka Business Systems, and Danka Holding\nare collectively referred to herein as the \"Company.\"\n\n WITNESSETH:\n\n WHEREAS, the Company wishes to assure itself of the services of Executive,\non the terms and conditions set forth herein; and Executive desires to be so\nemployed by the Company on said terms.\n\n NOW, THEREFORE, in consideration of the foregoing, and of the mutual\ncovenants and agreements herein contained, the parties agree as follows:",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C003:s1",
+   "label": "s1",
+   "heading": "1 EMPLOYMENT",
+   "text": "1. EMPLOYMENT. The Company hereby employs Executive, and Executive hereby\naccepts employment with the Company, all upon the terms and subject to the\nconditions set forth in this Employment Agreement.",
+   "start_char": 979
+  },
+  {
+   "clause_id": "C003:s2",
+   "label": "s2",
+   "heading": "2 CAPACITY AND DUTIES",
+   "text": "2. CAPACITY AND DUTIES. Executive shall be employed in the capacity of President\nand Chief Operating Officer, Danka International Group reporting to the Chief\nExecutive Officer of the ultimate PLC Holding Company and all of its\nsubsidiaries. Executive shall direct and oversee the management and operations\nof the Latin America, Canada and Australia business units.",
+   "start_char": 1180
+  },
+  {
+   "clause_id": "C003:s3",
+   "label": "s3",
+   "heading": "3 EMPLOYMENT TERM",
+   "text": "3. EMPLOYMENT TERM.\n\n (a) Term. Employment of Executive by the Company pursuant to this\n Employment Agreement shall begin on April 8, 2003 (the \"Commencement\n Date\"), and continue until terminated by either party as provided herein.\n The period during which Executive is employed by the Company pursuant to\n this Employment Agreement is referred to herein as the \"Term\" of this\n Employment Agreement.",
+   "start_char": 1547
+  },
+  {
+   "clause_id": "C003:s4",
+   "label": "s4",
+   "heading": "4 PLACE OF EMPLOYMENT",
+   "text": "4. PLACE OF EMPLOYMENT. Executive's principal place of work shall be located in\nthe St. Petersburg, Florida metropolitan area.",
+   "start_char": 1949
+  },
+  {
+   "clause_id": "C003:s5",
+   "label": "s5",
+   "heading": "5 COMPENSATION",
+   "text": "5. COMPENSATION.\n\n (a) Salary. Beginning on the Commencement Date and continuing during the\n Term, the Company shall pay Executive a base salary at the rate of\n $375,000.00 per annum (the \"Annual Base Salary\"), payable in a manner\n consistent with the Company's payroll\n\n\n<PAGE>\n\n procedures for U.S. salaried employees. The Human Resources Committee of\n the Board (the \"H.R. Committee\") shall review Executive's Annual Base\n Salary at least annually and may increase, but not decrease, the Annual\n Base Salary.\n\n (b) Performance Bonuses. In addition to the Annual Base Salary, Executive\n shall be entitled to receive an annual bonus under the performance bonus\n plan (the \"Performance Bonus Plan\") approved by the H.R. Committee at the\n beginning of each of the Company's Fiscal Years, starting with the Fiscal\n Year 2004, which begins April 1, 2003. Executive's bonus plan payments\n shall begin with the Company's first fiscal quarter. Upon the Company's\n achievement of one hundred percent (100%) of the budgeted target levels of\n the Performance Bonus Plan, the Company shall pay Executive a bonus of 50%\n of Executive's Base Salary. If the Company meets certain stretch objectives\n defined and set forth in the Performance Bonus Plan (as determined by the\n H.R. Committee), the Company will pay Executive additional bonuses in\n accordance with such Plan up to 110% of Executive's Base Salary. The\n Company shall pay any bonus earned by Executive in a lump sum cash payment,\n less applicable withholdings, as promptly after the end of the relevant\n accounting period as the H.R. Committee is able to certify the Company's\n achievement of the relevant financial goals, subject to any deferral\n election made by Executive under the terms of the Company's deferred\n compensation plan for U.S. executives.\n\n (c) Initial Bonuses. Executive shall receive a bonus of $200,000.00 within\n ten business (10) days of the Commencement Date, grossed up for tax\n purposes. Such bonus shall cover any and all relocation expenses, temporary\n living, and other related costs, except that Executive may receive\n reimbursement for temporary living expenses actually incurred not to exceed\n $3,000 per month for the first 3 months of employment. If Executive\n voluntarily resigns, or is terminated for cause, as defined herein,\n Executive shall reimburse Company an amount equal to the pro rata portion\n of the Bonus actually paid hereunder (using a two year period from the date\n of payment). (e.g. If Executive resigns 12 months from the date of\n execution of this Agreement, Executive shall pay Company 50% of bonuses\n received under this Section). The pro rata reimbursement hereunder shall be\n calculated using the date of payment of such bonuses as the commencement of\n the pro rata period.",
+   "start_char": 2077
+  },
+  {
+   "clause_id": "C003:s6",
+   "label": "s6",
+   "heading": "6 ADDITIONAL COMPENSATION AND BENEFITS",
+   "text": "6. ADDITIONAL COMPENSATION AND BENEFITS. During the Term, the Company shall pay\nto or provide Executive with the following additional compensation and benefits:\n\n (a) Stock Options.\n\n (i) Executive shall be eligible to participate in the Company's stock\n option plans available to the Company's employees in accordance with\n the terms and conditions of such plans.\n\n\n<PAGE>\n\n (ii) Executive shall receive from the Company a registered stock\n option grant as soon as practicable in the Company's next \"open\n period\" in the amount of 400,000 American Depository Shares (\"ADSs\")\n representing ordinary shares of Danka Business Systems PLC. Vesting of\n such options will be in accordance with the Company Stock Option Plan\n (1/3 per year for 3 years). The Company shall file a registration\n statement on Form S-8 with the Securities Exchange Commission such\n that all of the ADSs subject to the option grant shall be registered\n shares upon the exercise of the option.\n\n (iii) If Executive seeks to acquire by exercise of any stock option\n all or part of the shares that have become exercisable and the Company\n declines to allow him to acquire such shares, whether because the\n Company has not obtained shareholder approval for the option or\n otherwise, the Company shall pay Executive, within ten (10) days after\n his attempt to acquire such shares, (1) an amount equal to the\n difference between the number of shares Executive sought to acquire\n multiplied by the closing price for a share of the Company's common\n stock as of the date Executive sought to acquire such shares, on the\n one hand, and the option exercise price per share multiplied by the\n number of shares Executive sought to acquire, on the other hand, and\n (2) an additional payment sufficient to pay any federal, state, and\n local income tax and social security, or other employment tax on the\n amount paid under Section 6(a)(iii)(1), as well as any additional\n federal, state and local income tax and social security or other\n employment tax on any such gross-up payment, determined by using the\n top marginal rates of federal, state, and local income taxes and\n social security, or other employment taxes applicable to the\n Executive's taxable income in effect during the year of payment.\n\n (b) Executive Deferred Compensation Plan. Executive shall be eligible to\n participate in the Company's Executive deferred compensation plan in\n accordance with its terms and conditions.\n\n (c) Insurance. The Company shall provide Executive and his dependents with\n reasonable and adequate health, dental, short term disability, long term\n disability, and life insurance. Such insurance coverage shall be no less\n favorable than that from time to time made available to other senior\n executives of the Company located in the United States.\n\n (d) 401K Plan. Executive shall be entitled to participate in the Company's\n 401K plan in accordance with its terms and conditions.\n\n (e) Vacation. Executive shall be entitled to at least four (4) weeks of\n paid vacation during each year during the Term, prorated for partial years.\n Such vacation shall be subject to the Company's policies and procedures for\n senior executives.\n\n\n<PAGE>\n\n (f) Business Expenses. The Company shall promptly reimburse Executive for\n all reasonable, ordinary and necessary expenses he incurs in connection\n with his employment by the Company (including, but not limited to,\n automobile and other business travel, and customer entertainment expenses)\n on the same basis as other senior executives of the Company.\n\n (g) Indemnification. The Company will, to the fullest extent permitted by\n law, indemnify and hold Executive harmless from any and all liability\n (including, without limitation, judgments, fines, settlement payments,\n expenses, costs, and attorneys' fees) arising from his service as an\n employee, officer, or director of the Company. To the fullest extent\n permitted by law, if there is a potential or actual conflict of interest\n between the Company and Executive, the Company will advance legal fees and\n expenses to Executive for counsel selected by Executive in connection with\n any litigation, investigation, action, suit, or other proceeding related to\n Executive's employment with the Company or his performing services for the\n Company, whether as a director, officer, or employee of the Company. During\n the Term, the Company shall maintain adequate and reasonable Directors and\n Officers liability insurance naming Executive as an insured.\n\n (h) Other Employee Benefits. Executive shall also be entitled to any other\n fringe benefits, bonuses, and similar programs, including regular holidays,\n and shall be eligible to participate in all plans or arrangements\n maintained by the Company for the benefit of its employees, officers, or\n directors, including without limitation all compensation, welfare, bonus,\n incentive, retirement, thrift, pension, profit sharing, deferred\n compensation, employee loan, and insurance plans or arrangements. Executive\n shall at all times receive benefits no less favorable than those received\n by other senior executives.",
+   "start_char": 4859
+  },
+  {
+   "clause_id": "C003:s7",
+   "label": "s7",
+   "heading": "7 TERMINATION BY THE COMPANY OR BY EXECUTIVE",
+   "text": "7. TERMINATION BY THE COMPANY OR BY EXECUTIVE. This Employment Agreement may be\nterminated as follows:\n\n (a) By the Company.\n\n (i) For Cause. The Company may terminate this Employment Agreement and\n Executive's employment with the Company at any time for Cause (as\n defined in Section 9) (\"Cause Termination\"); provided, however, that\n the Company shall give Executive written notice of Cause Termination\n specifying the reason for the termination, and Executive shall have\n the opportunity to address the Board before he is terminated for\n Cause.\n\n (ii) By Company Notice. The Company may terminate this Employment\n Agreement and Executive's employment with the Company upon sixty (60)\n days written notice for any reason not included in the definition of\n Cause (\"Company Notice Termination\").\n\n\n<PAGE>\n\n (b) Death or Disability. This Employment Agreement and Executive's\n employment with the Company will terminate immediately upon Executive's\n death or Disability (as defined in Section 9) (\"Death or Disability\n Termination\"). If either party terminates Executive's employment due to\n Disability, the terminating party shall give the other party written notice\n to that effect.\n\n (c) By Executive.\n\n (i) For Good Reason. Executive may terminate this Employment Agreement\n and Executive's employment by the Company at any time for Good Reason\n (as defined in Section 9) (\"Good Reason Termination\"). In the event\n the Company disputes Executive's Good Reason Termination, the Company\n shall notify Executive in writing of such dispute within ten (10) days\n of receiving notice of such termination for Good Reason. If the\n Company does not so notify Executive within the ten (10) day period,\n the Company shall be deemed to have accepted Executive's determination\n of Good Reason.\n\n (ii) By Executive Notice. Executive may terminate this Employment\n Agreement and Executive's employment with the Company for any reason\n not included in the definition of Good Reason by giving the Company\n sixty (60) days written notice of such termination (\"Executive Notice\n Termination\").",
+   "start_char": 9973
+  },
+  {
+   "clause_id": "C003:s8",
+   "label": "s8",
+   "heading": "8 PAYMENTS UPON TERMINATION",
+   "text": "8. PAYMENTS UPON TERMINATION.\n\n (a) Company Notice Termination and Good Reason Termination. If the Company\n terminates Executive's employment for any reason other than for Cause (as\n defined in Section 9) or if Executive terminates his employment for Good\n Reason (as defined in Section 9), the Company shall pay to Executive\n (subject to Executive's execution of a reasonable, mutually agreeable\n Separation Agreement and Release of Claims and withholding of applicable\n taxes) a severance of two (2) times Executive's then current base salary\n plus, if such termination is within 12 months of the Commencement Date, two\n (2) times Executive's Target Bonus. If such termination occurs after 12\n months of employment, Executive shall be paid, in addition to the above\n base salary severance, two (2) times the actual target bonus earned over\n twelve (12) months immediately preceding such termination. Such severance\n shall be paid in equal installments over twenty-four (24) months on the\n Company's standard bi-weekly Company payroll dates, beginning one (1) month\n following the date of termination. The Company shall continue to provide\n Executive and his family, for a period of twenty-four (24) months after the\n date of termination, with the same insurance benefits coverage being\n provided to Executive under Section 6(c) on the date the notice of\n termination is given. Executive shall also be entitled to a pro-rata\n portion of the performance bonus under Section 5(b) to which he would have\n been entitled in the year of termination if his employment had not\n terminated.\n\n\n<PAGE>\n\n Executive shall also be entitled to any of his Annual Base Salary accrued\n through the date of termination, payments for any accrued but unused\n vacation for the year of termination any bonuses earned but not previously\n paid with respect to the accounting period of the Company most recently\n ended, and any vested benefits payable to Executive under the terms of any\n deferred compensation plan, 401K plan, stock option plan, or other benefit\n plans maintained by the Company in which Executive participated.\n Additionally, notwithstanding the terms of the Company's stock option\n plan(s), all stock options received by Executive shall become fully vested\n and immediately exercisable upon a Company Notice Termination or Good\n Reason Termination. Such stock options shall remain exercisable for a\n period of twenty-four (24) months. All of Executive's other unvested\n benefits, including, without limitation, any Company 401K contributions or\n profit sharing contributions, shall immediately vest upon a Company Notice\n Termination or Good Reason Termination.\n\n (b) Cause Termination and Executive Notice Termination. If Executive's\n employment is terminated by the Company for Cause (as defined in Section 9)\n or if Executive terminates his employment for any reason other than Good\n Reason (as defined in Section 9), Executive shall be entitled to receive\n any of his Annual Base Salary accrued through the date of termination, any\n accrued but unpaid vacation pay for the year of termination, any bonuses\n earned but not previously paid with respect to the accounting period of the\n Company most recently ended, and any vested benefits payable to Executive\n under the terms of any deferred compensation plan, 401K plan, stock option\n plan, or other plans maintained by the Company in which Executive\n participates. Notwithstanding the terms of the Company's stock option\n plan(s), Executive shall not forfeit any vested options upon a Cause\n Termination or Executive Notice Termination, and all such vested options\n shall remain exercisable for a period of at least twenty-four (24) months\n\n (c) Death or Disability Termination. If Executive's employment is\n terminated due to his death or Disability (as defined in Section 9), the\n Company will also continue to pay Executive (or his estate), as severance,\n the Annual Base Salary through the end of the month of termination.\n Executive (or his estate) shall also be entitled to receive any of his\n Annual Base Salary accrued through the date of termination, any accrued but\n unpaid vacation pay for the year of termination, any bonuses earned but not\n previously paid with respect to the accounting period of the Company most\n recently ended, and any vested benefits payable to Executive under the\n terms of any deferred compensation plan, 401K plan, stock option plan, or\n other plans maintained by the Company in which Executive participates. The\n Company shall continue to provide Executive (if Disabled) and his family,\n for a period of twenty-four (24) months after the date of termination, with\n the same insurance benefits required by Section 6(c) on the date Death or\n Disability Termination occurs. Additionally, notwithstanding the terms of\n the Company's stock option plans, all stock options received by Executive\n shall become fully vested and\n\n\n<PAGE>\n\n immediately exercisable upon a Death or Disability Termination. Such stock\n options shall remain exercisable for a period of not less than twenty-four\n (24) months. All of Executive's other unvested benefits, including, without\n limitation, any Company 401K contributions or profit sharing contributions,\n shall immediately vest upon a Death or Disability Termination.",
+   "start_char": 12051
+  },
+  {
+   "clause_id": "C003:s9",
+   "label": "s9",
+   "heading": "9 DEFINITIONS",
+   "text": "9. DEFINITIONS. In addition to the words and terms elsewhere defined in this\nEmployment Agreement, certain capitalized words and terms used in this\nEmployment Agreement shall have the meanings given to them by the definitions\nand descriptions in this Section 9 unless the context or use indicates another\nor different meaning or intent, and such definition shall be equally applicable\nto both the singular and plural forms of any of the capitalized words and terms\nherein defined. The following words and terms are defined terms under this\nEmployment Agreement:\n\n (a) Cause. For purposes of this Employment Agreement, the term \"Cause\"\n shall mean and be limited to:\n\n (i) Executive was convicted of a felony or entered a guilty or nolo\n contendere plea to such a crime;\n\n (ii) Executive was convicted of any lesser crime committed in\n connection with the performance of his duties hereunder involving\n dishonesty, fraud or moral turpitude; or\n\n (iii) Executive's persistent and willful misconduct or gross\n negligence in, performing his material duties in accordance with\n Section 2 herein (other than any such failure resulting from\n Executive's Disability, as defined herein) which gross negligence or\n willful misconduct has a material adverse effect on the Company. For\n purposes of this Agreement, an act or failure to act on Executive's\n part shall be considered \"willful\" if it was done or omitted to be\n done by Executive not in good faith, and shall not include any act or\n failure to act resulting from any incapacity of Executive.\n\n (b) Disability. For purposes of this Employment Agreement, the term\n \"Disability\" shall mean the inability of Executive to perform Executive's\n essential duties and responsibilities (even with reasonable accommodation)\n under this Employment Agreement for a period of one hundred and eighty\n (180) consecutive days during any twelve (12) month period by reason of\n Executive's mental or physical disability. Both the Company and Executive\n may appoint a qualified physician to determine whether Executive is\n Disabled. If those physicians cannot agree, the physicians shall mutually\n appoint a third qualified physician, whose determination of whether\n Executive has a Disability shall be final.\n\n\n<PAGE>\n\n (c) Good Reason. For purposes of this Employment Agreement, the term \"Good\n Reason\" shall mean:\n\n (i) the Company materially breaches a term of this Employment\n Agreement (including, without limitation, the failure of the Company\n to pay or provide Executive any of the compensation or benefits to\n which he is entitled under this Employment Agreement), which breach\n was not corrected by the Company within thirty (30) days after\n receiving written notice of such breach from Executive;\n\n (ii) the relocation of Executive's principal office, without\n Executive's prior written consent, more than forty (40) miles away\n from the Company's current headquarters in St. Petersburg, Florida.;\n\n (iii) the Company's reduction of Executive's compensation and/or\n benefits hereunder without Executive's prior written consent;\n\n (iv) any removal of Executive from, or the failure to appoint, elect,\n reappoint, or reelect Executive to, the positions of President\n International Group, or a position of comparable responsibility and\n scope, or any material change in Executive's status, title,\n authorities or responsibilities (including reporting responsibilities)\n which represents a demotion from Executive's status, title, position\n or responsibilities (including reporting responsibilities).\n\n (v) the failure of the H.R. Committee to set reasonably attainable\n budgeted target levels and objectives in the Performance Bonus Plan.\n\n (vi) any removal of Executive from the reporting relationship to the\n current Chief Executive Officer (unless due to Executive's appointment\n as Chief Executive Officer) as defined in Section 2 hereof; however,\n in the event Executive terminates employment for Good Reason as\n defined in this subsection 9 (c)(vi), Executive shall, if within 30\n days and upon 90 days written notice, receive as full compensation\n (and in lieu of any severance payments provided in Section 8(a)\n hereof) therefor:\n\n . a release of any pro rata reimbursement liability under",
+   "start_char": 17341
+  },
+  {
+   "clause_id": "C003:s5~2",
+   "label": "s5~2",
+   "heading": "5 (c ) of this Agreement, and",
+   "text": "Section 5 (c ) of this Agreement, and\n . the full vesting of any stock options awarded to the date of\n termination, which options shall remain exercisable for a\n period of 24 months following the termination date.\n . Twenty-four (24) months of insurance benefits coverage as\n provided in Section 6(c).\n\n\n<PAGE>\n\n (d) Restricted Area. For purposes of this Employment Agreement, the term\n \"Restricted Area\" shall mean the entire world.",
+   "start_char": 21578
+  },
+  {
+   "clause_id": "C003:s10",
+   "label": "s10",
+   "heading": "10 NON-COMPETITION AND CONFIDENTIALITY",
+   "text": "10. NON-COMPETITION AND CONFIDENTIALITY.\n\n (a) Non-Competition. During the Term and for a period of twenty-four (24)\n months following the termination of Executive's employment hereunder for\n Good Cause or without Good Reason, Executive shall not, in the Restricted\n Area, directly or indirectly, enter the employ of, or render any services\n to, any person, firm or corporation engaged in any business competitive\n with the businesses engaged in by the Company, any constituent partners of\n the Company or any of their respective parents, subsidiaries or affiliates;\n further, Executive shall not engage in such business, directly or\n indirectly, as an individual, partner, shareholder, director, officer,\n principal, agent, employee, trustee, consultant, or any other relationship\n or capacity; provided, however, that nothing contained in this Section 10\n shall be deemed to prohibit Executive from acquiring, solely as an\n investment, a less than five percent (5%) interest in the equity of any\n publicly traded corporation or limited partnership. This provision shall\n specifically include but not be limited to Xerox, Ikon, Hewlett-Packard,\n Lexmark, Imagistics and Global Imaging Services. Executive may request\n Company's consent to work for a non-competing division of any other\n Company, which consent shall not be unreasonably withheld.\n\n (b) Non-Solicitation of Employees. During the Term and for a period of\n twenty-four (24) months following the termination of Executive's employment\n hereunder for Good Cause or without Good Reason, Executive, except within\n the course of the performance of his duties hereunder, shall not solicit\n for employment any current employee of the Company, any constituent\n partner of the Company, or any of their respective parents, subsidiaries,\n or affiliates, if Executive has had material business contact with such\n individual during the Term.\n\n (c) Confidentiality. Executive shall not, at any time hereafter, disclose\n to any person, firm or corporation or otherwise use any confidential\n information regarding the customers, suppliers, market arrangements, or\n methods of operations of the Company, any constituent partner of the\n Company or any of their respective parents, subsidiaries, or affiliates or\n any other information of the Company, any constituent partner of the\n Company or any of their respective parents, subsidiaries or affiliates,\n except to the extent necessary to conduct the business of the Company, or\n to comply with law or the valid order of a governmental agency or court of\n competent jurisdiction. Without limiting the generality of the foregoing,\n the Parties acknowledge and agree that all information not otherwise\n generally known to the public relating to each of (i) this Agreement, or\n (ii) the Company, any constituent partner of the Company or any of their\n respective parents, subsidiaries, or affiliates, is confidential and\n proprietary and is not to be disclosed, to any persons or entities or\n otherwise used, except to the extent necessary to conduct the business of\n the Company, or to comply with law or the valid order of a governmental\n agency or court of competent jurisdiction.\n\n\n<PAGE>\n\n (d) Rights to Innovations. Any invention, improvement, design, development\n or discovery conceived, developed, invented or made by Executive, alone or\n with others, during his employment hereunder and applicable to the business\n of the Company, its parents, subsidiaries or affiliates shall become the\n sole and exclusive property of the Company. Executive shall (i) disclose\n the same completely and promptly to the Company, (ii) execute all documents\n requested by the Company in order to vest in the Company the entire right,\n title and interest, in and to the same, (iii) execute all documents\n required by the Company for the filing, and prosecuting of such\n applications for patents, copyrights and/or trademarks, which the Company,\n in its sole discretion, may desire to prosecute, and (iv) provide to the\n Company, at the Company's expense, all assistance it may reasonably require\n including, without limitation, the giving of testimony in any suit, action\n or proceeding, in order to obtain, maintain and protect the Company's\n rights therein and thereto.\n\n (e) Injunctive Relief. Any breach or threatened breach by Executive of any\n provision of this Section 10 shall cause the Company irreparable harm which\n cannot be remedied solely by damages. In the event of a breach or\n threatened breach by Executive of any of the provisions of this Section 10,\n the Company shall be entitled to injunctive relief restraining Executive.\n Nothing herein shall be construed as prohibiting the Company from pursuing\n any other remedies available at law or in equity in the event of such\n breach or threatened breach, including the recovery of damages.",
+   "start_char": 22014
+  },
+  {
+   "clause_id": "C003:s11",
+   "label": "s11",
+   "heading": "11 SUCCESSORS",
+   "text": "11. SUCCESSORS. This Employment Agreement shall be binding on the Company and\nany successor to its business or to a majority of its business assets and the\nCompany shall require any successor in interest (whether direct or indirect, by\npurchase, merger, consolidation, or otherwise) to expressly assume and agree to\nperform this Employment Agreement; provided, however, that no such assumption\nshall relieve the Company of its obligations hereunder.",
+   "start_char": 26854
+  },
+  {
+   "clause_id": "C003:s12",
+   "label": "s12",
+   "heading": "12 BINDING EFFECT",
+   "text": "12. BINDING EFFECT. This Employment Agreement shall inure to the benefit of and\nbe enforceable by Executive's personal and legal representatives, executors,\nadministrators, successors, heirs, distributees, devisees and legatees.",
+   "start_char": 27305
+  },
+  {
+   "clause_id": "C003:s13",
+   "label": "s13",
+   "heading": "13 MODIFICATION AND WAIVER",
+   "text": "13. MODIFICATION AND WAIVER. No provision of this Employment Agreement may be\nmodified, waived or discharged unless such waiver, modification or discharge is\nagreed to in a writing that specifies the specific provision affected, which\nwriting shall be signed by Executive and such officer of the Company as may be\nspecifically designated by the Board. No waiver by either party hereto at any\ntime of any breach by the other party hereto of, or compliance with, any\ncondition or provision of this Employment Agreement to be performed by such\nother party shall be deemed a waiver of similar or dissimilar provisions or\nconditions at the same or at any prior or subsequent time.",
+   "start_char": 27535
+  },
+  {
+   "clause_id": "C003:s14",
+   "label": "s14",
+   "heading": "14 AMENDMENTS",
+   "text": "14. AMENDMENTS. No amendments or variations of the terms and conditions of this\nEmployment Agreement shall be valid unless the same is in a writing that\nspecifies the term or\n\n\n<PAGE>\n\ncondition affected, which writing is signed by Executive and such officer of the\nCompany as may be specifically designated by the Board.",
+   "start_char": 28212
+  },
+  {
+   "clause_id": "C003:s15",
+   "label": "s15",
+   "heading": "15 SEVERABILITY",
+   "text": "15. SEVERABILITY. The invalidity or unenforceability of any provision of this\nEmployment Agreement, whether in whole or in part, shall not in any way affect\nthe validity and/or enforceability of any other provision herein contained. Any\ninvalid or unenforceable provision shall be deemed severable to the extent of\nany such invalidity or unenforceability.",
+   "start_char": 28535
+  },
+  {
+   "clause_id": "C003:s16",
+   "label": "s16",
+   "heading": "16 ENTIRE AGREEMENT",
+   "text": "16. ENTIRE AGREEMENT. This Employment Agreement sets forth the entire agreement\nand understanding of the Company and Executive in respect of the terms and\nconditions of Executive's employment after the Commencement Date, and supersedes\nall prior employment agreements, covenants or representations or warranties,\nwhether oral or written, made by the parties. or any representative of the\nCompany, with respect to such terms and conditions of employment; provided,\nhowever, that this Employment Agreement does not supersede or affect the Change\nof Control Agreement between Executive and the Company.",
+   "start_char": 28892
+  },
+  {
+   "clause_id": "C003:s17",
+   "label": "s17",
+   "heading": "17 NOTICES",
+   "text": "17. NOTICES. All notices, communications and deliveries hereunder shall be made\nin writing signed by or on behalf of the party making the same and shall be\ndelivered (a) personally; (b) by telecopy transmission with a copy sent by U.S.\nmail, first class, postage prepaid; (c) by registered or certified mail (return\nreceipt requested); or (d) by any national overnight courier service (with\npostage and other fees prepaid). All such notices, communications, and delivers\nshall be addressed as follows:\n\n If to the Company:\n\n Danka Office Imaging Company\n 11201 Danka Circle North\n St. Petersburg, Florida 33716\n Attn: General Counsel\n Telephone No.: (727) 579-2801\n Telecopy No.: (727) 579-2880\n\n and:\n\n Danka Business Systems PLC\n Masters House\n 107 Hammersmith Road\n London, England w14 OQH\n Attn: Secretary\n\n\n<PAGE>\n\n If to the Executive:\n\n Michael D. Popielec\n 6585 Nicholas Boulevard, #1104\n Naples, Florida 34108\n Telephone No.: (239) 596-4176\n Telecopy No: (239) 596-4205\n\n with a copy to:\n\n Paul M. Ritter\n Kronish Lieb Weiner & Hellman LLP\n 1114 Avenue of the Americas\n New York, N.Y. 10036\n Telephone - (212) 479-6198\n Facsimile - (212) 479-6275\n\nor to such other representative or at such other address of a party as such\nparty hereto may furnish to the other parties in writing. Any such notice,\ncommunication or delivery shall be deemed given or made (a) on the date of\ndelivery if delivered in person (by courier service or otherwise), (b) upon\ntransmission by facsimile if receipt is confirmed by telephone, provided\ntransmission is made during regular business hours, or if not, the next business\nday, or (c) on the fifth (5th) business day after it is mailed by registered or\ncertified mail.",
+   "start_char": 29493
+  },
+  {
+   "clause_id": "C003:s18",
+   "label": "s18",
+   "heading": "18 GOVERNING LAW",
+   "text": "18. GOVERNING LAW. This Employment Agreement shall be construed and enforced\npursuant to the laws of the State of Florida.",
+   "start_char": 31203
+  },
+  {
+   "clause_id": "C003:s19",
+   "label": "s19",
+   "heading": "19 ARBITRATION",
+   "text": "19. ARBITRATION. Any controversy or claim arising out of or relating to this\nEmployment Agreement or the breach thereof, other than a claim for injunctive\nrelief, shall be settled by arbitration in accordance with the Employment\nArbitration Rules of the American Arbitration Association (the \"Rules\") in\neffect at the time demand for arbitration is made by any party. This arbitration\nshall be conducted before three (3) arbitrators. One arbitrator shall be named\nby the Company, a second shall be named by Executive, and the third arbitrator\nshall be named by the two arbitrators so chosen. In the event that the third\narbitrator is not agreed upon, he or she shall be named by the American\nArbitration Association. The arbitration shall occur in St. Petersburg, Florida\nor such other location as may be mutually agreed to by the Company and\nExecutive. The award made by all or a majority of the panel of arbitrators shall\nbe final and binding, and judgment may be entered in any court of law having\ncompetent jurisdiction. The award is subject to confirmation, modification,\ncorrection, or vacation only as explicitly provided in Title 9 of the United\nStates Code, as amended.\n\n\n<PAGE>",
+   "start_char": 31327
+  },
+  {
+   "clause_id": "C003:s20",
+   "label": "s20",
+   "heading": "20 NO MITIGATION OR OFFSET",
+   "text": "20. NO MITIGATION OR OFFSET. Executive shall not be required to mitigate the\namount of any severance or termination payment provided for in this Employment\nAgreement by seeking other employment or otherwise, nor shall the amount of any\npayment or benefit provided for in this Employment Agreement be reduced by any\ncompensation or income Executive may receive from any source. In addition, no\npayments to Executive under this Employment Agreement may be subject to any\noffset or setoff due to any claim the Company, or its parents, affiliates, or\nsubsidiaries, may have against Executive.",
+   "start_char": 32516
+  },
+  {
+   "clause_id": "C003:s21",
+   "label": "s21",
+   "heading": "21 ATTORNEYS' FEES",
+   "text": "21. ATTORNEYS' FEES. The Company will promptly reimburse Executive for all\nreasonable attorneys' fees (for counsel selected by Executive) and expenses\narising out of the negotiation of this Employment Agreement, as well as any\ndispute under or in connection with this Employment Agreement (whether\nlitigation or arbitration) to the extent Executive is the prevailing party.\nExecutive shall in no way be responsible or liable for the Company's attorneys'\nfees and expenses in any dispute arising under or in connection with this\nEmployment Agreement, and no award or order relating to this Employment\nAgreement shall award the Company its attorneys' fees.",
+   "start_char": 33106
+  },
+  {
+   "clause_id": "C003:s22",
+   "label": "s22",
+   "heading": "22 SOURCE OF PAYMENTS",
+   "text": "22. SOURCE OF PAYMENTS. All salary, bonus, severance, and all other payments to\nExecutive under this Employment Agreement shall be paid to Executive by the\nCompany through its U.S. payroll system and shall be made in cash in U.S.\ndollars. If the Company should fail to make any such payment to Executive when\ndue, Danka Office Imaging, Danka Holding, and Danka Business Systems shall be\njointly and severally liable to Executive for such payments.",
+   "start_char": 33762
+  },
+  {
+   "clause_id": "C003:s23",
+   "label": "s23",
+   "heading": "23 REPRESENTATION",
+   "text": "23. REPRESENTATION. The Company represents and warrants that it is fully\nauthorized and empowered to enter into this Employment Agreement and that the\nperformance of its obligations under this Employment Agreement will not violate\nany agreement between it and any other person, firm, or organization.",
+   "start_char": 34211
+  },
+  {
+   "clause_id": "C003:s24",
+   "label": "s24",
+   "heading": "24 COUNTERPARTS",
+   "text": "24. COUNTERPARTS. This Employment Agreement may be executed in more than one (1)\ncounterpart and each counterpart shall be considered an original.\n\n IN WITNESS WHEREOF, this Employment Agreement has been duly executed by the\nCompany and Executive as of the date first above written.\n\n SIGNATURES ON FOLLOWING PAGE\n\n\n<PAGE>\n\n DANKA BUSINESS SYSTEMS PLC\n\n By: /s/ Illegible\n ----------------------------\n Name: Illegible\n Title: CEO\n\n DANKA HOLDING COMPANY\n\n By: /s/ Illegible\n ----------------------------\n Name: Illegible\n Title: CEO\n\n DANKA OFFICE IMAGING COMPANY\n\n By: /s/ Illegible\n ----------------------------\n Name: Illegible\n Title: CEO\n\n EXECUTIVE\n\n /s/ Michael D. Popielec\n --------------------------------\n Michael D. Popielec\n\n\n</TEXT>\n</DOCUMENT>",
+   "start_char": 34513
+  }
+ ]
+}

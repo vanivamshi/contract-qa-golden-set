@@ -1,0 +1,431 @@
+{
+ "contract_id": "C023",
+ "meta": {
+  "contract_id": "C023",
+  "contract_type": "license",
+  "company": "EPIX MEDICAL INC",
+  "cik": "1027702",
+  "accession": "0000912057-01-533369",
+  "filename": "a2059918zex-10_1.txt",
+  "exhibit": "EX-10.1",
+  "form": "8-K",
+  "filed": "2001-09-25",
+  "url": "https://www.sec.gov/Archives/edgar/data/1027702/000091205701533369/a2059918zex-10_1.txt",
+  "chars": "55844"
+ },
+ "clauses": [
+  {
+   "clause_id": "C023:preamble",
+   "label": "preamble",
+   "heading": "Preamble",
+   "text": "<DOCUMENT>\n<TYPE>EX-10.1\n<SEQUENCE>3\n<FILENAME>a2059918zex-10_1.txt\n<DESCRIPTION>EXHIBIT 10.1\n<TEXT>\n<PAGE>\n\n Exhibit 10.1\n\n WORLDWIDE LICENSE AGREEMENT\n\nThis WORLDWIDE LICENSE AGREEMENT (this \"License Agreement\"), effective as of\nSeptember 25, 2001 (the \"Effective Date\"), is between BRACCO IMAGING S.P.A., an\nItalian corporation having a principal place of business at Via Egidio Folli, n.\n50, 20134 Milan (\"Bracco\"), on one side; and EPIX MEDICAL, INC., a Delaware\ncorporation, having a principal place of business at 71 Rogers Street,\nCambridge, MA 02142, USA (\"EPIX\"), on the other side. Bracco and EPIX may be\nreferred to separately as a \"Party\" or collectively as the \"Parties.\"\n\n RECITALS\n\n WHEREAS, EPIX has certain rights under certain patents and patent\napplications owned by The General Hospital Corporation, doing business as\nMassachusetts General Hospital (\"GH\"), pursuant to an Amended and Restated\nLicense Agreement dated July 10, 1995, as amended, between EPIX and GH;\n\n WHEREAS, Bracco possesses certain rights relating to Licensed\nProduct(s) (defined below);\n\n WHEREAS, the Parties are involved in several disputes now pending\nbefore European and Japanese authorities with respect to Licensed Products and\nLicensed Patents (defined below);\n\n WHEREAS, the Parties have agreed to resolve the several disputes now\npending before European and Japanese authorities as more fully set forth in a\nSettlement and Release Agreement dated September 25, 2001;\n\n WHEREAS, EPIX is willing to grant Bracco a worldwide nonexclusive\nsublicense under the Licensed Patents and a worldwide nonexclusive license under\nthe EPIX Patents (defined below); and\n\n WHEREAS, Bracco is willing to accept from EPIX a worldwide nonexclusive\nsublicense under the Licensed Patents and a worldwide nonexclusive license under\nthe EPIX Patents.\n\n NOW THEREFORE, in consideration of the foregoing and the covenants and\npromises contained in this License Agreement, the Parties hereto hereby agree as\nfollows:\n\n ARTICLE 1\n\n DEFINITIONS\n\n For purposes of this License Agreement, the terms defined in this\nArticle shall have the meanings specified below. These terms are intended to\nencompass both the singular and plural forms.\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>",
+   "start_char": 0
+  },
+  {
+   "clause_id": "C023:s1.1",
+   "label": "s1.1",
+   "heading": "Article 1 > 1.1 \"AFFILIATE\" shall mean a corporation or other legal entity that",
+   "text": "1.1 \"AFFILIATE\" shall mean a corporation or other legal entity that\ncontrols, is controlled by, or is under common control with a Party to this\nLicense Agreement. For purposes of this definition, \"control\" means the\nownership, directly or indirectly, of more than fifty percent (50%) of the\noutstanding equity securities of a corporation which are entitled to vote in the\nelection of directors or more than fifty percent (50%) interest in the net\nassets or profits of an entity which is not a corporation. For the purposes of\nthis definition, Bracco Affiliates shall include those Affiliates that are, or\nwill become, Sublicensees of this Worldwide License Agreement and shall\ninitially include the entities identified on Exhibit 1 and any future similarly\norganized Bracco Affiliates.",
+   "start_char": 2444
+  },
+  {
+   "clause_id": "C023:s1.2",
+   "label": "s1.2",
+   "heading": "Article 1 > 1.2 \"BRACCO\" shall mean Bracco identified as a Party above",
+   "text": "1.2 \"BRACCO\" shall mean Bracco identified as a Party above.",
+   "start_char": 3232
+  },
+  {
+   "clause_id": "C023:s1.3",
+   "label": "s1.3",
+   "heading": "Article 1 > 1.3 \"BRACCO NET SALES\" shall mean the amounts invoiced or otherwise",
+   "text": "1.3 \"BRACCO NET SALES\" shall mean the amounts invoiced or otherwise\ncharged on the sales of Licensed Products by Bracco or its Affiliates to\nUnaffiliated Third Parties in bona fide arms' length transactions: less (a)\ntrade, cash and quantity discounts, including charge backs, rebates, premiums,\nallowances and any other deduction actually granted to the Unaffiliated Third\nParties; (b) sales and excise taxes and duties and any other governmental\ncharges imposed upon the importation, use or sale of the Licensed Products\nactually charged to the Unaffiliated Third Parties; (c) freight, insurance and\nother transportation charges actually charged to the Unaffiliated Third Parties;\n(d) amounts repaid or credited by reason of rejections, defects, outdating,\nprice differences, recalls or returns, or because of retroactive price\nreductions, or due to governmental laws or regulations requiring rebates\nactually granted to the Unaffiliated Third Parties; and (e) a three percent (3%)\nflat deduction to cover other expenses and deductions not otherwise accounted\nfor. Except pursuant to 1.3(e), any and all deductions used in the calculations\nof Bracco Net Sales are allowable only to the extent that they have already been\nincluded in the amounts invoiced or otherwise charged or granted on the sales of\nLicensed Products by Bracco or its Affiliates to Unaffiliated Third Parties in\nbona fide arms' length transactions. Calculations of Bracco Net Sales shall be\nin accordance with generally accepted accounting standards of the countries in\nwhich the Licensed Products are sold. No deductions of any kind whatsoever shall\nbe made in respect of sales of Licensed Products made prior to January 1, 2001,\nas the royalties in respect of such sales have been determined solely in\naccordance with Section 2.4(a) hereof.",
+   "start_char": 3294
+  },
+  {
+   "clause_id": "C023:s1.4",
+   "label": "s1.4",
+   "heading": "Article 1 > 1.4 \"EPIX\" shall mean EPIX identified as a Party above and any EPIX",
+   "text": "1.4 \"EPIX\" shall mean EPIX identified as a Party above and any EPIX\nAffiliate.",
+   "start_char": 5110
+  },
+  {
+   "clause_id": "C023:s1.5",
+   "label": "s1.5",
+   "heading": "Article 1 > 1.5 \"EPIX PATENTS\" shall mean any and all patents and patent",
+   "text": "1.5 \"EPIX PATENTS\" shall mean any and all patents and patent\napplications covering the Licensed Products, other than the Licensed Patents,\nthat are currently or may hereafter be owned, obtained, acquired, purchased by\nor licensed to, with a right to sublicense, or in any way under the control or\nat the disposal of EPIX, including any division, renewal, continuation,\ncontinuation-in-part, extension, reissue, reexamination, substitution,\nconfirmation, registration, revalidation, supplementary protection certificate\nor any extension or additions thereto.",
+   "start_char": 5191
+  },
+  {
+   "clause_id": "C023:s1.6",
+   "label": "s1.6",
+   "heading": "Article 1 > 1.6 \"FDA APPROVAL\" shall mean that a Licensed Product has been approved",
+   "text": "1.6 \"FDA APPROVAL\" shall mean that a Licensed Product has been approved\nfor immediate nationwide sale by the U.S. Food and Drug Administration.\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>",
+   "start_char": 5751
+  },
+  {
+   "clause_id": "C023:s1.7",
+   "label": "s1.7",
+   "heading": "Article 1 > 1.7 \"LICENSED PATENTS\" shall mean all patents and patent applications",
+   "text": "1.7 \"LICENSED PATENTS\" shall mean all patents and patent applications\nowned by GH listed on Exhibit 2 of this License Agreement and licensed to EPIX,\nincluding any division, renewal, continuation, continuation-in-part, extension,\nreissue, reexamination, substitution, confirmation, registration, revalidation,\nsupplementary protection certificate or any extension or additions thereto.",
+   "start_char": 6133
+  },
+  {
+   "clause_id": "C023:s1.8",
+   "label": "s1.8",
+   "heading": "Article 1 > 1.8 \"LICENSED PRODUCTS\" shall mean any pharmaceutical product or",
+   "text": "1.8 \"LICENSED PRODUCTS\" shall mean any pharmaceutical product or\nformulation sold by Bracco or its Affiliates comprising the drug substance\nhaving the chemical name (4-carboxy-5, 8, 11-tris\n(carboxymethyl)-1-phenyl-2-oxa-5, 8, 11-triazatridecan-13-oato (5-)) gadolinate\n(2-) dihydrogen, including but not limited to the product identified by Bracco's\ntrademark \"MultiHance\" and having the CAS Registry Number 127000-20-8; and\nintermediates used in making, methods of preparing and methods of using such\nproduct or formulation, that, absent the license provided in this License\nAgreement, would be an infringement of a Valid Claim of the Licensed Patents.",
+   "start_char": 6521
+  },
+  {
+   "clause_id": "C023:s1.9",
+   "label": "s1.9",
+   "heading": "Article 1 > 1.9 \"NAMED ENTITIES\" shall mean those entities involved in the",
+   "text": "1.9 \"NAMED ENTITIES\" shall mean those entities involved in the\nactions/disputes described in Exhibit 4 of the S/R Agreement, excluding EPIX and\nGH.",
+   "start_char": 7178
+  },
+  {
+   "clause_id": "C023:s1.10",
+   "label": "s1.10",
+   "heading": "Article 1 > 1.10 \"PRIME RATE\" shall mean the prime rate of interest as published in",
+   "text": "1.10 \"PRIME RATE\" shall mean the prime rate of interest as published in\nthe Wall Street Journal on the first business day of each calendar quarter.",
+   "start_char": 7328
+  },
+  {
+   "clause_id": "C023:s1.11",
+   "label": "s1.11",
+   "heading": "Article 1 > 1.11 \"S/R AGREEMENT\" shall mean the Settlement and Release Agreement",
+   "text": "1.11 \"S/R AGREEMENT\" shall mean the Settlement and Release Agreement\nentered into by EPIX, Bracco and GH on September 25, 2001.",
+   "start_char": 7478
+  },
+  {
+   "clause_id": "C023:s1.12",
+   "label": "s1.12",
+   "heading": "Article 1 > 1.12 \"SUBLICENSEE\" shall mean an Affiliate of Bracco who obtains a",
+   "text": "1.12 \"SUBLICENSEE\" shall mean an Affiliate of Bracco who obtains a\nsublicense under the Licensed Patents pursuant to Section 2.2 of this License\nAgreement.",
+   "start_char": 7608
+  },
+  {
+   "clause_id": "C023:s1.13",
+   "label": "s1.13",
+   "heading": "Article 1 > 1.13 \"TERRITORY\" shall mean any country in the world in which a",
+   "text": "1.13 \"TERRITORY\" shall mean any country in the world in which a\nLicensed Patent has issued and a Valid Claim is in effect. Exhibit 5 lists the\ncountries in which a Licensed Patent has issued with reference to the time of\nexecution of this Agreement.",
+   "start_char": 7766
+  },
+  {
+   "clause_id": "C023:s1.14",
+   "label": "s1.14",
+   "heading": "Article 1 > 1.14 \"THIRD PARTIES\" shall mean any entities other than EPIX, Bracco",
+   "text": "1.14 \"THIRD PARTIES\" shall mean any entities other than EPIX, Bracco\nor a Bracco Affiliate.",
+   "start_char": 8018
+  },
+  {
+   "clause_id": "C023:s1.15",
+   "label": "s1.15",
+   "heading": "Article 1 > 1.15 \"UNAFFILIATED THIRD PARTIES\" shall mean any Third Party and shall",
+   "text": "1.15 \"UNAFFILIATED THIRD PARTIES\" shall mean any Third Party and shall\ninclude without limitation the joint venture partner, company or other entity\nthat also has non-controlling outstanding equity securities of a Bracco\nAffiliate or has a non-controlling interest in the net assets or profits of an\nentity which is a Bracco Affiliate, such as Eisai Ltd. Co. or Byk Gulden Lomberg\nChemische Fabrik, GmbH or is a parent or affiliate of such entity.",
+   "start_char": 8112
+  },
+  {
+   "clause_id": "C023:s1.16",
+   "label": "s1.16",
+   "heading": "Article 1 > 1.16 \"VALID CLAIM\" shall mean a claim in an issued, unexpired Licensed",
+   "text": "1.16 \"VALID CLAIM\" shall mean a claim in an issued, unexpired Licensed\nPatent as so provided for by this License Agreement, that, absent the license\nprovided in this License Agreement, would be infringed by the Licensed Products,\nthat (i) has not been finally cancelled, withdrawn, abandoned or rejected by any\nadministrative agency or other body of competent jurisdiction, (ii) has not been\nrevoked, held invalid, or declared unpatentable or unenforceable in\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\na decision of a court or other body of competent jurisdiction that is\nunappealable or unappealed within the time allowed for appeal, (iii) has not\nbeen rendered unenforceable through disclaimer or otherwise, or (iv) is not lost\nthrough an interference proceeding.",
+   "start_char": 8562
+  },
+  {
+   "clause_id": "C023:s1.17",
+   "label": "s1.17",
+   "heading": "Article 1 > 1.17 \"LICENSE AGREEMENT\" shall mean this Worldwide License Agreement",
+   "text": "1.17 \"LICENSE AGREEMENT\" shall mean this Worldwide License Agreement\nbetween Bracco and EPIX, as of its Effective Date.\n\n ARTICLE 2\n\n WORLDWIDE NONEXCLUSIVE SUBLICENSE UNDER THE LICENSED PATENTS AND WORLDWIDE\n NONEXCLUSIVE LICENSE UNDER THE EPIX PATENTS",
+   "start_char": 9525
+  },
+  {
+   "clause_id": "C023:s2.1",
+   "label": "s2.1",
+   "heading": "Article 2 > 2.1 GRANT OF LICENSE",
+   "text": "2.1 GRANT OF LICENSE. EPIX hereby grants to Bracco, and Bracco hereby\naccepts, a worldwide nonexclusive sublicense under the Licensed Patents and a\nworldwide nonexclusive license under the EPIX Patents to conduct research and to\ndevelop, use, make, have made, import or export, manufacture, have manufactured,\noffer for sale, sell and/or have sold, advertise and promote the Licensed\nProducts in the Territory. It is agreed and understood that decisions regarding\nsuch activities will be made by Bracco at its sole discretion. Bracco has\nreceived approval for marketing Licensed Products in the Territory in the\ncountries of Austria, Belgium, France, Germany, Italy, Luxembourg, Sweden, The\nNetherlands and the United Kingdom, and shall provide written notice to EPIX\nwithin thirty (30) days from the approval date if and when Licensed Products are\napproved for marketing in any other country in the Territory.",
+   "start_char": 9781
+  },
+  {
+   "clause_id": "C023:s2.2",
+   "label": "s2.2",
+   "heading": "Article 2 > 2.2 SUBLICENSES",
+   "text": "2.2 SUBLICENSES. Bracco shall have the limited right to grant\nsublicenses under the Licensed Patents and the EPIX Patents as set forth in\nSection 2.1 hereof solely to Bracco's Affiliates. Bracco has listed its current\nSublicensees on Exhibit 1 and shall provide EPIX with an updated list quarterly\nof the names and addresses of all newly appointed Sublicensees.",
+   "start_char": 10694
+  },
+  {
+   "clause_id": "C023:s2.3",
+   "label": "s2.3",
+   "heading": "Article 2 > 2.3 UPFRONT AND LICENSE FEES",
+   "text": "2.3 UPFRONT AND LICENSE FEES. In consideration for the sublicense\ngranted in Section 2.1 and the right to grant sublicenses granted in Section 2.2\nhereof, Bracco shall pay EPIX within thirty (30) days following the execution of\nthis License Agreement, but in no event later than September 27, 2001:\n\n (a) a non-refundable license fee of $2,000,000;\n\n (b) a fee of $3,000,000 as an advance payment for MultiHance FDA\nApproval Milestone Payment subject to Section 2.5;\n\n (c) a fee of $3,000,000 that is an advance payment to be treated as a\ncredit against the Threshold royalty payments pursuant to Section 2.4(b); and\n\n (d) a fee of $1,000,000 that is an advance payment against future\nroyalty payments subject to Section 2.4(c).",
+   "start_char": 11058
+  },
+  {
+   "clause_id": "C023:s2.4",
+   "label": "s2.4",
+   "heading": "Article 2 > 2.4 ROYALTIES AND CREDIT AGAINST FUTURE ROYALTY PAYMENTS",
+   "text": "2.4 ROYALTIES AND CREDIT AGAINST FUTURE ROYALTY PAYMENTS. In further\nconsideration of the license granted in Sections 2.1 and 2.2 hereof, Bracco\nshall pay EPIX:\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\n (a) $1,000,000 within thirty (30) days following the execution of this\nLicense Agreement, but in no event later than September 27, 2001, as full,\nnon-refundable payment for royalties due on Bracco Net Sales prior to January 1,\n2001;\n\n (b) for the Licensed Products sold by Bracco or a Bracco Affiliate to\nan Unaffiliated Third Party in the Territory that are covered by a Valid Claim\nin such Territory (only one royalty shall be payable for each Licensed Product\nirrespective of the number of Valid Claims in each country and payment of such\nroyalty for each Licensed Product shall end all further royalty obligations\ntherefor including, without limitation, any obligation of distributors or\ncustomers of Bracco or its Affiliates), a royalty in an amount equal to:\n\n (i) [ * ] of Bracco Net Sales for the first [ * ]\n (hereinafter the \"Threshold\") of Bracco Net Sales\n made on or after January 1, 2001, but, as a\n consequence of the credit against future royalties\n provided for in Section 2.3 (c), the actual royalty\n to be paid shall be [ * ] of Bracco Net Sales until\n the achievement of the Threshold, calculated as\n follows:\n\n Threshold Royalty Obligation: [ * ] x [ * ] = [ * ]\n\n Less Pre-Payments: [ * ] - [ * ] = [ * ]\n\n Threshold Calculated Royalty after Pre-Payments:\n [ * ]:\n\n Calculated Threshold Royalty Rate = [ * ] / [ * ] =\n [ * ] [ * ]\n\n (ii) [ * ] of Bracco Net Sales in excess of the Threshold.\n\n Except as otherwise provided for in this License Agreement, it is,\nhowever, agreed and understood that royalties on Bracco Net Sales in any country\nas provided for in this Section 2.4 shall be due to EPIX until the date of\nexpiration in such country of the last to expire Valid Claim of the Licensed\nPatents covering the Licensed Products, with no royalties due thereafter on such\nBracco Net Sales.\n\n (c) Beginning on the date following receipt by EPIX of the funds set\nforth in Section 2.3(d) ($1,000,000) and continuing until December 31, 2004,\nBracco shall be granted a quarterly credit to royalties due pursuant to Section\n2.4(b) equal to the amount set forth in Section 2.3(d) ($1,000,000) multiplied\nby the Prime Rate plus [ * ] multiplied by the number of days such funds were\noutstanding during the quarter divided by the total number of days in a year\n(365).\n\n EXAMPLE: $1,000,000 IS OUTSTANDING FOR THE THIRD QUARTER AND\n PRIME RATE IS 7%\n\n Calculation: ($1,000,000 x [ * ]) x (92/365) = [ * ] royalty\n credit\n\nIn the event that the royalty credit calculated herein exceeds the actual\nroyalty due pursuant to Section 2.4(b), such excess shall be carried forward to\nthe next quarterly period and applied to\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\nsuch future royalty due. In the event that an excess of such royalty credit\nexists on December 31, 2004, EPIX shall, within ten (10) days after receipt of\nthe information from Bracco as set forth in Section 2.6, refund such excess to\nBracco.\n\n (d) Beginning on January 1, 2005, Bracco shall have the right to offset\nthe amount set forth in Section 2.3 (d) (i.e. $1,000,000) against royalties due\nto EPIX pursuant to Section 2.4(b).",
+   "start_char": 11789
+  },
+  {
+   "clause_id": "C023:s2.5",
+   "label": "s2.5",
+   "heading": "Article 2 > 2.5 MULTIHANCE FDA APPROVAL MILESTONE PAYMENT",
+   "text": "2.5 MULTIHANCE FDA APPROVAL MILESTONE PAYMENT.\n\n (a) Except as set forth in Section 2.5 (c), in the event that a\nLicensed Product receives FDA Approval prior to June 30, 2003, and provided that\nupon the receipt of such FDA approval, at least one Valid Claim covering such\napproved Licensed Product is in full force and effect in the United States, then\nthe fee set forth in Section 2.3(b) shall be treated as a non-refundable license\nfee as of the date of such FDA approval.\n\n (b) Except as provided in Section 2.5 (c), in the event that FDA\nApproval for a Licensed Product is not obtained prior to June 30, 2003, then\nBracco shall have the right to offset the amount set forth in Section 2.3(b)\n(i.e., $3,000,000) against future royalties due pursuant to Section 2.4 (b) as\ncalculated on Exhibit 3 until either (i) the full offset of the $3,000,000 or\n(ii) the date on which FDA Approval for a Licensed Product is received. It is\nagreed, however, that, upon the receipt of FDA Approval for a Licensed Product,\nprovided that at the time of the FDA Approval at least one Valid Claim covering\nsuch approved Licensed Product is in full force and effect in the United States,\nthen the fee set forth in Section 2.3(b) shall be treated as a non-refundable\nlicense fee as of the date of such FDA Approval. If, at such FDA Approval date,\nBracco has offset any amounts pursuant to Section 2.3(b), then within ten (10)\ndays of the date such FDA Approval is received, Bracco will pay EPIX an amount\nequal to the amount that Bracco has offset from royalties due through the date\nof receipt of such FDA Approval pursuant to this Section 2.5(b). In the event\nthat the $3,000,000 has been offset in full, Bracco will pay EPIX $3,000,000.\n\n (c) In the event that a decision of a court or other body of competent\njurisdiction determines the unenforceability or invalidity of all the claims of\nthe Licensed Patents covering the Licensed Products for which FDA Approval is\nbeing sought in the United States prior to the date on which FDA Approval for\nsuch Licensed Product is received, then (i) the payments made pursuant to\nSection 2.3(b) shall not be treated as a non-refundable license fee as provided\nfor in Section 2.5(a) and (ii) Bracco shall be able to continue to take or\ncommence taking the offsets provided for in Section 2.5(b) until and unless at\nleast one claim covering the Licensed Products is ultimately reinstated in a\nfinal appeal as a valid and enforceable claim, at which time Bracco's\nobligations pursuant to the provisions of Sections 2.5(a) and (b) shall be\nreinstated.\n\n (d) Beginning on the date following receipt by EPIX of the funds set\nforth in Section 2.3(b) ($3,000,000) and continuing until the earlier of FDA\nApproval of a Licensed Product or June 30, 2003, Bracco shall be granted a\nquarterly credit to royalties due pursuant to Section 2.4(b) equal to the amount\nset forth in Section 2.3(b) ($3,000,000) multiplied by the Prime Rate\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\nplus [ * ] multiplied by the number of days such funds were outstanding during\nthe quarter divided by the total number of days in a year (365).\n\n EXAMPLE: $3,000,000 IS OUTSTANDING FOR THE THIRD QUARTER AND\n PRIME RATE IS 7%\n\n Calculation: ($3,000,000 x .[ * ]) x (92/365) = [ * ] royalty\n credit\n\nIn the event that the royalty credit calculated herein exceeds the actual\nroyalty due pursuant to Section 2.4(b), such excess shall not be refundable by\nEPIX during such quarter but, instead shall be carried forward to the next\nquarterly period and applied to such future royalty due. In the event that an\nexcess of such royalty credit exists on December 31, 2005, EPIX shall within ten\n(10) days of receipt of the information from Bracco as set forth in Section 2.6,\nrefund such excess to Bracco.",
+   "start_char": 15491
+  },
+  {
+   "clause_id": "C023:s2.6",
+   "label": "s2.6",
+   "heading": "Article 2 > 2.6 STATEMENT AND REMITTANCE",
+   "text": "2.6 STATEMENT AND REMITTANCE. Beginning with the calendar quarter\nending on March 31, 2001 and continuing on a country-by-country basis, until the\nlast to expire of the Licensed Patents, within sixty (60) days after the end of\neach calendar quarter (except with respect to the quarters ended March 31 and\nJune 30, 2001, for which sums due shall be paid within thirty (30) days of the\nexecution of this License Agreement, but in no event later than September 27,\n2001), Bracco shall send royalty payments to EPIX along with a detailed written\nstatement of all information relevant to the calculation of Bracco Net Sales and\nroyalty payments on a country-by-country basis, including the units of Licensed\nProducts sold and credits made as permitted in the relevant calendar quarter for\nwhich royalties are payable and the amount of royalties due according to Section\n2.4 above.",
+   "start_char": 19474
+  },
+  {
+   "clause_id": "C023:s2.7",
+   "label": "s2.7",
+   "heading": "Article 2 > 2.7 PAYMENT IN ESCROW",
+   "text": "2.7 PAYMENT IN ESCROW. If a decision of a court or other body of\ncompetent jurisdiction determines the unenforceability or invalidity of all of\nthe claims of the Licensed Patents in a country in the Territory resulting in\nthere being no Valid Claims remaining in that country covering the Licensed\nProducts, then the amount of royalties to be paid to EPIX by Bracco in respect\nof Bracco Net Sales in that country pursuant to Section 2.4(b) thereafter will\nbe put in escrow by Bracco awaiting a final decision by a court from which no\nappeal may be taken. In the event that the Threshold has not been achieved, only\nthe actual royalty of [ * ] will be payable into the escrow account. Any\nroyalties paid by Bracco to EPIX for any period during which a Valid Claim in a\ncountry is in full force and effect, prior to an adjudication of invalidity or\nunenforceability by a court or other body of competent jurisdiction, shall be\nnonrefundable",
+   "start_char": 20352
+  },
+  {
+   "clause_id": "C023:s2.8",
+   "label": "s2.8",
+   "heading": "Article 2 > 2.8 RECORDS",
+   "text": "2.8 RECORDS. Bracco and its Sublicensees shall keep accurate records\nwith respect to all Licensed Products sold hereunder in sufficient detail to\nenable EPIX to determine the amount of royalties that are due and payable\nhereunder. Records shall be kept at their principal place of business and be\nopen during reasonable business hours, for a period of three (3) years from the\nend of the calendar year to which such royalties apply, for examination at EPIX'\nexpense by a certified public accountant selected by EPIX (subject to Bracco's\nconsent, such consent not to be unreasonably withheld or delayed), for the sole\npurpose of verifying the correctness of calculations and classifications of\nBracco Net Sales under this License Agreement. Records per each calendar year\nshall be audited only once. EPIX shall bear its own costs related to such\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\naudit; provided, that, for any underpayments greater than five percent (5%) of\nannual royalties payable by Bracco, Bracco shall pay EPIX the amount of\nunderpayment, together with interest at the Prime Rate plus five percent (5%),\nas determined in accordance with Section 1.7 above, from the time the amount was\ndue and EPIX' out-of-pocket expenses related to the audit. For any underpayments\nless than five percent (5%) of annual royalties payable found under this\nSection, Bracco shall pay EPIX the amount of the underpayment plus interest at\nthe Prime Rate from the time the amount was due. Any overpayments by Bracco will\nbe refunded to Bracco or credited to future payments by Bracco to EPIX, at\nBracco's election. Any records or accounting information received from Bracco\nshall be Confidential Information of Bracco for purposes of Article 4. Results\nof any such audit shall be provided to both Parties and GH, and shall be\nConfidential Information of Bracco for purposes of Article 4.",
+   "start_char": 21293
+  },
+  {
+   "clause_id": "C023:s2.9",
+   "label": "s2.9",
+   "heading": "Article 2 > 2.9 TERMS OF PAYMENTS",
+   "text": "2.9 TERMS OF PAYMENTS. All payments shall be made in United States\ndollars. Conversion of foreign currency to U.S. dollars shall be made at the\nconversion rate existing in the United States (as reported in the Wall Street\nJournal) on the last business day of the calendar quarter preceding the\napplicable calendar quarter. If The Wall Street Journal ceases to be published,\nthen the rate of exchange to be used shall be that reported in such other\nbusiness publication of national circulation in the United States as the parties\nreasonably agree. Each Party shall deduct any taxes which the Party is obligated\nto pay and/or withhold in its country on the payments due under this License\nAgreement and pay them to the proper authorities as required by applicable laws.\nCalculations of such taxes shall be consistent with Exhibit 6, but in no event\nshall such calculations be inconsistent with any change in the existing law.\nTherefore, it is agreed and understood that any amount paid under this License\nAgreement is net of any such tax. Each Party shall maintain official receipts of\npayment of any such taxes and forward these receipts to the other within sixty\n(60) days and shall provide reasonable assistance to the other Party in\nobtaining any credit or refund of such taxes.",
+   "start_char": 23369
+  },
+  {
+   "clause_id": "C023:s2.10",
+   "label": "s2.10",
+   "heading": "Article 2 > 2.10 PAYMENTS' ACCOUNTS",
+   "text": "2.10 PAYMENTS' ACCOUNTS. The payments due by Bracco to EPIX according\nto Section 2.3, 2.4 and 2.5 of this License Agreement shall be made by wire\ntransfer to EPIX using the following wiring instructions;\n\n [ * ]\n\n Credit to:\n [ * ]\n\n Further credit to;\n [ * ]",
+   "start_char": 24652
+  },
+  {
+   "clause_id": "C023:s2.11",
+   "label": "s2.11",
+   "heading": "Article 2 > 2.11 EPIX PATENTS",
+   "text": "2.11 EPIX PATENTS. Within ninety (90) days of the expiration of the\nlast to expire claim of the Licensed Patents covering the Licensed Products, the\nParties shall meet to discuss existing patents of interest to both Parties,\nincluding but not limited to the EPIX Patents. In the event that Bracco\nexpresses an interest at the meeting in acquiring a license to any patents owned\nor controlled by EPIX which otherwise haven't been exclusively licensed to a\nThird Party, other than the EPIX Patents, the Parties shall negotiate in good\nfaith commercially reasonable terms\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\nfor such a license. With respect to the EPIX Patents only, in the event EPIX\nbelieves that one or more of the EPIX Patents covers the Licensed Products, it\nshall inform Bracco in writing at least ninety (90) days prior to the meeting\nand Bracco shall inform EPIX at least fifteen (15) days prior to the meeting if\nit wishes to continue its license to one or more EPIX Patents. In the event that\nBracco expresses its wishes to continue the license to one or more of the EPIX\nPatents, the Parties shall negotiate in good faith commercially reasonable terms\nfor such a license. Bracco may continue the license to one or more of the EPIX\nPatents at a royalty up to and including [ * ] of Bracco Net Sales of the\nLicensed Products covered by the EPIX Patents PROVIDED THAT EPIX, at its sole\ndiscretion, may reject any offer by Bracco to pay EPIX royalties of less than [\n* ] of Net Sales of the Licensed Products. However, it is understood that EPIX\nshall, at the request of Bracco, be obligated to continue the license granted\nherein to the Epix Patents under the same terms and conditions herein, PROVIDED\nTHAT Bracco is willing to pay a royalty of [ * ] as the sole payment terms and\nconditions. In the event that the Parties are unable to reach an agreement on\nthe terms for a continuation of the license for one or more EPIX Patents\npursuant to this Section 2.11 within ninety (90) days from the date of the\nmeeting, then the negotiation period shall be extended for an additional ninety\n(90) days, after which time any and all licenses for EPIX Patents granted\nhereunder shall immediately terminate if an agreement is not reached.\n\n ARTICLE 3\n\n WARRANTIES & REPRESENTATIONS",
+   "start_char": 24914
+  },
+  {
+   "clause_id": "C023:s3.1",
+   "label": "s3.1",
+   "heading": "Article 3 > 3.1 Each Party makes the following warranties and representations to",
+   "text": "3.1 Each Party makes the following warranties and representations to\nthe other Parties:\n\n - CORPORATE POWER. Each Party is a corporation duly\n organized, validly existing and in good standing\n under the laws of the state or country in which it is\n organized and has all requisite power and authority\n to enter into and perform this License Agreement and\n the transactions contemplated hereby and to require\n its Affiliates to abide by its terms and conditions.\n\n - DUE AUTHORIZATION. The execution, delivery and\n performance of this License Agreement have been duly\n authorized by all necessary corporate action on the\n part of each Party; no consent of any Third Party is\n needed to enter into this License Agreement.\n\n - BINDING AGREEMENT. This License Agreement is and\n shall be a legal and valid obligation binding upon\n each of the Parties, enforceable in accordance with\n their respective terms.\n\n - NO CONFLICT. None of the Parties has or will enter\n into any agreement that would interfere with the\n rights, licenses and privileges granted under this\n License Agreement. The execution, delivery and\n performance of this License Agreement and the\n consummation of the transactions contemplated hereby\n do not and will not violate the provisions of any\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\n Party's certificate of incorporation or bylaws or\n similar type documents or the provisions of any note,\n lease, license permit or other instrument or\n obligation or violate any law, order, rule or\n regulation applicable to it or conflict with any\n agreement, instrument or understanding, oral or\n written, to which it is a Party or by which it may be\n bound, nor violate any material law or regulation of\n any court, governmental body or administrative or\n other agency having jurisdiction over it.",
+   "start_char": 27397
+  },
+  {
+   "clause_id": "C023:s3.2",
+   "label": "s3.2",
+   "heading": "Article 3 > 3.2 EPIX WARRANTIES & REPRESENTATIONS",
+   "text": "3.2 EPIX WARRANTIES & REPRESENTATIONS. EPIX represents and warrants to\nBracco that:\n\n (i) it has a valid interest in the Licensed Patents and,\n subject to the rights of the U.S. Government under 35\n U.S.C. Sections 202, et seq., has the exclusive right\n to sublicense such Licensed Patents to other\n entities, including Bracco;\n\n (ii) it has not assigned, conveyed or otherwise encumbered\n and will not do so for the life of this License\n Agreement by any written or oral agreement or\n otherwise any interest in the Licensed Patents or the\n EPIX Patents in a way that would preclude, diminish\n or limit Bracco's ability to use the Licensed Patents\n or EPIX Patents to practice, exploit and benefit from\n the manufacture, use or sale of Licensed Products;\n\n (iii) to its knowledge after reasonable inquiry, no person\n has asserted or made any claim or challenge to GH's\n right to license the Licensed Patent rights to EPIX\n or any claim or challenge to EPIX' right to\n sublicense the Licensed Patents;\n\n (iv) it has not transferred any rights in any of the\n currently pending litigations or oppositions to an\n Affiliate or another entity, that it will not apply\n for or request from Bracco, its Affiliates, any Named\n Entities or any other legal body any reimbursement of\n legal fees or court costs related to any legal\n proceeding described therein;\n\n (v) it has made a full, complete and accurate disclosure\n of all non-privileged written material in their\n possession and not publicly available regarding the\n ownership, validity and enforceability of the\n Licensed Patents to Bracco; and\n\n (vi) it has no patents or patent applications pending or\n issued or license rights that cover the formulations\n of the Licensed Products, nor to the best of its\n knowledge, intermediates used in making Licensed\n Products, methods of preparing Licensed Products or\n methods of using Licensed Products for magnetic\n resonance imaging the liver or central nervous system\n other than those set forth on Exhibit 2 hereof.\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>",
+   "start_char": 29396
+  },
+  {
+   "clause_id": "C023:s3.3",
+   "label": "s3.3",
+   "heading": "Article 3 > 3.3 BRACCO WARRANTIES & REPRESENTATIONS",
+   "text": "3.3 BRACCO WARRANTIES & REPRESENTATIONS. Bracco represents and warrants\nto EPIX that:\n\n (i) it has the full authority and necessary power of\n attorney to act and execute the S/R Agreement on\n behalf of its Affiliates and has the full authority\n to terminate, in their entirety, all current actions\n or legal proceedings instituted by all the Named\n Entities with regard to all litigations or actions in\n disputes with EPIX and GH, and the S/R Agreement is\n binding and enforceable with respect to Bracco and\n its Affiliates;\n\n (ii) to its knowledge after reasonable inquiry, the terms\n of all sublicense agreements between Bracco and its\n Sublicensees under Section 2.2 are in all material\n respects not inconsistent with the terms and\n conditions of this License Agreement; and\n\n (iii) it has not transferred any rights in any of the\n currently pending litigations or oppositions to an\n Affiliate or another entity, that it will not apply\n for or request from EPIX, GH or any legal body any\n reimbursement of legal fees or court costs related to\n any legal proceeding described therein.\n\n ARTICLE 4\n\n CONFIDENTIALITY",
+   "start_char": 31644
+  },
+  {
+   "clause_id": "C023:s4.1",
+   "label": "s4.1",
+   "heading": "Article 4 > 4.1 During the term of this License Agreement and for a period of five",
+   "text": "4.1 During the term of this License Agreement and for a period of five\n(5) years following the expiration or earlier termination hereof, each Party\nshall maintain in confidence the information received by the other Party,\nincluding but not limited to that relating to the terms and conditions of this\nLicense Agreement, and shall not disclose, use or grant the use of such\ninformation of the other Party, except on a need-to-know basis to such Party's\nor its Affiliates' directors, officers and employees, and such Party's\nconsultants and collaborators, to the extent such disclosure is reasonably\nnecessary in connection with such Party's activities as expressly authorized by\nthis License Agreement. To the extent that disclosure to any person is\nauthorized by this License Agreement, prior to disclosure, a Party shall advise\nsuch person of the confidential nature of such information and not to disclose,\nuse or grant the use of the information of the other Party except as expressly\npermitted and under this License Agreement. The confidentiality obligations\nunder this Section 4.1 shall not apply to the extent that a Party is required to\ndisclose information by applicable law, regulation or order of a governmental\nagency or a court of competent jurisdiction.",
+   "start_char": 32764
+  },
+  {
+   "clause_id": "C023:s4.2",
+   "label": "s4.2",
+   "heading": "Article 4 > 4.2 The Parties agree that press releases and other announcements to be",
+   "text": "4.2 The Parties agree that press releases and other announcements to be\nmade by either of them in relation to this License Agreement shall be subject to\nthe written consent of the other Party, which consent shall not be unreasonably\nwithheld or delayed, except to the extent that any such press release is\nrequired to be made by law and the consent of the other Party is not obtained\nafter reasonable efforts to do so. EPIX intends to issue a press release\nimmediately\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\nfollowing the execution of this License Agreement, the form and content of which\nshall be in the form and in the substance similar to the one attached to this\nLicense Agreement as Exhibit 4.\n\n ARTICLE 5\n\n INDEMNIFICATION",
+   "start_char": 34034
+  },
+  {
+   "clause_id": "C023:s5.1",
+   "label": "s5.1",
+   "heading": "Article 5 > 5.1 With respect to each Licensed Product",
+   "text": "5.1 With respect to each Licensed Product:\n\n (a) Bracco (the \"Indemnifying Party\") hereby agrees to save, defend and\nhold EPIX and its officers, directors, consultants, agents and employees (the\n\"Indemnified Party\") harmless from and against any and all suits, claims,\ndemands, liabilities, expenses and/or losses, including reasonable attorneys\nfees (collectively, \"Losses\" or \"Loss\") from a Third Party claim, resulting from\nor arising out of the research, development, use, import or export, manufacture,\nsale, advertisement or promotion of a Licensed Product, except to the extent\nsuch Losses result from or arise out of the inaccuracy of any representation or\nwarranty of EPIX set forth in this License Agreement, or the negligence or\nwillful misconduct of EPIX, in which case EPIX hereby agrees to save, defend and\nhold Bracco and its officers, directors, consultants, agents and employees\nharmless from any and all such Losses. Under these circumstances, EPIX shall be\nthe Indemnifying Party, Bracco and its officers, directors, consultants, agents\nand employees shall be considered the Indemnified Party and the provisions of\nSection 5.1(b) shall apply accordingly.\n\n (b) Each Indemnified Party agrees to give the Indemnifying Party prompt\nwritten notice of any Loss or discovery of fact upon which such Indemnified\nParty intends to base a request for indemnification under this Section 5.1. Each\nParty shall furnish promptly to the other copies of all papers and official\ndocuments received in respect of any Loss. With respect to any Loss relating\nsolely to the payment of money damages and which will not result in the\nIndemnified Party becoming subject to the injunctive or other relief and as to\nwhich the Indemnifying Party shall have acknowledged in writing the obligation\nto indemnify the Indemnified Party hereunder, the Indemnifying Party shall have\nthe sole right to defend, settle or otherwise dispose of such Loss, on such\nterms as the Indemnifying Party, in its sole discretion, shall deem appropriate.\nThe Indemnifying Party shall obtain the written consent of the Indemnified\nParty, which shall not be unreasonably withheld or delayed, prior to ceasing to\ndefend, settling or otherwise disposing of any Loss if as a result thereof the\nIndemnified Party would become subject to injunctive or other equitable relief\nor any remedy other than the payment of money, which payment would be the\nresponsibility of the Indemnifying Party. The Indemnifying Party shall not be\nliable for any settlement or other disposition of a Loss by the Indemnified\nParty which is reached without the written consent of the Indemnifying Party.\nThe reasonable costs and expenses, including reasonable fees and disbursements\nof counsel incurred by the Indemnified Party in connection with any Loss, shall\nbe reimbursed on a quarterly basis by the Indemnifying Party, without prejudice\nto the Indemnifying Party's right to contest that it is ultimately not to be\nobligated to indemnify the Indemnified Party.\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\n The Indemnified Party acknowledges and agrees that in case any\npotential Loss arises, it shall refrain from taking any action of any nature\nwhatsoever, including without limitation contacting the opposing Third Party,\nthe opposing Third Party's lawyer or making any public declaration on the\nmatter, without having previously obtained the Indemnifying Party's written\napproval.",
+   "start_char": 34963
+  },
+  {
+   "clause_id": "C023:s5.2",
+   "label": "s5.2",
+   "heading": "Article 5 > 5.2 If Bracco becomes aware that a Third Party may be infringing one or",
+   "text": "5.2 If Bracco becomes aware that a Third Party may be infringing one or\nmore claims of the Licensed Patents or the EPIX Patents, Bracco shall give\nprompt written notice to EPIX describing to its best information the product it\nbelieves may be infringing such Patents and its impact on Bracco or Bracco\nAffiliate sales of the Licensed Products in a particular country. In the event,\nand after consultations between Bracco and EPIX, from a reasonable business and\nscientific judgment, such infringement represents a serious competitive threat\nto the manufacture, use and/or sale of the Licensed Products under the Licensed\nPatents or the EPIX Patents, EPIX shall enforce the Licensed Patents or the EPIX\nPatents.\n\n ARTICLE 6\n\n DURATION AND TERMINATION",
+   "start_char": 38587
+  },
+  {
+   "clause_id": "C023:s6.1",
+   "label": "s6.1",
+   "heading": "Article 6 > 6.1 DURATION",
+   "text": "6.1 DURATION. This License Agreement shall come into effect as of the\nEffective Date and shall remain in full force and effect in each country in the\nTerritory until the date of expiration in such country of the last to expire of\nany patent that is a Licensed Patent and that contains a Valid Claim that covers\na Licensed Product.",
+   "start_char": 39339
+  },
+  {
+   "clause_id": "C023:s6.2",
+   "label": "s6.2",
+   "heading": "Article 6 > 6.2 TERMINATION OF THIS LICENSE AGREEMENT",
+   "text": "6.2 TERMINATION OF THIS LICENSE AGREEMENT. This License Agreement may\nbe terminated by either EPIX or Bracco upon thirty (30) days notice in the event\nof (i) a material breach by the other Party or (ii) bankruptcy, insolvency,\ndissolution or winding up of the other Party (a \"Bankruptcy Event\"), except, in\nthe case of a petition in bankruptcy filed involuntarily against a Party, if\nsuch petition is dismissed within sixty (60) days of the date of its filing. No\nParty shall have the right to terminate this License Agreement for a material\nbreach without first giving written notice to the other Party setting forth in\nsuch notice the details of the material breach and giving such other Party the\nright to cure such breach within thirty (30) days (ten (10) days in the case of\na failure to make a payment on time). In the event that such other Party\nbelieves that the breach set forth in the notice has not occurred or is not a\nmaterial breach, such other Party shall give written notice to the notifying\nParty of the basis for its position within such thirty (30) day period. In the\nevent there is a dispute between the Parties as to whether a breach has\noccurred, no Party shall have the right to terminate this License Agreement\nwithout first following the procedures for dispute resolution set forth in\nSections 7.4, 7.5 or 7.6. In no event shall any dispute as to the infringement\nof a Valid Claim of any Licensed Patent in any country or as to the validity or\nenforceability of a Valid Claim of any Licensed Patent be deemed a material\nbreach of this License Agreement.",
+   "start_char": 39672
+  },
+  {
+   "clause_id": "C023:s6.3",
+   "label": "s6.3",
+   "heading": "Article 6 > 6.3 In the event that Bracco or Bracco Affiliate challenges the",
+   "text": "6.3 In the event that Bracco or Bracco Affiliate challenges the\nvalidity or enforceability of a Valid Claim of any Licensed Patent, then (i) all\namounts paid or payable to EPIX under Sections 2.3(a), 2.3(b), 2.3(c), 2.3(d)\nand 2.4 (a) shall be immediately due, payable\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n\n<PAGE>\n\nand non-refundable and, if already paid shall be non-refundable, and (ii) the\nroyalty rate under Section 2.4(b) shall be [ * ] as of the date such challenge\nwas commenced.",
+   "start_char": 41253
+  },
+  {
+   "clause_id": "C023:s6.4",
+   "label": "s6.4",
+   "heading": "Article 6 > 6.4 CONSEQUENCES OF TERMINATION OF LICENSE AGREEMENT",
+   "text": "6.4 CONSEQUENCES OF TERMINATION OF LICENSE AGREEMENT.",
+   "start_char": 41934
+  },
+  {
+   "clause_id": "C023:s6.4.1",
+   "label": "s6.4.1",
+   "heading": "Article 6 > 6.4.1 EXISTING OBLIGATIONS",
+   "text": "6.4.1 EXISTING OBLIGATIONS. (a) Other than for termination of this\nLicense Agreement pursuant to Section 6.2(i), the expiration or termination of\nthis License Agreement for any reason shall not relieve the Parties of any\nobligation that accrued prior to such expiration or termination.\n\n (b) Notwithstanding anything to the contrary, in case of\ntermination of this License Agreement for any reason whatsoever but for the\ntermination by EPIX pursuant to Section 6.2(i), if Bracco upon termination has\nstill, in part or in full, a credit towards EPIX with respect to the fees paid\nby Bracco pursuant to Section 2.3(b), 2.3 (c) and Section 2.3(d), then, subject\nto the terms of Section 6.3 hereof, EPIX shall refund Bracco any such fee or a\nportion thereof not yet offset by Bracco as well as any excess credit royalties\npursuant to Sections 2.4 (c), 2.5 (b) and 2.5 (d).\n\n (c) Any refund or reimbursement of any amounts by EPIX to Bracco\nunder the terms of this Agreement shall be net of any taxes paid by or withheld\non behalf of EPIX at the time of the initial payment of such amounts by Bracco\nto EPIX. To the extent that EPIX is able to obtain a refund of such paid or\nwithheld taxes, EPIX shall pay such refunded amounts to Bracco.",
+   "start_char": 41990
+  },
+  {
+   "clause_id": "C023:s6.4.2",
+   "label": "s6.4.2",
+   "heading": "Article 6 > 6.4.2 DISPOSITION OF INVENTORY OF THE LICENSED PRODUCTS",
+   "text": "6.4.2 DISPOSITION OF INVENTORY OF THE LICENSED PRODUCTS. (i) Bracco may\ndispose of its inventory of the Licensed Products on hand as of the effective\ndate of termination, and may fill any orders for the Licensed Products accepted\nprior to the effective date of termination, for a period of twenty-four (24)\nmonths after the effective date of termination and (ii) within thirty (30) days\nafter disposition of such inventory and fulfillment of such orders (and in any\nevent within twenty-four (24) months after termination), Bracco will forward to\nEPIX a final report containing the details required by Section 2.6 hereof and\npay EPIX royalties due on all Bracco Net Sales payable for such period.",
+   "start_char": 43227
+  },
+  {
+   "clause_id": "C023:s6.4.3",
+   "label": "s6.4.3",
+   "heading": "Article 6 > 6.4.3 EFFECT OF TERMINATION BY BRACCO",
+   "text": "6.4.3 EFFECT OF TERMINATION BY BRACCO. In the event that this License\nAgreement is terminated by Bracco pursuant to the terms hereof or EPIX has\nbreached this License Agreement pursuant to Section 6.2.(i), Bracco shall be\nentitled to claim from EPIX in a court of competent jurisdiction all damages or\nother relief which would otherwise be available to Bracco at law or in equity.",
+   "start_char": 43925
+  },
+  {
+   "clause_id": "C023:s6.4.4",
+   "label": "s6.4.4",
+   "heading": "Article 6 > 6.4.4 EFFECT OF TERMINATION BY EPIX",
+   "text": "6.4.4 EFFECT OF TERMINATION BY EPIX. In the event that this License\nAgreement is terminated by EPIX pursuant to the terms hereof or Bracco has\nbreached this License Agreement pursuant to Section 6.2.(i), EPIX shall be\nentitled to claim from Bracco in a court of competent jurisdiction all damages\nor other relief which would otherwise be available to EPIX at law or in equity.\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>",
+   "start_char": 44308
+  },
+  {
+   "clause_id": "C023:s6.5",
+   "label": "s6.5",
+   "heading": "Article 6 > 6.5 SURVIVAL",
+   "text": "6.5 SURVIVAL. The following Sections shall survive termination of the\nLicense Agreement: Articles 4 and 5, and Sections 6.4, 6.5, 7.1, 7.4, 7.6, 7.11,\n7.12 and 7.13.\n\n ARTICLE 7\n\n MISCELLANEOUS",
+   "start_char": 44923
+  },
+  {
+   "clause_id": "C023:s7.1",
+   "label": "s7.1",
+   "heading": "Article 7 > 7.1 NOTICES",
+   "text": "7.1 NOTICES. All notices required pursuant to this License Agreement\nshall be in writing, and shall be deemed to have been duly given upon the date\nof receipt if delivered by hand, international overnight courier, confirmed\nfacsimile transmission for documents other than with respect to service of\nprocess, or registered or certified mail (return receipt requested, postage\nprepaid) to the following addresses or facsimile numbers:\n\n If to EPIX: EPIX Medical, Inc.",
+   "start_char": 45119
+  },
+  {
+   "clause_id": "C023:s71",
+   "label": "s71",
+   "heading": "Article 7 > 71 Rogers Street",
+   "text": "71 Rogers Street\n Cambridge, MA 02142-1118\n Attention: Chief Executive Officer\n Facsimile: 617-250-6031\n\n With a copy to: Mintz, Levin, et al\n One Financial Center\n Boston, MA 02111\n Attention: William T. Whelan, Esq.\n Facsimile: 617-542-2241\n\n If to Bracco: Bracco S.p.a.\n Via E. Folli 50\n 20134 Milan\n Attention: Group Business Development\n Facsimile: 011-39-02-2177-2781\n\n With a copy to: Kramer Levin Frankel & Naftalis\n 919 Third Avenue\n New York, N.Y. 10022\n Attention: Nicholas L. Coch, Esq.\n Facsimile: 212- 715-8000\n\nEither Party may change its designated address and facsimile number by notice to\nthe other Party in the manner provided in this Section. Service of Process by\nconfirmed facsimile transmission is not permitted.",
+   "start_char": 45586
+  },
+  {
+   "clause_id": "C023:s7.2",
+   "label": "s7.2",
+   "heading": "Article 7 > 7.2 ASSIGNMENT",
+   "text": "7.2 ASSIGNMENT. This License Agreement may not be assigned by either\nParty without the prior written consent of the other Party, except that either\nParty may assign this License Agreement to any of its Affiliates or to a\nsuccessor in connection with the merger, consolidation, or sale of all or\nsubstantially all of its assets or that portion of its business pertaining to\nthe subject matter of the License Agreement, with prompt written notice to the\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\nother Party of any such assignment. This License Agreement shall inure to the\nbenefit of and be binding upon the Parties and their respective lawful\nsuccessors and assignees.",
+   "start_char": 46324
+  },
+  {
+   "clause_id": "C023:s7.3",
+   "label": "s7.3",
+   "heading": "Article 7 > 7.3 FORCE MAJEURE",
+   "text": "7.3 FORCE MAJEURE. Neither Party shall be held liable or responsible to\nthe other Party nor be deemed to have defaulted under or breached this License\nAgreement for failure or delay in performing any term of this License Agreement\nwhen such failure or delay is caused by or results from causes beyond the\nreasonable control of the affected Party, including but not limited to fire,\nfloods, embargoes, war, acts of war (whether war is declared or not), riots,\nstrikes, lockouts or other labor disturbances, lawsuits, acts of God, or acts,\nomissions or delays in acting by any court, governmental authority or the other\nParty.",
+   "start_char": 47190
+  },
+  {
+   "clause_id": "C023:s7.4",
+   "label": "s7.4",
+   "heading": "Article 7 > 7.4 ARBITRATION CLAUSE",
+   "text": "7.4 ARBITRATION CLAUSE. In the event of a dispute between the Parties\narises out of or in connection with this License Agreement, the appropriate\nofficers or managers of the Parties shall meet within thirty (30) days after\nnotice of such dispute in a first attempt to settle through good faith\nnegotiations. In the event the Parties are unable to resolve such dispute, upon\nthe mutual consent of the Parties, such dispute may be finally settled by and\nremanded to the exclusive jurisdiction of the American Arbitration Association\nand a panel of three Arbitrators, appointed one by Bracco and one by EPIX, and a\nthird who is appointed by agreement of the first two Arbitrators or, in the\nabsence of such agreement, by the American Arbitration Association, who shall\nact as President. The Party raising the dispute shall request the arbitration\nand shall notify the other Party at the same time of the name of its own\nappointed Arbitrator as provided for herein. The Party receiving such request\nand notice shall within 30 (thirty) days of said notice appoint their own\nArbitrator as provided for herein and notify the other Party thereof. The\nAmerican Arbitration Association shall also proceed with the appointment of any\nArbitrator if any Party required to proceed with such an appointment shall not\nhave done so within the aforesaid 30 (thirty) day period. The Arbitration shall\nbe held in accordance with the Commercial Rules of the American Arbitration\nAssociation and take place in New York, NY. Notwithstanding the above, without\nresort to arbitration in the first instance, either Party shall have the right\nto bring suit against the other Party to resolve the dispute as provided in\nSection 7.6 below.",
+   "start_char": 47817
+  },
+  {
+   "clause_id": "C023:s7.5",
+   "label": "s7.5",
+   "heading": "Article 7 > 7.5 AMENDMENT AND WAIVER",
+   "text": "7.5 AMENDMENT AND WAIVER. This License Agreement may be amended,\nsupplemented, or otherwise modified only by means of a written instrument signed\nby both Parties. Any waiver of any rights or failure to act in a specific\ninstance shall relate only to such instance and shall not be construed as an\nagreement to waive any rights or fail to act in any other instance, whether or\nnot similar.",
+   "start_char": 49530
+  },
+  {
+   "clause_id": "C023:s7.6",
+   "label": "s7.6",
+   "heading": "Article 7 > 7.6 APPLICABLE LAW, JURISDICTION AND SERVICE OF PROCESS",
+   "text": "7.6 APPLICABLE LAW, JURISDICTION AND SERVICE OF PROCESS. This License\nAgreement shall be governed by and construed in accordance with the laws of the\nState of New York, without giving effect to the choice of law provisions\nthereof. Any legal action or proceeding with respect to this License Agreement\nshall be brought in the United States District Court for Southern District of\nNew York, if there is federal jurisdiction, or in the state courts for the State\nof New York, in the Borough of New York. By execution and delivery of this\nLicense Agreement, each of the Parties hereto accepts for itself and in respect\nof its property, generally and unconditionally, the jurisdiction of the\naforesaid courts.\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>",
+   "start_char": 49921
+  },
+  {
+   "clause_id": "C023:s7.7",
+   "label": "s7.7",
+   "heading": "Article 7 > 7.7 SEVERABILITY",
+   "text": "7.7 SEVERABILITY. In the event that any provision of this License\nAgreement shall, for any reason, be held to be invalid or unenforceable in any\nrespect, such invalidity or unenforceability shall not affect any other\nprovision hereof, and the Parties shall negotiate in good faith to modify the\nLicense Agreement to preserve their original intent.",
+   "start_char": 50865
+  },
+  {
+   "clause_id": "C023:s7.8",
+   "label": "s7.8",
+   "heading": "Article 7 > 7.8 ENTIRE AGREEMENT",
+   "text": "7.8 ENTIRE AGREEMENT. This License Agreement in conjunction with the\nS/R Agreement constitutes the entire agreement between the Parties with respect\nto the subject matter hereof and supersedes all prior agreements or\nunderstandings between the Parties relating to the subject matter hereof.",
+   "start_char": 51215
+  },
+  {
+   "clause_id": "C023:s7.9",
+   "label": "s7.9",
+   "heading": "Article 7 > 7.9 HEADINGS",
+   "text": "7.9 HEADINGS. The captions to the several Articles and Sections hereof\nare not a part of this License Agreement, but are merely guides or labels to\nassist in locating and reading the several Articles and Sections hereof.",
+   "start_char": 51508
+  },
+  {
+   "clause_id": "C023:s7.10",
+   "label": "s7.10",
+   "heading": "Article 7 > 7.10 EXPORTS",
+   "text": "7.10 EXPORTS. The Parties acknowledge that the export of technical\ndata, materials or products is subject to the exporting Party receiving any\nnecessary export licenses and that the Parties cannot be responsible for any\ndelays attributable to export controls which are beyond the reasonable control\nof either Party. EPIX and Bracco agree not to export or reexport, directly or\nindirectly, any information, technical data, the direct product of such data,\nsamples or equipment received or generated under this License Agreement in\nviolation of any applicable export control laws or governmental regulations.\nBracco agrees to obtain similar covenants from their licensees, Sublicensees and\ncontractors with respect to the subject matter of this Section 7.10.",
+   "start_char": 51731
+  },
+  {
+   "clause_id": "C023:s7.11",
+   "label": "s7.11",
+   "heading": "Article 7 > 7.11 COUNTERPARTS",
+   "text": "7.11 COUNTERPARTS. This License Agreement may be executed in two or\nmore counterparts, each of which shall be deemed an original, but all of which\ntogether shall constitute one and the same instrument.",
+   "start_char": 52490
+  },
+  {
+   "clause_id": "C023:s7.12",
+   "label": "s7.12",
+   "heading": "Article 7 > 7.12 INDEPENDENT CONTRACTORS; NEGATION OF PARTNERSHIP. The relationship",
+   "text": "7.12 INDEPENDENT CONTRACTORS; NEGATION OF PARTNERSHIP. The relationship\nof EPIX and Bracco established by this License Agreement is that of independent\ncontractors, and nothing contained in this License Agreement shall be construed\nto give either Party the power to direct or control the day-to-day activities of\nthe other, or allow one Party to create or assume an obligation on behalf of the\nother Party for any purpose whatsoever. This License Agreement is not intended\nto create a partnership between EPIX and Bracco for United States federal income\ntax purposes for any state or local jurisdiction in the United States, or for\nany country other than the United States. Therefore, there is no requirement in\nthe United States to file Form 1065, United States Partnership Return of Income,\nor any similar state or local income tax return in any political subdivision, of\nthe United States, or any similar tax document in any country other than the\nUnited States in regard to the contractual relationship described in this\nLicense Agreement.",
+   "start_char": 52694
+  },
+  {
+   "clause_id": "C023:s7.13",
+   "label": "s7.13",
+   "heading": "Article 7 > 7.13 AMBIGUITIES",
+   "text": "7.13 AMBIGUITIES. The Parties acknowledge and agree that: (i) each\nParty reviewed and negotiated the terms and provisions of this License Agreement\nand have contributed to its revision; (ii) the rule of construction to the\neffect that any ambiguities are resolved against the drafting Party shall not be\nemployed in the interpretation of this License Agreement; and (iii) the terms\nand provisions of this License Agreement shall be construed fairly as to all\nParties hereto and not in favor of or against any Party, regardless of which\nParty was generally responsible for the preparation of this License Agreements.\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n<PAGE>\n\n IN WITNESS WHEREOF, the undersigned have duly executed and delivered\nthis License Agreement as of the date first above written.\n\nBRACCO IMAGING S.P.A. EPIX MEDICAL, INC.\n\nBy: /s/ Diana Bracco By: /s/ Michael D. Webb\n --------------------------- ------------------------------\nTitle: Chairman Title: CEO\n ------------------------ ---------------------------\nDate: September 25, 2001 Date: September 24, 2001\n ------------------------ ---------------------------\n\nExhibits Attached:\n\nExhibit 1: List of Current Bracco Affiliates and Current Sublicensees\nExhibit 2: List of Patents\nExhibit 3: Calculation of Offset to Royalties Pursuant to Section 2.5(b)\nExhibit 4: Press Release\nExhibit 5: List of Countries having Issued Licensed Patents\nExhibit 6: Accountants' Letter regarding tax calculations\n\nTHE FOREGOING EXHIBITS HAVE BEEN OMITTED AND WILL BE FURNISHED SUPPLEMENTALLY TO\nTHE COMMISSION UPON REQUEST.\n\nPortions of this Exhibit were omitted and have been filed separately with the\nSecretary of the Commission pursuant to the Company's application requesting\nconfidential treatment under Rule 24b-2 of the Securities Exchange Act.\n\n\n</TEXT>\n</DOCUMENT>",
+   "start_char": 53740
+  }
+ ]
+}
